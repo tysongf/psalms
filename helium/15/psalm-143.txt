@@ -1,0 +1,83 @@
+TITLE
+Psalm 143 — A Weary Land for Dawn
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Thirsty-Land Morning Prayer | 61 BPM | E Minor | Fragile trembling duduk, sparse harp, muted strings, slow dry frame drum breath | Weary hushed spoken plea, sighing slow chant, yearning sunrise sung chorus
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 61 BPM, E Minor, fragile trembling Armenian duduk lead, sparse acoustic harp notes, muted warm low strings, slow dry frame drum breath pulsing beneath distant atmospheric swell, cracked pale desert acoustics awaiting dawn light, weathered weary male baritone storyteller with faint low male chant harmonies, parched tender fragility swelling toward golden morning warmth, natural cathedral decay
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, aggressive horns, heavy percussion, crowd noise, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: A Psalm of David.
+- ASV Anchors: 12 verses; Jehovah appears 4 times in ASV; 1 Selah at verse 6; core imagery: plea not to enter judgment, enemy crushing life into dark places like long dead, remembering old days, hands spread like a weary parched land [Selah], hiding face equals the pit, hearing lovingkindness in the morning, good Spirit leading on level ground, reviving for his name's sake.
+- Suggested Settings: Variety 30%, Style Influence 72%, Weirdness 28%.
+- Vocal & Arrangement Arc: Opens fragile and hushed in spoken weariness, moves into sighing E-minor chant over dry dust-wind duduk, holds a breathtaking Selah silence after verse 6, then swells into a yearning sunrise sung chorus and quiet morning resolve.
+
+LYRICS
+[Intro]
+[Fragile trembling duduk breathes a lone E-minor sigh across dry desert silence, muted cello drone fading in, sparse harp drops like rare cold dew]
+
+[Verse 1 - Spoken, weary hushed baritone, bare breath before the sun rises, muted strings]
+Hear my prayer, Jehovah; turn your ear to my pleading.
+Answer me in your faithfulness, in your unbending justice.
+Do not drag your servant into the courtroom of your wrath—
+Not one living man stands spotless in your sight.
+
+[Verse 2 - Chanted, sighing slow male voice over low E drone, slow dry frame drum breath]
+The hunter chased down my soul and slammed my life to the dirt,
+He locked me inside dark caves like men forgotten long ago.
+So my spirit folds thin and exhausted inside me;
+My heart lies hollow and desolate under cold dust.
+
+[Verse 3 - Spoken-chant, quiet remembering warmth, sparse harp notes waking gently]
+Still I reach back and remember the older days,
+I turn over every deed you shaped across the years,
+I trace the slow patient work of your hands.
+I lift both palms open wide toward the empty pale sky—
+My soul thirsts for you like a cracked, weary land.
+
+[Instrumental Interlude - Selah, duduk voice trembles and dies into dry desert air, sparse harp note hangs alone, one slow muffled frame drum exhale before pure silence]
+[Whispered - Barely audible dry breath]
+Selah.
+
+[Verse 4 - Sung, urgent trembling baritone breaking the stillness, muted strings climbing softly]
+Hurry to answer me, Jehovah—my breath is giving out.
+Do not turn your face behind a cloud,
+Or I slide down quiet with those falling to the pit.
+
+[Chorus - Sung, yearning sunrise baritone, gentle low male choir humming soft dawn chord, warm strings widening]
+Let me hear your faithful mercy in the morning,
+For all my trust stays anchored inside you.
+Show me the narrow road my feet should walk today,
+Because I lift my whole soul up to you.
+
+[Verse 5 - Chanted, steadying humble devotion, frame drum finds a soft waking pulse]
+Pull me clear of my enemies, Jehovah—I run to hide in you.
+Teach me how to do your will, for you alone are my God.
+Your Spirit is good—lead me out onto flat, honest ground,
+Keep my step firm along the path of uprightness.
+
+[Bridge - Sung, aching raw resolve rising bright with dawn light]
+Breathe life back into me, Jehovah, for the honor of your name.
+In your justice pull my soul up out of deep trouble;
+In your steadfast mercy silence every hand that crushes me,
+Cut off the foes who haunt me, for I am your servant.
+
+[Chorus - Sung, luminous trembling baritone, male choir warm and wide beneath rising duduk and strings]
+Let me hear your faithful mercy in the morning,
+For all my trust stays anchored inside you.
+Show me the narrow road my feet should walk today,
+Because I lift my whole soul up to you.
+
+[Outro]
+[Morning light warms the duduk melody, muted strings swell to a tender E-minor horizon, soft harp decays slowly like dew evaporating in sun]
+[Whispered - Quiet relieved baritone]
+I am your servant. Lead me in the morning.
+
+[End]

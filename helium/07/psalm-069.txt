@@ -1,0 +1,93 @@
+TITLE
+Psalm 069 — Deep Mire and Bitter Gall
+
+MODEL
+Suno v6.1-wild
+
+SUB-VIBE
+Deep-Waters Drowning Lament | 60 BPM | C Minor | Submerged murky contrabass drone, weeping duduk, heavy waterlogged kettle pulses, brittle cello scrapes; cold rushing dark cistern walls | Choked spoken drowning cries, searing raw curse-chant, battered final sung hope
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk dark lament, 60 BPM, C Minor, submerged murky contrabass drone, weeping raw duduk, heavy waterlogged kettle pulses, brittle scraping cello harmonics, cold dark rushing cistern reverb. Weathered breathless male baritone shifting from choked spoken drowning cries into searing raw curse-chant and a battered bruised sung prayer for rescue, unsparing and visceral.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, bright upbeat brass, cheerful major melodies, auto-tune, female lead vocal, polished radio smoothness, sunny synth pads, dance beat
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician; set to Shoshanim. A Psalm of David.
+- ASV Anchors: 36 verses distilled raw and un-sanitized; 5 occurrences of Jehovah preserved faithfully (v. 6, v. 13, v. 16, v. 31, v. 33); no Selah; imagery: waters up to the soul, deep mire, raw throat, hair-count haters, paying back what I didn't steal, folly confessed, alien to mother's sons, zeal burning me up, sackcloth mockery, song of drunkards, gall and vinegar, full raw imprecation (table as trap, darkened eyes, shaking loins, blazing wrath, desolate tents, blotted from book of life), battered closing vow pleasing Jehovah more than horned ox, needy/prisoners heard, Zion rebuilt.
+- Suggested Settings: Variety 65%, Style Influence 80%, Weirdness 45%
+- Vocal & Arrangement Arc: Choked drowning spoken plea sinks into bitter isolation and weeping duduk, explodes into a scorching un-sanitized male curse-chant, then drags itself out of the cistern into a battered rising vow to Jehovah.
+
+LYRICS
+[Intro]
+[Cold black water sloshes against hollow cistern stone, murky contrabass drone swells beneath brittle bowed-cello scrapes and a lone weeping duduk]
+
+[Verse 1 - Spoken, choked gasping baritone, drowning close-mic over heavy slow kettle pulse]
+Save me, O God—
+The flood has climbed right up to my throat!
+I sink in thick black mire with nowhere to plant my feet;
+Deep water sweeps right over my head.
+My throat is scraped raw from screaming, my eyes go blind waiting.
+Those who hate me for nothing outnumber the hairs on my skull;
+I am forced to pay back what I never stole.
+
+[Verse 2 - Chanted heavily, bitter cracked voice, ashamed honesty shifting to raw pain]
+O God, you already know my foolishness—my sins are not hid from you.
+Do not let the ones who wait on you catch my shame,
+O Lord Jehovah of hosts!
+Because of you, disgrace coats my face;
+I walk like a stranger past my own mother's sons.
+Zeal for your house has eaten me down to the ribs.
+I weep and wear sackcloth—they turn me into a joke;
+Judges whisper at the gate, and drunkards sing songs about my ruin!
+
+[Chorus - Sung, strained raw baritone climbing out of murky bass drone, desperate and bare]
+Answer me, O Jehovah—pull me out of the mire!
+Do not let the flood swallow my lungs!
+Do not let the black pit snap its jaws shut over me!
+Turn your face back before my breath runs out!
+
+[Verse 3 - Spoken into Sung, raw broken grief, weeping duduk echoing bitter abandonment]
+In the hour of mercy, my prayer crawls up to you, O Jehovah.
+Hear me in your overflowing steadfast love—
+My heart is shattered clean in half.
+I scanned the crowd for one scrap of pity—nothing.
+One comforter to sit beside me—not a soul.
+Instead, when I starved, they fed me bitter gall;
+When my tongue split with thirst, they handed me vinegar!
+
+[Bridge - Curse-Chant, searing furious male baritone and harsh low unison, booming waterlogged kettles and violently scraped strings]
+Then let their feast table turn into a snare!
+Let their quiet peace snap shut like an iron trap!
+Darken their eyes until they stagger blind;
+Make their backs shake without ever stopping!
+Pour out your blazing fury right over their heads—
+Leave their houses hollowed out, empty tents with nobody home!
+They hunt the broken man you already struck;
+They grin and count the bruises of the wounded!
+Pile fresh guilt on top of their old guilt—
+Shut them out of your righteousness!
+Blot their names right out of the book of life!
+Never write them beside the righteous!
+
+[Break - Brutal sudden silence; one dripping echo rings down the cistern shaft]
+
+[Verse 4 - Sung softly, battered bruised baritone dragging upward as duduk turns warm and steady]
+I am poor, torn up, and aching to the bone—
+Lift me high, O God, in your rescue!
+I will still praise the name of God with a song;
+And it will please Jehovah more than any horned bullock or ox!
+The humble watch and breathe again;
+For Jehovah hears the needy
+And never turns his back on his prisoners.
+
+[Outro]
+[Sung with exhausted rising hope, contrabass drone clears into a steady solemn C Fifth as water quiets]
+Let heaven and earth praise him—
+Even these roaring dark seas!
+For God will save Zion and rebuild the towns of Judah;
+His servants' children will live there at last,
+And every soul who loves his name will stay.
+
+[End]

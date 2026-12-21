@@ -1,0 +1,77 @@
+TITLE
+Psalm 148 — Dragons, Snow, and Rising Stars
+
+MODEL
+Suno v6.1-wild
+
+SUB-VIBE
+Dragons-to-Snowflakes Cosmic Choir | 107 BPM | D Lydian | Whirling sweeping orchestra, thunder drums, high bright flutes, blazing brass swells, ringing cymbals, soaring oud | Rapid joyful spoken-chant roll call of creation, ecstatic massive choir chorus
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 107 BPM, D Lydian, whirling sweeping orchestral strings, thunderous layered frame drums and timpani, high bright wooden flutes racing aloft, blazing ancient brass swells, ringing bronze cymbals, soaring rapid oud strums, vast spiraling acoustics from high heavens down to deep sea, ecstatic weathered male baritone storyteller calling a thunderous massive male choir, wild dizzying cosmic joy, explosive grand climax
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, techno arpeggio, dry muted room, crowd noise, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: None.
+- ASV Anchors: 14 verses; Jehovah appears 6 times in ASV; 0 Selah; Final Hallel 3 of 5; core imagery: praise from heavens/heights, angels/host, sun/moon/stars, highest heavens & waters above, fixed eternal decree, earth/sea-monsters/deeps, fire/hail/snow/vapor/stormy wind, mountains/cedars/fruit trees, wild beasts/cattle/birds, kings/judges/young men/maidens/old men/children, horn of his people lifted.
+- Suggested Settings: Variety 48%, Style Influence 68%, Weirdness 45%.
+- Vocal & Arrangement Arc: Spirals down from heaven's blazing heights through rapid joyful spoken-chant roll calls of angels, stars, sea-monsters, weather, mountains, beasts, and nations, exploding repeatedly into an ecstatic D-Lydian cosmic male choir chorus.
+
+LYRICS
+[Intro]
+[High bright wooden flutes whirl upward in D Lydian, soaring oud sparks rapid spiraling riffs, thunder drums roll from abyssal depth into blazing brass horizon at 107 BPM]
+
+[Chorus - Sung, ecstatic full-voiced baritone exploding alongside massive male choir, sweeping orchestra wide]
+Praise Jehovah from the heavens, raise the roar in the heights!
+Praise his name above the earth and past the tallest sky!
+He spoke a single word and every wonder woke alive—
+Jehovah stands exalted, reigning high for all time!
+
+[Verse 1 - Chanted, swift bright antiphonal roll call, flutes glittering and drums driving]
+Praise him, all you angels in bright blazing rows,
+Praise him, every legion of the starry host!
+Praise him, golden sun and silver lantern moon,
+Praise him, spinning constellations carved of light!
+Highest heaven past the sky, waters hanging high above—
+He commanded and they stood, fixed firm by his decree.
+
+[Instrumental Interlude - Rapid oud and whirling strings spiral dizzyingly downward from bright sky harmonics into booming subterranean low brass and sea-deep timpani]
+
+[Verse 2 - Spoken-chant, rapid wild breathless momentum, thunder drums crashing on every element]
+Now answer from the earth!
+You sea-dragons turning in the unlit abyss,
+All you crushing ocean deeps!
+Fire and rattling hail, thick snow and drifting mist,
+Howling storm-wind tearing straight along his word!
+Jagged mountains, rolling hills, orchard boughs and cedar spires,
+Wild beasts on the ridge, tame cattle in the grass,
+Creeping creatures of the dust and swift birds riding air!
+
+[Chorus - Sung, wild soaring baritone and thunderous male choir, ringing cymbals and blazing brass]
+Praise Jehovah from the heavens, raise the roar in the heights!
+Praise his name above the earth and past the tallest sky!
+He spoke a single word and every wonder woke alive—
+Jehovah stands exalted, reigning high for all time!
+
+[Verse 3 - Chanted, towering joyous wave, whole earth joining as tempo surges in spirit]
+Kings of every border, nations packed from coast to coast,
+Princes holding scepters, judges weighing law!
+Young men running strong, bright maidens dancing free,
+Silver-headed elders, children laughing loud—
+[Male Choir - Massive Call and Response]
+Every breath under heaven, lift the name of Jehovah!
+
+[Bridge - Sung, blazing ecstatic D-Lydian crescendo climbing past the clouds]
+For his name alone stands tall, unmatched across creation,
+His splendor arches wide above the earth and highest sky!
+He raised the strong horn of his people high in daylight,
+The proudest song of every faithful heart brought near to him!
+
+[Outro]
+[Whirling flutes, oud, blazing brass, thunder drums, and ringing bronze cymbals collide in one glorious spiraling D-Lydian chord across infinite open sky]
+[Sung - Roaring joyful baritone and towering male choir]
+Israel near to him! Praise Jehovah!
+
+[End]

@@ -1,0 +1,85 @@
+TITLE
+Psalm 040 — Lifted From the Miry Pit
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Miry-Pit New-Song Testimony | 79 BPM | F Major | Muddy low drone clearing into bright lyre and strings, slow deep drum rising to brisk steady bendir in a damp stone pit opening onto broad plaza | Heavy spoken recall, triumphant sung chorus, urgent final spoken-sung plea
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 79 BPM, F Major, muddy low cello drone clearing into bright golden lyre and soaring strings, slow heavy drum building to brisk steady bendir, damp stone pit opening onto a sunlit broad plaza. Weathered male baritone shifting from heavy spoken recall into a triumphant sung chorus and urgent final plea. Redemption momentum, stone-to-sunlight warmth.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, shiny synths, disco percussion, crowd noise, clapping pop beat, abrupt cut, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician. A Psalm of David.
+- ASV Anchors: 17 verses; 9 Jehovah references; 0 Selah; waited patiently/leaned down, horrible pit & miry clay lifted to rock, new song in my mouth, wonders beyond counting, sacrifice not desired/ears opened/scroll of book/law within heart, proclaimed in great assembly, sudden turn to surrounding evils & sins outnumbering hairs, "Aha, aha!", poor & needy yet Lord thinks of me/do not delay.
+- Suggested Settings: Variety 50%, Style Influence 75%, Weirdness 24% — preserve the contrast between the muddy damp opening and bright open-plaza lyre, then allow tension to creep back honestly in the last third.
+- Vocal & Arrangement Arc: Heavy spoken recall from the mire, triumphant sung chorus celebrating solid rock and new song, clear declarative testimony of obedience, shifting urgently into a raw spoken-sung plea for rescue.
+
+LYRICS
+[Intro]
+[Muddy cello drone in a damp stone pit, slow drum clearing toward F-major lyre]
+
+[Verse 1 - Spoken, heavy recall opening into stunned gratitude]
+I waited patiently for Jehovah—
+He leaned down in the shaft and heard my cry.
+He dragged me from the roaring pit,
+Freed my feet from sucking miry clay,
+Set me solid on a shelf of stone,
+And steadied every step I took from there.
+
+[Chorus - Sung, triumphant baritone and male choir, bright lyre and brisk bendir]
+He set a brand-new song inside my mouth,
+A hymn of praise to ring out to our God!
+Many see the mark he left, stand still in awe,
+And put their whole weight down on Jehovah.
+
+[Verse 2 - Sung, bright plaza joy, sweeping strings and frame drum]
+Blessed is the soul anchored in Jehovah,
+Ignoring proud talk and crooked lies.
+Countless are the wonders you have done,
+Your plans toward us outnumber every light—
+More than any tongue could lay in order.
+
+[Verse 3 - Chanted, solemn reverence, soft bendir and crisp lyre]
+Sacrifice and offering never won your heart;
+Instead you dug my ears wide open.
+Here I come—written in the scroll of the book;
+I delight to do your will, my God,
+Your law sits deep inside my chest.
+
+[Verse 4 - Sung, bold public testimony with male unison echoes]
+I cried your justice in the broad assembly;
+Jehovah, you know I never locked my lips.
+I hid neither your mercy nor your truth—
+I spoke your rescue where the whole town heard.
+
+[Chorus - Sung, radiant baritone, wide plaza choir and soaring strings]
+He set a brand-new song inside my mouth,
+A hymn of praise to ring out to our God!
+Many see the mark he left, stand still in awe,
+And put their whole weight down on Jehovah.
+
+[Verse 5 - Spoken, darkening turn back to tense low cello pulse]
+Yet withhold not your mercy from me, Jehovah;
+Let your faithful love keep guarding me.
+Troubles past counting lock around me;
+My sins outnumber the hairs upon my head,
+And my courage fails flat inside my ribs.
+
+[Bridge - Chanted and sung, urgent plea, heavy drum and fierce strings]
+Please deliver me, Jehovah—hurry to my help!
+Shame those grinning foes who bark, Aha, aha!
+Let every soul who seeks you shout:
+Jehovah be magnified!
+
+[Outro]
+[Spoken-sung, humble resolve fading into golden lyre]
+Poor and needy—yet the Lord thinks of me.
+My help, my deliverer: do not delay, my God.
+[F-major lyre chord resolves cleanly across sunlit plaza air]
+
+[End]

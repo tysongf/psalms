@@ -1,0 +1,102 @@
+TITLE
+Psalm 051 — Hyssop and Broken Spirit
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Hyssop-and-Broken-Spirit Confession | 53 BPM | D Minor | Close-miked weeping solo cello, lone ancient lyre, heartbeat frame drum, bare cold stone chamber before dawn | Cracked intimate spoken guilt, quiet sighing chant, deeply moving broken-hearted sung chorus
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 53 BPM, D minor, close-miked weeping solo cello, lone ancient lyre, sparse heartbeat frame drum, faint breathy flute, weathered intimate male baritone with hushed low male drone harmonies, cold bare stone chamber acoustics before dawn, deep quiet cathedral reverb. Raw, near-silent broken confession swelling into aching plea and trembling stillness.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, belting pop falsetto, cheerful brass, bouncy drums, crowd noise, clapping beat, glossed stadium production, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician. A Psalm of David; when Nathan the prophet came unto him, after he had gone in to Bathsheba.
+- ASV Anchors: 19 verses; Jehovah count 0 (Elohistic psalm — faithfully uses O God, God, and Lord rather than Jehovah); Selah count 0; preserves Nathan/Bathsheba context, blot out transgressions, against you alone, brought forth in iniquity, truth in the inward parts, hyssop whiter than snow, broken bones, clean heart, holy Spirit, bloodguiltiness, open my lips, broken and contrite heart, and walls of Jerusalem.
+- Suggested Settings: Variety 45%, Style Influence 75%, Weirdness 28%.
+- Vocal & Arrangement Arc: Opens in a cracked pre-dawn whisper echoing Nathan's confrontation, moves through sighing chant and weeping cello-led confession, rises into an aching sung refrain, and strips back to trembling solo voice and lone lyre at the close.
+
+LYRICS
+[Intro]
+[Solemn cold stone silence, faint breathy flute sigh, single low cello bow stroke trembling into darkness, hushed ancient lyre harmonic]
+
+[Spoken - Cracked intimate baritone, exhausted guilt, near silence after a prophet's finger fell]
+A prophet spoke four quiet words,
+and the roof of the palace turned to ash.
+No crown left to hide behind.
+Just a cold stone floor before dawn.
+
+[Verse 1 - Sung, raw trembling baritone, lone lyre plucking]
+Have mercy on me, O God,
+by the weight of your steadfast kindness;
+blot out every mark I carved.
+Wash me down to the bone,
+scrub the stain from my name,
+for my failure stares back in the dark,
+every hour, calling out what I am.
+
+[Verse 2 - Chanted, low grieving baritone, slow heartbeat drum and weeping cello]
+Against you — you alone — have I sinned,
+done evil while your eyes stayed open;
+so your verdict rings clear when you speak,
+and your sentence is clean when you judge.
+Shaped in crooked soil, conceived in shadow —
+yet you long for truth in the hidden depths,
+for wisdom sown where no man looks.
+
+[Chorus - Sung, aching full-voiced baritone, swelling cello, faint low male drone]
+Create in me a clean heart, O God,
+and breathe a steady spirit inside my chest.
+Do not cast me out of your sight;
+do not tear your holy Spirit from my breath.
+Give me back the joy that saving brings,
+hold me upright with a willing heart again.
+
+[Verse 3 - Sung, quiet desperate pleading, breathy flute around sparse lyre]
+Purge me with hyssop and I am clean;
+wash me till I shine whiter than snow.
+Let my ears hear gladness once more,
+so the bones you crushed may dare to dance.
+Hide your face from my sins,
+blot out the whole ledger of shame;
+from bloodguilt weighing down my hands,
+tear me free, O God who saves me.
+
+[Bridge - Spoken into sighing chant, stripped to single bowed cello]
+O Lord, pry open my sealed lips,
+and my mouth will tell your praise.
+If a bleeding altar bought your smile,
+I would pile the stone floor high.
+You take no pleasure in smoke or fire,
+no comfort in a slaughtered bull.
+The sacrifice God will not turn away
+is a spirit snapped in two —
+a broken, contrite heart
+you will never, never despise.
+
+[Chorus - Sung, trembling soaring baritone, soft low male choir humming D minor fifths]
+Create in me a clean heart, O God,
+and breathe a steady spirit inside my chest.
+Do not cast me out of your sight;
+do not tear your holy Spirit from my breath.
+Give me back the joy that saving brings,
+hold me upright with a willing heart again.
+
+[Verse 4 - Chanted softly, dawn warming the stone wall]
+Then I will teach the fallen your roads,
+and the crooked will turn back home.
+In your kindness, be good to Zion;
+build the walls of Jerusalem strong.
+Then righteous offerings will smoke in peace,
+whole gifts laid clean upon your altar.
+
+[Outro]
+[Spoken - Whispered, humbled stillness, lone lyre fading into cold dawn stone]
+A broken and contrite heart, O God...
+you will never despise.
+[Single weeping cello note decays completely into stone reverb]
+
+[End]

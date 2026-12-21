@@ -1,0 +1,73 @@
+TITLE
+Psalm 016 — Lines Fallen in Pleasant Places
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Full-Cup Inheritance Song | 71 BPM | F Lydian | Glowing oud, melodic bowed cello, soft daf groove, sparkling harp flourishes in a lush shaded vineyard terrace | Affectionate sung verses, meditative chant, buoyant joyful refrain
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 71 BPM, F Lydian, glowing warm oud and melodic bowed cello riding a soft swaying daf groove with sparkling harp flourishes. Sun-dappled shaded vineyard terrace acoustics, warm weathered male baritone storyteller shifting smoothly between affectionate sung verses, peaceful meditative chant, and a buoyant, quietly radiant chorus backed by soft low male hums.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, dark dissonant metal, harsh brass, fast rock percussion, bright synths, crowd noise, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: Michtam of David.
+- ASV Anchors: 11 verses; Jehovah count: 4 in ASV (preserved faithfully); Selah: none; core imagery: refuge in God, no good beyond Jehovah, rejecting blood drink-offerings to idols, Jehovah as inheritance and full cup, boundary lines in pleasant places, night-season counsel, never moved, flesh resting safe from Sheol and decay, path of life and fullness of joy forever.
+- Suggested Settings: Suno v6.1 | Variety: Low-Medium (35%) | Style Influence: High (75%) | Weirdness: Low (20%)
+- Vocal & Arrangement Arc: Opens warmly with sparkling harp and oud on a shaded terrace, settles into affectionate sung confession, turns steady and meditative through solemn idol renunciation and night counsel, then blooms into a joyful radiant chorus celebrating eternal life.
+
+LYRICS
+[Intro]
+[Warm vineyard breeze, sparkling harp flourishes tumble into a glowing oud melody, soft swaying daf enters]
+
+[Sung - Warm affectionate baritone, intimate and grateful, cello sustains golden low notes]
+Keep me safe, O God, for in you I take my refuge.
+My soul has whispered straight to Jehovah:
+"You are my Lord; apart from you I hold no good."
+And among the faithful walking on this earth,
+My heart finds all its delight.
+
+[Chanted - Quiet grounded baritone, daf eases to a gentle pulse, steady vow]
+Those who run after rival gods multiply their grief.
+I will not pour out their offerings of blood,
+I will not even lift their names upon my lips.
+
+[Chorus - Buoyant glowing baritone, joined by warm low male harmonies, sparkling harp and soaring cello]
+Jehovah, you are my portion and my brimming cup!
+You hold my lot inside your steady hand.
+The boundary lines have fallen in pleasant places—
+Yes, a goodly heritage is mine.
+
+[Verse 2 - Meditative sung baritone, night warmth descending, soft oud ostinato]
+I will bless Jehovah, who fills me with counsel;
+Even through the watch of night my heart instructs me.
+I have set Jehovah always before my eyes—
+With him at my right hand, I shall never be moved.
+
+[Spoken - Smiling quiet wonder, harp glints softly beneath]
+So my heart is glad, my whole glory rejoices,
+And even my mortal flesh rests down in peace.
+
+[Bridge - Rising awe-filled baritone, bowed cello lifts wide and radiant]
+For you will not abandon my soul to Sheol,
+Nor leave your faithful one to see decay.
+You show me the road that leads to life!
+
+[Chorus - Full-hearted luminous baritone and warm male choir, Lydian chords wide and joyful]
+Jehovah, you are my portion and my brimming cup!
+You hold my lot inside your steady hand.
+The boundary lines have fallen in pleasant places—
+Yes, a goodly heritage is mine.
+
+[Outro]
+[Sung - Radiant unhurried baritone, daf fades into sunlit harp and cello]
+In your presence stands fullness of joy;
+At your right hand, pleasures that never run dry.
+Pleasures forevermore.
+
+[Gentle oud cadence and sparkling final harp chord]
+
+[End]

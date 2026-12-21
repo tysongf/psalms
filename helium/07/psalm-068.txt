@@ -1,0 +1,104 @@
+TITLE
+Psalm 068 — Arise, Rider of the Deserts
+
+MODEL
+Suno v6.1-wild
+
+SUB-VIBE
+Desert-Chariot Triumph Processional | 110 BPM | D Mixolydian | Massive processional frame drums, soaring horns, swirling strings, ringing sistrum, agile oud, pounding kettles; grand mountain-to-sanctuary festival highway | Thunderous spoken battle-cry, wild antiphonal choir chants, monumental victorious chorus
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk processional, 110 BPM, D Mixolydian, massive pounding frame drums and kettles, soaring bronze horns, swirling wild strings, shimmering sistrum percussion, agile rhythmic oud, colossal canyon-to-sanctuary festival reverb. Weathered thunderous male baritone commanding wild antiphonal male choir chants and monumental victorious sung choruses, untamed sacred pageantry and seismic joy.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, synth bass, auto-tune, female lead vocal, sleepy lullaby pace, minimalist ambient hush, sterile studio dryness, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician; A Psalm of David, a song.
+- ASV Anchors: 35 verses distilled into one sweeping triumphal track; 4 occurrences of Jehovah preserved faithfully (v. 4, v. 16, v. 18, v. 20); Selah at v. 7, v. 19, and v. 32; imagery: smoke/wax scattering, highway through deserts, father of fatherless/widows, Sinai trembling with rain, fleeing kings & silver-gold dove wings, snow on Zalmon, jealous Bashan, 20,000 chariots, ascending on high with captives, daily burden-bearer, crushing enemy heads & walking through blood, sanctuary procession of tribes (Benjamin, Judah, Zebulun, Naphtali), Egypt & Ethiopia/Cush stretching hands, rider of ancient heavens thundering.
+- Suggested Settings: Variety 65%, Style Influence 80%, Weirdness 40%
+- Vocal & Arrangement Arc: Thunderous spoken war-cry ignites wild antiphonal chants across three dramatic Selah pauses, surges from Sinai rain and chariot storms into booming tribal pageantry, and crowns Jehovah as rider of the ancient skies.
+
+LYRICS
+[Intro]
+[Seismic frame drums and kettles rumble from afar across a desert highway, sistrums rattle like locust wings, soaring bronze horn tears open D Mixolydian sky]
+
+[Verse 1 - Spoken Battle-Cry, thunderous weathered baritone, wild echoing canyon reverb]
+Let God arise—let his enemies scatter!
+Let everyone who hates him turn and run!
+Blow them out like smoke across the wind;
+Melt the wicked like wax too close to the flame—
+While the righteous roar with laughter before God!
+
+[Chorus - Sung & Chanted, monumental full-voiced baritone with wild antiphonal male choir]
+Clear a highway for the Rider of the deserts!
+His name is Jehovah—dance out in front of him!
+[Male Choir - Thunderous Echo]
+His name is Jehovah!
+Father to the orphan, judge for the widow,
+Setting the lonely inside warm homes,
+Marching the prisoners free into daylight—
+While rebels bake in parched, salt sand!
+
+[Verse 2 - Chanted swiftly, pounding kettles and agile oud racing like war mounts]
+O God, when you marched at the head of your people,
+Stepping out straight through the howling wilderness—
+
+[Instrumental Interlude - Selah, pounding storm freezes into trembling stone silence, distant thunder rolls over bare sistrum]
+
+[Verse 3 - Sung fiercely, swirling strings and booming horns roaring upward]
+The earth cracked and shuddered, heavens poured down rain;
+Even Sinai shook at the God of Israel!
+You soaked weary land to brace your people,
+And laid out a table right there for the poor.
+The Lord dropped one word—and a huge host shouted the news!
+Kings and armies bolt—they flee, they flee!
+Like silver-winged doves flashing yellow gold,
+Like bright snow falling dark on Zalmon's slopes!
+
+[Bridge 1 - Chanted intensely, brooding rhythmic low horns against massive towering peaks]
+Giant mountain of Bashan, ridge upon ridge—
+Why glare sideways in jealousy at God's chosen hill?
+Yes, Jehovah will pitch his house there forever!
+Chariots of God—twenty thousand, thousands on thousands!
+You climbed up on high with captives behind you;
+You took tribute even from rebels,
+So Jehovah God might dwell right among us!
+
+[Instrumental Interlude - Selah, war-horn drops into quiet sunlit reverence, low drone exhales]
+
+[Verse 4 - Spoken Gritty into Fierce Chant, raw edge over stalking kettles]
+Blessed be the Lord who carries our load every day!
+To Jehovah the Lord belongs our escape from death!
+Yet God will smash the skulls of his foes—
+Every stubborn crown marching proud in its guilt.
+Out of Bashan, out of the black sea floor, he drags them back;
+Your foot steps wet through the reckoning,
+And even the dogs take their share of the ruin.
+
+[Verse 5 - Sung Joyfully, jubilant processional drums, sistrums shimmering, agile oud flying]
+Look—the whole march pours into your sanctuary!
+Singers in front, string players behind,
+Young dancers ringing their timbrels right down the middle!
+Bless God in the gathering—little Benjamin leading,
+Princes of Judah, Zebulun, Naphtali marching as one!
+Rebuke the wild beast hiding in the reeds,
+Scatter the war-hungry crowds with your foot!
+Kings bring gifts; princes stride out of Egypt;
+Cush lifts open hands up straight to God!
+
+[Instrumental Interlude - Selah, full orchestra inhales high across ancient stone heavens]
+
+[Chorus - Sung, ecstatic deafening baritone and massive roaring male choir, peak brass glory]
+Sing to God, every kingdom on earth!
+Ride high across the ancient heavens of heavens!
+Listen—he lets loose his mighty voice!
+Give all strength to God, whose majesty crowns Israel!
+
+[Outro]
+[Thunderous spoken-sung close over final colossal drum-and-horn strike]
+Awesome out of his holy place—
+The God of Israel gives strength and power to his people.
+Blessed be God!
+
+[End]

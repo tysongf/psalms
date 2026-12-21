@@ -1,0 +1,70 @@
+TITLE
+Psalm 030 — Morning After Weeping
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Sackcloth-to-Dancing Dedication | 84 BPM | A Major | Lively oud melody, glowing bowed strings, warm syncopated daf, ringing harp, bright timbered hall lit by morning sun | Somber whispered sorrow shifting into spirited sung joy and lively refrain
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 84 BPM, A Major, lively plucked oud melody and glowing bowed strings lead, warm syncopated daf groove and ringing harp chords, bright timbered cedar hall flooded with morning sunlight. Weathered expressive male baritone storyteller moving from scarred whispered sorrow into breathless grateful singing, spirited joyful refrain, and warm male choir praise.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, heavy battle metal, dark doom drone, bright synths, drum machine, crowd noise, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: A Psalm; a Song at the Dedication of the House. A Psalm of David.
+- ASV Anchors: 12 verses; Jehovah count 10 (preserved faithfully); Selah count 0; core imagery preserved (exalt/raised me up, foes denied triumph, healed, soul pulled from Sheol, spared from the pit, holy memorial name, anger for a moment/favor for life, weeping tarries for night/joy comes in morning, proud boast shaken when face hid, dust cannot praise, mourning turned to dancing, sackcloth loosed, gladness wrapped on, thanks forever).
+- Suggested Settings: Variety Medium-High, Style Influence 75%, Weirdness 28%.
+- Vocal & Arrangement Arc: Opens quietly inside a sunrise timbered hall with a whispered dedication cue and scarred remembrance of the pit, breaks into warm glowing A Major gratitude, drops briefly to hushed night-shadow confession, then erupts into lively syncopated daf dancing and radiant choral thanksgiving.
+
+LYRICS
+[Intro]
+[Ringing harp chords warm an empty timbered hall as morning light arrives, a lone reflective oud slowly waking into a gentle pulse]
+[Spoken - Hushed grateful breath, close scarred voice]
+A song for the dedication of the house.
+
+[Verse 1 - Sung, breathless grateful baritone rising out of memory, warm glowing strings and soft harp]
+I will lift you high, O Jehovah — you pulled me up from the dark
+You did not let my enemies clap over my grave
+O Jehovah my God, I cried aloud, and you healed me
+You dragged my soul right back up out of Sheol
+You kept breath inside my lungs when I was dropping to the pit
+Sing praise to Jehovah, all who love him
+Give thanks to his holy, remembered name
+
+[Chorus - Sung, spirited bright baritone carried by lively oud and syncopated daf, radiant A Major sunrise]
+Weeping may stay through the night — but joy comes in the morning!
+His anger burns for a blink, his favor lasts a lifetime
+You tore off my sackcloth and wrapped me in gladness
+You turned my mourning into dancing!
+
+[Verse 2 - Spoken fading into hushed humbled confession, daf drops away, slow bruised cello underneath]
+I used to boast when the harvest ran full
+I said, Nothing can ever shake my footing
+Your favor, Jehovah, built my mountain strong as iron
+Then you hid your face — and terror broke my pride
+I cried to you, Jehovah, begging for mercy
+What profit is there in my blood if I go down to the pit?
+Can dust stand up and sing your praise?
+Can the grave declare your truth?
+Hear me, O Jehovah, have mercy — be my help
+
+[Instrumental Turn - Syncopated daf bursts back alive, lively oud laughing brightly up the A Major scale with ringing harp and dancing strings]
+
+[Chorus - Sung, jubilant full-voiced baritone joined by warm laughing male choir, lively syncopated frame drums]
+Weeping may stay through the night — but joy comes in the morning!
+His anger burns for a blink, his favor lasts a lifetime
+You tore off my sackcloth and wrapped me in gladness
+You turned my mourning into dancing!
+
+[Outro]
+[Sung soaring into exuberant ancient chant, bright oud and strings ringing cleanly across the sunlit cedar hall]
+So my whole soul can sing your praise and never stay silent again
+[Male Choir - Bright Warm Unison]
+O Jehovah my God, I will thank you forever
+[Baritone - Breathless Smiling Close]
+I will give thanks to you forever!
+
+[End]

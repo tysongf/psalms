@@ -1,0 +1,89 @@
+TITLE
+Psalm 019 — Sky Without Words, Law Sweeter Than Gold
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Sun-Runner Sky & Torah Hymn | 86 BPM | D Major | Cascading hammered dulcimer, soaring orchestral strings, crisp frame drum gallop, warm harp on a wide sun-drenched eastern horizon | Luminous wordless chant intro, bright sung verses, crystalline spoken-then-sung close
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 86 BPM, D major, cascading hammered dulcimer and soaring orchestral strings propelled by a crisp frame drum gallop and warm shimmering harp. Wide sun-drenched eastern horizon acoustics, weathered radiant male baritone storyteller opening with luminous wordless male chant, sweeping into bright expansive melody, and closing in crystalline intimate warmth.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, dark brooding metal, harsh dissonance, retro synths, crowd noise, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician. A Psalm of David.
+- ASV Anchors: 14 verses; Jehovah count: 7 in ASV (preserved faithfully); Selah: none; core imagery: heavens declaring God's glory, wordless speech day to day and night to night, the sun stepping out like a bridegroom and strong runner, six-fold law/testimony/precepts/command/fear/ordinances of Jehovah, finer than gold and sweeter than honeycomb, warning against hidden faults and willful sin, closing prayer to Jehovah my rock and my redeemer.
+- Suggested Settings: Suno v6.1 | Variety: Low-Medium (35%) | Style Influence: High (75%) | Weirdness: Low (20–25%)
+- Vocal & Arrangement Arc: Breaks open at sunrise with wordless male chant and sparkling hammered dulcimer, gallops brightly through the sun's circuit, turns crisp and golden in antiphonal Torah praise, then hushes into an intimate spoken confession crowned by a crystalline sung benediction.
+
+LYRICS
+[Intro]
+[Golden sunrise hush, cascading hammered dulcimer ripples outward, warm harp opens bright D major chords]
+
+[Male Choir - Luminous wordless rising chant, soaring strings swell like dawn over hills]
+Ah-oh-ah, ah-oh-ah...
+
+[Sung - Bright radiant baritone, crisp frame drum gallop begins beneath]
+The heavens proclaim the glory of God;
+The wide blue dome announces his handiwork.
+Day pours speech straight into day,
+Night breathes knowledge down to night.
+No tongue is spoken, no syllable heard—
+Yet their line rings out to the rim of the world!
+
+[Verse 2 - Joyous sweeping baritone, soaring violins race forward like light]
+Out in the sky he pitched a tent for the sun,
+Who steps out fresh like a bridegroom from his chamber,
+Glad as a strong runner eager for the course—
+Leaping from edge to edge of heaven,
+Nothing on earth escaping its blaze.
+
+[Chorus - Radiant full-voiced baritone, joined by resonant warm male choir, sparkling dulcimer]
+The law of Jehovah is flawless, restoring the soul!
+The witness of Jehovah is sure, making the simple wise.
+Sweeter than dripping honey straight from the comb,
+More precious than heaps of finest gold!
+
+[Chanted - Crisp rhythmic call-and-response, ancient joyful precision, crisp frame drum]
+The precepts of Jehovah are right—
+[Male Choir - Echo]
+Gladdening the heart!
+The command of Jehovah is pure—
+[Male Choir - Echo]
+Flooding eyes with light!
+The fear of Jehovah is clean—
+[Male Choir - Echo]
+Standing firm forever!
+The judgments of Jehovah are true—
+[Male Choir - Echo]
+Righteous altogether!
+
+[Chorus - Expansive luminous baritone and choir, strings wide across the bright horizon]
+The law of Jehovah is flawless, restoring the soul!
+The witness of Jehovah is sure, making the simple wise.
+Sweeter than dripping honey straight from the comb,
+More precious than heaps of finest gold!
+
+[Bridge - Sudden hush, drum drops away, crystalline harp and lone warm viola]
+[Spoken - Humble intimate baritone, unguarded honesty under open sky]
+By these your servant is warned;
+In keeping them lies great reward.
+Yet who can trace every hidden fault?
+Wash me clean of the stains I cannot see.
+Hold your servant back from willful pride;
+Do not let arrogance rule my steps—
+Then I shall stand whole, clear of great rebellion.
+
+[Outro]
+[Sung - Crystalline tender baritone, harp and high golden strings shimmer]
+Let the words of my mouth,
+And the quiet meditation of my heart,
+Be welcome and pleasing in your sight—
+O Jehovah, my rock, and my redeemer.
+
+[Final bright hammered dulcimer cascade settles into warm silence]
+
+[End]

@@ -1,0 +1,88 @@
+TITLE
+Psalm 038 — Arrows in the Quiet Room
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Heavy-Arrows Feverish Lament | 56 BPM | D Phrygian | Groaning low bowed cello and trembling duduk, dragging heartbeat kettle drum and sparse mute strings in a dim cold sickroom behind shut door | Gasping broken spoken confession, slow heavy chant, quiet fragile plea
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 56 BPM, D Phrygian mode, groaning low bowed cello and trembling Armenian duduk woodwind, dragging sparse heartbeat kettle drum, cold muted low strings, dim cramped stone sickroom acoustics behind a shut door. Exhausted breathless weathered male baritone moving through gasping spoken confession, heavy ancient chant, and a quiet fragile prayer. Raw feverish grief, stark intimacy, heavy silence.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, upbeat rhythms, heroic brass, stadium drums, crowd noise, cheering, lush pop reverb, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: A Psalm of David, to bring to remembrance.
+- ASV Anchors: 22 verses; 3 Jehovah references; 0 Selah; rebuke not in wrath, arrows sticking deep, heavy burden of sin over my head, festering wounds & burning loins, light of eyes gone, friends and kin standing aloof, deaf & mute refusing retort, hoping in Jehovah, ready to collapse, confessing iniquity, forsake me not/hurry Lord my salvation.
+- Suggested Settings: Variety 46%, Style Influence 78%, Weirdness 32% — keep the room tight, cold, and unglamorous so the duduk tremor and breathless vocal feel painfully close.
+- Vocal & Arrangement Arc: Opens with gasping broken spoken confession behind a shut door, sinks into slow dragging chants of isolation and silence, and closes with a bare fragile plea clinging to hope.
+
+LYRICS
+[Intro]
+[Cold stone room silence broken by a dragging slow kettle-drum heartbeat and a low groaning cello drone; trembling duduk breathes a thin D-Phrygian wail]
+
+[Verse 1 - Spoken, ragged exhausted whisper, feverish breath close to the mic over bare cello]
+Jehovah, do not rebuke me in the blaze of your wrath,
+Do not strike me while your anger burns white-hot.
+Your arrows have sunk deep between my ribs;
+Your heavy hand presses flat against my chest.
+Nothing inside my flesh stays whole beneath your frown—
+No peace left in my bones because of my own sin.
+
+[Verse 2 - Chanted, slow heavy agonized baritone over dragging kettle drum and muted strings]
+My guilt has risen higher than my head;
+Too heavy for my bowed-down back to lift.
+My wounds stay raw and foul with foolish choices;
+I walk bent double, mourning through the hours.
+A furnace burns inside my aching loins,
+No healthy breath remains inside my skin.
+
+[Chorus - Sung, quiet hollow trembling baritone barely above a sigh, fragile bruised tenderness]
+Forsake me not, Jehovah, stay near to me,
+My God, do not stand distant from my bed.
+All my longing lies exposed before you—
+Even my groaning is not hidden from your sight.
+
+[Verse 3 - Spoken, breathless aching admission, sparse mute string harmonics fading into cold walls]
+My heart pounds wild inside my chest; my strength gives out.
+Even the light inside my eyes has packed and left.
+My lovers and my friends step back to dodge my plague;
+My nearest kin stand watching from across the street.
+And hunters who want my breath lay snares beside the door,
+Spinning cruel whispers through the endless afternoon.
+
+[Instrumental Interlude - Trembling duduk sighs alone over a low groaning cello sustain and one slow dragging drum beat]
+
+[Verse 4 - Spoken-chanted, eerie numb restraint dropping almost to silence]
+Still I behave like a deaf man who hears nothing;
+Like a mute man whose lips never part.
+I sit unanswering, holding zero courtroom speech,
+No sharp reply left tangled on my tongue.
+[Sung softly - Breaking slight warmth through deep pain]
+For in you, Jehovah, I still pin my hope—
+You will answer me, O Lord my God.
+
+[Verse 5 - Chanted, heavy vulnerable urgency rising marginally on the pulse]
+I whispered, Do not let them celebrate my fall,
+Do not let them loom tall when my heel gives way.
+I stand one breath from folding to the floor;
+My sorrow sits before me like a bowl of ash.
+I lay my guilt out open—I grieve my crooked road;
+Yet fierce and lively foes multiply around me,
+Repaying poison back for every good I tried.
+
+[Chorus - Sung, bruised ragged plea joined softly by one distant low male drone voice]
+Forsake me not, Jehovah, stay near to me,
+My God, do not stand distant from my bed.
+All my longing lies exposed before you—
+Even my groaning is not hidden from your sight.
+
+[Outro]
+[Spoken - Broken hushed whisper shrinking into cold quiet room air]
+Make haste to help me, O Lord—
+You are my only salvation.
+[Duduk fades mid-breath into a low fading cello drone and silence behind the shut door]
+
+[End]

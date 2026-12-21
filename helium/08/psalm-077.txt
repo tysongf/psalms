@@ -1,0 +1,82 @@
+TITLE
+Psalm 077 — Your Path Was Through the Sea
+
+MODEL
+Suno v6.1-wild
+
+SUB-VIBE
+Sleepless-Memory Red-Sea Epic | 85 BPM | F Minor | Restless rapid harp ostinato building to towering strings, anxious tight bendir exploding into thunderous war-sea drums across a black storm-lashed shoreline splitting open | Raw sleepless spoken questioning, three Selah pauses, thunderous sung sea-parting climax
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 85 BPM, F Minor, restless rapid harp ostinato, anxious tight bendir pulse exploding into thunderous war-sea frame drums, dark brooding cellos climbing to towering soaring orchestral strings, vast storm-lashed coastal canyon reverb. Single weathered male baritone shifting from raw sleepless spoken questioning across dramatic breath pauses into a thunderous sung sea-parting climax and hushed tender close.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright happy synth chords, disco beat, clean radio polish, crowd noise, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician; after the manner of Jeduthan. A Psalm of Asaph.
+- ASV Anchors: 20 verses; Jehovah count: 1 (v. 11); Selah: 3 (vv. 3, 9, 15); preserves crying aloud with hand stretched out all night (1–2), groaning when remembering God (3, Selah), sleepless eyes and ancient night-song (4–6), six agonized questions on forsaken mercy (7–9, Selah), pivot remembering the Most High's right hand and deeds of Jehovah (10–11), way in the sanctuary and redeeming Jacob/Joseph (13–15, Selah), trembling sea, rain, whirlwind thunder, and lightning (16–18), hidden footprints in the sea (19), flock led by Moses and Aaron (20).
+- Suggested Settings: Variety 65%, Style Influence 80%, Weirdness 45% (Suno v6.1-wild for storm-lashed dynamic contrast)
+- Vocal & Arrangement Arc: Launches directly into tormented sleepless spoken pleading over tight bendir and rapid harp, arrests three times at escalating Selah breath cues, pivots at remembering Jehovah, detonates into thunderous sea-parting strings and war drums, and settles to a gentle pastoral shepherd whisper.
+
+LYRICS
+[Intro]
+[Restless rapid F Minor harp ostinato, tight dry bendir under distant surf]
+
+[Verse 1 - Spoken to sung cry, raw sleepless baritone, tight bendir]
+I cry out to God with all the voice I have,
+My hands stretched open all night without rest.
+My soul pushes comfort away like bitter bread;
+I remember God, and only groan deeper,
+My spirit overwhelmed beneath the weight.
+
+[Instrumental Interlude - Selah, bendir stops; rapid harp dies in dark air]
+
+[Verse 2 - Spoken, ragged restless whisper, sparse trembling strings]
+You pin my eyelids open—I cannot even speak.
+I search the old years, my midnight song,
+And ask aloud: has the Lord cast us off?
+Is his loyal love dried up to clay?
+Has his promise failed for good?
+Did anger slam shut his tender mercy?
+
+[Instrumental Interlude - Selah, dead stillness, faint wind, whispered Selah]
+
+[Bridge - Chanted to sung flame, steady pulse and low horns return]
+Then I answered myself: this is only my wound—
+I remember the years of the Most High's right hand!
+I will name the deeds of Jehovah aloud,
+Recall your ancient wonders in the sanctuary.
+What god stands tall like you?
+With your strong arm you redeemed Jacob and Joseph!
+
+[Instrumental Interlude - Selah, breath gathers tight; distant war-sea drums swell]
+
+[Chorus - Sung, thunderous wild baritone, roaring male choir, war-sea drums]
+Your path was through the sea where no footprints show!
+The waters saw you, O God—they trembled and recoiled!
+The depths cracked open in shivering dread,
+Clouds burst, thunder tore the whirlwind,
+Lightning lit the shaking earth!
+
+[Verse 3 - Sung, surging storm-lashed baritone, full orchestral tide]
+Your arrows flashed through blinding rain,
+Your voice rolled black across the canyon.
+Waves piled high like walls of dark glass,
+A hidden road across the bottom of the world—
+Yet no one saw the print of your heel.
+
+[Chorus - Sung, immense baritone and low male choir, peak storm swell]
+Your path was through the sea where no footprints show!
+The waters saw you, O God—they trembled and recoiled!
+The depths cracked open in shivering dread,
+Clouds burst, thunder tore the whirlwind,
+Lightning lit the shaking earth!
+
+[Outro]
+[Storm breaks off; lone harp plays slow lullaby notes over receding tide]
+[Spoken - Tender weary wonder at calm dawn]
+You led your people like a quiet flock,
+By the hand of Moses and Aaron.
+
+[End]

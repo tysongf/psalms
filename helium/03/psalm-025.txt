@@ -1,0 +1,75 @@
+TITLE
+Psalm 025 — Feet Out of the Net
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Open-Hand Pilgrim Acrostic | 67 BPM | A Aeolian | Expressive oud, lyrical solo viola, gentle steady daf, warm contrabass, dusty afternoon crossroads | Confessional spoken plea, measured pilgrim chant, melodic tender refrain
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 67 BPM, A Aeolian, expressive plucked oud and lyrical solo viola lead, gentle steady daf pulse, warm bowed contrabass, dry dusty crossroads opening into soft stone reverb. Weathered humbled male baritone storyteller moving through confessional spoken plea, measured pilgrim chant, and tender melodic refrain with quiet low male harmonies.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bombastic brass, bright synths, drum machine, crowd noise, slick pop sheen, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: A Psalm of David.
+- ASV Anchors: 22 verses (faithfully distilled acrostic journey); Jehovah count 10 (preserved faithfully); Selah count 0; core imagery preserved (lifting soul, never put to shame, show ways/paths, remember ancient mercies not sins of youth, good and upright Jehovah instructing sinners and the meek, friendship/covenant, eyes ever toward him to pull feet from the net, lonely and afflicted, redeem Israel).
+- Suggested Settings: Variety Medium, Style Influence 74%, Weirdness 26%.
+- Vocal & Arrangement Arc: Walks steadily like a pilgrim along an afternoon crossroads—alternating confessional spoken pleas over bare oud with measured minor chants and a warm, earnest melodic refrain, closing in calm low-voiced prayer for Israel.
+
+LYRICS
+[Intro]
+[Expressive solo oud traces a winding dusty motif, soft daf brushed steadily beneath a low warm contrabass drone and sighing viola]
+
+[Verse 1 - Spoken, open-handed tired honesty, bare oud and quiet footstep pulse]
+To you, O Jehovah, I lift up my whole soul
+My God, I have trusted you — do not let me stand ashamed
+Do not let my enemies gloat over my fall
+No one who waits for you will ever be put to shame
+Shame belongs to the traitor who strikes without a cause
+
+[Chorus - Sung, earnest aching baritone, lyrical viola soaring above steady daf]
+Show me your ways, O Jehovah, teach me your paths
+Lead me in your truth — for you are the God who saves me
+All day long my eyes are waiting for you
+Pull my tangled feet free out of the net
+
+[Verse 2 - Chanted, humble slow pilgrim cadence, warm low male drone tucked beneath the baritone]
+Remember your old mercies, Jehovah, your unfailing love
+They have lived since before the hills were named
+Forget the sins of my youth and every way I broke faith
+For the sake of your goodness, remember me
+Good and upright is Jehovah — he turns sinners toward the road
+He guides the humble in justice and teaches them his way
+All the paths of Jehovah are loyal love and truth
+To those who keep his covenant and guard his word
+
+[Verse 3 - Spoken trembling into hushed pleading melody, contrabass heavy and viola close as breath]
+For the sake of your name, Jehovah, pardon my guilt — for it is great
+Who is the one who fears Jehovah? He shows them the road to take
+Their soul rests easy, their children inherit the land
+The close friendship of Jehovah belongs to those who revere him
+Turn toward me and show me mercy — I am lonely and worn down
+The troubles inside my chest keep widening
+Look on my pain and my labor; forgive every sin I carry
+Count my enemies — cruel hatred surrounds my door
+
+[Chorus - Sung, fuller tender baritone joined by subtle low male harmonies, warm viola and oud weaving close]
+Show me your ways, O Jehovah, teach me your paths
+Lead me in your truth — for you are the God who saves me
+All day long my eyes are waiting for you
+Pull my tangled feet free out of the net
+
+[Outro]
+[Chanted softly into unhurried spoken benediction, oud trailing peacefully into warm fading afternoon light]
+Guard my soul and set me free — I take shelter in you
+Let honesty and straight footing keep me safe
+For I wait on you alone
+[Male Choir - Quiet Unison Prayer]
+Redeem Israel, O God, out of every trouble
+[Baritone - Hushed Open Breath]
+Out of every trouble.
+
+[End]

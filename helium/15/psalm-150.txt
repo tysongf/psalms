@@ -1,0 +1,88 @@
+TITLE
+Psalm 150 — Everything That Has Breath
+
+MODEL
+Suno v6.1-wild
+
+SUB-VIBE
+Every-Breath Full-Orchestra Crescendo | 114 BPM | D Major | ALL instruments unleashed: shofar, harp, lyre, oud, strings, ney, cymbals, frame drums, timpani | Building wave from lone voice to chant to roaring full-orchestra Hallelujah finale
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk finale, 114 BPM, D Major, progressive awakening: lone ney flute, ancient shofar horn, cascading harp and psaltery, plucked oud, sharp lyre, driving daf timbrel, thunderous timpani, soaring strings, blazing brass, crashing bronze cymbals, infinite sunlit open-air cathedral acoustics, weathered male baritone building to towering ecstatic male choir, transcendent radiant climax
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, ironic pop drop, muted dry room, crowd noise, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: None.
+- ASV Anchors: 6 verses; Jehovah appears 3 times in ASV; 0 Selah; Final Hallel 5 of 5 and grand finale of all 150 psalms; core imagery: praise God in his sanctuary and mighty sky/firmament, mighty acts & excellent greatness, trumpet/shofar, psaltery & harp, timbrel & dance, stringed instruments & pipe, loud cymbals & high sounding cymbals, everything that has breath praising Jehovah.
+- Suggested Settings: Variety 45%, Style Influence 76%, Weirdness 38%.
+- Vocal & Arrangement Arc: Awakens every instrument of the 150-psalm album one by one—lone breath and drone, then shofar trumpet, psaltery/harp/lyre/oud, timbrel and thunder drums, bowed strings and ney pipe, loud and high-sounding bronze cymbals—culminating in a breathless pause and roaring full-orchestra D-Major Hallelujah.
+
+LYRICS
+[Intro]
+[Open-air cathedral stillness, faint D-major drone]
+[Whispered - Lone baritone, reverent awe]
+One hundred fifty songs... down to the last breath.
+Praise Jehovah.
+
+[Verse 1 - Spoken-chant, warm baritone, lone drone widening]
+Praise God inside his sanctuary of light,
+Praise him across the vaulted dome of his power.
+Praise him for every mighty act across the ages—
+Praise him for the splendor of his greatness!
+
+[Instrumental Awakening 1 - Ancient shofar trumpet blazes wide across the sky]
+
+[Verse 2 - Chanted, rising baritone and low male choir, shofar ringing]
+Awaken the horn!
+Praise him with the shattering blast of the trumpet—
+Call the mountains and every valley awake!
+
+[Instrumental Awakening 2 - Cascading psaltery and harp pour bright waves; oud and lyre strike counterpoint]
+
+[Verse 3 - Sung, warm baritone climbing in D Major, harp, psaltery, oud, lyre]
+Praise him with the ten-stringed psaltery and harp!
+Every bright string trembling open in his praise,
+From the cave of weeping to the sunlit court!
+
+[Instrumental Awakening 3 - Timbrel, daf, frame drums, and timpani slam in at 114 BPM]
+
+[Verse 4 - Sung, ecstatic baritone riding the drum dance, male choir swelling]
+Praise him with timbrel, frame drum, and circle dance!
+Stamping feet rattling dust off ancient stone!
+
+[Instrumental Awakening 4 - Bowed cellos, violas, and violins soar; ney flute and duduk pipe lift high]
+
+[Verse 5 - Sung, radiant baritone over full waking strings and pipes]
+Praise him with singing strings and joyful pipe!
+Every bowed note lifted straight past the clouds!
+
+[Instrumental Awakening 5 - Loud crashing bronze cymbals and high-sounding cymbals ignite]
+
+[Chorus - Sung, monumental baritone and roaring male choir, ALL instruments unleashed in D Major]
+Let everything that has breath praise Jehovah!
+Blast the loud cymbals, ring the bright high bronze!
+Heaven and earth shaking on one thunderous chord—
+Praise Jehovah! Hallelujah!
+
+[Instrumental Peak - Shofar, harp, psaltery, lyre, oud, ney, pipe, strings, timpani, timbrels, brass, cymbals surge]
+
+[Bridge - Sudden drop to pure breath and shimmering high cymbal decay]
+[Whispered - Weathered baritone, raw gratitude]
+Every wound... every cave... every storm... every dawn.
+[Spoken - Rising radiant strength, choir inhaling]
+Everything that has breath—
+
+[Chorus - Sung, unstoppable full-orchestra explosion, massive male choir, shofar and cymbals blazing]
+Let everything that has breath praise Jehovah!
+From the first tree by the water to the final ringing sky—
+Every voice, every string, every drum, every lung:
+Praise Jehovah! Hallelujah!
+
+[Outro]
+[Full orchestra, shofar, strings, harp, drums, and choir hold one radiant D-major chord; cymbals bloom into long open-sky decay]
+[Sung - Unison roar fading into natural ring-out]
+Praise Jehovah! Hallelujah!
+
+[End]

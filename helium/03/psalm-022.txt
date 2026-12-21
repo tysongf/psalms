@@ -1,0 +1,106 @@
+TITLE
+Psalm 022 — Hind of the Morning
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Forsaken-Cry Into Nations' Praise | 62 BPM | E Minor | Raw solo cello, weeping duduk, harp, swelling frame drums, bleak ridge to sunlit valley | Cracked spoken cry, agonized chant, soaring choir reversal
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 62 BPM, E Minor, raw solo cello and weeping duduk turning into sweeping full strings, sparse low pulse swelling to massive frame drums and luminous harp, bleak ridge acoustics widening into a sunlit valley cathedral. Weathered cracked male baritone storyteller shifting from desperate spoken cry and agonized chant into a vast soaring male choir finale.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, cheerful acoustic strum, bright synths, drum machine, opera vibrato, crowd noise, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician; set to Aijaleth hash-Shahar. A Psalm of David.
+- ASV Anchors: 31 verses (distilled faithfully across the full arc); Jehovah count 6 (preserved faithfully); Selah count 0; core imagery preserved (forsaken cry, worm/reproach, mocking lip & head shake, mother's breast, bulls of Bashan, lion's jaw, poured out like water, heart like wax, potsherd strength, pierced hands and feet, counting bones, casting lots for garments, wild-ox horns answered, great assembly, ends of the earth, "He has done it").
+- Suggested Settings: Variety High, Style Influence 78%, Weirdness 35%.
+- Vocal & Arrangement Arc: Begins with a hushed whispered superscription cue, tears open in a cracked spoken cry over bleak solo cello and duduk, trudges through agonized minor chants of affliction, cracks wide open on the breath-held reversal "You have answered me," and surges into a vast luminous choir embracing all nations.
+
+LYRICS
+[Intro]
+[Bleak wind over a lone bowed cello note and weeping duduk, stark dry ridge air slowly opening into distant shadow reverb]
+[Spoken - Whispered, trembling dawn hush, bare voice before silence]
+For the Chief Musician — set to the Hind of the Morning.
+
+[Verse 1 - Spoken breaking into raw sung cry, cracked weathered baritone, sparse solo cello and hollow air]
+My God, my God, why have you forsaken me?
+Why are you so far from saving me, so far from the sound of my groaning?
+I cry through the daylight and you do not answer
+I cry through the night and I cannot stay silent
+Yet you are holy, enthroned on the praises of Israel
+Our fathers trusted in you — they cried out, and you pulled them free
+
+[Verse 2 - Chanted, low bitter monotone over dry drone and slow pulse, bruised exhaustion]
+But I am a worm, no longer a man
+The scorn of the crowd, despised on the street
+Every eye that finds me curls its lip in laughter
+Heads wagging slowly as they spit their taunt
+[Male Choir - Cold Mocking Whisper]
+Cast yourself on Jehovah — let him rescue him
+Let him pull him down, if he loves him so
+
+[Verse 3 - Sung, fragile tender baritone rising from memory, faint ancient harp plucking beneath trembling cello]
+Yet you were the one who lifted me from the womb
+Who taught me to trust at my mother's breast
+From my first breath I was thrown into your hands
+You have been my God since my mother bore me
+Do not stand far off, for trouble is breathing close
+And there is no one left to help
+
+[Chorus - Sung, desperate aching baritone crying upward, mourning duduk and bowed basses]
+Do not stand far off, O Jehovah, hurry to my side
+Pull my soul out from the shadow of the sword
+Rescue my one dear life from the grip of the dog
+Save me from the lion's roaring mouth
+
+[Verse 4 - Spoken, parched breathless agony, sparse drum thuds like a failing heartbeat, bowed dissonance]
+Strong bulls of Bashan have ringed me round
+Jaws gaping wide like a tearing lion
+I am poured out like water across the dirt
+Every bone in my frame pulled out of joint
+My heart has turned soft as melting wax inside my ribs
+My strength dried hard like a broken shard of clay
+My tongue sticks fast to the roof of my mouth
+And you have laid me down in the dust of death
+Packs of dogs circle close; ruthless men box me in
+They have pierced my hands and my feet
+I can count every bone beneath my skin
+They look on and stare — they divide up my clothes
+And cast lots for the robe off my back
+
+[Bridge - Spoken drop to raw gasping whisper, then explosive orchestral bloom as grief cracks into sunlit wonder]
+From the roaring jaws, from the sweeping horns of the wild ox
+[Instrumental Break - Total held silence for a heartbeat, then a sudden golden harp swell and soaring major-tinged string dawn]
+[Sung - Breathless stunned baritone lifting into full voice]
+You have answered me!
+
+[Verse 5 - Sung, radiant warm baritone expanding across sweeping full strings and luminous harp, sunlit valley reverb]
+I will speak your name among my brothers
+In the heart of the great assembly I will lift your praise
+All who fear Jehovah, raise the song — children of Jacob, glorify him
+For he never despised or turned away from the crushed one's pain
+He never hid his face, and when I cried to him, he heard
+The meek will eat until their hearts are satisfied
+Let everyone who seeks Jehovah live forever!
+
+[Chorus - Sung, triumphant soaring baritone joined by vast deep male choir, massive frame drums and full orchestra]
+All the ends of the earth will remember and turn to Jehovah
+Every nation and tribe will bow down before you
+For the kingdom belongs to Jehovah alone
+He rules every people beneath the sky
+
+[Outro]
+[Chanted and sung, solemn awe tapering to a bright resonant harp and cello chord]
+The proud will feast and kneel, and those going down to dust will bow
+Even the ones who cannot keep their own breath alive
+A coming generation will serve him and tell his story
+To children not yet born, they will carry the word
+[Male Choir - Low Radiant Unison]
+Declare his righteousness — he has done it
+[Baritone - Quiet Resolved Whisper]
+He has done it.
+
+[End]

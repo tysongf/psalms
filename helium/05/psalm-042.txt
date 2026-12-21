@@ -1,0 +1,75 @@
+TITLE
+Psalm 042 — Deep Calls to Deep
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Pant-for-Water Exile Song | 69 BPM | E Aeolian | flowing harp water-arpeggios and aching cello in misty northern headwaters near Hermon | thirsty sung verses, echoing self-addressed spoken refrain, rising hope chorus
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 69 BPM, E Aeolian, flowing harp water-arpeggios and aching solo cello, rolling distant waterfall floor-tom, breathy wooden ney flute, misty outdoor mountain canyon reverb. Weathered expressive male baritone moving between parched melodic yearning, hushed self-addressed spoken questioning, and surging low male choir hope. Lush natural acoustic decay, fluid tidal dynamics.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, pop falsetto, snappy snare, club reverb, crowd cheering, cheerful strumming, abrupt cutoff
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician. Maschil of the sons of Korah.
+- ASV Anchors: 11 verses; Jehovah count 1 (preserved once in Verse 3/bridge pivot from v.8); Selah: None; key images preserved—deer panting for water brooks, tears as food, taunts of "Where is your God?", festal procession remembered, Hermon and hill Mizar, deep calling to deep at the waterfalls, day lovingkindness/night song, sword in the bones, dual soul-refrain.
+- Suggested Settings: Variety Medium (45%), Style Influence High (80%), Weirdness Low-Medium (25%).
+- Vocal & Arrangement Arc: Breathy sung thirst opens over rushing harp ripples, drops into bare self-addressed spoken questioning, surges through cataract percussion into a lone radiant Jehovah verse, and closes with a steadfast choral hope refrain.
+
+LYRICS
+[Intro]
+[Flowing harp arpeggios ripple like cold mountain runoff; a lone ney flute sighs across misty stone air while cello enters low in E minor]
+
+[Verse 1 - Sung, thirsty fragile baritone, close warm mic, flowing harp and aching cello]
+As the deer pants hard for the running water brooks,
+so my soul cries out, dry-throated, for you, O God.
+I thirst for the living God, the spring I cannot reach—
+when will I climb again and stand before your face?
+My tears have been my bread by morning and by night,
+while voices cut the wind and ask me, "Where is your God?"
+
+[Verse 2 - Chanted softly, nostalgic rhythmic baritone, low ney flute counter-melody]
+These things I pull from memory and pour out inside my chest:
+how I walked inside the pressing throng, and led the festival road
+to the house of God, with shouts of joy and rivers of praise,
+a multitude keeping the holy day beneath the open sky.
+
+[Chorus - Sung and spoken, intimate self-addressed baritone, faint low male echo over suspended cello note]
+Hope in God, my weary soul—I will praise him yet again!
+[Spoken - Hushed, raw, trembling]
+Why are you bowed so low within me, why so restless in the dark?
+[Sung - Rising tender resolve, joined by warm low male unison]
+Wait on the living God—the help of my face, my God.
+
+[Verse 3 - Sung surging over rolling deep tom and tumbling harp, aching cello climbs wide]
+O my God, my spirit sinks beneath this exile weight,
+so I remember you from Jordan's bank and Hermon's snow-lit ridge,
+from little Mizar hill, where distant water tears the stone.
+Deep calls out to deep at the roar of all your waterfalls;
+every breaking wave and rolling billow crashes over me.
+
+[Bridge - Sung, luminous sudden calm, drums drop to gentle heartbeat, warm cello and harp glow]
+Yet Jehovah sends his lovingkindness blazing through the day,
+and in the night his song stays close beside my breath—
+a steady prayer to the God of all my life.
+
+[Verse 4 - Spoken turning bitter half-sung, bare low drone, sharp distant drum accent]
+I cry to God, my rock: Why have you forgotten me?
+Why do I walk in mourning beneath the crushing foe?
+Like a sword pushed cold into my marrow and my bones,
+my adversaries mock me without pause: "Where is your God?"
+
+[Chorus - Sung, fuller soaring baritone, rich low male choir harmonies, ney and rolling tom swell]
+Hope in God, my weary soul—I will praise him yet again!
+[Spoken - Bare, steadier breath]
+Why are you bowed so low within me, why so restless in the dark?
+[Sung - Wide resonant triumph out of grief]
+Wait on the living God—the help of my face, my God.
+
+[Outro]
+[Watery harp arpeggios thin to single drops; solo cello holds a bruised tender fifth as ney flute drifts upward into mountain mist]
+
+[End]

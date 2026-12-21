@@ -1,0 +1,78 @@
+TITLE
+Psalm 111 — Carved in Truth and Majesty
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Works-of-Wonder Precision Hymn | 78 BPM | G Mixolydian | Bright articulate hammered dulcimer, clear cello, light measured bendir, pure flute in a sunlit quiet library-court of carved stone | Clean rhythmic sung praise, poised spoken wisdom, stately choral refrain
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk precision hymn, 78 BPM, G Mixolydian, bright articulate hammered dulcimer and clear bowed cello lead, light measured bendir frame drum, pure wooden flute counterline, sunlit carved-stone library courtyard reverb, crisp luminous acoustic texture, single weathered expressive male baritone storyteller with stately low male choir harmonies, scholarly reverence building to radiant resolve.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, sloppy percussion, harsh shouting, heavy brass fanfare
+
+OPTIONAL NOTES
+- ASV Superscription: None
+- ASV Anchors: 10 verses; Jehovah=5; Selah=0; Hebrew alphabetical acrostic mirrored in crisp measured cadence; preserves whole-heart thanksgiving in the council of the upright, works great and sought out, honor and majesty, covenant food, heritage of nations, precepts sure, redemption sent, holy and awe-filled name, fear of Jehovah as the beginning of wisdom.
+- Suggested Settings: Variety 35%, Style Influence 75%, Weirdness 25% — keep articulation crystalline and unhurried so every parallel phrase gleams like chiseled stone.
+- Vocal & Arrangement Arc: Poised spoken invocation into clean rhythmic sung verses, a solemn chanted covenant litany at center, and stately male-choir praise refrains crowning the wisdom close.
+
+LYRICS
+[Intro]
+[Instrumental - Bright articulate hammered dulcimer arpeggio echoes across a sunlit carved-stone courtyard, joined by a clear sustained cello fifth and light measured bendir pulse]
+
+[Spoken - Poised weathered baritone, calm scholarly wonder, quiet stone reverb]
+Praise Jehovah.
+In the council of the upright, and where the faithful gather,
+I will give thanks with every chamber of my heart.
+
+[Verse 1 - Clean rhythmic sung baritone, luminous steady phrasing, dulcimer and bendir]
+Great are the works of Jehovah,
+traced and studied by all who delight in them.
+Honor and majesty crown every deed he forms,
+and his righteousness stands unbroken forever.
+He carved his wonders deep into memory,
+for Jehovah is gracious, patient, and full of mercy.
+
+[Chorus - Stately sung baritone joined by crisp low male choir, warm G Mixolydian glow]
+Holy and revered is the name of Jehovah,
+his covenant ordered from age to age.
+His justice holds firm like granite set in light,
+and his praise endures forever.
+
+[Verse 2 - Measured sung baritone, pure wooden flute weaving above clear cello]
+He feeds the hungry who walk in awe of him,
+never forgetting the promise he swore of old.
+He showed his people the strength of his mighty hand,
+handing them the wide inheritance of nations.
+Every work of his fingers is truth and fair decree;
+every counsel he speaks is sure beneath the feet.
+
+[Bridge - Chanted low male unison over single drone cello and soft bendir heartbeat]
+Established forever and ever.
+Done in truth. Done in uprightness.
+He sent redemption down to his people.
+He sealed his covenant forever.
+Holy is his name. Awe-filled is his name.
+
+[Instrumental Interlude - Pure flute climbs gently over sparkling hammered dulcimer and bow-lit cello]
+
+[Chorus - Soaring warm baritone with wider male choir harmonies, luminous and disciplined]
+Holy and revered is the name of Jehovah,
+his covenant ordered from age to age.
+His justice holds firm like granite set in light,
+and his praise endures forever.
+
+[Spoken - Hushed resonant baritone, intimate wisdom close, music thins to lone dulcimer]
+The fear of Jehovah is where wisdom begins.
+Clear understanding belongs to the ones who walk his ways.
+
+[Outro]
+[Sung - Unhurried reverent baritone fading into pure male choir hum, single clear cello harmonic ringing through sunlit stone]
+From the first mark on the scroll to the final breath,
+his praise endures forever.
+Praise Jehovah.
+
+[End]

@@ -1,0 +1,78 @@
+TITLE
+Psalm 007 — Arrows of Fiery Judgment
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Chasing-Shadow Shiggaion | 98 BPM | G Harmonic Minor | driving frame drums and jagged bowed viola on a dusty canyon ridge under twilight | restless rapid spoken verses, fierce rhythmic chant, resolute sung bridge
+
+STYLE PROMPT
+ancient-cinematic orchestral folk, 98 BPM, G Harmonic Minor, driving taut frame drums, jagged bowed viola, percussive plucked oud ostinato, ominous low brass drone, weathered urgent male baritone storyteller, sharp fierce male chant choir, dusty twilight canyon ridge acoustics, relentless hunted tension climbing toward blazing moral vindication
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, breezy acoustic folk, comedy tone, fade out, crowd cheering
+
+OPTIONAL NOTES
+- ASV Superscription: Shiggaion of David, which he sang unto Jehovah, concerning the words of Cush a Benjamite.
+- ASV Anchors: 17 verses (tightly distilled without losing the arc); Jehovah count 7 (ASV=7); Selah count 1 at verse 5; honors Shiggaion's wild urgent cadence; preserves lion tearing prey, oath of clean hands / glory trodden in dust, Selah arrest, courtroom awake, shield with God, sword/bow/fiery arrows, self-dug pit and violence on own crown, final praise to Jehovah Most High.
+- Suggested Settings: Variety 38%, Style Influence 80%, Weirdness 32% (Suno v6.1, wild rhythmic shifts matching a Shiggaion)
+- Vocal & Arrangement Arc: Rapid breathless spoken flight across jagged strings halted abruptly by a silent Selah oath, exploding into fierce court-summoning chant, resolute sung chorus, stark fiery-arrow warning, and lifted hymn of praise.
+
+LYRICS
+[Intro]
+[Instrumental - Restless frame drums race over jagged bowed viola and sharp percussive oud ostinato, twilight canyon wind and low brass drone]
+
+[Verse 1 - Spoken, rapid breathless urgency, darting oud behind weathered baritone]
+Shiggaion—when slander hunted David's name.
+Jehovah my God, I run into your shelter.
+Tear me clear of everyone chasing my heels,
+Before they leap like a lion, shred my soul apart,
+And leave no rescuer standing in the canyon.
+
+[Verse 2 - Chanted, raw fierce sworn oath, taut stopping drum hits]
+Jehovah my God, if guilt stains these hands,
+If I repaid evil to a neighbor at peace—
+When I even spared the foe who hated me for nothing—
+Then let the hunter overtake my soul,
+Stamp my life flat into the clay,
+And grind my honor down into the dust.
+
+[Instrumental Interlude - Selah, drums cut instantly to dead canyon silence, lone viola string shivers, whispered breath]
+Selah.
+
+[Chorus - Sung, bold driving male baritone with fierce male choir octaves, surging drums and low brass]
+Arise, Jehovah—wake for me in your anger,
+My shield rests safe with God.
+Gather the nations around your high seat,
+And judge the earth in truth.
+
+[Verse 3 - Chanted, relentless judicial cadence, percussive oud and marching drum]
+Weigh my integrity, Jehovah, judge my cause;
+Put an end to the craft of the wicked,
+Steady the footsteps of the righteous.
+God searches the hidden marrow of mind and heart;
+God is a righteous judge, flaring with indignation every day.
+
+[Verse 4 - Spoken, low ominous hush turning taut, cold tremolo viola and bowed bass]
+If a man will not turn, God whets his sword,
+Bends his bow taut and sets the string.
+Weapons of death lie ready in his quiver;
+His arrows drink fire from the sky.
+
+[Bridge - Chanted, bitter crisp irony, tight alternating frame drums]
+Watch the schemer labor to birth iniquity,
+Swelling with malice, delivering lies.
+He shovels a deep pit, hollows it wide—
+And tumbles straight into the grave he dug.
+His violence boomerangs onto his own crown.
+
+[Outro]
+[Sung - Wide lifted baritone resolving from minor fire into steady majesty, full male choir trailing]
+I will thank Jehovah for his righteousness,
+Clear voice ringing across the twilight ridge.
+I will sing praise to the name of Jehovah Most High.
+
+[Instrumental Fade - One final taut frame drum pulse fades beneath soaring viola fifth]
+
+[End]

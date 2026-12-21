@@ -1,0 +1,95 @@
+TITLE
+Psalm 081 — Honey Out of the Rock
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Ram's-Horn New-Moon Feast | 97 BPM | C Mixolydian | Frame-drum parade, shofar blasts, nimble santur, lively lyre & bouncing bowed strings on a torched hilltop | Jubilant shouted chant to stern prophetic spoken turn and warm sung promise
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 97 BPM, C Mixolydian, bright frame-drum parade, resonant shofar blasts, nimble hammered santur, lively plucked lyre, bouncing bowed strings, weathered male baritone storyteller with robust male unison choir, open hilltop festival acoustics with warm stone reverb. Festive torchlit momentum pivots sharply into hushed brass-draped intimacy and golden covenant resolve.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, fade out, crowd cheering, pop handclaps, drum machine, jazz brass
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician; set to the Gittith. A Psalm of Asaph.
+- ASV Anchors: 16 verses; Jehovah=2 (preserved in Chorus/Bridge); Selah=1 (v7, thunderstorm silence cue); core imagery: timbrel/harp/psaltery, new-moon and full-moon trumpet, Joseph's burden lifted from the shoulder, secret place of thunder, Meribah waters, open mouth filled, stubborn counsels, finest wheat and honey from the rock.
+- Suggested Settings: Variety 45%, Style Influence 80%, Weirdness 30%
+- Vocal & Arrangement Arc: Jubilant shouted chant over parade drums and shofar opens into a soaring feast chorus, drops at Selah into a stern yet aching prophetic spoken turn, and resolves in a warm sung promise of wheat and rock-honey.
+
+LYRICS
+[Intro]
+[Long raw shofar blast echoing across a dark hilltop, joined by rolling frame drums, sparkling santur runs, and crackling torchlight ambience]
+
+[Chanted - Jubilant shouted male unison over stomping frame-drum parade and bouncing lyre]
+Raise a shout to God our strength
+Strike the timbrel, wake the ridge
+Bring the pleasant harp and psaltery
+Let the night wind carry the song
+
+[Chorus - Full-voiced soaring baritone joined by wide male choir, bright shofar punctuation]
+Sound the horn at the rising new moon
+Blow it loud at the silver full moon
+This is the feast of the God of Jacob
+The statute carved when the dark rolled back
+
+[Verse 1 - Sung, vigorous storytelling baritone, nimble santur and lively bowed strings]
+He set this witness down in Joseph
+When he marched past Egypt's shore
+I heard a tongue I had not learned
+Yet the weight fell off my door
+I lifted the heavy shoulder free
+Took the clay basket from the hand
+You cried from trouble in the storm
+And I heard you across the sand
+
+[Pre-Chorus - Chanted low and echoing, drums pull back to a deep steady pulse]
+I answered in the secret place of thunder
+I tested you by Meribah's waters
+
+[Instrumental Interlude - Selah, sharp shofar cut-off, rolling distant thunder fades into bare stone reverb, a single hushed frame-drum breath]
+
+[Verse 2 - Spoken, stern prophetic baritone, near silence over low sustained cello drone]
+Hear me, my people — I testify against you
+Israel, if only you would listen to my voice
+Keep no strange god inside your tents
+Bow to no foreign idol made of dust
+I am Jehovah, your God
+Who tore you out of Egypt's iron hand
+Open your mouth wide
+And I will fill it
+
+[Verse 3 - Spoken turning half-sung, aching regret and sorrowful trembling strings]
+Yet my people would not hear me
+Israel wanted nothing of my path
+So I opened the gate of their stubborn hearts
+And let them walk the ruin of their own counsel
+
+[Bridge - Sung, tender pleading baritone over warm swelling lyre and gentle bowed strings]
+Oh, if my people would only listen
+If Israel would walk inside my ways
+How swiftly would I bend their foes
+And turn my hand against the proud
+Those who hate Jehovah would bow before him
+And your season would endure forever
+
+[Chorus - Luminous triumphant baritone with deep male choir, shofar and santur rising bright]
+Sound the horn at the rising new moon
+Blow it loud at the silver full moon
+This is the feast of the God of Jacob
+The statute carved when the dark rolled back
+
+[Verse 4 - Sung softly, warm overflowing gratitude, gentle harp and glowing viola swell]
+He would feed you with the finest wheat
+Golden grain gathered in peace
+And with honey straight out of the flinty rock
+I would satisfy your soul
+
+[Outro]
+[Chanted softly in fading unison over gentle santur harmonics and a final distant shofar note dying across the hilltop]
+Honey out of the rock
+Open wide, and be filled
+
+[End]

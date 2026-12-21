@@ -1,0 +1,106 @@
+TITLE
+Psalm 104 — Clothed in Light and Wind
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Garment-of-Light Creation Saga | 88 BPM | A Lydian | Sweeping cinematic strings, swirling ney, playful santur, shifting world frame drums & harp across mountains, forests, and sea | Breathtaking sung tapestry, lively chanted creatures stanza, serene close
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk creation epic, 88 BPM, A Lydian, sweeping luminous strings, swirling breathy ney flute, sparkling santur, shifting organic frame drums and glowing harp, panoramic outdoor acoustics from mountain springs through cedar forests to open sea, weathered male baritone storyteller with vibrant male choir accents, teeming wondrous cosmic dance
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, industrial noise, metal drums, dark horror drones, plastic synths, crowd noise, clapping, abrupt cut
+
+OPTIONAL NOTES
+- ASV Superscription: None.
+- ASV Anchors: 35 verses (epic single-track distillation); Jehovah count: 10 (preserved faithfully); Selah: none; core imagery: clothed in light, heavens like a curtain, clouds as chariot, winds as messengers, waters fleeing thunder, springs for wild donkeys, bread/wine/oil, cedars of Lebanon and stork's nest, wild goats and rock badgers, moon and young lions at night, wide sea with ships and Leviathan, Spirit renewing the ground, smoking mountains, closing "Bless Jehovah, O my soul."
+- Suggested Settings: Variety Medium (45–55%), Style Influence High (75–85%), Weirdness Medium (35–45%) to let A Lydian wonder dance brightly between scenes.
+- Vocal & Arrangement Arc: Opens with hushed spoken awe before bursting into a sweeping sung creation hymn, dances through a lively chanted stanza of creatures and seasons, plunges briefly into night-and-Leviathan drama, and settles into joyful sunlit resolve.
+
+LYRICS
+[Intro]
+[Sparkling santur cascades open A Lydian light across wide open mountain air, a breathy swirling ney flute rises above glowing harp and sweeping shimmering strings]
+
+[Spoken - Hushed awe, weathered baritone gazing upward, ney echoing softly]
+Bless Jehovah, O my soul.
+Jehovah my God — how vast you are,
+dressed in honor, wrapped in the bright morning.
+
+[Verse 1 - Sung, sweeping wonder, full soaring strings and rolling frame drum lifting into open sky]
+You pull on daylight like a linen coat,
+you stretch the heavens out like a woven tent.
+You lay the beams of your house above the waters,
+riding the clouds for a chariot on wings of the wind.
+You send the gusts out as your messengers,
+and roaring sheets of fire as your servants.
+You anchored the earth on deep foundations,
+wrapped once in the flood while waves crowned the peaks —
+at your thunder's shout the waters ran,
+mountains climbed, valleys hollowed, and you locked the shore.
+
+[Chorus - Sung, radiant joyous baritone with wide bright male choir harmonies, santur and strings dancing in A Lydian]
+How manifold are your works, Jehovah!
+In wisdom you shaped every valley, wing, and wave.
+The earth spills over with the riches of your hand,
+open your palms and all that lives is fed.
+
+[Verse 2 - Chanted with playful rhythmic pulse, lively world-percussion bendir, nimble santur, bright ney trills]
+You break open springs across the canyon floor;
+wild donkeys drink and birds claim the green limbs,
+singing down the corridors of leaf and bark.
+From upper rain-rooms you drench the high ridge —
+grass for the cattle, grain for working hands,
+wine to brighten a tired heart, oil to shine the face,
+and bread to steady the marrow in the bone.
+The cedars of Lebanon stand soaked with life,
+the stork builds high inside the fir-tree boughs;
+wild goats hold the dizzy crags of stone,
+and shy rock badgers find refuge in the cliff.
+
+[Verse 3 - Sung dropping to hushed nocturnal tension, deep contrabass drone, slow pulse, ney turning shadowy]
+You set the moon to carve the seasons;
+the sun remembers the hour to go down.
+You spread the dark and night comes alive —
+forest beasts creep out beneath the stars,
+young lions roar after their prey, begging food from God.
+Then sunrise strikes and they slip back to their dens;
+humanity steps out to its labor until dusk.
+
+[Chorus - Sung, sweeping back into sparkling wide sunlight, harp and male choir blooming across panoramic reverb]
+How manifold are your works, Jehovah!
+In wisdom you shaped every valley, wing, and wave.
+The earth spills over with the riches of your hand,
+open your palms and all that lives is fed.
+
+[Bridge - Chanted rising to dramatic sung awe, swirling ocean strings, deep kettle-frame drum rolling like surf]
+Look out across the great wide sea,
+teeming with shadows small and huge.
+Tall ships slice the salt-white swells —
+and Leviathan, shaped by your hand to play inside the deep!
+Every eye turns waiting for your hour:
+hide your face and breath fails back to dust;
+breathe out your Spirit and new life wakes,
+renewing the skin of the whole ground!
+
+[Verse 4 - Sung, noble bright majesty, warm brass whisper beneath strings, steady uplifting rhythm]
+Let the glory of Jehovah endure forever;
+let Jehovah take delight in what he made.
+One glance and the earth begins to tremble;
+one fingertip brushes a peak and the mountain smokes.
+I will sing to Jehovah as long as I draw breath,
+I will make melody to my God while I still live.
+Let the wicked fade out from the garden of the earth —
+every spoiler gone from under the bright sky.
+
+[Outro]
+[Instruments thin gradually back to playful sparkling santur and lone airy ney flute drifting over quiet water-like harp]
+[Spoken - Serene, smiling, reverent weathered baritone]
+May my quiet thought be sweet to him —
+I will rejoice in Jehovah.
+[Male Choir - Soft Resonant Close]
+Bless Jehovah, O my soul.
+Praise Jehovah.
+
+[End]

@@ -1,0 +1,102 @@
+TITLE
+Psalm 071 — Hold Me When My Hair Turns Silver
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Silver-Hair Steadfast Testimony | 67 BPM | A Major | Warm aged solo cello, mellow fingerpicked lute, soft frame drum, golden harp in a sun-warmed limestone porch at late afternoon | Tender storytelling baritone, weathered spoken gratitude, noble full-voiced chorus
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 67 BPM, A Major, warm aged solo cello, mellow fingerpicked lute, golden harp arpeggios, soft dignified frame drum, intimate late-afternoon limestone porch reverb, gentle cathedral warmth. Single weathered male baritone storyteller with subtle low male choir harmonies rising on the refrain; unhurried, tender, reflective acoustic phrasing that swells gently from intimate hush into steady lifelong conviction.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fast tempo, screaming vocals, heavy metal drums, crowd noise, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: None
+- ASV Anchors: 24 verses; Jehovah count: 3 (vv. 1, 5, 16); Selah: 0; preserves refuge/rock of habitation (1–3), deliverance from the cruel hand (4), trust from youth and held from the womb (5–6), cast me not off in old age (9), enemies mocking that God abandoned him (10–11), gray-headed witness to the next generation (17–18), lifted up from earth's depths (20), harp praise to the Holy One of Israel (22–24).
+- Suggested Settings: Variety 45%, Style Influence 75%, Weirdness 25%
+- Vocal & Arrangement Arc: Opens in hushed late-afternoon sung testimony over solo cello and lute, dips into tense whispered spoken narration of enemies closing in, rises through steady low chanted vows, and blossoms into a noble, golden-harp chorus celebrating generational fidelity.
+
+LYRICS
+[Intro]
+[Solo aged cello swells slowly, mellow fingerpicked lute over limestone]
+
+[Verse 1 - Sung, gentle weathered baritone, lute and cello]
+In you, O Jehovah, I take refuge;
+Let shame never close across my door.
+Bend down your ear, hear my pleading,
+Be the stone house where I walk each day.
+You spoke the word to keep me safe—
+My cliff-wall, my fortress gray.
+
+[Verse 2 - Sung, deeper resolve, soft frame drum enters]
+Pull me free from the wicked fist,
+From the grip of the cruel hand.
+For you are my hope, O Lord Jehovah,
+My trust since boyhood claimed this land.
+From my mother's womb you held me close—
+Before I knew praise, you stayed.
+
+[Chorus - Sung, warm baritone, soft male choir, golden harp]
+Do not cast me off when my hair turns silver,
+Do not walk away when my strength runs thin.
+You held my breath from the morning cradle,
+Hold me till the evening settles in.
+
+[Verse 3 - Spoken, low raspy whisper over cello drone]
+I walked as a riddle to many eyes,
+Yet you stayed my shelter in the storm.
+My enemies whisper close in the shadows,
+Watching my soul and counting my years:
+"God has left him—chase him down!
+No one answers when he calls."
+
+[Verse 4 - Chanted, gravelly baritone, steady frame drum]
+O God, do not stand far away,
+Hurry close before night shuts tight.
+Wrap in shame the ones who hunt me;
+Let ruin turn back on those who strike.
+My mouth brims with your salvation,
+Too vast to count in ink or stone.
+
+[Chorus - Sung, fuller baritone and male choir, cello and lute]
+Do not cast me off when my hair turns silver,
+Do not walk away when my strength runs thin.
+You held my breath from the morning cradle,
+Hold me till the evening settles in.
+
+[Bridge - Sung, tender resolve rising bright, harp leading]
+I step forward with the deeds of Lord Jehovah,
+Naming your justice, yours alone.
+You taught me young; wait through my winter—
+Let me pass your might to children unborn,
+Your power to every age to come.
+
+[Instrumental Break - Aged cello trades lines with golden harp]
+
+[Verse 5 - Sung, lifted joyful baritone, warm strings swell]
+Your justice climbs past evening ridges;
+Who in all the earth has done like you?
+You showed us sore and bitter troubles,
+Yet breathe us back to life again,
+Raising us up from earth's dark depths
+To comfort an old, tired heart.
+
+[Chorus - Sung, radiant baritone, noble male choir swell]
+Do not cast me off when my hair turns silver,
+Do not walk away when my strength runs thin.
+You held my breath from the morning cradle,
+Hold me till the evening settles in.
+
+[Outro]
+[Fading sung cadence to spoken close, solo harp and cello]
+With psaltery and ringing harp I praise you,
+Your truth, O Holy One of Israel.
+My redeemed lips shout out for joy,
+While schemers fold in quiet shame.
+[Spoken - Soft warm sigh as final lute chord rings]
+You are my rock till sunset fades.
+
+[End]

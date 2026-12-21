@@ -1,0 +1,81 @@
+TITLE
+Psalm 123 — Eyes on the Master's Hand
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Watching-Eyes Mercy Humility | 56 BPM | G Aeolian | Delicate high bowed harmonics, warm solitary lyre, brushed frame drum, deep sustaining cello, sunlit stone doorstep | Hushed patient spoken gaze, quiet repeating mercy chant, tender fading sung plea
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 56 BPM, G Aeolian, delicate high bowed string harmonics, warm solitary ancient lyre, almost-silent brushed frame drum, deep sustaining cello drone, wide natural stone reverb, weathered male baritone storyteller with faint hushed male chant harmonies. Intimate quiet tension on a sunlit doorstep as proud footsteps echo past, restrained austere poise, patient ache unfolding into tender stillness.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, lush orchestral bombast, loud brass, fast drums, bright synths, radio polish, crowd noise, clapping beat
+
+OPTIONAL NOTES
+- ASV Superscription: A Song of Ascents.
+- ASV Anchors: 4 verses; Jehovah=2 (preserved faithfully); Selah=0; eyes lifted to One enthroned in heaven, servants watching master's hand and maid watching mistress's hand, repeated mercy plea, soul filled with scoffing of those at ease and contempt of the proud.
+- Suggested Settings: Variety 3/10, Style Influence 8/10, Weirdness 2/10.
+- Vocal & Arrangement Arc: Expands the brief four-verse psalm with spacious stone-step silence, beginning with hushed spoken resolve, anchoring on a quiet repeating male mercy chant, and thinning into a fragile fading sung plea.
+
+LYRICS
+[Intro]
+[High shimmering bowed string harmonics suspended over a low cello drone, solitary ancient lyre notes falling slow like dust motes]
+
+[Verse 1 - Spoken, hushed patient weathered baritone, steady humble gaze above near silence]
+Let them walk past on the high paved road,
+Cloaks snapping wide in the afternoon glare.
+I stay right here on the worn stone step,
+And lift my eyes above their noise—
+To you, who sit enthroned in the heavens.
+
+[Verse 2 - Sung, tender vulnerable baritone, quiet restraint carried by solitary lyre and sustaining cello]
+Like servants watching their master's hand,
+Waiting for the smallest nod, the quiet sign;
+Like a maid whose eyes stay fixed on her mistress's sleeve,
+Never drifting off to the chatter in the hall—
+So our eyes stay fixed on Jehovah our God,
+Waiting until he bends with mercy.
+
+[Instrumental Interlude - Almost-silent brushed frame drum brushing time, high bowed harmonics trembling like heat above limestone]
+
+[Chorus - Chanted, quiet low male unison litany, fragile and stubborn, soft cello swelling beneath]
+Have mercy on us, O Jehovah,
+Have mercy on us, we wait on you.
+Have mercy on us, O Jehovah,
+Till your hand moves down in grace.
+
+[Verse 3 - Spoken, low bruised honesty, voice steady and unashamed in the quiet]
+Our pockets are light, our cheeks are stung.
+We have swallowed more than our share of contempt.
+Our soul is brimmed right up to the rim—
+With the lazy laughter of those at ease,
+With the sharp sneer thrown by the proud.
+
+[Male Choir - Chanted echo, hushed and unwavering]
+We look to your hand. We do not look away.
+
+[Chorus - Sung, aching hushed baritone climbing slightly in grief and dignity, joined by bare low male hums]
+Have mercy on us, O Jehovah,
+Have mercy on us, we wait on you.
+Have mercy on us, O Jehovah,
+Till your hand moves down in grace.
+
+[Bridge - Sung, barely above a whisper, slow solitary lyre holding each syllable in open air]
+Let the proud keep their marble laughs,
+Let the easy ones trade their careless jokes.
+Still on this doorstep our gaze climbs high,
+Waiting through noon, waiting through dusk,
+On the quiet mercy of Jehovah our God.
+
+[Outro]
+[Sung - Tender fading baritone dissolving into cello drone and thin glassy harmonics]
+Have mercy on us, O Jehovah.
+Eyes lifted. Hands open.
+Waiting...
+Only waiting for your hand.
+
+[Instrumental decay - Solitary lyre plucks three receding notes, high string harmonics fading into stone silence]
+
+[End]

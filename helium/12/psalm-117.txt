@@ -1,0 +1,65 @@
+TITLE
+Psalm 117 — Every Nation Under Heaven
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Two-Verse Cosmic Call (Expanded) | 68 BPM | D Major | Radiant sustained string choir, shimmering hammered dulcimer, single majestic frame drum heartbeat, distant horns in a vast domed cathedral opening to endless sky | Meditative low drone intro, circling spoken-to-sung global chant, lush Hallelujah swell
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk meditative hymn, 68 BPM, D Major, radiant sustained bowed string choir and shimmering hammered dulcimer lead, single majestic slow frame drum heartbeat, warm distant ancient horns, colossal domed cathedral reverb opening into endless sky, single weathered expressive male baritone storyteller joined by sweeping low male chant choir, crystalline endlessly echoing awe.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, fast frantic drums, abrupt chop, cluttered busy arrangement
+
+OPTIONAL NOTES
+- ASV Superscription: None
+- ASV Anchors: 2 verses (shortest psalm in the Psalter); Jehovah=3; Selah=0; expanded meditatively as circling echoes of every single clause — all nations praising, all peoples extolling, steadfast love mighty over us, truth of Jehovah enduring forever, Praise Jehovah.
+- Suggested Settings: Variety 40%, Style Influence 80%, Weirdness 25% — give the cathedral reverb and string sustains generous air so two luminous verses fill the horizon like sunrise over stone.
+- Vocal & Arrangement Arc: Meditative low drone opening and hushed spoken invitation expanding in concentric circling chants from solo baritone to lush full male choir Hallelujah swell, receding gently under endless sky.
+
+LYRICS
+[Intro]
+[Instrumental - Low D Major strings bloom in a vast stone dome; shimmering dulcimer ripples over one slow frame drum beat]
+
+[Spoken - Hushed awe-struck baritone, slow cathedral decay]
+Listen across every border, every shore.
+Two lines alone — wide enough to hold the earth.
+
+[Chant - Meditative low male unison over warm string drone]
+O praise Jehovah, all nations.
+Extol him, all peoples.
+
+[Chorus - Lush glowing baritone joined by wide male choir, unhurried swell]
+O praise Jehovah, all nations of earth!
+Lift him high, every tribe and tongue!
+For his steadfast love stands mighty above us,
+and the truth of Jehovah endures forever!
+
+[Spoken - Poised resonant baritone, circling outward softly]
+Every island. Every desert road. Every harbor wall.
+Mighty is his love. Unbroken is his truth.
+
+[Instrumental Interlude - Distant warm horns answer across the dome beside shimmering dulcimer]
+
+[Chant - Expanding rhythmic male choir over slow majestic heartbeat drum]
+Praise Jehovah, all nations!
+Laud him, all peoples!
+His lovingkindness towers above us;
+his truth endures forever!
+
+[Chorus - Radiant full baritone soaring with vast male choir and golden distant horns]
+O praise Jehovah, all nations of earth!
+Lift him high, every tribe and tongue!
+For his steadfast love stands mighty above us,
+and the truth of Jehovah endures forever!
+
+[Outro]
+[Chanted to Hushed Sung - Horns and drum recede into shimmering dulcimer and open sky chord]
+Endures forever.
+Every nation. Every breath.
+Praise Jehovah.
+Hallelujah.
+
+[End]

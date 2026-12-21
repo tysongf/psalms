@@ -1,0 +1,77 @@
+TITLE
+Psalm 044 — Awake, Why Do You Sleep?
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Asleep-God Defeated Army Lament | 76 BPM | C Phrygian | solemn bronze horns fading into dry oud and low strings in an ash-covered camp | proud sung history, bitter spoken bewilderment, desperate whispered cry to wake
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 76 BPM, C Phrygian, solemn weathered bronze horns fading into dry resonant oud and dark low bowed strings, heavy slow war-march frame drum halting into vast hollow silence, smoky open-air ash-camp reverb. Expressive gritty male baritone storyteller shifting from proud chanted history to raw bewildered spoken lament and hushed agonized plea, sparse deep male unison backing. Stark raw tragic weight.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright fanfare, upbeat dance drums, cheerful synths, pop falsetto, glossy sheen, crowd cheering
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician. A Psalm of the sons of Korah. Maschil.
+- ASV Anchors: 26 verses (single-track distillation); Elohistic ASV psalm (no Jehovah in ASV; faithfully uses O God / God / O Lord); Selah count 1 (after v. 8); key images preserved—fathers' stories, land won by God's right hand not sword or bow, boasting in God all day, stark turn "But now you cast us off", sheep for food/slaughter, sold for nothing, byword among nations, unbroken covenant, place of jackals and shadow of death, desperate cry "Awake, why do you sleep, O Lord?".
+- Suggested Settings: Variety Medium (48%), Style Influence High (82%), Weirdness Medium (32%).
+- Vocal & Arrangement Arc: Proud ancient chant over bronze horns and march drum stops dead at Selah, breaks into stunned dry-oud recitation over ash silence, hardens into covenant defiance, and drops to a blistering whispered wake-up cry.
+
+LYRICS
+[Intro]
+[Distant bronze war horns toll twice across an ash-choked plain; heavy slow march drum beats three dull pulses, then holds on a dark C Phrygian cello drone]
+
+[Verse 1 - Chanted, proud weathered baritone with grim low male unison, bronze horns and steady slow drum]
+We heard it with our ears, O God; our fathers told the tale—
+the deeds you wrought in ancient days before our swords were forged.
+With your own hand you cleared the nations, planted Israel deep;
+no blade of ours won back that earth, no mortal arm prevailed—
+only your right hand, your fierce bright face, because you favored us.
+
+[Verse 2 - Sung, bold solemn baritone, horns warm with martial dignity]
+You are my King, O God—command deliverance for Jacob!
+Through your name we push our enemies flat beneath our feet.
+I will not lean upon my bow, my sword will never save me;
+we make our boast in God all day, and praise your name forever.
+
+[Instrumental Interlude - Selah, bronze horns snap off abruptly, march drum stops dead, a single dry oud note decays into vast ash-field silence]
+
+[Verse 3 - Spoken, bitter stunned baritone, close raw breath, sparse plucked oud]
+But now you cast us off, you drag us through dishonor;
+you will not march beside our banners out into the field.
+You turn our backs before the foe—those who hate us haul our spoil.
+You hand us out like sheep marked down for someone's supper plate;
+you scatter us through foreign dirt and sell your own for nothing.
+
+[Chorus - Sung half-shouted, raw grief-cracked baritone, hollow low strings and sluggish drum hit]
+Awake, O Lord—why do you sleep while we are torn to dust?
+Arise, rise up, do not cast us off forever!
+Why do you hide your face behind the smoke of our defeat?
+Our bodies cling to broken earth—redeem us for your mercy's sake!
+
+[Verse 4 - Spoken turning fierce chant, trembling wounded baritone, bowed bass scrapes beneath]
+We are a proverb in the streets, a shaking of the nations' heads,
+shame burning on my face all day beneath the mockers' laugh.
+Yet all this fell upon us while we kept your covenant whole—
+our hearts have never turned away, our steps stayed on your road.
+Still you broke us in the jackals' waste, draped us in death's cold shadow.
+
+[Bridge - Chanted, stark unwavering male unison, bare frame drum rim]
+If we had traded away God's name, or lifted palms to idols,
+would God not drag that secret from the bottom of our hearts?
+No—for your sake we are slaughtered all day long,
+counted out like silent sheep led forward to the knife.
+
+[Chorus - Sung into hushed desperate whisper, baritone breaks wide then falls bare without drums]
+Awake, O Lord—why do you sleep while we are torn to dust?
+Arise, rise up, do not cast us off forever!
+[Spoken - Near-silent cracked whisper over lone trembling cello]
+Why do you hide your face...
+Our bellies cling to ash and earth. Rise up. Redeem us.
+
+[Outro]
+[A lone dry oud repeats one bleak Phrygian interval; far across the empty camp, a single muted horn fades into wind and ash]
+
+[End]

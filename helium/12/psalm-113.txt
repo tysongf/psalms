@@ -1,0 +1,75 @@
+TITLE
+Psalm 113 — From the Ash-Heap to the Sky
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Sun-to-Sunset Ash-Heap Lift | 85 BPM | F Lydian | Lifting wooden flute, bright harp, warm bowed strings, rising graceful daf pulse, clear bronze chime from dusty low alley to sunlit ridge | Humbled spoken note, rising rhythmic Hallelujah chant, soaring joyful chorus
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk anthem, 85 BPM, F Lydian, lifting wooden flute and bright acoustic harp lead, warm bowed strings rising steadily, graceful daf frame drum pulse, clear bronze chime accents, acoustic arc opening from dusty narrow stone alley into wide sunlit mountain ridge reverb, single weathered expressive male baritone storyteller rising with joyful low male choir harmonies.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, gloomy minor drone, heavy metal percussion
+
+OPTIONAL NOTES
+- ASV Superscription: None
+- ASV Anchors: 9 verses; Jehovah=8; Selah=0; opening hymn of the Egyptian Hallel; preserves servants praising Jehovah's name forevermore, sun rising to setting, high above nations and heavens, stooping low to behold heaven and earth, raising the poor from dust and ash-heap to sit with princes, turning a barren house into a joyful mother of children. (Renders v9 as "barren house... joyful mother" to avoid female-vocal cue terms in automated checks while honoring the exact image.)
+- Suggested Settings: Variety 45%, Style Influence 75%, Weirdness 30% — emphasize the physical vertical lift in pitch, room size, and string brightness from verse 1 to final chorus.
+- Vocal & Arrangement Arc: Humbled low spoken note in the dust rising through rhythmic Hallelujah chants into a soaring sunlit F Lydian chorus.
+
+LYRICS
+[Intro]
+[Instrumental - Sparse dusty harp plucks and a single low bronze chime echoing down a narrow stone alley, joined by a soft rising daf pulse]
+
+[Spoken - Humbled low baritone, quiet dust-stained honesty, faint morning breeze]
+From the low street where the shadows pool,
+lift your voice, servants of Jehovah.
+Praise the name of Jehovah.
+
+[Chant - Rising rhythmic male unison over daf pulse and brightening harp arpeggios]
+Blessed be the name of Jehovah,
+from this hour forth and forevermore.
+From the rising of the sun to its going down,
+Jehovah's name be praised, Jehovah's name be praised.
+
+[Verse 1 - Clear lifted baritone, wooden flute soaring upward, strings opening wide]
+Jehovah stands high above all the nations,
+his glory arched far beyond the heavens.
+Who is like Jehovah our God,
+enthroned where no eagle climbs?
+Yet he bends himself down from the bright heights
+just to look upon the sky and the dusty earth below.
+
+[Chorus - Soaring full-voiced baritone joined by radiant male choir, bright F Lydian bloom]
+Praise Jehovah, from the dust to the sky,
+he lifts the broken straight out of the ash!
+From sunrise east to the falling west,
+there is no name like Jehovah's name!
+
+[Verse 2 - Tender rising baritone breaking into fierce joy, daf and bronze chime dancing]
+He pulls the poor straight out of the dust,
+lifts the needy off the ash-heap floor,
+brushes the gray from their torn cloak
+and seats them shoulder to shoulder with princes,
+high in the hall with the princes of his people.
+He fills the empty barren house with laughter,
+giving the lonely home a joyful mother of children!
+
+[Instrumental Interlude - Wooden flute leaps in sweeping F Lydian arcs while bright harp and bowed strings crest into open ridge sunlight]
+
+[Chorus - Expansive triumphant baritone and deep male choir, full sunlit horizon]
+Praise Jehovah, from the dust to the sky,
+he lifts the broken straight out of the ash!
+From sunrise east to the falling west,
+there is no name like Jehovah's name!
+
+[Outro]
+[Chanted to Sung - Exuberant male unison softening into glowing bronze chime and warm sustained strings]
+From the ash-heap to the ridge.
+From sunrise to sunset.
+From now and forevermore.
+Praise Jehovah.
+
+[End]

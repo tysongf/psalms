@@ -1,0 +1,73 @@
+TITLE
+Psalm 149 — Tambourine and Two-Edged Sword
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Two-Edged-Sword Tambourine Dance | 105 BPM | A Harmonic Minor | Driving hypnotic tambour/daf dance, sharp lyre, fierce strings, stamping pulse, blasting war-brass | Jubilant wild sung dance exploding into fierce prophetic chant and resolute close
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 105 BPM, A Harmonic Minor, driving hypnotic daf and tambourine circle dance, sharp plucked lyre riff, fierce bowed strings, earth-stamping pulse, blasting low war-brass, torchlit night courtyard acoustics with circling dancers, fierce weathered male baritone backed by roaring male warrior choir, ecstatic joy fused with prophetic warfare
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, playful folk whistle, soft lullaby pad, crowd noise, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: None.
+- ASV Anchors: 9 verses; Jehovah appears 4 times in ASV; 0 Selah; Final Hallel 4 of 5; core imagery: new song in assembly of saints, Israel rejoicing in Maker, circle dance with timbrel and harp, meek crowned with salvation, saints singing for joy on their beds, high praises in mouth and two-edged sword in hand, vengeance on nations, binding kings in chains and nobles in iron fetters, judgment written.
+- Suggested Settings: Variety 42%, Style Influence 72%, Weirdness 35%.
+- Vocal & Arrangement Arc: Ignites as a fierce torchlit circle-dance sung in A Harmonic Minor over driving daf and sharp lyre, pivots sharply into a gritty spoken prophetic warning of chains and iron, surges into roaring warrior chant, and seals the dance in blazing unison resolve.
+
+LYRICS
+[Intro]
+[Torchlit courtyard crackle, hypnotic daf and jingling tambour frame-drum slam into a fierce circling 105 BPM A-Harmonic-Minor dance, sharp ancient lyre slices the dark, feet stamp steady stone rhythm]
+
+[Verse 1 - Sung, jubilant wild baritone, firelight intensity over driving daf and lyre]
+Praise Jehovah! Break out a brand-new song,
+Sing his glory raw where the faithful gather tight!
+Let Israel leap wild inside the Maker who shaped it,
+Let Zion's children shout aloud before their King!
+Spin his name out through the circle dance,
+Beat the tight-skinned timbrel, tear joy across the harp!
+
+[Chorus - Sung, fierce ecstatic baritone joined by stamping male warrior choir, blasting war-brass and fierce strings]
+High praise blazing in the mouth—
+A two-edged sword gripped fast inside the hand!
+For Jehovah delights inside his people,
+And crowns the humble head with victory!
+
+[Verse 2 - Chanted, hypnotic intense low male unison over pounding tambourine and bowed strings]
+Let the faithful glory bright in the fire he lights,
+Let them sing out glad upon their beds at midnight—
+Even in the dark watch, iron courage wakes awake!
+
+[Instrumental Interlude - Daf and stamping heels accelerate in furious tension, sharp lyre slashes rapid harmonic-minor sparks, brass swells ominously low like forged steel]
+
+[Verse 3 - Spoken, gritty razor-edged prophetic baritone, bare heavy stamp beneath voice]
+Not just a lullaby drifting through the smoke—
+When the written hour strikes across the nations,
+Justice steps forward wearing forged steel.
+To answer the cruelty of mocking kingdoms,
+To bind proud kings with heavy rattling chains,
+To lock fierce nobles down in iron fetters—
+To carry out the sentence carved in old stone!
+
+[Chorus - Sung, roaring relentless baritone and full fierce male choir, brass blazing against driving daf]
+High praise blazing in the mouth—
+A two-edged sword gripped fast inside the hand!
+For Jehovah delights inside his people,
+And crowns the humble head with victory!
+
+[Bridge - Chanted, relentless resolute hammering unison climbing to final strike]
+This is the honor laid upon every faithful heart—
+Dance in the firelight, hold the promise clean!
+[Male Choir - Thunderous Stamping Chant]
+Every chain forged! Every sentence written! Every knee bowed low!
+
+[Outro]
+[Blasting low war-brass locks onto one fierce A-Harmonic-Minor chord, stamping feet and tambourines hammer three decisive final strikes into crackling torchlit silence]
+[Sung - Raw triumphant baritone and male choir unison]
+This honor belongs to all his saints—praise Jehovah!
+
+[End]

@@ -1,0 +1,82 @@
+TITLE
+Psalm 121 — Keeper of the Night Road
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Eyes-to-the-Hills Night Watch | 66 BPM | D Major | Warm plucked ancient harp, steady comforting cello, soft frame drum, airy flute, moonlit mountain pass | Lifted questioning sung verses, steadying spoken assurance, luminous guardian refrain
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 66 BPM, D Major, warm plucked ancient harp, steady comforting cello drone, soft unceasing frame-drum walking pulse, airy wooden flute, cathedral stone reverb, weathered male baritone storyteller with hushed male unison choir harmonies. Alert yet serene pilgrim road atmosphere, crisp pale moonlight drifting across a quiet mountain pass, gentle dynamic swell into warm protective radiance.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808 bass, electric guitar, auto-tune, bright synths, female lead vocal, pop falsetto, drum kit, glossy compression, harsh cymbals, crowd noise, abrupt cutoff
+
+OPTIONAL NOTES
+- ASV Superscription: A Song of Ascents.
+- ASV Anchors: 8 verses; Jehovah=5 (preserved throughout); Selah=0; eyes lifted to the mountains, Maker of heaven and earth, unslumbering keeper, shade at your right hand, sun by day and moon by night, going out and coming in forevermore.
+- Suggested Settings: Variety 4/10, Style Influence 7/10, Weirdness 2/10.
+- Vocal & Arrangement Arc: Opens with hushed questioning baritone over plucked harp, grounds into steadying spoken covenant promise, rises into a chanted night-watch echo, and blooms into a warm guardian chorus.
+
+LYRICS
+[Intro]
+[Slow plucked ancient harp, lonely airy flute drifting over a cold mountain pass, distant soft frame-drum footstep pulse]
+
+[Verse 1 - Sung, lifted questioning weathered baritone, hushed wonder over sparse harp and pale cello]
+Dust on my sandals, steep limestone ahead,
+Night wind cooling the ridge of the pass.
+I lift my eyes to the high dark hills—
+Where will my help come from now?
+
+[Verse 2 - Sung, steady rising warmth, cello deepens beneath gentle walking frame drum]
+My help comes down from Jehovah,
+Who shaped the stone ridges, the sky, and the earth.
+Before the first campfire burned on this road,
+His hand held the weight of the night.
+
+[Pre-Chorus - Spoken, low steady reassuring voice, close and calm above bare harp notes]
+He will never let your foot slip on the scree.
+The One who watches over you stays wide awake.
+Look to the ridge—
+The Keeper of Israel neither slumbers nor sleeps.
+
+[Chorus - Sung, luminous full-voiced baritone joined by warm low male choir harmonies, steady protective pulse]
+Jehovah is your keeper along the climb,
+Shade on your right hand when the noon flares white.
+The sun will never strike you down by day,
+Nor the pale moon harm you through the night.
+
+[Instrumental Interlude - Airy wooden flute weaving a pilgrim lullaby over soft cello chords and unceasing frame-drum pace]
+
+[Verse 3 - Chanted, rhythmic low male unison over resonant cello drone and quiet harp ostinato]
+Step after step on the winding ascent,
+Under cold stars and the shadow of cliffs,
+Jehovah stands closer than cloak to your back,
+Keeping the breath in your bones.
+
+[Bridge - Spoken, intimate reverent vow, near silence save warm harp harmonics]
+He will keep you from every evil snare,
+Every shadow crouched beside the bend.
+He guards the quiet door of your soul,
+Even when your eyelids finally fall.
+
+[Chorus - Sung, soaring tender baritone with swelling bowed strings and glowing male choir response]
+Jehovah is your keeper along the climb,
+Shade on your right hand when the noon flares white.
+The sun will never strike you down by day,
+Nor the pale moon harm you through the night.
+
+[Male Choir - Chanted echo, soft and ancient]
+From this time forth and forevermore.
+
+[Outro]
+[Sung - Soft fading baritone settling into moonlit calm, harp notes slowing, airy flute hovering overhead]
+Jehovah will keep your going out,
+And keep your coming home,
+Along the mountain road, across the years—
+From this time forth and forevermore.
+
+[Instrumental decay - Warm cello bow fading into crisp mountain night air, one final soft harp chord]
+
+[End]

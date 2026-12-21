@@ -1,0 +1,74 @@
+TITLE
+Psalm 063 — Water in the Night Watch
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Dry-Land Thirst Nocturne | 65 BPM | A Mixolydian | Intimate dry plucked oud, warm bowed viola, soft sandy brush percussion, airy flute; starlit arid wilderness camp under cool wind | Breathless yearning spoken opening, velvety sung night-watch melody
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk nocturne, 65 BPM, A Mixolydian, intimate dry plucked oud, warm glowing bowed viola, soft sandy brush percussion, airy wooden flute drifting through cool desert night air, wide open canyon reverb. Breathless weathered male baritone moving from parched spoken longing into velvety sung melody with quiet low male night-watch harmonies, tender and incandescent.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, heavy brass blast, loud war drums, auto-tune, female lead vocal, bright synths, cheerful banjo, fade-out loop
+
+OPTIONAL NOTES
+- ASV Superscription: A Psalm of David when he was in the wilderness of Judah.
+- ASV Anchors: 11 verses; Elohistic ASV psalm (0 occurrences of Jehovah — preserves "O God" and "God" faithfully); no Selah; imagery: dry weary land with no water, longing in sanctuary, steadfast love better than life, lifted hands, rich feast, remembering on bed in night watches, shadow of wings, right hand upholding, enemies given to sword and portion for foxes, lying mouths stopped.
+- Suggested Settings: Variety 45%, Style Influence 75%, Weirdness 25%
+- Vocal & Arrangement Arc: Whispered wilderness-camp spoken intro opens over dry oud into yearning velvety sung verses, glows warmly during the night-watch chorus, turns briefly grim over desert fox imagery, and ends in radiant hushed joy.
+
+LYRICS
+[Intro]
+[Cool desert wind murmurs past canvas and stone, intimate dry oud plucks a wandering A Mixolydian figure, soft sandy brush whispers steady time]
+
+[Whispered Spoken - Weathered male baritone, parched and close-mic, echoing Judah's wilderness]
+Wilderness of Judah. No spring in sight. Only stars and sand.
+
+[Verse 1 - Sung softly, dry aching baritone over bare plucked oud and warm low viola]
+O God, you are my God—
+Before the dawn splits open, I search for you.
+My throat cracks, my soul aches with thirst,
+My very flesh pines for you
+In a dry, exhausted land where no water runs.
+I have stood inside your sanctuary,
+Eyes wide to watch your power and your glory.
+
+[Chorus - Sung, velvety glowing baritone, airy flute and warm viola lifting into wide night air]
+Your steadfast love is better than life itself—
+So my lips will praise you!
+As long as I breathe, I bless your name;
+I lift empty hands beneath these stars to you.
+
+[Verse 2 - Sung tenderly, intimate night-watch hush, gentle brush rhythm and harp warmth]
+My soul is filled as if a feast were spread before me;
+My mouth bursts into grateful song.
+I remember you flat on my back in the dark,
+Turning your name over in my mind through the night watches.
+You have been my help when nothing stood beside me—
+Under the shadow of your wings I laugh out loud.
+
+[Bridge - Chanted closely, quiet fierce devotion fading into gritty low-voiced warning]
+My soul clings hard right behind your steps;
+Your right hand catches me before I drop.
+But the ones who hunt my life to break it—
+They will sink down to the deep floor of the earth.
+Handed over to the edge of the sword,
+Left out in the rocks as a meal for foxes.
+
+[Chorus - Sung, soaring radiant baritone, joined by soft warm male choir hum]
+Your steadfast love is better than life itself—
+So my lips will praise you!
+As long as I breathe, I bless your name;
+I lift empty hands beneath these stars to you.
+
+[Outro]
+[Spoken into soft sung cadence, dry oud slows over cooling wind and dying viola]
+The king will rejoice in God—
+Everyone who swears by him walks tall in honor.
+And every mouth that feeds on lies
+Is shut for good.
+[One bare oud harmonic hangs beneath desert wind]
+
+[End]

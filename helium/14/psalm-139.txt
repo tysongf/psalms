@@ -1,0 +1,100 @@
+TITLE
+Psalm 139 — Dark and Light Alike to You
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Every-Hem-of-Darkness Wonder | 67 BPM | B Minor | Close-miked breathy harp, warm solo viola swelling into shimmering cosmos, subtle heartbeat drum across starfield and silent room | Awed whispered closeness, sweeping flight verses, humble final search plea
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk odyssey, 67 BPM, B Minor, close-miked breathy harp and intimate solo viola expanding slowly into a shimmering wide string orchestra over a subtle heartbeat frame drum. Weathered awed male baritone shifting from fragile close-mic whisper to sweeping cosmic wonder inside an infinite starfield folding back into one quiet silent room.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, sci-fi lasers, heavy rock drums, brass bombast, crowd noise, cheering, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician. A Psalm of David.
+- ASV Anchors: 24 verses; Jehovah x3; Selah: none; preserves searched/known in sitting and rising, word before tongue, hemmed behind and before, heaven/Sheol, wings of morning to uttermost sea, darkness shining like day, knit in mother's womb, fearfully and wonderfully made, unformed frame and days written in book, thoughts more than sand, raw loyalty against bloodthirsty haters of Jehovah, humble closing plea to be searched and led everlasting.
+- Suggested Settings: Variety Medium-High, Style Influence High, Weirdness Medium (let close-mic intimacy swell seamlessly into cosmic string breadth then fold back small).
+- Vocal & Arrangement Arc: Starts as a hushed whispered confession inside a silent dark room, climbs on solo viola into vast sky-and-sea sung flight, turns tender and microscopic inside the womb, flashes fierce and righteous against bloodthirsty mockers, and folds back into a bare humble closing prayer.
+
+LYRICS
+[Intro]
+[Close-miked breathy harp notes drop into a dark silent room while a single warm solo viola draws one slow intimate breath over a faint heartbeat drum]
+
+[Spoken - Awed close-mic whispered baritone, vulnerable wonder, near-silence between thoughts]
+O Jehovah, You have searched me through and known me.
+You know when I sit heavy on the bench, and when I stand up.
+You read my thoughts while they are still far down the road.
+You trace my walking path and the place I lay my head—
+every habit of my road is mapped inside Your eyes.
+Before a single syllable even touches my tongue,
+Jehovah, You already know the entire sentence.
+You hem me in behind and before,
+and lay Your steady hand across my shoulder.
+
+[Instrumental Interlude - Viola widens smoothly, harp ripples faster like light waking along a horizon]
+
+[Sung - Sweeping wondering baritone, rising softly as orchestral strings unfold like an infinite night sky]
+Such knowledge climbs too high for me to scale—
+I cannot reach its rim.
+Where could I run to slip free of Your Spirit?
+Where could I flee to step outside Your face?
+Climb up to heaven, and You are waiting there.
+Spread out my bed in deep Sheol, and You are there.
+If I borrow the bright wings of morning dawn
+and pitch my tent at the farthest rim of the sea,
+even there Your hand will lead me,
+Your right hand will hold me fast.
+
+[Chorus - Luminous wide baritone backed gently by warm low male choir, heartbeat drum echoing cosmic beneath shimmering strings]
+Even the darkness hides nothing from Your eyes—
+the midnight shines like midday sun!
+Darkness and light are both alike to You;
+Your hand still holds me where I run.
+
+[Sung - Intimate hushed baritone dropping microscopic and tender, solo viola returning beside delicate breathy harp]
+You forged every quiet chamber inside my ribs;
+You wove me shut inside my mother's womb.
+I thank You, for I am fearfully and wonderfully made—
+my bones know well the wonder of Your craft.
+My frame stood plain before You in the secret dark,
+finely embroidered in the lowest depths of earth.
+Your eyes beheld my unformed shape;
+every day meant for me stood written in Your book
+before a single dawn had walked across the sky.
+
+[Chanted - Soft mesmerized male unison over drifting harp arpeggios like falling beach sand]
+How precious are Your thoughts toward me, O God—
+how vast their sum!
+Count them, and they outnumber every grain of sand.
+When I wake from sleep,
+I am still right here with You.
+
+[Instrumental Interlude - Shimmering strings snap tense and dark in B Minor, low cello digging hard]
+
+[Spoken - Sharp grave moral heat, weathered baritone hardening without shrinking, dry low pulse]
+Surely You will strike down the wicked, O God—
+step away from my door, you men stained with blood!
+They spit cheap venom against Your name for sport.
+Do I not hate those who hate You, O Jehovah?
+Does my chest not ache against all who rise to fight You?
+I stand completely against them—they are my enemies too.
+
+[Chorus - Full soaring baritone retreating into awe, low male choir warm and wide beneath starfield strings]
+Even the darkness hides nothing from Your eyes—
+the midnight shines like midday sun!
+Darkness and light are both alike to You;
+Your hand still holds me where I run.
+
+[Sung - Bare vulnerable baritone folding all the way back to one solo viola and quiet breathing harp]
+Search me, O God, and know my heart.
+Test me now, and sift my tangled thoughts.
+Look close to see if any crooked road hides in me—
+and lead me on the everlasting way.
+
+[Outro]
+[The wide starfield orchestra folds gently back into one quiet dark room, ending on two close-miked breathy harp notes and silence]
+
+[End]

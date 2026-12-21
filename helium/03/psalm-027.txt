@@ -1,0 +1,80 @@
+TITLE
+Psalm 027 — One Thing I Ask
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+One-Thing Sanctuary Beacon | 78 BPM | G Lydian | Soaring cello lead, sparkling harp arpeggios, rolling war-to-peace frame drums, full strings, lit sanctuary above storm clouds | Bold sung declaration, defiant spoken defiance, hushed yearning bridge
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 78 BPM, G Lydian, soaring cello lead and sparkling harp arpeggios, rolling frame drums shifting from martial tension to open peace, warm full bowed strings, high lit sanctuary chamber above distant storm clouds. Weathered fearless male baritone storyteller shifting from bold sung declaration and defiant spoken lines into a hushed yearning bridge and glowing choral close.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, lo-fi distortion, drum machine, crowd noise, clapping pop beat, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: A Psalm of David.
+- ASV Anchors: 14 verses; Jehovah count 13 (preserved faithfully); Selah count 0; core imagery preserved (light and salvation, whom shall I fear, enemies stumbling, encamped army, one thing asked/dwelling to behold beauty, pavilion/rock high ground, sacrifices of joy, hear when I cry, seek your face, father and mother forsaking, false witnesses breathing cruelty, goodness of Jehovah in the land of the living, wait for Jehovah and take courage).
+- Suggested Settings: Variety Medium-High, Style Influence 77%, Weirdness 27%.
+- Vocal & Arrangement Arc: Launches boldly with sparkling harp and soaring cello over fearless sung proclamation, locks into defiant spoken grit against war drums, softens to a trembling yearning plea, then resolves through chanted steadfast courage into radiant G Lydian choir.
+
+LYRICS
+[Intro]
+[Sparkling harp arpeggios shimmer bright in G Lydian above a warm soaring cello, distant storm-toned frame drums rolling faintly far below the sanctuary ridge]
+
+[Chorus - Sung, bold luminous male baritone, fearless rising melody over full strings and bright harp]
+Jehovah is my light and my salvation — whom should I fear?
+Jehovah is the stronghold of my life — of whom should I be afraid?
+Wait for Jehovah, let your heart take courage
+Wait for Jehovah in the dark
+
+[Verse 1 - Spoken, defiant steady grit, rolling low frame drums beneath taut plucked cello]
+When ruthless men stormed in to tear my flesh apart
+My enemies and rivals tripped over their own feet and fell
+Even if an entire army pitches camp around my walls
+My heart will not shake loose
+Even if war breaks out across the open ridge
+Even then, I stand confident inside this stone
+
+[Verse 2 - Sung, hushed reverent awe expanding into soaring warmth, sparkling harp leading the melody]
+One thing I have asked of Jehovah — this single road I chase
+To dwell inside the house of Jehovah all the days of my life
+To gaze upon the beauty of Jehovah without rush
+To seek his answer in the stillness of his temple
+For in the day of trouble he hides me deep in his tent
+Tucks me beneath the shelter of his roof
+And sets my feet high on a solid rock
+Now my head rises high above the siege around me
+And I will offer shouts of joy inside his house — singing praise to Jehovah
+
+[Bridge - Spoken drop into vulnerable yearning whisper, drums vanished, bare trembling cello holding close]
+Hear me, Jehovah, when I lift my voice and cry
+Have mercy on me now and answer me
+You said, Seek my face — and my heart answered back
+Your face, O Jehovah, is what I seek
+Do not hide your face from me; do not push your servant off in anger
+Even when my father and my mother leave me standing alone
+Jehovah himself will gather me up
+Teach me your road, Jehovah — lead me on a level path
+For false witnesses rise up breathing cruelty against me
+
+[Instrumental Swell - Strings climb out of breathless quiet toward golden sanctuary light, harp running bright like wind clearing clouds]
+
+[Chorus - Sung, roaring full-voiced baritone joined by wide radiant male choir, sweeping orchestra and steady pulse]
+Jehovah is my light and my salvation — whom should I fear?
+Jehovah is the stronghold of my life — of whom should I be afraid?
+Wait for Jehovah, let your heart take courage
+Wait for Jehovah in the dark
+
+[Outro]
+[Chanted softly into warm confident spoken promise, harp settling gently over wide strings]
+I would have collapsed and fainted in the street
+If I had not believed I would still see the goodness of Jehovah
+Right here in the land of the living
+[Male Choir - Low Steadfast Unison]
+Be strong — let your heart take courage
+[Baritone - Steady Luminous Whisper]
+Wait for Jehovah.
+
+[End]

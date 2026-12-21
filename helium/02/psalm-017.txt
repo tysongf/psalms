@@ -1,0 +1,76 @@
+TITLE
+Psalm 017 — Hide Me Under Your Wings
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Wing-Shadow Night Plea | 63 BPM | A Phrygian | Close-miked bowed viola, delicate oud, muted heartbeat frame drum, warm bass pad in a quiet stone watchtower at night | Urgent hushed spoken prayer, low rhythmic chant, hopeful waking chorus
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 63 BPM, A Phrygian, close-miked bowed viola and delicate plucked oud over a muted heartbeat frame drum and warm low bass pad. Quiet stone watchtower acoustics at midnight, weathered intimate male baritone storyteller weaving urgent hushed spoken prayer with low rhythmic male chant and a tender, hopeful waking chorus steeped in shadowy tension.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat synths, triumphant brass fanfare, heavy rock drums, crowd noise, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: A Prayer of David.
+- ASV Anchors: 15 verses; Jehovah count: 3 in ASV (preserved faithfully); Selah: none; core imagery: plea from unfeigned lips, night-time heart testing, steps kept from violent paths, apple of the eye, hidden under the shadow of wings, enemies swollen with pride and crouching like a lion, arise O Jehovah with sword, contrast between worldly wealth and waking satisfied with God's likeness.
+- Suggested Settings: Suno v6.1 | Variety: Low-Medium (30–35%) | Style Influence: High (75%) | Weirdness: Low-Medium (30%)
+- Vocal & Arrangement Arc: Begins with hushed urgent night-watch spoken prayer over a muted heartbeat drum, tightens into watchful low rhythmic chant as lion-like foes close in, pleads fiercely for rescue, then opens into a serene hopeful chorus longing to awake in God's face.
+
+LYRICS
+[Intro]
+[Still watchtower air, warm low bass pad breathes beneath a muted heartbeat frame drum, delicate oud picks a Phrygian figure]
+
+[Spoken - Urgent hushed baritone, close-miked honesty, bare trembling viola]
+Hear what is right, O Jehovah; bend close to my cry.
+Listen to a prayer that carries no deceit on its lips.
+Let my verdict come straight from your presence—
+Let your eyes look squarely on what is fair.
+
+[Sung - Quiet steady baritone, fragile resolve, heartbeat drum keeps slow guard]
+You have probed my heart and visited me in the night.
+You tested me with fire and found no hidden scheme;
+My mouth will hold its watch and not transgress.
+By the word of your lips I walked wide of the violent,
+My steps held fast inside your tracks;
+My feet have never slipped.
+
+[Chorus - Tender pleading baritone, warm low male choir breathes wide protective harmony]
+Guard me like the apple of your eye;
+Hide me deep beneath the shadow of your wings.
+From the deadly foes who close the ring around me,
+Save me by your faithful right hand.
+
+[Chanted - Alert shadowed male unison, viola turns taut and stalking]
+They wrap themselves in comfort and bloated pride;
+Their mouths roar boasts into the dark.
+They track our footsteps, eyes fixed low to drag us down—
+Like a hungry lion tense above its prey,
+A young lion crouching low in secret stone.
+
+[Spoken - Sharp urgent plea, rising intensity over swelling low strings]
+Arise, O Jehovah! Confront him, cast him down!
+Tear my soul clear by your drawn sword—
+From mortals by your hand, O Jehovah,
+Whose whole reward lives only in this hour,
+Bellies filled with fleeting gold,
+Passing their leftover treasure to their heirs.
+
+[Chorus - Fuller baritone lifting out of shadow, viola warms toward dawn]
+Guard me like the apple of your eye;
+Hide me deep beneath the shadow of your wings.
+From the deadly foes who close the ring around me,
+Save me by your faithful right hand.
+
+[Outro]
+[Sung - Quiet luminous baritone, Phrygian edge softens, single oud notes glimmer like starlight fading]
+As for me, I will behold your face in righteousness.
+When morning breaks and I awake from the dark,
+I will be satisfied—
+Just to look upon your likeness.
+
+[Gentle bass pad and viola harmonic dissolve into night air]
+
+[End]

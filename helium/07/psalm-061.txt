@@ -1,0 +1,77 @@
+TITLE
+Psalm 061 — Lead Me to the Rock That Is Higher
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+World's-End High-Rock Cry | 63 BPM | G Dorian | Lone soaring ney flute, vast bowed cello harmonics, distant frame drum thunder, delicate harp; sheer seaside cliff at edge of earth | Far-flung longing spoken call, resonant wide-sky sung chorus
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 63 BPM, G Dorian, lone soaring ney flute and vast bowed cello harmonics, delicate ringing harp, distant low frame drum swells, windswept coastal cliff cathedral reverb. Weathered expressive male baritone storyteller rising from raw spoken prayer into wide-sky sung melody with soft low male drone harmonies, vast, lonely, and fiercely sheltered.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, synth pads, auto-tune, female lead vocal, falsetto belting, cheerful upbeat groove, crowd applause, abrupt DJ cut
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician; on a stringed instrument. A Psalm of David.
+- ASV Anchors: 8 verses; Elohistic ASV psalm (0 occurrences of Jehovah — preserves "O God" faithfully); Selah at v. 4; imagery: cry from earth's end, overwhelmed heart, rock higher than I, strong tower, dwelling in tent/covert of wings, vows heard, king's prolonged years, steadfast love and truth keeping watch.
+- Suggested Settings: Variety 45%, Style Influence 75%, Weirdness 25%
+- Vocal & Arrangement Arc: Far-flung wind-swept spoken plea over lone ney expands into wide resonant sung choruses, breaks into a stone-and-sea Selah breath, chants a steady blessing for the king, and seals daily vows in calm cliffside resolve.
+
+LYRICS
+[Intro]
+[Ambient ocean wind across sheer dark stone, lone distant ney flute drifts in G Dorian, one far-off frame drum heartbeat rolls into wide sky reverb]
+
+[Verse 1 - Spoken, weathered male baritone, distant and wind-worn, pleading over fragile harp]
+Hear my cry, O God.
+Turn your ear to my prayer.
+Out here at the edge of the earth, I lift my voice—
+When my chest gives out and my heart is drowned in weight.
+
+[Chorus - Sung, soaring resonant baritone, wide coastal reverb, low male hum underneath]
+Lead me to the rock that is higher than I!
+You have been my shelter, a wall in the storm—
+A strong tower high above the reach of every foe.
+Lead me to the rock, O God,
+Where the wind cannot knock me down.
+
+[Verse 2 - Sung, tender trembling baritone, bowed cello harmonics widening beneath delicate harp]
+Let me live inside your tent forever,
+Unmoved as the seasons turn.
+Let me hide beneath the shadow of your wings,
+Warm in the cleft where the wild sea breaks below.
+
+[Instrumental Interlude - Selah, ney flute tapers to a whisper, deep cello drone holds one breath, distant frame drum fades into cliff reverb]
+
+[Whispered Spoken - Bare voice, stillness]
+Selah.
+
+[Verse 3 - Chanted, steady weathered baritone with low male unison, dignified and firm over slow pulsing drum]
+For you, O God, have heard the vows I spoke.
+You handed me the birthright of all who revere your name.
+Add years upon years to the life of the king;
+Stretch his days like stone across generations.
+Let him stand in your sight forever—
+Send steadfast love and truth to guard his road.
+
+[Chorus - Sung, full-voiced baritone joined by wide low male choir, luminous and unshaken]
+Lead me to the rock that is higher than I!
+You have been my shelter, a wall in the storm—
+A strong tower high above the reach of every foe.
+Lead me to the rock, O God,
+Where the wind cannot knock me down.
+
+[Bridge - Spoken into Sung, intimate vow building quietly over swelling cello and harp]
+So I will sing praise to your name forever,
+Not only in the night of fear,
+But morning by morning, breath by breath—
+Paying back my vows every single day.
+
+[Outro]
+[Sung softly, lone baritone, ney flute answers from afar, harp settles on a warm open G fifth as ocean wind carries the last tone]
+Higher than I.
+Beneath your wings.
+Day after day, I pay my vows.
+
+[End]

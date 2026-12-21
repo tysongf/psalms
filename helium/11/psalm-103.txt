@@ -1,0 +1,91 @@
+TITLE
+Psalm 103 — As Far as the East
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+As-Far-As-East Forgiveness Hymn | 81 BPM | D Major | Lush warm bowed orchestra, glowing harp, gentle lifting bendir & radiant high flute in a vast morning valley | Tender inner spoken command, soaring sung chorus, radiant male choir refrain
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk hymn, 81 BPM, D Major, lush warm bowed strings, glowing harp arpeggios, gentle lifting bendir, radiant high wooden flute, vast sunlit morning valley reverb, weathered warm male baritone storyteller soaring full-hearted with luminous low-and-mid male choir harmonies, generous golden paternal warmth, sweeping uplifting arc
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, harsh dissonance, aggressive drums, heavy brass, bright synths, crowd noise, clapping, abrupt cut
+
+OPTIONAL NOTES
+- ASV Superscription: A Psalm of David.
+- ASV Anchors: 22 verses; Jehovah count: 11 (preserved faithfully across verses and refrains); Selah: none; core imagery: commanding one's own soul, forgiving sins and healing wounds, youth renewed like the eagle, Moses learning God's ways, slow to anger, heaven high above earth, east parted from west, father's compassion remembering we are dust, grass and wildflower blown away by wind, eternal throne, mighty angels and all creation blessing Jehovah.
+- Suggested Settings: Variety Medium-Low (35–45%), Style Influence High (75–85%), Weirdness Low-Medium (25–35%) to keep D Major warmth luminous and unhurried.
+- Vocal & Arrangement Arc: Opens as a tender spoken self-exhortation over glowing harp, blossoms into a sweeping sung hymn of boundless forgiveness, softens briefly for a hushed chanted meditation on dust and wildflowers, then ascends into a vast male-choir benediction.
+
+LYRICS
+[Intro]
+[Glowing harp arpeggios ripple in golden D Major warmth, a radiant high wooden flute breathes across a wide morning valley echo, gentle warm strings fade in underneath]
+
+[Spoken - Tender intimate baritone, warm hand-on-chest cadence, harp alone]
+Bless Jehovah, O my soul —
+everything inside me, bless his holy name.
+Do not forget a single kindness he has carried to your door.
+
+[Verse 1 - Sung, warm expressive baritone, harp and gentle lifting bendir framing bowed strings]
+He forgives every stain of your failure,
+he mends every sickness that drained your strength.
+He buys your breath back from the edge of the pit,
+and crowns your brow with steadfast love and mercy.
+He fills your days with what is good,
+so your youth comes soaring back like the eagle.
+
+[Chorus - Sung, soaring full-hearted baritone joined by warm sweeping male choir harmonies, full orchestra glowing wide]
+Bless Jehovah, O my soul, slow to anger, rich in grace!
+As far as the east splits wide from the west,
+so far has he carried our wrongs away.
+Bless Jehovah, O my soul,
+merciful beyond the measure of the sky!
+
+[Verse 2 - Sung, confident storytelling warmth, flute dancing above flowing strings and soft bendir]
+Jehovah stands up for the crushed and the wronged,
+he laid bare his road to Moses and Israel's house.
+He does not keep a ledger to accuse us forever,
+nor nurse his wrath across the turning years.
+He has not paid us back for the wreckage of our sins;
+high as the heavens arch above the soil,
+so vast is his mercy over those who revere him.
+
+[Verse 3 - Chanted dropping to tender hush, low warm male drone and soft lone harp, slow breathing silence]
+Like a father whose heart breaks over his child,
+so Jehovah bends low over those who fear him.
+For he knows how fragile our frame is —
+he remembers that we are made of dust.
+Our days are grass, a wildflower opening in light;
+one hot wind crosses the meadow, and it is gone,
+and its own place forgets it ever bloomed.
+
+[Chorus - Sung, rising from intimate warmth back into golden sunlit majesty, male choir wide and open]
+Bless Jehovah, O my soul, slow to anger, rich in grace!
+As far as the east splits wide from the west,
+so far has he carried our wrongs away.
+Bless Jehovah, O my soul,
+from everlasting to everlasting your love stands!
+
+[Bridge - Chanted litany, ancient reverent rhythm expanding phrase by phrase with deep frame drum swell and soaring flute]
+His righteousness reaches to our children's children,
+to hearts that keep his covenant and walk his ways.
+Jehovah has set his throne firm in the heavens,
+his kingdom spans every horizon that breathes.
+
+[Final Refrain - Sung, radiant expansive full-voiced baritone and majestic layered male choir, cathedral-valley resonance]
+Bless Jehovah, all you mighty angels who carry his word!
+Bless Jehovah, all you gleaming hosts who do his pleasure!
+Bless Jehovah, every living work across all his dominion —
+far as the east from the west,
+bless Jehovah, O my soul!
+
+[Outro]
+[Flute and harp soften into morning stillness, strings hold a luminous D Major chord, baritone whispers over the last decay]
+[Spoken - Peaceful, grateful, weathered smile in voice]
+Bless Jehovah, O my soul.
+Every stone, every breath, every wind —
+bless his holy name.
+
+[End]

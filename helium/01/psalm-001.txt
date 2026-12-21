@@ -1,0 +1,75 @@
+TITLE
+Psalm 001 — Two Roads by the Water
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Waterside Wisdom Meditation | 64 BPM | D Dorian | warm oud and solo cello in a sunlit stone courtyard beside water | spoken-led verses with chanted contrast and warm sung refrain
+
+STYLE PROMPT
+ancient-cinematic orchestral folk, 64 BPM, D Dorian, warm solo oud, resonant cello melody, delicate ancient harp arpeggios, soft unhurried frame drum pulse, weathered male baritone storyteller, subtle low male unison chant harmonies, warm acoustic wood resonance, sunlit stone courtyard reverb beside moving water, grounded contemplative timbre, organic live chamber dynamics
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, drum kit, glossy compression, crowd noise, fade out, pop falsetto
+
+OPTIONAL NOTES
+- ASV Superscription: None
+- ASV Anchors: 6 verses; Jehovah count 2 (ASV=2); Selah none; preserves the threefold posture (walk/stand/sit), law day and night, tree planted by water streams, fruit in season, unwithering leaf, scattered chaff, judgment assembly, two opposing roads.
+- Suggested Settings: Variety 25%, Style Influence 80%, Weirdness 20% (Suno v6.1, intimate acoustic clarity)
+- Vocal & Arrangement Arc: Measured spoken wisdom verses contrasted with an austere chanted warning about the windblown chaff, opening into a warm, rooted sung chorus and quiet spoken-sung blessing.
+
+LYRICS
+[Intro]
+[Instrumental - Sparse warm oud plucks echo across a sunlit stone courtyard, quiet trickle of water under a sustained low cello note, one distant frame drum tap]
+
+[Verse 1 - Spoken, weathered low baritone, unhurried and intimate, solo oud underneath]
+Blessed is the one who will not walk
+Where reckless counselors murmur in the dark,
+Who refuses to linger on the road of ruin
+Or pull up a chair among the scoffers.
+
+[Verse 2 - Spoken turning into soft sung phrase, warming cello swell, gentle harp arpeggios]
+Their delight lives in the law of Jehovah,
+A quiet lamp across the waking hours.
+They turn its words over when the sun climbs high,
+And murmur it again when the courtyard cools at night.
+
+[Chorus - Sung, warm grounded male baritone with subtle low male harmony, steady soft frame drum]
+Plant your roots where the living water runs,
+Deep by the channels that never go dry.
+In every season the branch yields its fruit,
+Green through the heat, every leaf holding bright,
+And the work of your hands takes hold and thrives.
+
+[Instrumental Interlude - Harp arpeggios ripple like courtyard streams, solo cello traces a lingering Dorian phrase]
+
+[Verse 3 - Chanted, stark ancient male unison over low cello drone, crisp rhythmic frame drum]
+Not so the wicked.
+They hold no root beneath the dust.
+They are hollow chaff on a threshing floor,
+Lifted and scattered by a careless wind.
+
+[Verse 4 - Chanted, quieter and stern, sparse oud octaves]
+When the courtroom opens, they cannot stand.
+When the righteous gather, no chair holds their name.
+Their footprints thin in the dry afternoon,
+Blown past the wall like straw.
+
+[Chorus - Sung, fuller baritone resonance with warm male choir hum beneath, glowing stone reverb]
+Plant your roots where the living water runs,
+Deep by the channels that never go dry.
+In every season the branch yields its fruit,
+Green through the heat, every leaf holding bright,
+And the work of your hands takes hold and thrives.
+
+[Outro]
+[Spoken-Sung - Hushed resolute baritone, oud and cello fading together into open air]
+For Jehovah knows the road of the righteous,
+Every stone, every bend, every quiet turn.
+Wait for the wind—
+The road of the wicked will vanish into dust.
+
+[Instrumental Fade - Single warm harp harmonic and dying cello note ringing across still water]
+
+[End]

@@ -1,0 +1,89 @@
+TITLE
+Psalm 059 — Prowling Round the Wall
+
+MODEL
+Suno v6.1-wild
+
+SUB-VIBE
+Howling-Wall Night Watch | 82 BPM | F Harmonic Minor | Stalking low oud bassline, eerie high viola, prowling uneven bendir breaking into sunrise daf, shadowed stone city walls at 3 a.m. | Low menacing spoken imagery, defiant sung chorus, bright morning fortress refrain
+
+STYLE PROMPT
+Raw ancient-cinematic orchestral folk, 82 BPM, F harmonic minor, stalking low oud bassline, eerie sliding high viola, prowling uneven bendir breaking into bright sunrise daf drum, gritty weathered male baritone with stark low male unison chant, shadowed stone city wall acoustics at 3 a.m. opening to clear dawn. Menacing tension and sharp mockery erupting into defiant morning praise.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, polished Disney strings, cheerful pop vocals, crowd noise, clapping beat, heavy synth bass, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician; set to Al-tashheth. A Psalm of David. Michtam; when Saul sent, and they watched the house to kill him.
+- ASV Anchors: 17 verses; Jehovah count 3 (preserved faithfully in v.3, v.5, and v.8); Selah count 2 (placed after v.5 and v.13); preserves Saul's killers watching the house, innocence protest, Jehovah God of hosts rising, prowling dogs howling around the city at evening, swords in their lips, Jehovah laughing in derision, scatter-so-people-don't-forget, consume in wrath to know God rules in Jacob, wandering hungry through the night, and singing aloud of mercy and high tower in the morning.
+- Suggested Settings: Variety 56%, Style Influence 78%, Weirdness 44%.
+- Vocal & Arrangement Arc: Stalks close-miked in shadowed 3 a.m. menace over low oud and eerie viola, drops into stark Selah silences, snaps scornfully as Jehovah laughs at the watchers, and breaks into bold bright-daf singing as dawn reaches the high tower.
+
+LYRICS
+[Intro]
+[Dark 3 a.m. alley silence, stalking low oud bassline creeping along F harmonic minor, eerie glassy high viola harmonic scraping like iron latch hardware, uneven bendir tapping]
+
+[Spoken - Low menacing baritone crouched in a dark doorway]
+Saul posted killers on every corner of the house,
+waiting for my latch to lift before dawn —
+no crime on my hands, just blades in the lane.
+
+[Verse 1 - Sung taut and fierce, gritty baritone, stalking oud and uneven bendir]
+Tear me away from my enemies, O my God;
+set me high out of reach from the swarm.
+Save me clear from bloodthirsty hands;
+strong men crouch at my door —
+not for my rebellion, not for my sin, O Jehovah,
+yet they run to their posts without my fault.
+
+[Verse 2 - Chanted sharply, stern watchman command]
+Wake up and look down this lane!
+You, O Jehovah God of hosts, God of Israel —
+rise and visit every nation;
+show zero mercy to the traitors!
+
+[Instrumental Interlude - Selah, eerie viola vanishes, oud decays into stone silence]
+
+[Verse 3 - Spoken with dark mockery, prowling bendir sneaking back]
+Every evening they slink back —
+snarling, howling like stray dogs
+circling the dark belly of the wall.
+Swords gleam right behind their lips:
+Who is listening anyway?
+[Barking ironic low male chant]
+Yet you, O Jehovah, laugh in their faces!
+You hold all the nations in scorn.
+
+[Chorus - Sung defiantly, commanding baritone, deep male choir pulse]
+You are my high tower, my strength in the dark;
+I keep my eyes locked on you!
+God meets me first with steadfast mercy,
+and puts me past the reach of every blade.
+
+[Verse 4 - Chanted sternly, heavy judgment drum rising]
+Do not slay them too fast, lest my people forget —
+scatter them, knock them flat, O Lord our shield!
+Trap them in the pride of their own cursing lips;
+consume them in wrath till their camp is gone,
+so all earth learns God rules in Jacob!
+
+[Instrumental Interlude - Selah, harsh drums cut off; one bright sunrise chord opens over clear daf]
+
+[Verse 5 - Sung with dark ironic triumph as night fades]
+At evening let them circle back,
+howling like hungry dogs around the stone —
+prowling for scraps, sleeping cold when empty.
+
+[Chorus - Sung, radiant morning baritone, bright daf and joyful male choir]
+But I will sing of your strength at sunrise!
+I will shout aloud of your mercy in the morning!
+You are my high tower, my fortress in trouble —
+my God of mercy, my unbroken wall!
+
+[Outro]
+[Chanted brightly into clean sustain - Daf fades under ringing oud]
+To you, O my strength, I sing praise.
+My high tower, my God of mercy.
+[Open fifth oud chord rings into morning air]
+
+[End]

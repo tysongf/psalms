@@ -1,0 +1,85 @@
+TITLE
+Psalm 135 — Silver Mouths with No Breath
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Breathless-Idols Storm & Praise | 91 BPM | D Mixolydian | Bright santur, rolling storm strings, bold oud, driving ceremonial frame drums and chimes in an open-sky stone court | Commanding sung call, wry spoken idol litany, booming chorus
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk anthem, 91 BPM, D Mixolydian, bright metallic santur, rolling storm strings, bold plucked oud, and driving steady ceremonial frame drums with high chimes. Commanding weathered male baritone storyteller rising against a booming male courtyard choir inside a broad echoing open-sky stone court drenched in crisp natural reverb.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, trap hi-hats, drum kit, comedic tone, crowd chatter, disco grooves, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: None
+- ASV Anchors: 21 verses; Jehovah x19; Selah: none; preserves servants in house/courts, Jacob chosen, vapors rising/lightning for rain/wind from treasuries, Egypt's firstborn and Pharaoh, Sihon and Og and Canaan's kingdoms, memorial name forever, silver-and-gold breathless idols, houses of Israel/Aaron/Levi/fearers blessing Jehovah from Zion/Jerusalem.
+- Suggested Settings: Variety Medium-High, Style Influence High, Weirdness Low-Medium (preserve crisp santur sparkle, rolling storm contrast, and dry wry bite on idols).
+- Vocal & Arrangement Arc: Launches with bold sung Hallelujah over santur and driving frame drums, sweeps through storm and exodus verses, pivots sharply into a dry wry spoken idol litany over sparse chimes, and erupts into a booming fourfold house-of-Israel chorus.
+
+LYRICS
+[Intro]
+[Bright santur ripples across an open stone court as ceremonial frame drums strike a crisp cadence, bold oud and high chimes snapping wide awake]
+
+[Sung - Commanding weathered baritone, buoyant chest-voice summons, santur sparkling over driving frame drums]
+Praise Jehovah! Praise the name of Jehovah!
+You servants standing in the courts of our God,
+lift the song because Jehovah is good—
+sweet to the lips is the sound of His name.
+For Jacob He claimed as His own dear treasure,
+Israel set apart beneath His open sky.
+
+[Chorus - Booming full-voiced baritone joined by resonant male courtyard choir, bright santur and rolling strings surging]
+I know that Jehovah is great above all gods,
+doing all He pleases in heaven, earth, and sea!
+Your name, O Jehovah, endures forever,
+Your living name through every turning age.
+
+[Sung - Dramatic forceful baritone, rolling storm strings climbing beneath heavy rhythmic frame drums]
+He lifts the drifting vapors from the rim of the world,
+carves bright lightning roads inside the falling rain,
+and draws the roaring wind straight from His locked treasuries.
+He struck the firstborn of Egypt, man and beast together,
+flung signs and wonders right through Pharaoh's house,
+crushed mighty nations and toppled armored kings—
+Sihon of the Amorites, Og of wide Bashan,
+and all the proud kingdoms of Canaan's ridge—
+handing their fields to Israel as an inheritance.
+
+[Instrumental Interlude - Storm strings crest and drop suddenly into sparse ticking santur notes and a cold ringing chime]
+
+[Spoken - Wry dry weathered baritone, sharp quiet irony cutting through minimal stone echoes and faint muted oud]
+Now look at the gods the nations parade through their streets:
+silver and gold, beaten flat by tired human hands.
+They have carved mouths—yet never speak a word.
+They have polished eyes—yet stare into dead blind air.
+They have wide ears—yet swallow nothing but silence.
+Not a single thread of breath moves behind their teeth.
+And listen well:
+everyone who molds them shrinks down just like them—
+every soul who trusts in dead metal goes silent and hollow.
+
+[Chanted - Firm rising male unison choir, steady ancient litany gathering momentum with crisp frame drums and oud]
+Jehovah judges His people and pities His servants.
+House of Israel, bless Jehovah!
+House of Aaron, bless Jehovah!
+House of Levi, bless Jehovah!
+All you who fear Jehovah, bless His name!
+
+[Chorus - Triumphant full baritone and thunderous male choir, santur flashing, chimes ringing, storm strings soaring wide]
+I know that Jehovah is great above all gods,
+doing all He pleases in heaven, earth, and sea!
+Your name, O Jehovah, endures forever,
+Your living name through every turning age.
+
+[Sung - Final sweeping baritone call, choir answering broad and open across stone walls]
+Blessed be Jehovah out of Zion,
+who dwells inside Jerusalem's stone heart!
+Praise Jehovah!
+
+[Outro]
+[Bright santur rings one final shimmering arpeggio over a deep frame drum strike, echoing cleanly across the open-sky stone court]
+
+[End]

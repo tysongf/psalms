@@ -1,0 +1,97 @@
+TITLE
+Psalm 052 — Green Olive Tree
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Green-Olive-Tree Indictment | 77 BPM | C Phrygian | Razor-sharp dry oud, tense bowed viola, snapping rim-drum pulse shifting to warm harp bed, dark cedar hall opening into sunlit olive orchard | Venomous spoken rebuke, cold chant, serene flourishing sung closing
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 77 BPM, C Phrygian, razor-sharp dry plucked oud, tense bowed solo viola, crisp snapping rim-drum pulse opening into warm sunlit Celtic harp bed, weathered male baritone storyteller with tight low male unison chant responses, dark cedar hall acoustics expanding into open olive orchard air. Incisive rhythmic tension melting gradually into spacious rooted warmth and golden acoustic resonance.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, glossy ballad piano, frantic rock drums, crowd noise, clapping beat, stadium reverb wash, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician. Maschil of David; when Doeg the Edomite came and told Saul, and said unto him, David is come to the house of Abimelech.
+- ASV Anchors: 9 verses; Jehovah count 0 (Elohistic psalm — faithfully uses God and retains the ASV's God-centered language); Selah count 2 (placed after v.3 and v.5); preserves Doeg's betrayal at the house of Abimelech, sharp razor tongue, devouring words, uprooted from the tent/land of the living, righteous laughing at wealth-as-fortress, green olive tree in the house of God, and waiting in hope before the saints.
+- Suggested Settings: Variety 48%, Style Influence 74%, Weirdness 34%.
+- Vocal & Arrangement Arc: Opens with venomous, close-spoken courtroom scorn over biting dry oud and rim snaps, turns icy in chanted judgment across two Selah rests, then blossoms into serene sung baritone warmth surrounded by harp in the final refrain.
+
+LYRICS
+[Intro]
+[Sharp dry oud strike on C Phrygian tone, taut bowed viola drone, single crisp rim-drum tap in a dark cedar hall]
+
+[Spoken - Venomous quiet scorn, close-miked baritone cutting straight through silence]
+So you ran to the king with a secret from the priest's own house,
+Doeg — blade tucked under your tongue.
+Look at you, swelling your chest over ruin.
+
+[Verse 1 - Spoken into biting melodic cadence, dry oud slashing like steel, rim drum ticking]
+Why do you boast in your mischief,
+O mighty man?
+The steadfast kindness of God
+still outlives your longest day.
+Your tongue plots wreckage behind your teeth,
+honed like a barber's razor,
+sliding soft, slicing clean,
+working deceit with a steady grin.
+You love evil more than good,
+and a lie more than an honest word.
+
+[Instrumental Interlude - Selah, oud note cuts dead like a blade sheathed, bowed viola holds a cold C Phrygian edge, deep breath in cedar silence]
+
+[Verse 2 - Chanted, cold accusing baritone over tight low male unison drone, tense rim snaps]
+You love every word that swallows a house,
+every sentence sharp enough to bleed a town —
+deceitful tongue.
+So God will tear you down forever;
+he will seize you in his fist,
+drag you howling from your tent,
+rip you by the roots
+out of the land of the living.
+
+[Instrumental Interlude - Selah, low drum strike snaps and rolls off into stillness, tense viola drops away as distant air warms]
+
+[Verse 3 - Sung, grim steady baritone, dry irony hardening into cool resolve, low oud steady underneath]
+The righteous will watch the dust settle,
+tremble first, then laugh over the wreck:
+Look at the mighty man —
+he never made God his fortress;
+he banked his weight on piled-up gold
+and grew strong on the harm he fed.
+
+[Bridge - Arrangement shifts dramatically, warm resonant harp ripples enter, sunlight pouring through cedar beams]
+
+[Chorus - Sung, serene flourishing baritone, warm open timbre, rich harp and softened viola glowing]
+I stand like a green olive tree
+planted deep inside the house of God;
+I trust his steadfast kindness
+from season to season, forever and ever.
+Let the razor rust in the dirt —
+my roots drink where no drought reaches.
+
+[Verse 4 - Sung with gentle male choir hum, peaceful expansive phrasing, olive orchard breeze]
+I will thank you forever,
+because you have brought this down;
+I will hope in your name —
+for your name is good —
+standing unshaken
+among your faithful ones.
+
+[Chorus - Sung, fuller luminous baritone joined by warm low male harmonies, soaring yet rooted]
+I stand like a green olive tree
+planted deep inside the house of God;
+I trust his steadfast kindness
+from season to season, forever and ever.
+Let the razor rust in the dirt —
+my roots drink where no drought reaches.
+
+[Outro]
+[Chanted softly - Unhurried male unison dissolving into harp arpeggio and warm orchard reverb]
+Good is your name, forever and ever.
+Planted in the house of God.
+[Single warm harp harmonic fades out cleanly]
+
+[End]

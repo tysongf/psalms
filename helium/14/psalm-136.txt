@@ -1,0 +1,131 @@
+TITLE
+Psalm 136 — His Lovingkindness Endures Forever
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Twenty-Six-Beats Forever Litany | 88 BPM | A Dorian | Hypnotic plucked oud riff, deep bowed bass, rising strings, unyielding bendir pulse and male choir in a long torch-lit nave | Spoken-sung call answered relentlessly by roaring choir
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk litany, 88 BPM, A Dorian, hypnotic repeating plucked oud riff, deep bowed bass drone, swelling orchestral strings, and an unyielding trance-like bendir frame drum pulse. Weathered male baritone storyteller calling relentlessly against a roaring low male choir inside a long torch-lit stone nave with towering vaulted echo.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, drum kit, fast punk tempo, pop clapping, cheerleading crowd, brassy swing, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: None
+- ASV Anchors: 26 verses; Jehovah x1; Selah: none; preserves the complete 26-beat call-and-response litany covering creation, great lights, Egypt and the Red Sea, wilderness guidance, Sihon and Og, Israel's heritage, rescue in low estate, food for all flesh, and the God of heaven.
+- Suggested Settings: Variety Medium, Style Influence High, Weirdness Low-Medium (lock in the hypnotic bendir pulse and relentless echoing response cadence).
+- Vocal & Arrangement Arc: Starts intimately with one spoken-sung voice and soft oud in torch-lit dusk, locks into the full 26-beat antiphonal litany growing steadily louder across cosmos, sea, and desert, and crests in a massive roaring male nave choir before resolving on one unshakeable pulse.
+
+LYRICS
+[Intro]
+[A hypnotic plucked oud riff circles over a deep bowed bass drone as an unyielding bendir pulse awakens inside a long torch-lit stone nave]
+
+[Spoken - Weathered baritone call, reverent steady cadence answered softly by distant low male choir]
+Give thanks to Jehovah, for He is good—
+[Male Choir]
+For His lovingkindness endures forever!
+[Spoken - Baritone, warmer]
+Give thanks to the God of gods—
+[Male Choir]
+For His lovingkindness endures forever!
+[Spoken - Baritone, rising]
+Give thanks to the Lord of lords—
+[Male Choir]
+For His lovingkindness endures forever!
+
+[Chanted - Rhythmic ancient male baritone over insistent bendir pulse and widening oud, choir answering tight]
+To Him who alone works towering wonders—
+[Male Choir]
+For His lovingkindness endures forever!
+To Him who shaped the heavens with wisdom—
+[Male Choir]
+For His lovingkindness endures forever!
+To Him who spread the earth over the waters—
+[Male Choir]
+For His lovingkindness endures forever!
+To Him who hung the great lights overhead—
+[Male Choir]
+For His lovingkindness endures forever!
+The blazing sun to rule the day—
+[Male Choir]
+For His lovingkindness endures forever!
+The moon and stars to keep the night—
+[Male Choir]
+For His lovingkindness endures forever!
+
+[Chorus - Full-voiced surging baritone and booming male nave choir, strings lifting wide on A Dorian chord]
+For His lovingkindness endures forever,
+from the first star lit to the last breath drawn!
+Through every split sea and desert road,
+His mercy outlasts the night.
+
+[Sung - Fierce storytelling baritone, bowed bass digging deeper as bendir drives harder like marching sand]
+To Him who struck Egypt's firstborn down—
+[Male Choir]
+For His lovingkindness endures forever!
+And drew Israel out from among them—
+[Male Choir]
+For His lovingkindness endures forever!
+With a strong hand and an outstretched arm—
+[Male Choir]
+For His lovingkindness endures forever!
+To Him who split the Red Sea open—
+[Male Choir]
+For His lovingkindness endures forever!
+And marched His people straight through the wall—
+[Male Choir]
+For His lovingkindness endures forever!
+Yet threw Pharaoh's army back in the tide—
+[Male Choir]
+For His lovingkindness endures forever!
+To Him who led them through the barren wild—
+[Male Choir]
+For His lovingkindness endures forever!
+
+[Sung - Driving defiant baritone, rising strings sweeping higher through torch-lit stone arches]
+To Him who broke mighty kings in half—
+[Male Choir]
+For His lovingkindness endures forever!
+And felled the famous warlords low—
+[Male Choir]
+For His lovingkindness endures forever!
+Sihon, king of the Amorites—
+[Male Choir]
+For His lovingkindness endures forever!
+And Og, giant king of Bashan—
+[Male Choir]
+For His lovingkindness endures forever!
+And gave their land as an inheritance—
+[Male Choir]
+For His lovingkindness endures forever!
+A homeland held by Israel His servant—
+[Male Choir]
+For His lovingkindness endures forever!
+
+[Chanted - Tenderness breaking through thunder, low choir dropping to warm chest-deep resonance]
+Who remembered us in our broken dust—
+[Male Choir]
+For His lovingkindness endures forever!
+And tore us free from every enemy—
+[Male Choir]
+For His lovingkindness endures forever!
+Who lays warm bread before all flesh—
+[Male Choir]
+For His lovingkindness endures forever!
+Give thanks to the God of heaven—
+[Male Choir]
+For His lovingkindness endures forever!
+
+[Chorus - Roaring triumphant baritone and full cavernous male choir, bendir and strings blazing wide]
+For His lovingkindness endures forever,
+from the first star lit to the last breath drawn!
+Through every split sea and desert road,
+His mercy outlasts the night.
+
+[Outro]
+[Choir voices recede down the torch-lit nave into a single repeating oud riff and one final deep bendir strike]
+
+[End]

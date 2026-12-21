@@ -1,0 +1,72 @@
+TITLE
+Psalm 003 — Shield in the Ravine
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Dawn Fugitive Shield-Prayer | 68 BPM | A Aeolian | plucked ancient lyre and mournful viola in a windswept desert ravine at dawn | hushed whispered intro, spoken lament, steadying sung chorus
+
+STYLE PROMPT
+ancient-cinematic orchestral folk, 68 BPM, A Aeolian, plucked ancient lyre, mournful solo viola, sparse bendir frame drum taps, deep sustained low string drone, weathered expressive male baritone storyteller, hushed intimate male hum harmonies, windswept desert ravine acoustics at first light, anxious fragile hush shifting into steady quiet courage
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fast rock drums, stadium brass, fade out, crowd noise
+
+OPTIONAL NOTES
+- ASV Superscription: A Psalm of David, when he fled from Absalom his son.
+- ASV Anchors: 8 verses; Jehovah count 6 (ASV=6); Selah count 3 at verses 2, 4, 8; preserves whispered superscription context, multiplied adversaries, taunts of no help, shield and lifter of my head, cry answered from holy hill, sleeping and waking sustained, fearless of ten thousand, cheek and broken teeth battle plea, salvation and blessing on the people.
+- Suggested Settings: Variety 28%, Style Influence 78%, Weirdness 24% (Suno v6.1, dry wind and delicate lyre space)
+- Vocal & Arrangement Arc: Whispered fugitive opening into raw spoken lament, punctuated by three Selah instrumental rests as fear steadies into a warm sung chorus, sharp chanted battle plea, and peaceful blessing.
+
+LYRICS
+[Intro]
+[Spoken - Barely whispered gravelly voice over cold ravine wind and a single plucked lyre string]
+David, fleeing Absalom his son... before the light breaks.
+
+[Verse 1 - Spoken, weary hushed baritone, sparse bendir tap and trembling viola]
+Jehovah, how my enemies have multiplied.
+Every canyon ridge wakes crowded with spears.
+So many whisper over my soul in the dark:
+There is no rescue for him in God.
+
+[Instrumental Interlude - Selah, plucked lyre notes scatter and decay into windswept ravine stone, slow mournful viola sigh]
+
+[Chorus - Sung, steadying warm male baritone with low faint male drone harmony, gentle frame drum pulse]
+You are a shield all around me, Jehovah,
+My glory, the lifter of my head.
+When shadows press close from every ridge,
+You keep my face turned toward the dawn.
+
+[Verse 2 - Spoken-Chanted, earnest low voice rising toward conviction, lyre ostinato tightening]
+I lift my voice aloud to Jehovah,
+Not swallowed by fear, not buried in dust,
+And out of his holy hill he answers me.
+
+[Instrumental Interlude - Selah, whispered breath cue over ringing lyre fifths and deep bendir heartbeat]
+Selah.
+
+[Verse 3 - Sung, calm wondering baritone, warm viola and soft expanding string bed]
+I lay down on bare stone and slept,
+And I woke breathing, because Jehovah holds me fast.
+Ten thousand riders can circle this pass,
+Ring every rock in iron and dust—
+I will not be afraid of their number.
+
+[Bridge - Chanted, fierce sharp urgency, taut bendir strikes and low biting viola]
+Arise, Jehovah. Save me, my God.
+You struck the jaw of every foe who chased me.
+You shattered the teeth of the wicked in the dark.
+Let the ambush fall silent in the dust.
+
+[Chorus - Sung, fuller resolute baritone joined by subtle warm male choir fifths, rising dawn light]
+You are a shield all around me, Jehovah,
+My glory, the lifter of my head.
+Salvation belongs to Jehovah alone—
+Let your blessing rest upon your people.
+
+[Outro]
+[Instrumental Interlude - Selah, lyre softens over steady wind and a dying low string drone, whispered final breath]
+Selah.
+
+[End]

@@ -1,0 +1,78 @@
+TITLE
+Psalm 098 — Let the Rivers Clap Their Hands
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Clapping-Rivers Victory Fanfare | 106 BPM | D Major | Cascading harp river-runs, shofar brass, bright strings, joyful galloping bendir, sparkling finger cymbals in a sunlit river valley | Exuberant sung proclamation, joyous clapping-cadence chant, vast triumphant chorus
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk fanfare, 106 BPM, D Major, cascading harp river-runs, ringing ancient shofar brass, bright sweeping orchestral strings, joyful galloping bendir drum, sparkling finger cymbals. Exuberant weathered male baritone with vast triumphant male choir, sunlit stone valley where rushing rivers roar to the sea, sparkling celebratory clarity and oceanic exultation.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, synth drop, auto-tune, female lead vocal, dark minor dirge, muffled lo-fi, slow ballad, fade out, crowd cheering
+
+OPTIONAL NOTES
+- ASV Superscription: A Psalm.
+- ASV Anchors: 9 verses; Jehovah count: 6 (ASV vv. 1, 2, 4, 5, 6, 9); Selah: None (0); core imagery: new song/marvelous things, right hand and holy arm wrought salvation, open sight of nations, lovingkindness/faithfulness to Israel, joyful noise all earth, harp and voice of melody, trumpets and cornet before King Jehovah, sea roar, floods clap their hands, hills sing for joy, coming to judge with righteousness and equity
+- Suggested Settings: Variety Medium, Style Influence High, Weirdness Low-Medium
+- Vocal & Arrangement Arc: Shofar blast and cascading harp launch joyful sung proclamations, crisp clapping-cadence chanting calls rivers and hills into motion, and a sparkling triumphant chorus crests toward the horizon.
+
+LYRICS
+[Intro]
+[Instrumental - Lone ancient shofar brass rings wide across a sunlit river valley, cascading D Major harp river-runs tumble beneath bright soaring strings, galloping bendir drum and sparkling finger cymbals spring alive]
+
+[Spoken - Exuberant bright baritone laughing with wonder over rushing harp arpeggios]
+A psalm!
+Strike the strings before the waters reach the coast—
+the King has bared his holy arm!
+
+[Chorus - Joyful soaring baritone joined by vast triumphant male choir, shofar brass and galloping bendir]
+Sing to Jehovah a brand-new song,
+marvels blaze where his footsteps belong!
+His right hand won rescue, clean and bright;
+his holy arm raised victory in sight.
+
+[Verse 1 - Sparkling melodic baritone, energetic flowing cadence over cascading harp and warm bright strings]
+Jehovah unveiled his saving right before the nations,
+no longer veiled in whisper or in shadow-room.
+He remembered mercy sworn to Israel's house;
+he kept his faithful covenant across the gloom.
+Every distant shore and corner of the map
+has watched the rescue of our God unfurl.
+
+[Verse 2 - Full joyous baritone climbing with brass flourishes and sparkling finger cymbals]
+Shout out loud to Jehovah, every living land!
+Break clean open into singing, strike the joyful band!
+Bring the harp and lift the melody in tune;
+sound the trumpet and the shofar horn at noon!
+Lift a deafening joy before the King, Jehovah—
+watch the valley echo back his name!
+
+[Instrumental Interlude - Rushing exultant river passage: cascading harp sweeps collide with bright bouncing strings, galloping bendir, finger cymbals, and twin ringing shofar calls]
+
+[Chanted - Joyous clapping-cadence male unison chant, ecstatic rhythmic pulse driving forward]
+Let the roaring sea thunder out its fullness!
+[Male Choir - Echo]
+Thunder out!
+[Chanted - Brighter, hand-drum cadence doubling energy]
+Let the whole world shout and all who live inside it!
+[Male Choir - Echo]
+Every soul awake!
+[Chanted - Sparkling joyful peak over full brass and harp]
+Let the rushing floods clap their foaming hands!
+Let the green hills sing together where he stands!
+
+[Chorus - Vast panoramic baritone and full triumphant male choir, peak shofar brass, river-harp sweeps, and shimmering cymbals]
+Sing to Jehovah a brand-new song,
+marvels blaze where his footsteps belong!
+For he comes to judge the earth with upright light,
+he comes to rule the nations straight and right!
+
+[Outro]
+[Sung - Radiant fading baritone answered by lone shofar note and final tumbling harp run]
+Floods clap loud... hills sing as one—
+before Jehovah, for the King has come.
+
+[End]

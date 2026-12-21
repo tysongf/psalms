@@ -1,0 +1,82 @@
+TITLE
+Psalm 036 — In Your Light We See Light
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Abyss-to-Fountain Contrast Poem | 66 BPM | G Aeolian | Shadowy hurdy-gurdy drone expanding to soaring strings, sparse stone percussion opening into lush harp in a deep dark canyon widening beneath clouds | Low spoken portrait of deceit, shimmering celestial sung chorus
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 66 BPM, G Aeolian mode, shadowy hurdy-gurdy drone and sparse stone percussion expanding into soaring bowed strings and lush harp, deep canyon acoustics widening beneath sunlit clouds. Weathered male baritone moving from low bleak spoken phrasing into radiant celestial melody with luminous male choir swells. Vast dynamic contrast, mythic clarity.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, shiny synths, busy rock drums, club bass, crowd noise, clapping beat, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician. A Psalm of David the servant of Jehovah.
+- ASV Anchors: 12 verses; 2 Jehovah references; 0 Selah; no fear of God before his eyes, plotting iniquity on his bed, abrupt cosmic pivot to lovingkindness reaching the skies, righteousness like mountains & fathomless judgments, shelter under shadow of wings, river of delights, fountain of life & light, fallen workers of iniquity.
+- Suggested Settings: Variety 50%, Style Influence 78%, Weirdness 28% — let the opening stay claustrophobic and shadowed so the sudden strings and harp at the chorus feel like emerging from a canyon gorge into daylight.
+- Vocal & Arrangement Arc: Begins with a low bleak spoken portrait of deceit over shadowy hurdy-gurdy drone, erupts into a shimmering celestial sung chorus and soaring strings, softens into reverent petition, and ends with stark quiet finality.
+
+LYRICS
+[Intro]
+[Shadowy low hurdy-gurdy drones deep inside a narrow dark stone canyon, sparse dry slate-stone taps echoing far down the gorge]
+
+[Verse 1 - Spoken, low hushed unsettling baritone, bleak plain observation over droning hurdy-gurdy]
+Deep inside my heart, rebellion whispers an oracle:
+There is no fear of God before the wicked man's eyes.
+He smooths himself with flattery inside his mirror,
+Sure that his crime will never be dug up or despised.
+The words upon his tongue are malice dressed in silk;
+He turned away from wisdom, stepped back from doing good.
+
+[Verse 2 - Chanted, tight cold male monotone murmur over dry stone percussion and tightening drone]
+Stretched out upon his bed at night he maps out harm;
+He plants his boots upon a road that bends toward rot.
+He looks straight down at evil—
+And cannot bring himself to hate it.
+
+[Instrumental Transition - Canyon drone drops away suddenly; lush harp glissando and warm orchestral strings break open like clouds parting over high peaks]
+
+[Chorus - Sung, shimmering soaring baritone expanding with wide low male choir, luminous celestial wonder]
+In your light we see light, Jehovah,
+With you pours the fountain of life!
+Your mercy stretches past the clouds,
+Your faithfulness vaults the skies.
+
+[Verse 3 - Sung, sweeping mountain grandeur, soaring bowed strings arching over rippling harp]
+Your righteousness rises like the mountains of God,
+Your judgments plunge like a fathomless ocean deep.
+You watch over both the breathing beast and the mortal;
+How priceless, O God, is your steadfast love!
+Every child of humanity gathers in quiet shelter,
+Hidden beneath the shadow of your wings.
+
+[Verse 4 - Sung, tender radiant fullness, warm harp cascading beneath smooth low choir harmonies]
+They feast upon the richness of your dwelling,
+You pour them drink from the river of your delights.
+Not a stagnant cistern dug in cracked red earth—
+The bright unbroken spring that feeds the world.
+
+[Chorus - Sung, transcendent wide baritone joined by full warm male choir, towering open-sky reverb]
+In your light we see light, Jehovah,
+With you pours the fountain of life!
+Your mercy stretches past the clouds,
+Your faithfulness vaults the skies.
+
+[Verse 5 - Spoken-sung, intimate steady plea returning softer over harp and quiet drone]
+Keep stretching out your lovingkindness to the ones who know you,
+Hold your righteousness close to upright hearts.
+Never let the boot of arrogance trample over me,
+Never let the wicked hand drive me from your light.
+
+[Outro]
+[Spoken - Stark cool calm over dying hurdy-gurdy drone and one high crystal harp harmonic]
+Look down across the canyon floor—
+There the workers of iniquity lie fallen.
+Thrown flat beneath the weight of their own deceit,
+Unable ever to rise again.
+[Single luminous harp chord rings long beneath quiet sky ambience]
+
+[End]

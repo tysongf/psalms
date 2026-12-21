@@ -1,0 +1,87 @@
+TITLE
+Psalm 116 — The Cup of Salvation
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Cords-of-Death Release Testimony | 72 BPM | E Aeolian | Fragile intimate solo cello blossoming into warm lute and harp, slow heartbeat drum easing into open breathing pulse from dim sickbed doorway to bright street | Raw whispered rescue story, heartfelt sung gratitude, lifting cup-of-salvation chorus
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk testimony ballad, 72 BPM, E Aeolian, fragile intimate solo cello opening and blossoming into warm acoustic lute and luminous harp, slow heartbeat frame drum easing into open breathing pulse, acoustic journey from dim close sickbed doorway onto bright open Jerusalem stone street, single weathered expressive male baritone storyteller joined by warm low male choir harmonies, breathless intimacy turning to overflowing joy.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, cynical tone, cold mechanical drums, brass blasts
+
+OPTIONAL NOTES
+- ASV Superscription: None
+- ASV Anchors: 19 verses; Jehovah=16; Selah=0; preserves "I love Jehovah because he hears my voice", cords of death and pains of Sheol, gracious/merciful God guarding the simple, soul returning to rest, eyes from tears/feet from falling, walking in the land of the living, "in my haste all men are liars", "What shall I render?", cup of salvation, precious death of his saints, snapped chains/son of your handmaid, thanksgiving sacrifice in Jerusalem's courts.
+- Suggested Settings: Variety 40%, Style Influence 75%, Weirdness 25% — keep the opening cello and whispered vocal startlingly close before letting the doorway widen to sunlit air.
+- Vocal & Arrangement Arc: Raw whispered sickbed confession expanding into heartfelt sung relief and a lifted, full-throated cup-of-salvation chorus in Jerusalem's bright courts.
+
+LYRICS
+[Intro]
+[Instrumental - A single fragile solo cello draws a trembling breath in a dim room, backed by a slow faint heartbeat on soft frame drum]
+
+[Spoken - Raw whispered weathered baritone, breathless intimacy, barely above the cello]
+I love Jehovah... because he heard me.
+He leaned his ear low to my failing voice.
+As long as I still have breath, I will call his name.
+
+[Verse 1 - Vulnerable trembling sung baritone, sparse solo cello and soft pulse]
+The cords of death tightened round my ribs,
+the cold grip of Sheol closed on my chest;
+I met nothing but trouble and drowning sorrow.
+Then I called out: "O Jehovah, rescue my soul!"
+Gracious is Jehovah, straight and fair;
+our God is mercy for the bruised and simple.
+I sank low — and he pulled me clear.
+
+[Verse 2 - Warm sigh of relief sung gently, lute and first harp notes entering]
+Return to your rest now, weary soul,
+for Jehovah has dealt generously with you.
+You tore my life back from the mouth of death,
+dried the salt tears off my burning eyes,
+kept my shaking feet from giving way.
+I will walk in front of Jehovah
+out here in the land of the living!
+
+[Chorus - Heartfelt lifting baritone with warm male choir harmony, doorway opening into sunlit street]
+I lift the cup of salvation high,
+and call aloud on the name of Jehovah!
+What could I pay back for kindness like this?
+My chains are snapped — I walk alive in his light!
+
+[Spoken - Wry honest confession, weathered gravelly voice, gentle cello undertone]
+I believed, so I spoke even when broken.
+In my panic I swore every mortal voice lies.
+Yet even there he held me steady —
+for precious in Jehovah's sight
+is the death of every faithful one.
+
+[Chant - Low solemn male unison swelling into courtyard certainty, warm lute and steady heartbeat drum]
+O Jehovah, truly I am your servant —
+child of your handmaid, bound to your house,
+and still you struck my shackles loose!
+[Male Choir - Reverent echo]
+I pay my vows in the presence of all his people!
+
+[Verse 3 - Rising joyful sung baritone, warm lute, luminous harp, open breathing frame drum]
+I will bring the sacrifice of thanksgiving,
+call aloud on the name of Jehovah,
+here inside the bright courts of his house.
+
+[Chorus - Full radiant baritone joined by swelling low male choir, wide bright courtyard reverb]
+I lift the cup of salvation high,
+and call aloud on the name of Jehovah!
+What could I pay back for kindness like this?
+My chains are snapped — I walk alive in his light!
+
+[Outro]
+[Sung - Warm grounded gratitude tapering to solo cello and soft lute harmonic echoing in sunlit Jerusalem]
+In the midst of you, O Jerusalem,
+in the open courts of Jehovah's house,
+I pay my vows.
+Praise Jehovah.
+
+[End]

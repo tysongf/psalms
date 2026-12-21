@@ -1,0 +1,71 @@
+TITLE
+Psalm 120 — Among the Tents of Kedar
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Tents-of-Kedar Pilgrim's Sigh | 62 BPM | E Phrygian | Lone weathered oud, sharp aching viola, quiet slow footsteps frame drum, faint low drone in a smoky hostile border camp at dusk | Weary spoken distress, sharp warning chant, yearning peace-seeking sung close
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk pilgrim lament, 62 BPM, E Phrygian, lone weathered oud and sharp aching bowed viola lead, quiet slow footsteps frame drum pulse, faint low wind drone, smoky hostile border camp acoustic space at dusk, single weathered expressive male baritone storyteller with sparse hushed low male chant harmonies, homesick weary tension turning toward the first step on the road.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, joyful festival drums, brass fanfare, polished pop sheen
+
+OPTIONAL NOTES
+- ASV Superscription: A Song of Ascents.
+- ASV Anchors: 7 verses; Jehovah=2; Selah=0; opening Song of Ascents; preserves distress crying to Jehovah, rescue from lying lips and deceitful tongue, sharp arrows of the mighty and hot juniper coals, woe of living in Meshech and tents of Kedar, long dwelling with haters of peace, "I am for peace, when I speak they are for war."
+- Suggested Settings: Variety 40%, Style Influence 75%, Weirdness 35% — hold back orchestration intentionally so this opening ascent feels smoky, spare, and aching for Jerusalem's road ahead.
+- Vocal & Arrangement Arc: Weary whispered superscription and distressed spoken prayer sharpening into a bitter warning chant on juniper coals, ending with a fragile yearning sung sigh of peace.
+
+LYRICS
+[Intro]
+[Instrumental - A lone weathered oud picks a sparse E Phrygian phrase over faint dusty wind drone and slow solitary footsteps tapped on a muted frame drum]
+
+[Spoken - Hushed weary baritone, dusk smoke in the throat, raw borderland stillness]
+A Song of Ascents.
+My first step out of the valley of smoke.
+In my distress I cried aloud to Jehovah —
+and he answered me.
+
+[Verse 1 - Heavy aching sung baritone, lone oud and sharp mournful viola]
+Rescue my soul, O Jehovah,
+from lips steeped deep in lies,
+from the smooth deceitful tongue
+that sharpens blades behind a smile.
+My breath wears thin beneath these low black tents,
+counting winters far from the road to the hill.
+
+[Chant - Sharp biting low male unison over tense bowed viola tremolo and slow drum]
+What will be paid to you, deceitful tongue?
+What heavier weight will fall upon your mouth?
+Sharp arrows shot from a warrior's bow!
+White-hot coals of burning juniper wood!
+
+[Chorus - Yearning hushed-to-rising baritone, soft distant male hum, smoky dusk horizon]
+I am for peace — yet when I speak,
+they reach for war!
+Woe is me, trapped long among the tents of Kedar,
+a stranger breathing ash inside Meshech!
+
+[Instrumental Interlude - Sharp aching viola pulls one long homesick E Phrygian sigh across the oud, slow footsteps drum steadily turning away from camp]
+
+[Verse 2 - Fragile honest sung baritone, sparse low drone, tired pilgrim resolve]
+Too many seasons my soul has shared a fire
+with men who spit upon the name of peace.
+I pack my coat; I face the upward road.
+I turn my back on the smoke and lying tongues.
+
+[Chorus - Tender weary baritone, sparse low male harmony fading into night road]
+I am for peace — yet when I speak,
+they reach for war!
+Woe is me, trapped long among the tents of Kedar,
+a stranger breathing ash inside Meshech!
+
+[Outro]
+[Spoken - Quiet resolute baritone, single slow footstep drum fading into rising darkness]
+I am for peace.
+O Jehovah, hear me... as I take the first step home.
+
+[End]

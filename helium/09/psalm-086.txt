@@ -1,0 +1,89 @@
+TITLE
+Psalm 086 — Unite My Heart to Fear Your Name
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Undivided-Heart Humble Prayer | 64 BPM | A Minor | Close warm solo oud, delicate bowed cello, minimal soft bendir taps & breathing strings in a lamp-lit corner room | Earnest spoken confession, heartfelt flowing sung melody, steady bowed-head refrain
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk prayer, 64 BPM, A Minor, close warm solo oud, delicate expressive bowed cello, minimal soft bendir frame drum taps, gentle breathing chamber strings, weathered intimate male baritone storyteller with subtle low male hummed harmony, quiet lamp-lit stone corner room with close warm reverb. Plainspoken humility rises tenderly into steady unhurried devotion.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, fade out, loud orchestral bombast, harsh percussion, fast tempo, stadium crowd
+
+OPTIONAL NOTES
+- ASV Superscription: None
+- ASV Anchors: 17 verses; ASV Jehovah=4 (5 uses woven into lyrics); Selah=0; core imagery: poor and needy, crying all day long, Lord good and ready to forgive, day of trouble, no equal among the gods, all nations bowing, "teach me your way... unite my heart to fear your name," delivered from the lowest Sheol, proud and violent men rising, God merciful and gracious / slow to anger, son of your handmaid, token for good.
+- Suggested Settings: Variety 35%, Style Influence 82%, Weirdness 24%
+- Vocal & Arrangement Arc: Close earnest spoken plea inside the quiet room opens into a flowing heartfelt sung melody, gathers steady ancient chant on the confession of God's greatness, and rests on a tender bowed-head sung refrain.
+
+LYRICS
+[Intro]
+[Warm close solo oud plucks a hesitant minor phrase in a quiet lamp-lit room, a delicate bowed cello sighs low beneath a single muted bendir tap]
+
+[Spoken - Earnest humble baritone, close microphone intimacy over bare oud]
+Bend down your ear, O Jehovah, and answer me
+For I am poor, tired, and needy
+Guard my life, for I belong to you
+Save your servant who places his trust in you
+Have mercy on me, Lord — I cry to you all day long
+
+[Verse 1 - Sung, heartfelt unhurried baritone, cello wrapping warmly around each line]
+Gladden the soul of your servant tonight
+To you, O Lord, I lift everything I am
+For you are good, and quick to forgive
+Rich in mercy for every voice that calls
+Turn your ear to my prayer, O Jehovah
+Hear the pleading woven inside my words
+In the day of my trouble I call your name
+Knowing you will answer me
+
+[Chanted - Steady low male unison, quiet ancient reverence over slow bendir heartbeat]
+There is none like you among the gods, O Lord
+No work of theirs can rival yours
+All the nations your hands have shaped
+Will come and bow down before you
+They will lift up honor to your name
+For you are great and work deep wonders
+You are God alone
+
+[Chorus - Sung, tender pleading baritone with soft hummed low male harmony, breathing strings swelling]
+Teach me your way, O Jehovah
+And I will walk inside your truth
+Unite my scattered heart
+To stand in awe of your name
+
+[Verse 2 - Sung, deeper grateful emotion, cello rising softly as oud steadies]
+I will praise you, Lord my God, with all my heart
+And honor your name forevermore
+For huge is your steady mercy over me
+You pulled my soul up from the lowest Sheol
+
+[Verse 3 - Spoken turning taut and raw, low brooding cello bow press]
+O God, the proud have risen against me
+A ring of violent men hunts after my life
+They never set you before their eyes
+Yet you, Lord, are merciful and gracious
+Slow to anger, abundant in steadfast love and truth
+
+[Chorus - Warm steadfast baritone, cello and gentle bendir fuller now, quiet luminous resolve]
+Teach me your way, O Jehovah
+And I will walk inside your truth
+Unite my scattered heart
+To stand in awe of your name
+
+[Bridge - Sung softly, plainspoken vulnerability over fragile solo oud]
+Turn your face back to me and be kind
+Pour your strength into your servant
+Rescue the son of your handmaid
+Show me a plain sign of your favor
+Let the ones who hate me see it and fall quiet
+
+[Outro]
+[Spoken - Barely above breath, lamp flickering out over a final resting cello note]
+Because you, Jehovah, have helped me
+And comforted me
+
+[End]

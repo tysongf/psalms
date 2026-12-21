@@ -1,0 +1,80 @@
+TITLE
+Psalm 049 — Death Will Be Their Shepherd
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Grave-Equalizer Riddle Song | 71 BPM | F Dorian | deep hypnotic hurdy-gurdy drone, stark oud, hollow rim taps, bowed bass inside an echoing stone amphitheater | incisive spoken riddle, haunting chanted refrain, solemn sung wisdom close
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 71 BPM, F Dorian, deep hypnotic hurdy-gurdy drone, stark dry plucked oud, hollow wooden rim taps, heavy bowed contrabass, cavernous stone amphitheater acoustics. Incisive weathered male baritone sage shifting between razor-clear spoken riddle, haunting monotonous male chant refrain, and solemn melodic redemption line. Ancient austere wisdom, stark rhythmic ticking of mortality, resonant drone stillness.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, pop falsetto, cheerful brass, glossy orchestral sheen, fast dance beat, upbeat synths, crowd noise
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician. A Psalm of the sons of Korah.
+- ASV Anchors: 20 verses; Elohistic ASV psalm (no Jehovah in ASV; faithfully uses God); Selah count 2 (after vv. 13, 15); key images preserved—hear all peoples rich and poor, parable/riddle on the harp, wealth cannot ransom a brother from death, wise and fool alike perish leaving wealth behind, lands named after themselves, recurring beast-perishing refrain, flock for Sheol with Death as shepherd, stark pivot "But God will redeem my soul from Sheol", carrying nothing to the grave.
+- Suggested Settings: Variety Low-Medium (36%), Style Influence High (84%), Weirdness Medium (38%).
+- Vocal & Arrangement Arc: Incisive spoken sage summons opens over relentless hurdy-gurdy drone and hollow rim taps, hardens into stark chanted mortality warnings, pauses at first Selah for Sheol darkness, blooms tenderly on the sole sung God-redemption turn before second Selah, and seals with the biting riddle refrain.
+
+LYRICS
+[Intro]
+[A deep hypnotic hurdy-gurdy drone ignites in F Dorian; hollow wooden rim taps tick like an hourglass beside stark dry oud plucks in a stone amphitheater]
+
+[Verse 1 - Spoken, incisive sage baritone, crisp echoing acoustics, oud and drone]
+Listen to this, all peoples of the earth;
+bend your ears, everyone living beneath the sun—
+low and high together, rich man beside the poor.
+My mouth will speak plain wisdom; my chest holds clear understanding.
+I tilt my ear to a parable—I unlock a dark riddle on the harp.
+
+[Verse 2 - Spoken turning rhythmic half-chant, steady rim taps, bowed contrabass drags low]
+Why should I shake in evil days, when crooked heels close in?
+Look at the ones who lean on gold, who boast of bursting vaults:
+not one can buy his brother back, not one can bribe the grave!
+No coin can ransom human breath to pay the price to God—
+the cost of a soul is far too steep; forever it falls short.
+
+[Chorus - Chanted, haunting monotone male unison over thick hurdy-gurdy drone and dull rim pulse]
+A man dressed high in honor will never long endure—
+he fades just like the beasts that perish in the dust.
+They carve their names across their fields, they boast their halls will stand;
+yet wise and foolish tumble down, and hand their gold to strangers.
+
+[Verse 3 - Spoken, dry ironic baritone, stark pause between lines]
+Such folly is the path they chose—
+yet men still clap and quote their slogans after they are gone.
+
+[Instrumental Interlude - Selah, rim taps stop dead; only bowed bass and cold hurdy-gurdy wind circle the stone tiers]
+
+[Bridge - Chanted grimly shifting to aching low melody, sparse low oud]
+Like sheep packed tight, they march down into Sheol;
+Death himself stands shepherd over all their herds.
+The upright hold the morning when the night breaks pale;
+their painted beauty melts inside the mouth of Sheol.
+
+[Turn - Sung, suddenly warm luminous baritone, oud softens to gentle rising harp-like arpeggio]
+But God will redeem my soul from the grip of Sheol—
+for he himself will receive me, he will lift me home!
+
+[Instrumental Interlude - Selah, a single clear warm string fifth glows over fading drone, holding quiet assurance]
+
+[Verse 4 - Spoken returning crisp and sober, steady rim taps resume]
+So never tremble when another climbs in glittering wealth,
+or when the marble of his house grows taller down the street.
+The hour he stops breathing, he carries nothing down;
+his glory will not follow him beneath the quiet soil.
+He joins his fathers' shadows—they never see the light.
+
+[Chorus - Chanted with solemn sung final cadence, weathered baritone and hollow male unison]
+A man dressed high in honor will never long endure—
+he fades just like the beasts that perish in the dust.
+A man dressed high in honor who cannot understand—
+he falls just like the beasts that perish in the dust.
+
+[Outro]
+[Hollow wooden rim taps slow to a stop; the hurdy-gurdy drone winds down to silence while one stark oud string rings empty into amphitheater stone]
+
+[End]

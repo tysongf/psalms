@@ -1,0 +1,71 @@
+TITLE
+Psalm 004 — Peace on a Clay Rooftop
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Lantern Evening Lullaby-Prayer | 60 BPM | G Dorian | fingerpicked kinnor harp and warm cello on a candlelit clay rooftop at night | intimate spoken-sung verses, soft hummed chant, tender sung close
+
+STYLE PROMPT
+ancient-cinematic orchestral folk lullaby, 60 BPM, G Dorian, fingerpicked kinnor harp, warm rich solo cello, soft bowed bass drone, delicate shaker breath, weathered tender male baritone storyteller, quiet low male hummed choir harmonies, intimate candlelit clay rooftop acoustics at dusk, gentle unhurried evening warmth, raw organic close-mic breath and wood texture
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, heavy war drums, harsh brass, fast tempo, fade out, crowd noise
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician; on stringed instruments. A Psalm of David.
+- ASV Anchors: 8 verses; Jehovah count 5 (ASV=5); Selah count 2 at verses 2 and 4; preserves distress made spacious, honor turned to shame, love of vanity and lies, godly set apart, awe and bedroom stillness, sacrifices of righteousness, who shows us good, light of your face, gladness beyond grain and new wine, sleeping in safety.
+- Suggested Settings: Variety 22%, Style Influence 82%, Weirdness 18% (Suno v6.1, nocturnal close-mic intimacy)
+- Vocal & Arrangement Arc: Intimate spoken-sung evening plea and weary rebuke punctuated by two still Selah rests, passing through a softly hummed bedroom chant into a tender, glowing sung benediction of sleep.
+
+LYRICS
+[Intro]
+[Instrumental - Fingerpicked kinnor harp glows warm and slow like lantern light on clay, soft cello breathes beneath night air]
+
+[Verse 1 - Spoken-Sung, intimate close-mic baritone, tender fatigue over harp]
+Answer me when I call, God of my righteousness.
+When walls squeezed tight around my chest,
+You broke open space enough to breathe.
+Have mercy on me now, and hear this quiet prayer.
+
+[Verse 2 - Spoken, gentle sorrowful firmness, solo cello low underneath]
+How long will you proud ones drag my honor through the mud?
+How long will you chase hollow glitter
+And bargain for your favorite lies?
+
+[Instrumental Interlude - Selah, harp harmonics hang motionless in warm evening air, quiet bowed bass sigh]
+
+[Verse 3 - Chanted, soft hummed male unison beneath quiet spoken-sung line, hushed stillness]
+Know this before you sleep:
+Jehovah has set apart the faithful for himself.
+When I call out of the dark, Jehovah hears.
+Tremble in awe, and leave sin behind.
+Speak softly with your own heart upon your bed—
+And be still.
+
+[Instrumental Interlude - Selah, delicate shaker breath stills into near silence, single warm cello note]
+Selah.
+
+[Chorus - Sung, tender glowing male baritone with soft warm male hums, swelling cello harmony]
+Lift the light of your face upon us, Jehovah,
+When the whole town sighs, who will show us any good?
+You poured a deeper gladness into my chest
+Than they know when the grain bins burst
+And fresh red wine spills over the press.
+
+[Verse 4 - Spoken-Sung, calm reassuring cadence, fingerpicked kinnor steady like breathing]
+Bring clean offerings, the sacrifices of righteousness.
+Let your restless hands unclench tonight,
+And set your whole trust in Jehovah.
+
+[Outro]
+[Sung - Lullaby whisper, tender low baritone slowing to dusk, harp and cello dissolving together]
+In peace I will both lie down and sleep,
+No bolt upon the door, no fear behind the curtain—
+For you alone, Jehovah,
+Make me dwell in safety.
+
+[Instrumental Fade - Two soft plucked harp strings warming into silent night sky]
+
+[End]

@@ -1,0 +1,80 @@
+TITLE
+Psalm 147 — Stars by Name, Snow Like Wool
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Broken-Hearts-and-Stars Snow Hymn | 77 BPM | G Lydian | Sparkling wintry harp harmonics, warm cello, airy flute, soft falling-snow percussion, velvet strings | Gentle tender sung healing, crisp icy spoken wonder, glowing grateful chorus
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 77 BPM, G Lydian, sparkling crystalline harp harmonics lead, warm expressive solo cello, airy silver wooden flute, soft crisp falling-snow shaker and brushed frame drum, velvet high bowed strings, frost-rimmed stone city wall acoustics beneath clear winter stars, tender weathered male baritone storyteller with soft glowing male choir harmonies, luminous compassionate wintry wonder, radiant cathedral shimmer
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, sleigh bells jingle pop, aggressive metal drums, crowd noise, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: None.
+- ASV Anchors: 20 verses; Jehovah appears 7 times in ASV; 0 Selah; Final Hallel 2 of 5; core imagery: rebuilding Jerusalem, gathering outcasts, healing broken hearts and binding wounds, counting stars by name, clouds/rain/mountain grass, young ravens, no delight in warhorse strength, strengthened gate bars & finest wheat, snow like wool, frost like ashes, ice like crumbs, word melting the cold, statutes given to Jacob/Israel.
+- Suggested Settings: Variety 35%, Style Influence 74%, Weirdness 28%.
+- Vocal & Arrangement Arc: Begins tender and crystalline in solo sung healing over winter harp harmonics, opens to starry unison chant, crispens into icy spoken wonder through wool-snow and rushing meltwater, and glows warmly home in G-Lydian thanksgiving.
+
+LYRICS
+[Intro]
+[Sparkling wintry harp harmonics shimmer in G Lydian beneath clear night air, airy silver flute drifts softly over velvet cello drone, delicate brushed snow-like percussion enters at 77 BPM]
+
+[Verse 1 - Sung, gentle tender baritone, close compassionate warmth, harp harmonics and cello]
+Praise Jehovah—how good it is to sing to our God,
+How sweet the melody rises, how fitting the praise.
+Jehovah raises Jerusalem stone by stone once more,
+He gathers home the scattered exiles of Israel.
+He kneels beside the shattered, the broken in heart,
+And wraps quiet linen tight around every wound.
+
+[Chorus - Sung, glowing wide baritone joined by soft radiant male choir, velvet strings blooming]
+He counts the shining number of the stars overhead,
+He calls out every single one by name!
+Great is our Lord, boundless in reach and might—
+His wisdom stretches farther than the dark night sky!
+
+[Verse 2 - Chanted, steady warm male unison over harp ostinato and soft brushed drum]
+Jehovah lifts the humble off the frozen street,
+He brings the proud and cruel down to bare earth.
+Answer Jehovah with thanksgiving ringing on the harp:
+He drapes the hills in heavy clouds and sends soft rain,
+He carpets high ridges with new mountain grass,
+And feeds the wild beast and the crying young ravens.
+
+[Verse 3 - Spoken, crisp clear wonder, airy flute hovering over delicate sparse harp]
+He takes no delight in the knotted muscle of a warhorse,
+No pleasure in the swift legs of a boasting runner.
+Jehovah smiles on those who hold him in awe,
+Who keep their hope lit warm inside his steadfast love.
+
+[Instrumental Interlude - Crystalline harp cascades like falling snow over hushed velvet strings, wood flute glitters high above a quiet winter-wall echo]
+
+[Verse 4 - Spoken-chant, brisk sparkling awe shifting into flowing warmth as the ice thaws]
+Praise Jehovah, Jerusalem; praise your God, O Zion—
+He bolted iron through the bars of your gates,
+Blessed your children safe within, set peace across your borders,
+And filled your tables with the finest grain of wheat.
+His swift decree races clean across the earth:
+He drops thick snow like sheared white wool,
+Scatters hoarfrost pale as hearth-ash,
+Hurls bitter ice like broken bread—who can endure his freeze?
+Then he speaks one word, and the ice gives way,
+His warm wind blows, and the locked streams rush free!
+
+[Chorus - Sung, soaring grateful baritone and glowing male choir, harp, flute, and strings radiant]
+He counts the shining number of the stars overhead,
+He calls out every single one by name!
+Great is our Lord, boundless in reach and might—
+His wisdom stretches farther than the dark night sky!
+
+[Outro]
+[Sparkling wintry harp warms into broad sunlit G-Lydian strings, soft cello resolves low and steady like spring water under melting frost]
+[Sung - Quiet luminous baritone with gentle male choir hum]
+He laid his living word in Jacob, his laws inside Israel—
+Praise Jehovah!
+
+[End]

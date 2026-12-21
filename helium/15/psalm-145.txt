@@ -1,0 +1,84 @@
+TITLE
+Psalm 145 — From One Age to the Next
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Generation-to-Generation Royal Praise | 89 BPM | F Major | Grand cascading santur, rich strings, warm wood flute, dignified bendir pulse, glowing brass | Stately sung royal opening, sweeping layered choir chant, everlasting praise chorus
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 89 BPM, F Major, grand cascading hammered santur lead, rich soaring bowed strings, warm wooden flute, dignified bendir frame drum pulse, glowing regal low brass swells, sunlit stone avenue acoustics stretching past the horizon, noble weathered male baritone storyteller backed by sweeping layered male choir, radiant boundless warmth, majestic unhurried momentum, full cathedral shimmer
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, frantic tempo, punk energy, crowd noise, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: A Psalm of praise; of David.
+- ASV Anchors: 21 verses; Jehovah appears 9 times in ASV; 0 Selah; core imagery: extolling King forever, unsearchable greatness, generation shouting to generation, awesome acts & great goodness, gracious/slow to anger, everlasting kingdom, holding up all who fall, open hand feeding every living thing, near to all who call in truth, all flesh blessing his holy name forever.
+- Suggested Settings: Variety 35%, Style Influence 75%, Weirdness 22%.
+- Vocal & Arrangement Arc: Opens stately and radiant in solo baritone over cascading santur, expands into sweeping generational choir chant, softens to a warm intimate spoken-sung center for the fallen and hungry, and crowns the horizon with an everlasting F-major praise chorus.
+
+LYRICS
+[Intro]
+[Cascading golden santur ripples outward in F Major, warm wooden flute rises across bright open air, dignified bendir pulse settles into a regal 89 BPM stride, rich strings unfolding]
+
+[Verse 1 - Sung, stately noble baritone, santur and warm wood flute]
+I lift you high, my God, my eternal King,
+I will bless your name from sunrise past the last star.
+Every single day my voice climbs back to praise you,
+From generation handing wonder to the next—
+For great is Jehovah, past all soundings, past all search.
+
+[Chorus - Sung, soaring radiant baritone joined by sweeping male choir, glowing brass and wide strings]
+One age shouts your mighty acts straight to the next,
+Your kingdom stands unbroken past the edge of time!
+Jehovah is unsearchable, generous, and bright,
+Forever and forever we lift his holy name.
+
+[Verse 2 - Chanted, dignified layered male unison over rolling bendir and cascading santur]
+I dwell on the gleaming splendor of your crown,
+I speak of awesome deeds that stun the watching earth.
+Your people pour out memories of your vast goodness,
+And sing straight out of your unbending righteousness.
+Gracious is Jehovah, overflowing with mercy,
+Slow to spark with anger, wide in steadfast love.
+
+[Verse 3 - Spoken, warm tender baritone, brass pulls back leaving gentle wood flute and soft cello]
+Jehovah is good to every creature breathing under sky,
+His tender mercies arch across all he has made.
+Every eye turns up waiting on your hand—
+And when the season ripens, you open your palm wide
+And feed the deep hunger of every living thing.
+
+[Chorus - Sung, sweeping regal baritone with full male choir harmonies, bendir and strings glowing]
+One age shouts your mighty acts straight to the next,
+Your kingdom stands unbroken past the edge of time!
+Jehovah is unsearchable, generous, and bright,
+Forever and forever we lift his holy name.
+
+[Bridge - Sung, lifting compassionate strength rising gently into majesty]
+Jehovah catches every traveler stumbling on the road,
+He raises every shoulder bowed beneath its pack.
+Righteous in each pathway, faithful in each work,
+Near to every whisper that calls to him in truth.
+He hears their desperate cry and steps down to save,
+He guards the ones who love him and ends the crooked reign.
+
+[Male Choir - Majestic Rolling Chant]
+Every work will thank you, Jehovah;
+Every faithful voice will bless your crown!
+
+[Chorus - Sung, grand triumphant baritone and towering male choir, santur glittering above glowing brass]
+One age shouts your mighty acts straight to the next,
+Your kingdom stands unbroken past the edge of time!
+Jehovah is unsearchable, generous, and bright,
+Forever and forever we lift his holy name.
+
+[Outro]
+[Grand santur cascade drifts into warm golden wood flute and shimmering F-major strings, dignified bendir slows gracefully to one open resonant chord]
+[Sung - Quiet unwavering baritone]
+My mouth will speak the praise of Jehovah—
+Let all living flesh bless his holy name forever and ever.
+
+[End]

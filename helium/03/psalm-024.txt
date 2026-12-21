@@ -1,0 +1,74 @@
+TITLE
+Psalm 024 — Lift Up Your Heads
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Ancient-Doors Processional | 94 BPM | D Mixolydian | Ceremonial shofar horn, marching frame drums, full bowed strings, ringing lyre, steep marble temple gates | Solemn processional chant, echoing spoken challenge, roaring antiphonal choir
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 94 BPM, D Mixolydian, ceremonial shofar horn and marching frame drums lead, full bowed strings and ringing lyre chords, steep marble temple gate acoustics with towering stone reverb. Weathered authoritative male baritone storyteller leading solemn processional chant and spoken challenge answered by a roaring antiphonal deep male choir.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, lo-fi crackle, drum machine, crowd noise, clapping pop beat, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: A Psalm of David.
+- ASV Anchors: 10 verses; Jehovah count 6 (preserved faithfully); Selah at verses 6 and 10; core imagery preserved (earth is Jehovah's and its fullness, founded on seas/floods, who may ascend the hill, clean hands and pure heart, generation seeking Jacob's God, ancient doors/gates lifted up, King of glory, Jehovah mighty in battle, Jehovah of hosts).
+- Suggested Settings: Variety Medium, Style Influence 80%, Weirdness 30%.
+- Vocal & Arrangement Arc: Opens with ceremonial shofar and marching frame drums, climbs through solemn processional chant and spoken gatekeeping challenge, holds breath at Selah before exploding into roaring antiphonal choir exchanges at the temple doors, sealing with a second monumental Selah.
+
+LYRICS
+[Intro]
+[Long ceremonial shofar call echoes up steep marble temple steps, slow heavy marching frame drums locking in beneath ringing lyre chords]
+
+[Verse 1 - Chanted, solemn weighty baritone unison, deep bowed strings and steady marching pulse]
+The earth belongs to Jehovah, and everything filling it
+The wide world and every living breath inside it
+He laid its pillars down upon the seas
+He anchored its stones above the rushing floods
+
+[Verse 2 - Spoken, echoing clear challenge up the stone stairwell, drums pulling back to ringing lyre]
+Who has the right to climb the hill of Jehovah?
+Who can stand tall inside his holy place?
+The one with clean hands and a pure heart
+Who never lifts a soul toward empty lies
+Who never swears a false and crooked oath
+That one will carry blessing from Jehovah
+And justice from the God who saves
+This is the generation that seeks him
+That searches for your face, O God of Jacob
+
+[Instrumental Interlude - Selah, shofar lingers thin against high stone walls while frame drums gather slow footsteps outside the bronze gates]
+
+[Chorus - Sung and roared antiphonally, baritone calling upward to towering deep male choir, full marching drums and strings]
+Lift up your heads, O you gates!
+Rise wide, you ancient everlasting doors
+And the King of glory will come in
+[Male Choir - Echoing Challenge From Inside the Walls]
+Who is this King of glory?
+[Baritone and Male Choir - Roaring Unison]
+Jehovah strong and mighty!
+Jehovah mighty in battle!
+
+[Verse 3 - Chanted, relentless rising footfalls, ringing lyre doubled by soaring low strings and brass swells]
+Strike the bars, open the threshold wide
+Make room upon the hill of Zion
+The earth belongs to the one who built the sea
+Stand back, every gate of bronze and cedar
+
+[Chorus - Sung and roared antiphonally, maximum majestic fullness, shofar blazing through cathedral reverb]
+Lift up your heads, O you gates!
+Rise wide, you ancient everlasting doors
+And the King of glory will come in
+[Male Choir - Echoing Challenge From Inside the Walls]
+Who is this King of glory?
+[Baritone and Male Choir - Thunderous Full-Voice Answer]
+Jehovah of hosts — he is the King of glory!
+He is the King of glory!
+
+[Outro]
+[Instrumental Interlude - Selah, shofar and ringing lyre hang wide in towering marble reverb, marching frame drums land one final echoing strike and dissolve into stillness]
+
+[End]

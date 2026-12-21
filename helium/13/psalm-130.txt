@@ -1,0 +1,82 @@
+TITLE
+Psalm 130 — More Than Watchmen for Morning
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Out-of-the-Depths Watchman Song | 54 BPM | A Minor | Deep subterranean bowed cello, lonely harp drops, slow ticking drum lifting to warm string glow, dark ravine facing eastern skyline | Hollow sung plea from the pit, patient spoken waiting, glowing dawn redemption chorus
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 54 BPM, A Minor, deep subterranean bowed cello drone, lonely echoing harp drops, barely-there slow ticking frame drum gradually opening into warm glowing bowed string swells, dark deep ravine reverb brightening toward eastern dawn skyline, weathered male baritone storyteller with hushed male choir resolving warm. Cavernous longing transforming gently into luminous forgiving morning hope, spacious aching dynamic arc.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, club synths, fast tempo, frantic drums, distortion, crowd noise, radio compression, sudden cutoff
+
+OPTIONAL NOTES
+- ASV Superscription: A Song of Ascents.
+- ASV Anchors: 8 verses; Jehovah=5 (preserved faithfully); Selah=0; crying from the depths, attentive ears, if Jehovah kept a ledger of sins who could stand, forgiveness that he may be feared, soul waiting on Jehovah's word, more than watchmen waiting for morning, steadfast lovingkindness and plenteous redemption, redeeming Israel from all iniquities.
+- Suggested Settings: Variety 5/10, Style Influence 8/10, Weirdness 2/10.
+- Vocal & Arrangement Arc: Emerges from hollow sung pleading deep in the ravine, drops to stark trembling spoken confession, lingers in patient watchman chanting, and climbs slowly into a golden dawn-lit choir chorus of redemption.
+
+LYRICS
+[Intro]
+[Deep subterranean bowed cello rising out of black stone stillness, single lonely harp drops echoing far down a dark ravine, slow barely-there ticking drum]
+
+[Verse 1 - Sung, hollow aching weathered baritone echoing up steep wet rock walls]
+Out of the cold dark depths I cry to you, O Jehovah,
+Far beneath the lantern line, where gravel hides the sky.
+Lord, bend down and hear my ragged voice—
+Let your ears stay turned toward every broken plea.
+
+[Verse 2 - Spoken, stark trembling confession near silence, bare low cello holding its breath]
+If you, Jehovah, kept a mark against every crooked step,
+Written in iron ink across the night—
+O Lord, tell me honestly... who could ever stand?
+Not one man breathing. Not even me.
+
+[Pre-Chorus - Sung, hushed reverent wonder breaking softly as first warmth touches the cello]
+Yet right beside your throne there waits forgiveness,
+Deep as this canyon, clean as morning wind—
+So that you are feared with trembling love,
+Never with despair.
+
+[Instrumental Interlude - Lonely harp drops slowly brightening in tone, distant bowed strings warming the edge of the dark sky]
+
+[Chorus - Sung, patient longing baritone rising steadily, joined by hushed male choir humming the horizon]
+More than watchmen waiting for the morning,
+My soul waits, Jehovah, for your word.
+More than watchmen straining toward the eastern grey,
+Yes, more than watchmen waiting for the morning.
+
+[Verse 3 - Chanted, quiet unhurried male unison mirroring a sentinel's steady pulse through the last cold hour]
+I wait for Jehovah—all my soul stays quiet.
+Hands resting on the cold stone parapet.
+Watch the black ridge thin to indigo,
+Indigo soften to pale amber gold.
+
+[Bridge - Sung, swelling warm baritone breaking out of shadow as glowing full strings lift toward daylight]
+O Israel, put your whole hope in Jehovah!
+With Jehovah there is steadfast lovingkindness—
+Not a trickle, not a measured drop,
+But plenteous, overflowing redemption.
+
+[Chorus - Sung, radiant soaring baritone carried by lush golden strings and full warm male choir in dawn light]
+More than watchmen waiting for the morning,
+My soul waits, Jehovah, for your word.
+More than watchmen straining toward the eastern grey,
+Yes, more than watchmen waiting for the morning.
+
+[Male Choir - Chanted echo, serene radiant promise]
+He will redeem Israel from all his iniquities.
+
+[Outro]
+[Sung - Gentle calm morning baritone fading gently into warm glowing cello and bright silver harp harmonics]
+Out of the depths...
+Into the morning light.
+Hope in Jehovah, Israel.
+Day has finally broken.
+
+[Instrumental decay - Warm bowed string glow holding steady beneath fading dawn harp drops, resting into open sky]
+
+[End]

@@ -1,0 +1,82 @@
+TITLE
+Psalm 062 — In Silence Alone
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Only-Silence Anchor Hymn | 57 BPM | C Dorian | Deep calm drone, sparse cello fifths, warm oud, soft wood breath and harp; still subterranean cistern reflecting lantern light | Hushed resolute chant-spoken verses, steady unmoving sung refrain
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk hymn, 57 BPM, C Dorian, deep resonant bass drone, sparse bowed cello fifths, warm dry oud, delicate harp plucks, subtle wooden flute breath, vast stone cistern reverb reflecting lantern stillness. Hushed weathered male baritone moving between measured chant-spoken lines and a calm unmoving sung refrain, iron stillness and steady unwavering clarity.
+
+EXCLUDE STYLES
+modern pop, EDM, heavy rock drums, trap beats, 808s, frantic tempo, electric guitar, auto-tune, female lead vocal, bright synths, dramatic shouting, clapping pop beat
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician; after the manner of Jeduthan. A Psalm of David.
+- ASV Anchors: 12 verses; Elohistic ASV psalm (0 occurrences of Jehovah — preserves "God" and "O Lord" faithfully); Selah at v. 4 and v. 8; imagery: waiting in silence, leaning wall and tottering fence, blessing lips hiding inward curses, pouring out hearts, humanity lighter than vapor on scales, warning on extortion and wealth, spoken once/heard twice: power and steadfast love belong to God.
+- Suggested Settings: Variety 35%, Style Influence 80%, Weirdness 20%
+- Vocal & Arrangement Arc: Lantern-lit hushed spoken chant yields to steady unshaking refrains framed by two quiet Selah rests, tightens into calm moral warning, and resolves in a solemn low male unison affirmation.
+
+LYRICS
+[Intro]
+[Deep warm C drone hums inside stone walls, one sparse cello fifth bows slowly, lantern-quiet harp pluck ripples across dark water]
+
+[Verse 1 - Spoken, hushed iron-calm baritone, unhurried and clear, bare drone underneath]
+My soul waits in silence for God alone;
+Every rescue I have comes straight from him.
+He alone is my rock and my deliverance,
+My high tower—I will not be greatly shaken.
+
+[Verse 2 - Chanted, low measured baritone, tense undertone over dry plucked oud]
+How long will you all pile on against one man,
+To shove him down like a leaning wall, a sagging fence?
+They only plot to pull him from his standing;
+They love a lie.
+With their mouths they speak blessing,
+While inside they whisper a curse.
+
+[Instrumental Interlude - Selah, oud cuts off into dark cistern echo, single bowed cello harmonic floats across still water]
+
+[Chorus - Sung, calm steady baritone joined softly by low male hum, unmoving and anchored]
+Wait in silence for God alone—
+I will not be shaken!
+He is my rock, my high tower, my refuge,
+Every hope I breathe waits on him.
+
+[Verse 3 - Chanted, warmer baritone cadence, soft harp and wood breath joining the drone]
+With God rests my deliverance and my honor;
+My granite shelter, my hiding place is in God.
+Trust him at all times, all you people—
+Pour out your heart right in front of him.
+God is a refuge for us.
+
+[Instrumental Interlude - Selah, warm wood-flute breath settles slowly over deep stone silence]
+
+[Bridge - Spoken, quiet unblinking wisdom, bare sparse cello fifths]
+High and low alike are only vapor,
+A breath of deceit in the street.
+Lay them together upon the balance scale—
+They rise up lighter than nothing at all.
+Do not trust in extortion;
+Put no empty pride in stolen gain.
+And if your wealth begins to climb,
+Do not tether your heart to the pile.
+
+[Chorus - Sung, unwavering baritone with gentle low male drone choir, wide calm resonance]
+Wait in silence for God alone—
+I will not be shaken!
+He is my rock, my high tower, my refuge,
+Every hope I breathe waits on him.
+
+[Outro]
+[Chanted in low male unison, ancient and measured, slowing on each line as harp and drone taper into stillness]
+Once God has spoken;
+Twice I have heard this plain:
+Power belongs to God alone.
+And steadfast love belongs to you, O Lord—
+For you repay each one according to their work.
+[Single warm oud note rings until it vanishes into cistern dark]
+
+[End]

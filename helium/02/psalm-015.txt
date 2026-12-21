@@ -1,0 +1,74 @@
+TITLE
+Psalm 015 — Who May Dwell on Your Holy Hill
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Threshold Liturgical Catechism | 65 BPM | G Mixolydian | Clear ancient harp, solo wooden flute, gentle frame drum walk, soft cello fifths on sun-bleached temple threshold steps | Call-and-response spoken question, chanted answer, serene sung blessing
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 65 BPM, G Mixolydian, clear plucked ancient harp and breathy solo wooden flute over a gentle walking frame drum and soft open cello fifths. Clean sunlit limestone threshold acoustics, warm weathered male baritone storyteller leading sacred call-and-response with calm measured speech, disciplined male unison chant, and serene luminous sung resolution.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, dark metal distortion, theatrical opera, aggressive brass, bright synths, crowd noise, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: A Psalm of David.
+- ASV Anchors: 5 verses; Jehovah count: 2 in ASV (preserved faithfully); Selah: none; core imagery: sojourning in Jehovah's tent and holy hill, walking uprightly and speaking inner truth, un-slandering tongue, despising the vile and honoring God-fearers, keeping costly oaths, rejecting interest and bribes, never being moved.
+- Suggested Settings: Suno v6.1 | Variety: Low (25%) | Style Influence: High (80%) | Weirdness: Low (20%)
+- Vocal & Arrangement Arc: Alternating temple-doorway liturgy — weathered spoken question answered by clean measured male chant over walking harp and wooden flute, opening into a serene unshakable sung blessing at the threshold.
+
+LYRICS
+[Intro]
+[Sunlit stone stillness, clear ancient harp rings open fifths, solo wooden flute traces a gentle ascending breath]
+
+[Spoken - Reverent weathered baritone, standing quiet at the doorway]
+Jehovah, who may stay inside your tent?
+Who may climb and dwell upon your holy hill?
+
+[Male Choir - Low calm chanted echo, gentle frame drum walk begins]
+Speak plain, you keepers of the gate.
+Who may stand and never fall?
+
+[Chanted - Measured clear male baritone over soft cello fifths and walking harp]
+The one who walks straight down the honest road,
+Whose hands build what is right,
+Who tells the truth inside the quiet heart.
+No slander gathers on that tongue,
+No ruin paid against a friend,
+No bitter whisper lifted at a neighbor's door.
+
+[Spoken - Crisp grave baritone, wooden flute pauses beneath]
+Who may linger near the altar stone?
+
+[Chanted - Firm noble baritone joined by hushed male unison choir]
+The one whose eyes despise the cruel and vile,
+Yet honor every soul who fears Jehovah.
+The one who swears an oath—and even when it bleeds—
+Keeps faith and will not bend the promise back.
+
+[Verse - Smooth rising melody, harp blossoms gently with warm flute harmony]
+No coin lent out to trap the poor in debt,
+No silver bribe accepted on the innocent's head.
+Clean hands at dusk,
+Clean conscience at the dawn.
+
+[Chorus - Serene luminous baritone, open temple acoustics, joined by warm low male choir]
+Whoever lives these things shall never be moved,
+Firm as the mountain where your house is laid.
+No shifting wind can pry them from your steps,
+No shadowed gate can lock them out.
+
+[Outro]
+[Spoken - Soft grounded baritone, harp settles to single golden notes]
+Jehovah, who may dwell upon your holy hill?
+
+[Sung - Quiet radiant baritone fading cleanly with wooden flute]
+The truthful heart.
+The steady hand.
+The one who never shall be moved.
+
+[Open harp fifth decays in sunlit stone stillness]
+
+[End]

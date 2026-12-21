@@ -1,0 +1,78 @@
+TITLE
+Psalm 060 — Banner Over Cracked Earth
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Cracked-Earth Rallying Banner | 81 BPM | A Phrygian | Low booming war drums, bruised brass drone, stark plucked oud, tense bowed cellos, split windswept valley of torn tents | Stunned spoken grief, gripping marching chant, stoic resolute sung finish
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 81 BPM, A Phrygian, low booming war drums, bruised warm low brass drone, stark dry plucked oud, tense rhythmic bowed cellos, gritty weathered male baritone storyteller backed by stoic low male marching choir, vast split windswept valley acoustics. Reeling battle-shock grief tightening steadily into grim iron discipline and unflinching resolute forward march.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, triumphant bright Hollywood fanfare, glossy pop drums, crowd noise, clapping beat, auto-tuned choir, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician; set to Shushan Eduth. Michtam of David, to teach; and when he strove with Aram-naharaim and with Aram-zobah, and Joab returned, and smote of Edom in the Valley of Salt twelve thousand.
+- ASV Anchors: 12 verses; Jehovah count 0 (Elohistic psalm — faithfully uses O God and God throughout); Selah count 1 (placed after v.4); preserves shattered cracked earth, wine of staggering, rallying banner lifted for truth, God's holiness oracle naming Shechem, Succoth, Gilead, Manasseh, Ephraim, Judah, Moab washpot, Edom shoe, Philistia shout, "vain is the help of man", and doing valiantly through God.
+- Suggested Settings: Variety 49%, Style Influence 77%, Weirdness 33%.
+- Vocal & Arrangement Arc: Opens stunned and dust-choked after defeat over torn-tent wind and bruised brass, snaps upward across the Selah rest as the rallying banner lifts, marches through God's fierce boundary oracle, and locks into stoic iron-grit unison at the close.
+
+LYRICS
+[Intro]
+[Windswept open valley dust, low bruised brass drone sighing flat in A Phrygian, single slow booming war drum echoing across cracked ground and flapping torn canvas]
+
+[Spoken - Stunned dusty baritone, reeling after a broken battle line, exhausted disbelief]
+Twelve thousand fallen in the salt flats.
+Aram behind us, Edom ahead —
+and the ground split right under our boots.
+
+[Verse 1 - Sung heavily, bruised slow baritone, stark plucked oud and tense bowed cellos trembling]
+O God, you threw us off, you broke our ranks;
+you burned with anger — turn back and rebuild us.
+You shook the ground till the desert tore open;
+mend the cracked seams, for the whole earth sways.
+You handed your people bitter hard things,
+poured us the wine that makes strong men stagger.
+
+[Chorus - Gripping rhythmic chant with deep stoic male choir, booming war drum locking into steady slow march]
+Yet you raised a banner for those who fear you —
+lift it high in the wind because of the truth!
+Stretch your right hand out and answer us, O God;
+save the people you still call beloved.
+
+[Instrumental Interlude - Selah, banner fabric snaps once across open wind, brass drone steadies sharp as cello bows dig in hard]
+
+[Verse 2 - Spoken into commanding oracle chant, stern resonant baritone carrying God's claim across the valley]
+God spoke from his holy place:
+I will exult! I will measure Shechem out,
+stake every line of the Valley of Succoth.
+Gilead is mine, and Manasseh is mine;
+Ephraim helmets my head,
+Judah is my kingly staff.
+Moab is my washbasin at the tent door;
+straight across Edom I hurl my sandal.
+Shout out, Philistia — shout because of me!
+
+[Verse 3 - Sung tightly, grit hardening under driving stark oud and steady cello pulse]
+Who will lead me up to the fortress city?
+Who marches me right into Edom's gate?
+Was it not you, O God, who cast us off —
+who stopped walking out with our armies?
+Give us help against the line in front of us,
+for the help of man is thin smoke and ash.
+
+[Chorus - Full stoic resolute baritone joined by deep iron male marching choir, booming war drums and bruised brass cresting strong]
+Through God we will act with iron courage —
+he is the one who tramples our foes!
+Raise the banner high because of the truth;
+stretch your right hand out and march with us, O God!
+
+[Outro]
+[Chanted in hard low unison - War drums march steadily onward, fading into windswept valley distance]
+Vain is the help of man.
+Through God we will act with courage.
+[One final deep war drum boom decays into dry valley wind]
+
+[End]

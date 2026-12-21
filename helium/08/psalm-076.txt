@@ -1,0 +1,78 @@
+TITLE
+Psalm 076 — Sleep of the Chariot and Horse
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Broken-Bow Lion's Lair Hymn | 76 BPM | E Dorian | Ringing harp over deep brooding low strings, sparse monumental single drum strikes, brass echo across a silent morning battlefield littered with snapped arrows | Hushed awestruck sung narration, echoing solemn chant, reverent silent finish
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 76 BPM, E Dorian, clear ringing concert harp over deep brooding low strings, sparse monumental single war-drum strikes, distant muted low brass echo, wide cold morning battlefield reverb. Single weathered male baritone moving from hushed awestruck sung narration through echoing solemn male chant to a reverent silent close; still, radiant, victorious dread hanging over quiet fields after the roar.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, fast chaotic drums, bright cheerful synths, pop clapping beat, crowd cheering, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician; on stringed instruments. A Psalm of Asaph, a song.
+- ASV Anchors: 12 verses; Jehovah count: 1 (v. 11); Selah: 2 (vv. 3, 9); preserves God known in Judah and tent in Salem/Zion (1–2), flaming arrows, shield, sword, and battle snapped (3, Selah), radiant from mountains of prey (4), stouthearted stripped and sleeping, chariot and horse paralyzed at God of Jacob's rebuke (5–6), sentence from heaven and hushed earth rising to save the meek (8–9, Selah), wrath of man turned to praise (10), vow and pay to Jehovah your God (11), princes' breath cut short (12).
+- Suggested Settings: Variety 45%, Style Influence 75%, Weirdness 25%
+- Vocal & Arrangement Arc: Opens in breathless dawn stillness with ringing harp and brooding low strings, pauses at the first Selah amid snapped arrows, deepens into a solemn chant over sleeping chariots, suspends in awe during the second Selah as heaven speaks, and closes in hushed covenant vows to Jehovah.
+
+LYRICS
+[Intro]
+[Cold dawn wind drifts over quiet hills, ringing E Dorian harp hangs brightly above deep brooding low strings, one distant single drum strike echoes once and fades]
+
+[Verse 1 - Sung, hushed awestruck baritone, crystalline harp and sustained cellos]
+In Judah God is clearly known,
+His name stands tall through Israel.
+His woven tent rests calm in Salem,
+His dwelling carved upon Mount Zion.
+There he snapped the flaming shafts of every bow,
+The bronze shield, the iron sword, the howl of war.
+
+[Instrumental Interlude - Selah, harp rings out and stops dead, one solitary low drum reverberates across empty morning stone, hushed whispered Selah]
+
+[Verse 2 - Chanted, brooding low male unison over deep pulsing cellos and distant brass shadow]
+Radiant and towering you descend from the mountains of prey—
+The bold-hearted captains are stripped of their pride.
+They sink into sleep they will never break free from,
+Not one iron fist remembers how to grip a hilt.
+At your bare rebuke, O God of Jacob,
+Both chariot and stallion freeze into heavy sleep.
+
+[Chorus - Sung, solemn expansive baritone with deep echoing male harmonies, ringing harp cutting through low strings]
+You snapped the bow and silenced the storm of war—
+Who can stand upright when your anger wakes?
+Sentence cracked down out of open heaven,
+The trembling earth held its breath and grew still.
+
+[Instrumental Interlude - Selah, strings fade to a razor-thin whisper, quiet morning breeze replaces brass as earth lies hushed, whispered Selah]
+
+[Verse 3 - Sung, quiet reverent awe rising gently, warm low strings cradling the voice]
+You rose to judgment—not to boast,
+But to lift the meek out of the dust of the earth.
+Even the fury of violent men turns back into your praise,
+You buckle the remnant of their wrath around your waist.
+
+[Chorus - Sung, majestic restrained baritone and solemn low male choir, monumental sparse drum accents]
+You snapped the bow and silenced the storm of war—
+Who can stand upright when your anger wakes?
+Sentence cracked down out of open heaven,
+The trembling earth held its breath and grew still.
+
+[Bridge - Chanted, ceremonial slow vow over steady ringing harp and warm low brass echo]
+Bring your vows and pay them to Jehovah your God,
+Let every kingdom ringing the border carry gifts—
+Bring tribute to the One who ought to be feared,
+Who trims away the breath of boasting princes,
+And stands terrible before the kings of the earth.
+
+[Outro]
+[Brass and drums dissolve completely; single echoing harp plays three bare E Dorian notes]
+[Spoken - Hushed breathless reverence, quiet dawn light]
+The arrows lie splintered in the wet grass.
+The chariots sleep.
+And the earth is still.
+
+[End]

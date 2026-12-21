@@ -1,0 +1,68 @@
+TITLE
+Psalm 064 — Arrows Out of the Dark
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Secret-Arrow Warning Whisper | 71 BPM | B Phrygian | Tense pizzicato strings, whispered ney, nervous ticking frame rim shifting to one decisive deep hit; narrow shadowed corridor and quiet square | Taut conspiratorial spoken narration, crisp chanted warning, bright sung relief
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk thriller, 71 BPM, B Phrygian, taut dry pizzicato strings, breathy whispered ney flute, nervous ticking frame-drum rimshot building toward massive decisive low drum strikes and bright modal string release, narrow stone corridor acoustics opening to open sky. Weathered male baritone shifting from hushed conspiratorial narration to crisp chanted warning and clear relieved sung melody.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, glossy synth bass, auto-tune, female lead vocal, sluggish ballad tempo, cheerful acoustic strum, club groove
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician. A Psalm of David.
+- ASV Anchors: 10 verses; 1 occurrence of Jehovah (v. 10 — preserved prominently in the final chorus/climax); no Selah; imagery: tongues whetted like swords, bitter words as secret arrows, "Who will see them?", deep inward heart, God shooting one sudden arrow back, stumbling on their own tongue, wagging heads, all people declaring God's work, upright taking refuge in Jehovah.
+- Suggested Settings: Variety 50%, Style Influence 80%, Weirdness 35%
+- Vocal & Arrangement Arc: Taut whispered corridor narration ticks alongside pizzicato and rim clicks until one decisive drum impact flips the track into bright vindication, ending in a ringing sung chorus centered on Jehovah.
+
+LYRICS
+[Intro]
+[Narrow stone echo, tight pizzicato cello ticks nervously in B Phrygian, brittle frame-drum rim taps like footsteps behind a wall, low whispered ney slides in]
+
+[Verse 1 - Spoken, taut hushed baritone, close and watchful over ticking rim]
+Hear my voice, O God, in this heavy complaint—
+Keep my breathing safe from the dread of the foe.
+Hide me away from the whispered council of wicked men,
+From the restless roar of those who deal in ruin.
+They whet every tongue on stone like a blade;
+They nock bitter words to the bowstring like arrows,
+Drawing back in the dark to shoot the blameless man—
+Sudden, silent, afraid of nothing at all.
+
+[Pre-Chorus - Chanted, clipped shadowed male unison, conspiratorial hush]
+They dare each other deeper into the scheme;
+They set hidden snares along the alley wall.
+They grin in the dark: "Who is watching us?"
+They carve out cruelty, proud of their craft—
+A man's secret mind is a fathomless pit.
+
+[Break - Dead silence for two sharp heartbeats, then one colossal low kettle-and-frame-drum strike splits the dark]
+
+[Verse 2 - Sung sharply, urgent triumphant baritone, driving strings sweeping wide out of shadow]
+But God bends the bow—and shoots right back!
+One sudden arrow, and they are struck flat.
+Their very own tongue trips them into the dirt;
+Everyone passing by shakes a slow head.
+Every soul on earth stands still in awe,
+Declaring what God himself has done,
+Weighing his justice with open eyes.
+
+[Chorus - Sung, bright clear baritone joined by sturdy low male choir, sunlight breaking over stone]
+The righteous rejoice in Jehovah today!
+They run into his shadow and stay unafraid!
+Every ambush snaps on the snare it laid—
+The upright in heart stand lifted high in praise.
+
+[Outro]
+[Chanted softly with rising ney and open warm strings, tense ticking rim completely gone]
+One sudden arrow.
+Their own words turned back.
+The righteous are glad in Jehovah—
+And every upright heart shines clear.
+[Final resonant low string chord rings open and firm]
+
+[End]

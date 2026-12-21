@@ -1,0 +1,73 @@
+TITLE
+Psalm 100 — Enter the Open Archway
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Thanksgiving-Gate Processional | 101 BPM | G Major | Warm open acoustic lute, soaring strings, bright ney flute, bouncing joyful frame drum, celebratory hand pulse in an open sunlit stone archway | Rousing spoken welcome, bright singable anthem chorus, joyous fading chant
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk processional, 101 BPM, G Major, warm open acoustic lute, soaring sunlit orchestral strings, bright singing ney flute, bouncing joyful frame drum, celebratory hand-clapped acoustic pulse. Weathered warm male baritone storyteller with jubilant open male choir, sunlit stone archway welcoming gathered crowds, effortless radiant hospitality and timeless gratitude.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, synth chords, auto-tune, female lead vocal, dark minor brooding, harsh distortion, slow mournful dirge, fade out, crowd screaming
+
+OPTIONAL NOTES
+- ASV Superscription: A Psalm of thanksgiving.
+- ASV Anchors: 5 verses (expanded into warm radiant processional anthem); Jehovah count: 4 (ASV vv. 1, 2, 3, 5); Selah: None (0); core imagery: joyful noise all lands, serve Jehovah with gladness, come before him with singing, know Jehovah is God, he made us and we are his, people and sheep of his pasture, enter gates with thanksgiving and courts with praise, give thanks and bless his name, Jehovah is good, everlasting lovingkindness, faithfulness to all generations
+- Suggested Settings: Variety Medium, Style Influence High, Weirdness Low
+- Vocal & Arrangement Arc: Rousing spoken gatehouse welcome launches buoyant lute-and-flute processional verses, jubilant choral refrains, a grounded chanted creed, and a warm fading courtyard chant.
+
+LYRICS
+[Intro]
+[Instrumental - Sunlit G Major lute, bright ney flute, bouncing frame drum and hand pulse under a stone archway]
+
+[Spoken - Wide-armed warm baritone, genuine gladness]
+A psalm of thanksgiving!
+Drop the weight at the threshold—the gates stand wide!
+
+[Chorus - Bright jubilant baritone with joyful male choir, soaring strings]
+Shout joyful thunder to Jehovah, every land!
+Serve Jehovah with gladness, open heart and hand!
+Step inside his presence singing out aloud—
+Jehovah is God across the sunlit crowd.
+
+[Verse 1 - Warm smiling baritone, lute and airy ney flute dancing]
+Every stone in this courtyard rings with morning praise,
+every dusty pilgrim brings a song from distant ways.
+Walk toward his doorway with light upon your face;
+no soul comes empty to a house of grace.
+
+[Chanted - Grounded radiant male unison creed, clapping pulse and cello drone]
+Know that Jehovah—he alone is God!
+[Male Choir - Echo]
+He alone is God!
+[Chanted - Warm rising joy]
+He shaped our breath; we belong to him!
+[Male Choir - Echo]
+We are his!
+[Chanted - Tender pride]
+People of his pasture, sheep inside his hand!
+
+[Verse 2 - Buoyant soaring baritone, wide acoustic welcome]
+Enter through his gates with overflowing thanks,
+walk into his courts with praise across the ranks!
+Give thanks out loud—lift clean and bless his name,
+elders by the pillars, children bright as flame.
+
+[Instrumental Interlude - Joyful ney flute spirals above warm lute, frame drum, and strings]
+
+[Chorus - Full radiant baritone and jubilant male choir, soaring strings]
+For Jehovah is good—his mercy will not end!
+His lovingkindness stretches past the farthest bend!
+His faithfulness holds steady through every age,
+written bright in stone and on each living page!
+
+[Outro]
+[Chanted - Joyous fading male choir drifting down the sunlit colonnade]
+Enter with thanksgiving... enter with praise...
+Jehovah is good... forever and ever...
+through all generations.
+
+[End]

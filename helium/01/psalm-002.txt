@@ -1,0 +1,84 @@
+TITLE
+Psalm 002 — Rod of Iron on Zion
+
+MODEL
+Suno v6.1-wild
+
+SUB-VIBE
+Iron Scepter Coronation War-Chant | 92 BPM | D Phrygian | deep war frame drums and bronze horn swells in an echoing mountain amphitheater | commanding spoken defiance, rhythmic male war-chant, thunderous sung climax
+
+STYLE PROMPT
+ancient-cinematic orchestral folk war-chant, 92 BPM, D Phrygian, pounding deep frame drums, ominous bronze horn swells, jagged tremolo low strings, bowed contrabass drone, weathered fierce male baritone storyteller, raw unison male warrior choir, vast echoing mountain amphitheater acoustics, dramatic rising brass and percussive momentum, gritty ancient coronation power
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, dubstep bass, electric guitar, auto-tune, female lead vocal, bright synths, playful percussion, acoustic lullaby, fade out, crowd cheering
+
+OPTIONAL NOTES
+- ASV Superscription: None
+- ASV Anchors: 12 verses; Jehovah count 3 (ASV=3); Selah none; preserves raging nations, broken cords, heaven's laughter, Zion's anointed king, begotten son decree, nations as inheritance, rod of iron and shattered potter's vessel, serve Jehovah with fear, rejoice with trembling, kiss the son, refuge blessing.
+- Suggested Settings: Variety 45%, Style Influence 82%, Weirdness 42% (Suno v6.1-wild, raw untamed drums and ancient bronze weight)
+- Vocal & Arrangement Arc: Stormy rhythmic male war-chant of rebellious kings answered by commanding spoken wrath from heaven, erupting into a thunderous choir-backed chorus before settling into a grave spoken-sung summons to awe and refuge.
+
+LYRICS
+[Intro]
+[Instrumental - Distant war frame drums pound a slow heavy march across a stone amphitheater, bowed contrabass rumbles, low bronze horn opens dark and wide]
+
+[Verse 1 - Chanted, gravelly male baritone joined by low unison warrior voices, driving drum pulse]
+Why do the nations boil with rage?
+Why do the kingdoms whisper empty schemes?
+Kings draw their ranks across the plain,
+Rulers lean close around one bitter table,
+Setting their spears against Jehovah,
+Against the anointed one he chose.
+
+[Pre-Chorus - Chanted, fierce and spitting, stomping frame drum rhythm and tremolo strings]
+Tear off their bonds, they roar in the valley.
+Snap every cord and cast them down.
+Let us be masters of our own iron.
+
+[Verse 2 - Spoken, commanding towering baritone, drums drop to a single cold horn drone]
+He who sits enthroned above the clouds laughs.
+The Lord holds all their threats in scorn.
+Then through the stillness, wrath speaks once,
+Shaking the bronze shields in their hands:
+I have set my King on Zion, my holy hill.
+
+[Chorus - Sung, thunderous full-voiced baritone and booming male choir, blazing bronze horns and war drums]
+My King is crowned on Zion's stone,
+Let every kingdom hear the decree.
+Ask of me, and the nations are yours,
+The farthest shores your boundary line.
+None can unmake the throne I raised.
+
+[Verse 3 - Spoken-Chanted, stark relentless cadence over sparse heavy tom strikes]
+Hear what Jehovah swore to me:
+You are my son; today I have begotten you.
+Claim the earth to its uttermost edge.
+With a rod of iron you will break their ranks,
+Dashing their pride like a potter's clay vessel,
+Shards on the limestone, silent in the sun.
+
+[Chorus - Sung, roaring full male choir behind soaring weathered baritone, sweeping strings and brass]
+My King is crowned on Zion's stone,
+Let every kingdom hear the decree.
+Ask of me, and the nations are yours,
+The farthest shores your boundary line.
+None can unmake the throne I raised.
+
+[Bridge - Spoken, hushed urgent warning, tremolo cellos receding beneath cold mountain air]
+So now be wise, you kings of the earth.
+Take warning, you judges who wear heavy gold.
+Serve Jehovah with fear,
+And rejoice with trembling knees.
+Kiss the son before his anger flares like dry brush
+And swallows you whole on the road.
+
+[Outro]
+[Sung - Low solemn male baritone with soft fading choir fifth, lone horn decaying into canyon echo]
+His fire kindles swiftly in the wind—
+Yet blessed are all who take refuge in him.
+Blessed are all who bow beneath his shield.
+
+[Instrumental Fade - One deep final frame drum strike fading into endless mountain reverb]
+
+[End]

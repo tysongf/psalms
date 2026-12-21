@@ -1,0 +1,82 @@
+TITLE
+Psalm 011 — Stand Like the Granite Peak
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Arrow-and-Mountain Firmness | 72 BPM | A Dorian | Hammered dulcimer, bowed viola, taut oud pulse, soft deep tom in a high wind-carved granite outcrop | Measured sung resolve, taut spoken taunt, rising skyward chorus
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 72 BPM, A Dorian, resonant hammered dulcimer and bowed viola over a taut oud pulse and soft deep tom. Spacious cathedral-meets-cliffside acoustics evoking high wind-carved stone, weathered expressive male baritone storyteller with crystalline diction and restrained low male unison harmonies, tense stillness expanding into defiant, skyward choral resolve.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, fast rock drums, fade out, crowd cheering, comedic tone
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician. A Psalm of David.
+- ASV Anchors: 7 verses; Jehovah count: 5 in ASV (preserved faithfully); Selah: none; core imagery: fleeing like a bird to the mountain, wicked bending the bow in darkness, crumbling foundations, Jehovah enthroned in his holy temple testing humanity, burning wind and brimstone cup, the upright beholding his face.
+- Suggested Settings: Suno v6.1 | Variety: Low-Medium (30–40%) | Style Influence: High (75%) | Weirdness: Low (20–30%)
+- Vocal & Arrangement Arc: Opens with wind-swept hammered dulcimer and taut spoken counsel to flee, anchors into measured baritone resolve, rises to an unshaken skyward chorus, turns austere over storming viola for judgment, and settles into luminous calm.
+
+LYRICS
+[Intro]
+[High wind over stone reverb, lone hammered dulcimer notes ring like ice on granite, faint deep tom breath]
+
+[Spoken - Weathered low baritone, quiet steel, steady oud pulse beneath]
+In Jehovah I take my refuge.
+Why do you tell my soul:
+Flee like a hunted bird back to your mountain?
+
+[Sung - Taut intimate baritone, bowed viola enters low and narrow]
+Look how the wicked bend the bow,
+Drawing the arrow tight against the string,
+Aiming in darkness for the upright heart.
+When the foundations crack and fall away,
+What can the righteous do?
+
+[Male Choir - Low hushed chant over drone, ancient and solemn]
+Where is the cornerstone?
+Where can the faithful stand?
+
+[Chorus - Rising skyward baritone, joined by resonant male unison choir, wide granite reverb]
+Jehovah sits enthroned above the trembling dark,
+Inside his holy temple, unshaken on his seat.
+His eyes pierce every shadow,
+His gaze weighs every child of earth.
+I will not take wing in fear.
+
+[Verse 2 - Measured rhythmic baritone, taut oud and soft deep tom driving calmly]
+Jehovah tests the righteous one,
+Like flint held steady to the blade.
+Yet violence and every wicked hand
+His very soul abhors.
+
+[Chanted - Stern grim male baritone with bowed viola swell, metallic dulcimer strikes]
+Snares shall rain upon the wicked—
+Fire and sulfur, a scorching desert wind,
+The bitter measure poured into their cup.
+Every arrow fired in the night
+Falls back beneath his sight.
+
+[Chorus - Full-voiced baritone and deep male choir, luminous and unyielding, soaring strings]
+Jehovah sits enthroned above the trembling dark,
+Inside his holy temple, unshaken on his seat.
+His eyes pierce every shadow,
+His gaze weighs every child of earth.
+I will not take wing in fear.
+
+[Bridge - Sudden hush, bare dulcimer harmonics and single viola note, trembling stillness]
+For Jehovah is righteous,
+And righteousness is what he loves.
+
+[Outro]
+[Sung - Quiet triumphant baritone, slow open chords fading into cold mountain air]
+Let the foundations shake below the valley.
+My feet are planted on the living stone.
+And the upright shall behold his face.
+
+[Male Choir - Soft sustained hum fading into wind reverb]
+[Final crystalline hammered dulcimer ring]
+
+[End]

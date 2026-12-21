@@ -1,0 +1,54 @@
+TITLE
+Psalm 070 — Hurry, O God
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Hurry-O-God Sprint Prayer | 100 BPM | E Aeolian | Urgent pulsing oud, brisk dry viola, rapid heartbeat bendir, sharp brass swell; narrow escape alley at dusk | Urgent clipped spoken plea, tight breathless sung refrain, immediate abrupt finish
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk sprint prayer, 100 BPM, E Aeolian, urgent pulsing dry oud, brisk sawing viola ostinato, rapid heartbeat bendir frame drum, sharp sudden bronze brass swells, narrow dusk-alley stone reverb. Breathless weathered male baritone firing clipped urgent spoken pleas into a tight desperate sung refrain with stark abrupt ending, raw momentum and minimal immediacy.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, long ambient intro, lush dreamy pads, auto-tune, female lead vocal, sleepy ballad tempo, cheerful whistle, fade-out outro
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician. A Psalm of David; to bring to remembrance.
+- ASV Anchors: 5 verses; 2 occurrences of Jehovah (v. 1 and v. 5 — both preserved cleanly); no Selah; imagery: hurry to rescue/help, enemies hunting my life turned back in shame, mocking "Aha, aha!", joy for seekers saying "Let God be magnified", poor and needy cry, "make no delay".
+- Suggested Settings: Variety 55%, Style Influence 80%, Weirdness 30%
+- Vocal & Arrangement Arc: Zero-bloat dusk alley sprint: clipped breathless spoken cry fires immediately over heartbeat bendir, flares into one sharp brass-backed refrain, and cuts cold on the final plea to Jehovah.
+
+LYRICS
+[Intro]
+[Sharp heartbeat bendir erupts instantly in narrow stone dusk, urgent dry oud races in E Aeolian beneath brisk sawing viola]
+
+[Chorus - Sung Breathless, urgent clipped male baritone, driving tight tempo]
+Hurry, O God, to rescue me!
+Hurry to help me, O Jehovah!
+No slow footsteps—come right now!
+
+[Verse 1 - Spoken Fast, raw desperate baritone dodging behind pulsing oud]
+Shame and tangle the ones who hunt my breath;
+Throw them back in disgrace—every soul that grins at my hurt!
+Spin them around under the weight of their own scorn,
+The ones laughing loud behind me: "Aha! Aha!"
+
+[Bridge - Chanted Sharply, rising viola and one brief brass flare cutting through dusk]
+Let every soul who seeks you laugh and hold tight to gladness!
+Let all who love your saving arm shout without stopping:
+[Male Choir - Sharp Echo]
+"Let God be magnified!"
+
+[Chorus - Sung Urgent, strained fierce baritone, rapid bendir surging hard]
+Hurry, O God, to rescue me!
+Hurry to help me, O Jehovah!
+No slow footsteps—come right now!
+
+[Outro]
+[Spoken bare over sudden brass swell and stopping drum, immediate cold finish]
+I am poor and needy—hurry to me, O God!
+You are my help and my rescuer—
+O Jehovah, do not delay!
+
+[End]

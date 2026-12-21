@@ -1,0 +1,92 @@
+TITLE
+Psalm 072 — Rain Upon the Mown Grass
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Monsoon-King Peace Vision | 74 BPM | F Major | Lush sweeping orchestral strings, sparkling santur, stately deep frame drums, flowing flute over a vast fertile river valley | Majestic spoken vision, sweeping regal sung verses, vast benedictory choir close
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 74 BPM, F Major, lush sweeping orchestral strings, sparkling hammered santur, flowing wooden flute, stately deep frame drums, wide panoramic valley reverb. Single weathered male baritone storyteller leading majestic spoken vision, sweeping regal sung melodies, and a vast deep male benedictory choir; soaring, luminous, cascading warmth evoking abundance and enduring peace from mountain crest to distant sea.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright glossy synths, punk energy, dissonant horror strings, crowd cheering, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: A Psalm of Solomon.
+- ASV Anchors: 20 verses; Jehovah count: 1 (v. 18); Selah: 0; preserves king's righteous rule and mountain peace (1–4), rain upon mown grass (6), sea to sea / River to earth's ends (8), Tarshish, islands, Sheba, and Seba tribute (10, 15), poor redeemed and their blood held precious (12–14), grain waving like Lebanon on mountaintops (16), closing doxology to Jehovah God (18–19), and final colophon ending David's prayers (20).
+- Suggested Settings: Variety 50%, Style Influence 80%, Weirdness 25%
+- Vocal & Arrangement Arc: Begins with a regal spoken royal blessing over sparkling santur and flute, sweeps through majestic sung panoramas of rain and tribute, pauses softly for the poor whose blood is precious, and erupts into a vast benedictory choir praising Jehovah before a quiet spoken epilogue echoes David's closing prayer.
+
+LYRICS
+[Intro]
+[Sparkling santur cascades over warm F Major strings, flowing flute drifts across wide valley air]
+
+[Spoken - Majestic baritone, measured royal blessing, sparse harp]
+A song of Solomon—for the crown to come.
+Give the king your judgments, O God,
+Your justice to the king's own son.
+Let mountains bring peace to the people,
+And every hill answer in righteousness.
+
+[Verse 1 - Sung, warm regal baritone, sweeping strings and frame drum]
+He judges the poor with steady grace,
+He saves the children crushed beneath the yoke.
+He breaks the iron fist of the oppressor,
+Waking reverence while sun and moon endure,
+Through every turning generation,
+Without one dry or barren season.
+
+[Chorus - Sung, wide baritone and low male choir, santur shimmering]
+He comes down like rain upon the mown grass,
+Slow silver showers soaking waiting earth.
+In his days the righteous root and flourish,
+Wide peace overflows till the moon goes dark.
+
+[Verse 2 - Sung, panoramic broadening cadence, flute and warm brass]
+From sea to sea his reign extends,
+From the River to the border of the world.
+Wilderness riders kneel in dust;
+Rivals lick the earth beneath his stride.
+Tarshish and far islands bring their tribute,
+Sheba and Seba offer gifts of gold.
+
+[Verse 3 - Sung, intimate softening tone, santur and solo cello]
+Every monarch bows, all nations serve him,
+Because he hears the beggar's cry.
+He spares the needy left with no defender,
+Redeeming lives from violence and ambush—
+Their blood is precious in his eyes.
+
+[Chorus - Sung, soaring baritone, rich male harmonies, full strings]
+He comes down like rain upon the mown grass,
+Slow silver showers soaking waiting earth.
+In his days the righteous root and flourish,
+Wide peace overflows till the moon goes dark.
+
+[Bridge - Chanted, joyful male unison, stately drums and flute]
+Grain stands tall upon the mountain peaks,
+Swaying thick like cedar slopes of Lebanon.
+Cities spring up fresh like meadow grass;
+Prayers rise for him from dawn to dark.
+His name outlasts the blaze of sunlight—
+Every nation calls itself blessed in him.
+
+[Instrumental Interlude - Flute and santur soar above valley strings]
+
+[Chorus - Benediction, monumental male choir and commanding baritone]
+Blessed be Jehovah God, the God of Israel,
+Who alone works wondrous things!
+Blessed be his glorious name forever,
+Let the whole earth brim with his glory—
+[Male Choir - Echo]
+Amen, and Amen!
+
+[Outro]
+[Instruments drop to one trembling santur note and soft string chord]
+[Spoken - Hushed reverent baritone]
+Here end the prayers of David, son of Jesse.
+Amen.
+
+[End]

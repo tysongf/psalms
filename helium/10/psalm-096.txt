@@ -1,0 +1,87 @@
+TITLE
+Psalm 096 — A New Song to the Coastlines
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+New-Song Earth-Trembling Hymn | 98 BPM | C Major | Soaring orchestral strings, dancing harp, celebratory flute, exuberant multi-layered frame drums, bronze bells on a vast open plain | Sweeping jubilant sung melody, crisp rhythmic earth-call chant, wide radiant choir
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk hymn, 98 BPM, C Major, soaring orchestral strings, dancing sweeping harp, celebratory wooden flute, exuberant layered frame drums, bright ringing bronze bells. Weathered joyful male baritone storyteller with wide radiant male choir harmonies, vast open plain echoing to distant coastlines, bright panoramic reverb, unstoppable communal celebration from verse to sky.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, synth brass, auto-tune, female lead vocal, dark dirge, moody whisper track, metal drums, fade out, crowd cheering
+
+OPTIONAL NOTES
+- ASV Superscription: None
+- ASV Anchors: 13 verses; Jehovah count: 11 (ASV vv. 1 [x2], 2, 4, 5, 7 [x2], 8, 9, 10, 13); Selah: None (0); core imagery: sing a new song all the earth, salvation day to day, glory among nations, idols vs maker of heavens, honor/majesty/strength/beauty in sanctuary, triple "ascribe to Jehovah", holy array, tremble, Jehovah reigns, heavens glad/sea roar/field exult/trees sing for joy, coming to judge with righteousness and truth
+- Suggested Settings: Variety Medium, Style Influence High, Weirdness Low-Medium
+- Vocal & Arrangement Arc: Wide bronze-bell intro launches a jubilant sung chorus, crisp triple-ascribe rhythmic chant, spoken proclamation to the nations, and an overflowing creation finale.
+
+LYRICS
+[Intro]
+[Instrumental - Bright bronze bells shimmer over a vast open plain, dancing harp runs sweep in C Major while layered frame drums gather stride beneath soaring strings and celebratory flute]
+
+[Spoken - Warm resonant baritone carrying far across open fields, radiant summons]
+Lift your heads to the horizon—
+from mountain road to farthest coastline,
+there is a new song breaking over the earth.
+
+[Chorus - Sweeping jubilant baritone lifted by wide radiant male choir, soaring strings and ringing bronze bells]
+Oh sing to Jehovah a brand-new song,
+sing to Jehovah, all the earth, belong!
+Bless his name and shout his rescue clear,
+tell his wonders morning through the year.
+
+[Verse 1 - Bright soaring baritone, crisp joyous storytelling, dancing harp and airy flute]
+Carry his glory out among the nations,
+name his marvelous works to every shore.
+Great is Jehovah, worthy of high wonder,
+feared beyond all gods the tribes adore.
+All the gods of nations are carved and hollow things—
+but Jehovah forged the heavens with his hands!
+
+[Verse 2 - Full buoyant baritone, strings swelling warmly, bronze bells ringing offbeats]
+Honor and bright majesty walk before his face,
+strength and quiet beauty fill his holy place.
+Bring a pure offering, step inside his gates,
+bow in holy garments where creation waits.
+
+[Chanted - Crisp rhythmic male unison chant, ecstatic climbing cadence over layered frame drums]
+Ascribe to Jehovah, every tribe of earth!
+[Male Choir - Echo]
+Glory and strength!
+[Chanted - Faster pulse, bright bells striking each line]
+Ascribe to Jehovah, kindreds far and wide!
+[Male Choir - Echo]
+Glory to his name!
+[Chanted - Towering full-voiced unison before sudden hush]
+Worship Jehovah dressed in holy light;
+tremble before him, every land in sight!
+
+[Spoken - Commanding herald baritone echoing wide over bare rolling drums]
+Say among the nations: Jehovah reigns!
+The world is fixed firm—it cannot be moved;
+he judges the peoples with level, unbending grace.
+
+[Instrumental Interlude - Celebratory flute dances high above swirling harp and galloping layered frame drums, pure panoramic sunshine]
+
+[Verse 3 - Radiant wide-armed baritone rising into maximum orchestral sweep]
+Let the open heavens laugh and shine with gladness,
+let the earth erupt, let roaring seas reply!
+Let the green field leap with everything inside it,
+every forest tree lift singing to the sky!
+
+[Chorus - Monumental final chorus with soaring baritone, full radiant male choir, bronze bells, strings, and drums]
+Oh sing to Jehovah a brand-new song,
+sing to Jehovah, all the earth, belong!
+He comes to judge the world in upright light,
+he comes to rule the nations by his truth and right!
+
+[Outro]
+[Chanted - Joyous fading male choir chant dissolving into bronze bell overtones and sweeping harp]
+Jehovah reigns... let the trees sing for joy...
+before Jehovah, for he comes.
+
+[End]

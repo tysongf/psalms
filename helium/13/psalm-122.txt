@@ -1,0 +1,82 @@
+TITLE
+Psalm 122 — Peace Within Your Walls
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Feet-at-the-Gate City Joy | 90 BPM | A Mixolydian | Bright rhythmic acoustic lute, joyous ney, lively bowed strings, walking daf, warm ringing chimes, sandstone stairway | Glowing sung arrival, rhythmic brotherhood chant, serene spoken-sung peace blessing
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 90 BPM, A Mixolydian, bright rhythmic acoustic lute, joyous breathy ney flute, lively bowed folk strings, upbeat walking daf frame drum, warm ringing bronze chimes, weathered male baritone storyteller with buoyant male pilgrim choir. Bustling sandstone stairway echoing into sunlit stone arches, warm celebratory arrival energy, crisp open acoustic air, rich cathedral-like tail reverb.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, disco beat, bright synths, heavy rock drums, clapping pop beat, crowd shouting, harsh distortion, abrupt fade
+
+OPTIONAL NOTES
+- ASV Superscription: A Song of Ascents; of David.
+- ASV Anchors: 9 verses; Jehovah=4 (preserved throughout); Selah=0; gladness heading to Jehovah's house, feet standing inside Jerusalem's gates, compact city, ascending tribes, thrones of David, peace within walls and palaces, brothers and companions, seeking the house's good.
+- Suggested Settings: Variety 6/10, Style Influence 7/10, Weirdness 2/10.
+- Vocal & Arrangement Arc: Strides in with smiling sung arrival over upbeat lute and daf, locks into rhythmic tribal ascent chant, expands into joyous gate-side chorus, and softens to a spoken-sung blessing for companions.
+
+LYRICS
+[Intro]
+[Bright walking daf pulse, brisk acoustic lute pattern, joyous ney flourish and faint bronze chimes ringing over stone steps]
+
+[Verse 1 - Sung, smiling buoyant weathered baritone, road-weary joy breaking into morning light]
+I was glad—Lord, my chest flew wide—
+When the travelers called down the dusty ridge:
+Come on, lift your pack, leave the valley behind,
+Let us climb to the house of Jehovah.
+
+[Verse 2 - Sung, wide-eyed wonder, lively strings lifting beneath crisp walking rhythm]
+Now our sandals rest on worn white stone,
+Our feet are standing inside your gates, Jerusalem.
+You rise like a city knit tight in the rock,
+Every wall leaning shoulder to shoulder in light.
+
+[Pre-Chorus - Chanted, rhythmic joyful male pilgrim unison driven by upbeat daf and crisp wooden lute strums]
+Up come the tribes, the tribes of Jehovah,
+Clan beside clan on the sun-warmed stairs.
+By ancient decree for Israel's heart,
+To give grateful thanks to the name of Jehovah.
+
+[Chorus - Sung, soaring radiant baritone joined by full warm male choir and shimmering chimes]
+Pray for the peace of Jerusalem,
+May every heart that loves you thrive.
+Peace hold firm inside your walls,
+And gladness fill your halls alive.
+
+[Instrumental Interlude - Joyous ney and agile bowed strings dancing in A Mixolydian over bright lute and rolling daf]
+
+[Verse 3 - Spoken, warm grounded awe over softer steady lute arpeggio and low sustaining cello]
+Look toward the upper court, stone carved clean—
+There sit the thrones of righteous judgment,
+The steady thrones of the house of David,
+Where the pilgrim's quarrel meets honest law.
+
+[Chorus - Sung, lifted celebratory baritone with booming male choir harmony and open sandstone resonance]
+Pray for the peace of Jerusalem,
+May every heart that loves you thrive.
+Peace hold firm inside your walls,
+And gladness fill your halls alive.
+
+[Male Choir - Chanted echo, warm stately cadence]
+Peace inside your walls. Prosperity within your towers.
+
+[Bridge - Sung, tender intimate baritone slowing slightly, lute and lone ney cradling the melody]
+For the sake of my brothers walking beside me,
+For every companion who shared the climb,
+Let me speak it now across these gates—
+Peace be deep within you, home of rest.
+
+[Outro]
+[Spoken-Sung - Warm serene weathered baritone drifting from hush into melody, chimes shimmering softly to stillness]
+For the sake of the house of Jehovah our God,
+I will seek your good all my days.
+Dust settled. Voices warm.
+Jerusalem, stay whole in peace.
+
+[Instrumental decay - Soft lute chord and one last distant bronze chime ringing into sunlit sandstone reverb]
+
+[End]

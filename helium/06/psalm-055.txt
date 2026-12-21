@@ -1,0 +1,93 @@
+TITLE
+Psalm 055 — Wings Like a Dove
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Dove-Wings Betrayal Elegy | 73 BPM | G Harmonic Minor | Fluttering tremolo harp, weeping duduk, sharp bowed strings, uneasy uneven frame drum, brooding bass drone, crowded hostile walled city at nightfall | Gasping spoken wish for wings, searing betrayed lament, calm cast-burden chorus
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 73 BPM, G harmonic minor, fluttering tremolo ancient harp, weeping solo duduk, sharp close-miked bowed strings, uneasy uneven frame drum, brooding low contrabass drone, weathered expressive male baritone storyteller with subtle low male choir support, echoing walled stone city acoustics at nightfall. Suffocating restless dread breaking into searing heartbreak before settling into steady nocturnal trust.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, smooth jazz sax, upbeat dance drums, crowd noise, clapping beat, cheerful pop choir, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician; on stringed instruments. Maschil of David.
+- ASV Anchors: 23 verses; Jehovah count 2 (preserved faithfully in v.16 and v.22); Selah count 2 (placed after v.7 and v.19); preserves restlessness, terrors of death, wings like a dove to the wilderness, violence prowling the walls, betrayal by an equal/companion walking together to God's house, Sheol judgment, butter-smooth mouth hiding drawn swords, evening/morning/noon prayer, and casting your burden on Jehovah.
+- Suggested Settings: Variety 52%, Style Influence 76%, Weirdness 35%.
+- Vocal & Arrangement Arc: Shifts from gasping spoken terror inside a hostile city, through a searing weeping-duduk betrayal lament, across two stark Selah drops, into a firm, steadying sung chorus promising Jehovah holds the weight.
+
+LYRICS
+[Intro]
+[Brooding low bass drone, uneven muffled frame drum pacing like footsteps along stone walls, fluttering tremolo harp rising behind a weeping solo duduk]
+
+[Verse 1 - Sung restlessly, breathless baritone, uneasy drum, sharp strings]
+Lean close to my prayer, O God,
+answer me — I pace and moan.
+Enemy shouts close the walls;
+my heart twists sore inside my ribs.
+Terrors of death drop on my shoulders,
+shaking and horror swallow the street.
+
+[Spoken - Gasping wish over fluttering harp, duduk sighing far]
+Oh, that I had wings like a dove —
+I would fly far out and rest,
+lodge alone in the silent wilderness,
+racing for shelter from wind and storm.
+
+[Instrumental Interlude - Selah, harp drops dead into hollow wind, lone drum echoes out]
+
+[Verse 2 - Chanted sternly, bitter edge over circling bowed strings]
+Split their tongues, O Lord;
+violence stalks these walls day and night.
+Ruin and scheme prowl the square;
+deceit never leaves the alleys.
+
+[Verse 3 - Sung, cracking betrayed baritone, duduk weeping beside bare cello]
+If an enemy mocked me, I could bear that.
+If a foe stood tall, I would hide.
+No — it was you, my own equal,
+my companion, my trusted friend.
+We traded sweet counsel side by side,
+walked together to God's own house.
+His mouth poured smoother than butter,
+his heart dressed for war;
+words softer than oil — yet drawn swords.
+
+[Verse 4 - Chanted grimly, low male unison over brooding drum]
+Let sudden death drop on their roof;
+let them sink alive into Sheol.
+Evil camps inside their own rooms.
+
+[Instrumental Interlude - Selah, strings snap silent, bass drone holds one dark breath]
+
+[Chorus - Sung, calm steady baritone, warm harp and low male harmony]
+Cast your burden upon Jehovah —
+he will carry the weight you cannot bear.
+Evening, morning, and noon I cry,
+and Jehovah will save me from the war.
+He will never let the righteous fall.
+
+[Verse 5 - Sung quietly, unshaken resolve, softening duduk]
+God enthroned from ancient days answers
+the proud who break covenant with peace;
+he brings the bloodthirsty down to the pit,
+cuts their deceitful days in half —
+yet I will trust in you.
+
+[Chorus - Sung, wider luminous baritone, deep male choir hum, warm strings]
+Cast your burden upon Jehovah —
+he will carry the weight you cannot bear.
+Evening, morning, and noon I cry,
+and Jehovah will save me from the war.
+He will never let the righteous fall.
+
+[Outro]
+[Spoken softly - Exhausted calm, dove-like harp fading into night air]
+Evening... morning... and noon.
+He redeemed my soul in peace.
+[Gentle duduk breath and low G harmonic dissolve]
+
+[End]

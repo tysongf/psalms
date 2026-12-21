@@ -1,0 +1,77 @@
+TITLE
+Psalm 126 — Streams in the South
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Dreamers'-Mouths Harvest Tears | 80 BPM | F Lydian | Shimmering harp water-turns, glowing emotional strings, light swaying frame drum, sweet melodic ney, blooming dry riverbed | Stunned dreamy sung opening, laughing-wept spoken turn, overflowing sheaf-bearing chorus
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 80 BPM, F Lydian, shimmering harp arpeggios like sudden desert water-turns, glowing emotional bowed strings, light swaying frame drum, sweet melodic ney flute, sunlit dry riverbed acoustic warmth, weathered male baritone storyteller with radiant male choir harmonies. Bittersweet euphoria, laughing-through-tears wonder blossoming after long drought, golden radiant reverb, hopeful soaring swells.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, dark industrial noise, heavy drums, bright club synths, harsh cymbals, crowd noise, abrupt fade
+
+OPTIONAL NOTES
+- ASV Superscription: A Song of Ascents.
+- ASV Anchors: 6 verses; Jehovah=4 (preserved faithfully); Selah=0; returning exiles like dreamers, mouths full of laughter and tongues with singing, nations declaring Jehovah's great deeds, restore captivity like streams in the South, sowing in tears and reaping in joy, walking out weeping bearing seed and returning singing with sheaves.
+- Suggested Settings: Variety 6/10, Style Influence 7/10, Weirdness 3/10.
+- Vocal & Arrangement Arc: Expands the luminous six-verse psalm from a stunned, weightless sung dream into a cracking laughing-wept spoken turn, a chanted desert-rain prayer, and an overflowing sheaf-bearing harvest chorus.
+
+LYRICS
+[Intro]
+[Shimmering harp cascades like water breaking into cracked earth, glowing warm strings rising softly, sweet ney hovering in sunlight]
+
+[Verse 1 - Sung, stunned dreamy weathered baritone, breathless awe glistening over rippling harp]
+When Jehovah led our captives home to Zion,
+We pinched our wrists—we felt like dreamers walking.
+The iron chain was gone, the road was warm,
+And every gate leaned open in the sun.
+Our mouths spilled over with helpless laughter,
+Our aching tongues remembered how to sing.
+
+[Chanted - Warm rippling male unison, grateful wonder drifting like harvest song]
+Even among the watching nations they said it:
+Jehovah has done great things for them.
+[Male Choir - Chanted echo, radiant and full]
+Jehovah has done great things for us,
+And oh, our hearts are glad.
+
+[Instrumental Interlude - Shimmering harp water-turns swelling alongside soaring strings and sweet ney melody]
+
+[Verse 2 - Spoken, cracking tender voice, laughing through salt tears as memory meets dry soil]
+Wait—look out across the cracked southern valley.
+Some chains are broken, some roads still lie parched.
+Turn again our captivity, O Jehovah—
+Come roaring back like flash-flood streams in the South,
+Filling the dry stone beds until wild green erupts overnight.
+
+[Chorus - Sung, overflowing radiant baritone joined by full warm male choir and glowing Lydian strings]
+Those who sow in tears will reap in joy!
+Walk out weeping with your heavy sack of seed,
+Come striding home with laughter on your tongue,
+Arms stacked high with golden harvest sheaves.
+
+[Verse 3 - Sung, intimate weathered warmth slowing to honor the ache before the bloom]
+No one forgets the sting of winter planting,
+Cold clay on cracked fingers, salt dripping on the furrow,
+Staring at sky that stays too blue too long—
+Yet every tear stays counted in the grain.
+
+[Chorus - Sung, ecstatic bittersweet baritone lifting wide, male choir soaring over swaying frame drum and shimmering harp]
+Those who sow in tears will reap in joy!
+Walk out weeping with your heavy sack of seed,
+Come striding home with laughter on your tongue,
+Arms stacked high with golden harvest sheaves.
+
+[Outro]
+[Sung - Gentle fading joyful baritone smiling into warm twilight strings and soft ney whisper]
+Great things for us...
+Like dreamers waking to the morning rain.
+Weeping at the furrow,
+Singing with the sheaves.
+
+[Instrumental decay - Rippling harp droplets slowing across glowing F Lydian strings into golden sunlit silence]
+
+[End]

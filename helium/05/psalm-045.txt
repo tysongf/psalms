@@ -1,0 +1,80 @@
+TITLE
+Psalm 045 — Out of Ivory Palaces
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Ivory-Palace Royal Wedding Ode | 89 BPM | A Lydian | shimmering hammered dulcimer, warm harp, silky strings in an incense-filled cedar and ivory hall | lyrical courtly spoken prologue, lush sung wedding anthem, regal choral refrain
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 89 BPM, A Lydian, shimmering hammered dulcimer, warm golden harp, silky bowed strings, graceful frame drum dance pulse, airy wooden flute, lush cedar-and-ivory palace hall acoustics. Warm dignified male baritone storyteller blending lyrical courtly spoken prologue with opulent melodic singing and regal low male choir harmonies. Fragrant radiant elegance, crisp plucked shimmer, flowing processional sway.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, pop falsetto, cheap synth brass, wedding march organ, drum kit, dark horror drone, heavy distortion, crowd chatter
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician; set to Shoshannim. A Psalm of the sons of Korah. Maschil. A Song of loves. ("Shoshannim" evokes lilies—echoed subtly in fragrant palace textures.)
+- ASV Anchors: 17 verses; Elohistic ASV psalm (no Jehovah in ASV; faithfully uses O God / God / lord / King); Selah: None; key images preserved—tongue like a ready writer's pen, fairer than sons of men, sword and sharp arrows for truth/meekness/righteousness, throne forever and scepter of equity, oil of gladness, myrrh/aloes/cassia, ivory palaces and strings, queen in gold of Ophir, daughter leaving father's house, Tyre's gift, woven gold robes, sons made princes across the earth.
+- Suggested Settings: Variety Medium (42%), Style Influence High (80%), Weirdness Low-Medium (25%).
+- Vocal & Arrangement Arc: Intimate courtly spoken prologue over nimble harp blossoms into lush sung royal praise, glides gracefully through fragrant palace processional verses, and swells into a radiant generational choir finale.
+
+LYRICS
+[Intro]
+[Shimmering hammered dulcimer cascades in bright A Lydian over warm harp ripples and silky high viola; airy wooden flute floats like cedar incense]
+
+[Prologue - Spoken, lyrical courtly baritone, warm smiling cadence, delicate harp underneath]
+My heart overflows with a noble theme;
+I speak these crafted lines before the King.
+My tongue runs quick as a ready writer's pen—
+listen, while the lily-strings awake.
+
+[Verse 1 - Sung, graceful resonant baritone, silky strings and light swaying frame drum]
+You stand more fair than any child of earth,
+grace poured like honey on your royal lips;
+so buckle on your sword, you mighty one—
+your glory and your majesty at war!
+Ride forth for truth, for meekness, and for right,
+your arrows sharp inside the hearts of foes.
+
+[Chorus - Sung, lush regal baritone joined by warm low male choir, hammered dulcimer and full strings glow]
+Your throne, O God, endures forever and forever,
+a scepter straight and fair commands your reign;
+you love the right and turn from every evil,
+so God has poured the oil of gladness on your name!
+
+[Verse 2 - Sung, opulent flowing baritone, dancing frame drum and airy flute]
+Myrrh, aloes, cassia breathe from every robe;
+from ivory palaces the singing strings bring joy.
+Kings' daughters grace the court in shining lines;
+in gold of Ophir stands the queen beside your hand.
+
+[Bridge - Spoken turning tender sung counsel, bare harp and soft wooden flute]
+Hear me, O daughter, lean your ear and weigh this word:
+forget your ancient house, your father's gates behind you—
+the King delights in all your quiet beauty;
+he is your lord, bow low in glad devotion.
+Even the wealth of Tyre brings tributes to your door.
+
+[Verse 3 - Sung, celebratory sweeping baritone, swirling hammered dulcimer and joyous frame drum]
+Inside the hall the bride gleams rich with woven gold,
+led in embroidered robes with friends behind her feet;
+with laughter and rejoicing they cross the cedar floor,
+entering the palace where the royal banners meet.
+
+[Chorus - Sung, soaring radiant baritone, full warm male choir harmonies, bright Lydian string swell]
+Your throne, O God, endures forever and forever,
+a scepter straight and fair commands your reign;
+you love the right and turn from every evil,
+so God has poured the oil of gladness on your name!
+
+[Verse 4 - Chanted turning majestic sung blessing, wide reverberant court]
+Where once your fathers stood, your sons will rise as princes,
+crowned through every border of the earth.
+I bind your name to every coming generation,
+so nations lift their thanks for ages without end.
+
+[Outro]
+[Hammered dulcimer and harp weave a trailing golden cadence; silky strings sustain high A Lydian light while wooden flute sighs softly into incense stillness]
+
+[End]

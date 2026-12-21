@@ -1,0 +1,100 @@
+TITLE
+Psalm 031 — A Broken Vessel in the Fortress
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Clay-Vessel Refuge Ballad | 69 BPM | B Aeolian | Wounded solo viola and steady acoustic lute, soft deep bendir and warm low cello drone in a cracked stone fortress tower | Urgent sung plea, weathered spoken lament, warm swelling choral trust
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 69 BPM, B Aeolian mode, wounded solo viola melody over steady fingerpicked acoustic lute, warm low cello drone, soft deep bendir pulse, cracked stone fortress tower reverb. Weathered expressive male baritone storyteller joined by resonant low male choir harmonies. Intimate exhausted tension rising slowly into steadfast, battle-worn acoustic warmth and wide cathedral stillness.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, brass fanfare, crowd noise, clapping beat, abrupt cut, radio compression
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician. A Psalm of David.
+- ASV Anchors: 24 verses; 10 Jehovah references; 0 Selah; refuge & strong rock, hidden net, spirit committed to your hand, broad open place, wasted eyes and bones, broken clay vessel forgotten like the dead, terror on every side, times in your hand, shelter/pavilion from strife of tongues, courage for all who hope.
+- Suggested Settings: Variety 45%, Style Influence 75%, Weirdness 25% — keep the viola front and raw before letting the low choir widen the final third.
+- Vocal & Arrangement Arc: Opens with an urgent sung plea over lute and viola, drops into a weathered spoken-lament middle for the clay-vessel isolation, and blooms into warm choral resolve on the final pledge of courage.
+
+LYRICS
+[Intro]
+[Wounded solo viola sigh over stone fortress drone, gentle lute arpeggios, one deep bendir beat]
+
+[Verse 1 - Sung, urgent trembling baritone over lute and low cello]
+In you, Jehovah, I take my refuge,
+Never let me be stripped in shame.
+Bend your ear low, hurry to save—
+Be the strong rock and fortress wall.
+Pull me free from the hidden net;
+Into your hand I commit my spirit,
+You redeemed me, Jehovah, God of truth.
+
+[Verse 2 - Sung, hushed relief, viola softening with rising cello]
+I hate the chase for hollow idols;
+I trust in Jehovah alone.
+You saw my bruised and cornered hour,
+You set my feet in a wide, open plain.
+
+[Chorus - Sung, weathered baritone with low male drone harmonies]
+My times are in your hand, Jehovah,
+Let your steady face shine down on me.
+From the snare of whispering tongues,
+Hide me where the storm can never reach.
+
+[Verse 3 - Spoken, low gravelly confession over bare cello drone]
+Have mercy, Jehovah—I am wearing thin.
+My eyes waste dry with grief, my years drain out in sighs;
+My strength fails from my fault, my bones thin to dust.
+To neighbors I am scorn; old friends flee out on the road.
+Forgotten like a dead man out of mind,
+I lie like a shattered jar of clay.
+
+[Instrumental Break - Solo viola weeps one descending phrase into stone reverb]
+
+[Verse 4 - Chanted, low tense male unison, dread closing in]
+Terror rings on every side—
+Whispering crowds plot my breath.
+[Spoken - Fierce quiet turn over one bendir strike]
+Still I trust in you, Jehovah.
+I said it plain: You are my God.
+
+[Chorus - Sung, stronger baritone climbing with low male choir]
+My times are in your hand, Jehovah,
+Let your steady face shine down on me.
+From the snare of whispering tongues,
+Hide me where the storm can never reach.
+
+[Verse 5 - Chanted, stern cadence over pulsing bendir and low strings]
+Silence the lying lips that mock the just;
+Mute every proud and insolent mouth.
+Let the wicked fall quiet in Sheol.
+
+[Verse 6 - Sung, luminous expansion, lute quickens into warm daylight]
+How great the goodness you have stored
+For all who shelter under your shadow.
+In your covert you hide them from plotting men,
+A canopy safe from the strife of tongues.
+Blessed be Jehovah—in a besieged city
+His faithful love broke through like wonder.
+In panic I cried, I am cut off from your sight;
+Still you heard my desperate plea.
+
+[Chorus - Soaring baritone joined by deep male choir, wide stone reverb]
+My times are in your hand, Jehovah,
+Let your steady face shine down on me.
+From the snare of whispering tongues,
+Hide me where the storm can never reach.
+
+[Outro]
+[Sung gently into low choir unison, viola settles on an open fifth]
+Love Jehovah, all his faithful—
+He guards the true and pays the proud.
+[Spoken - Calm elder warmth over dying lute]
+Be strong. Let your heart take courage,
+All who wait in hope on Jehovah.
+[Viola harmonic and bendir fade into tower silence]
+
+[End]

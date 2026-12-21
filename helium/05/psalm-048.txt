@@ -1,0 +1,75 @@
+TITLE
+Psalm 048 — Walk Around Zion, Count Her Towers
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Watchtower-of-Zion City Hymn | 85 BPM | E Major | bright santur, soaring warm low brass, full strings, crisp processional bendir and ringing harp on sunlit white-stone ramparts | stately sung marvel, proud rhythmic march chant, circling tower chorus
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 85 BPM, E Major, bright hammered santur, soaring warm low brass, sweeping bowed strings, crisp processional bendir frame drum, ringing golden harp, sunlit white-stone rampart acoustics. Stately weathered male baritone blending reverent hymn melody, dramatic rhythmic chant, and calm spoken elder recitation with proud male choir refrain. Gleaming architectural grandeur, majestic stride.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, pop falsetto, synth pads, drum kit, murky dark mix, horror dissonance, cheerful ukulele, crowd chatter, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: A Song; a Psalm of the sons of Korah.
+- ASV Anchors: 14 verses; Jehovah count 2 (preserved 2 times—vv. 1, 8); Selah count 1 (after v. 8); key images preserved—great is Jehovah on his holy mountain, Mount Zion lofty joy of the whole earth on the far north, citadels as refuge, kings assembled saw and panicked like childbirth, east wind shattering ships of Tarshish, "as we heard so we have seen" in the city of Jehovah of hosts, temple lovingkindness, glad daughters of Judah, walk around Zion counting towers/ramparts/palaces for the next generation, guide even to death.
+- Suggested Settings: Variety Low-Medium (38%), Style Influence High (82%), Weirdness Low (22%).
+- Vocal & Arrangement Arc: Gleaming santur-and-brass processional opens into stately sung wonder, quickens to a rhythmic chant of fleeing kings and Tarshish ships, pauses at Selah inside temple walls, moves into a circling chorus and calm spoken elder handoff, then finishes with bright eternal triumph.
+
+LYRICS
+[Intro]
+[Bright hammered santur sparkles over a ringing E Major harp chord; warm low brass rises behind crisp processional bendir hits across high sunlit white-stone ramparts]
+
+[Verse 1 - Sung, stately proud baritone, full sweeping strings and gleaming santur]
+Great is Jehovah, and greatly to be praised,
+high in the city of our God, upon his sacred mountain!
+Lofty in beauty, the joy of all the earth—
+Mount Zion crowning the heights toward the north,
+the gleaming city of the mighty King!
+Inside her tall citadels, God has proved himself a shield.
+
+[Verse 2 - Chanted, dramatic rhythmic baritone, tight bendir march and sharp brass stabs]
+Look—the proud kings gathered, they marched past side by side;
+they lifted up their eyes to Zion's wall, and froze in shock!
+Panic struck their chests, they broke and fled away;
+trembling gripped them like a mother gasping in her pain—
+just as your fierce east wind rips apart the ships of Tarshish!
+
+[Verse 3 - Sung widening into deep male unison, luminous brass and ringing harp]
+What our ears once heard, our eyes have looked upon:
+in the city of Jehovah of hosts, in the city of our God,
+God sets her stones unshaken forever and forever!
+
+[Instrumental Interlude - Selah, crisp bendir rests while santur and solo harp echo warmly across pale courtyard arches]
+
+[Bridge - Sung, hushed reverent baritone, strings turn intimate as stepping inside the temple]
+Inside your temple, O God, we ponder all your lovingkindness;
+like your name, your praise runs out to earth's farthest shore.
+Your right hand overflows with pure unbending justice—
+let Mount Zion sing aloud, let Judah's daughters laugh with joy!
+
+[Chorus - Sung, grand processional baritone with broad male choir harmonies, bright santur, soaring brass, steady bendir]
+Walk around Zion, count every gleaming tower!
+Mark well her ramparts, trace her palaces of white!
+Tell it to the children rising after us tonight—
+this God is our God forever, our guide into the dark of death!
+
+[Verse 4 - Spoken turning solemn half-sung vow, weathered storyteller baritone walking the ramparts, crisp march slowing to monumental breadth]
+Pass your hand along the bastions, point out the gates that stood,
+name every stone where terror shattered at her crest;
+so the coming generation remembers who kept watch—
+not spears along the parapet, but the King who stayed inside.
+
+[Chorus - Sung, radiant peak baritone and thunderous warm male choir, full orchestral folk bloom]
+Walk around Zion, count every gleaming tower!
+Mark well her ramparts, trace her palaces of white!
+Tell it to the children rising after us tonight—
+this God is our God forever, our guide into the dark of death!
+
+[Outro]
+[Santur and harp chime an ascending white-stone cadence; warm low brass holds a proud final E Major fifth fading clean across sunlit air]
+
+[End]

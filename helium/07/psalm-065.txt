@@ -1,0 +1,77 @@
+TITLE
+Psalm 065 — The Valleys Shout and Sing
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Silence-and-Harvest Valley Hymn | 79 BPM | G Major | Flowing harp rain-patterns, rich warm orchestral strings, rolling celebratory bendir, lively acoustic lute; wet emerald terraced hills in spring | Hushed awe-filled intro, lush golden sung verses, joyful leaping harvest chorus
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk hymn, 79 BPM, G Major, flowing arpeggiated harp rain-patterns, rich warm sweeping orchestral strings, lively plucked acoustic lute, rolling celebratory bendir frame drum, expansive open terraced-valley reverb after spring rain. Warm weathered male baritone moving from hushed reverent intro to golden sung verses and joyful full-voiced harvest chorus with warm low male harmonies.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar, dark dissonant horror drone, auto-tune, female lead vocal, harsh distortion, synth pop brass, sluggish funeral dirge
+
+OPTIONAL NOTES
+- ASV Superscription: For the Chief Musician. A Psalm. A song of David.
+- ASV Anchors: 13 verses; Elohistic ASV psalm (0 occurrences of Jehovah — preserves "O God" faithfully); no Selah; imagery: praise waiting in Zion, hearer of prayer, sins forgiven, blessed dwellers in holy courts, awesome answers, confidence of distant seas, mountains fixed by strength, roaring waves and nations stilled, morning and evening rejoicing, full river of God, furrows drenched, year crowned with goodness, tracks dripping abundance, hills belted with joy, valleys robed in grain shouting and singing.
+- Suggested Settings: Variety 45%, Style Influence 75%, Weirdness 20%
+- Vocal & Arrangement Arc: Hushed awe-filled spoken Zion stillness blooms via raindrop harp into warm golden sung verses, rises in grandeur over roaring seas and mountains, and erupts into a lush leaping harvest chorus.
+
+LYRICS
+[Intro]
+[Delicate harp ripples downward like warm spring rain on leaves, soft bowed string warmth swells beneath distant valley birdsong breeze]
+
+[Spoken Intro - Hushed reverent baritone, awe-filled stillness over single lute harmonics]
+Praise waits for you, O God, in Zion—
+Where quiet vows are kept, and all flesh comes to the One who hears prayer.
+
+[Verse 1 - Sung warmly, tender grateful baritone, flowing harp and lush low strings]
+When our sins pile high and press us flat,
+You step forward and wipe the debt away.
+Blessed are the ones you draw right into your courts,
+Seated and filled with the goodness of your house.
+With awesome deeds of justice you answer us, O God—
+The hope of the farthest corners of the earth,
+And the anchor of ships out beyond the sea.
+
+[Verse 2 - Chanted into Sung, noble rising baritone, rolling bendir building like distant surf]
+You strap strength round the shoulders of the mountains
+And pin their roots deep in the stone.
+You hush the roar of the booming ocean,
+The thunder of waves, and the clamor of crowds.
+Far off at the rim of the world, they tremble at your signs—
+You make the dawn gate and the sunset gate
+Burst right out in song!
+
+[Chorus - Sung, joyful leaping baritone joined by warm golden male choir, full orchestral bloom]
+You crown the year with your goodness!
+Your footsteps drip with rain and abundance!
+The hills are belted round with joy,
+The valleys robed in waves of grain—
+They shout for joy, yes, they sing!
+
+[Verse 3 - Sung lyrically, dancing lute and harp rain-patterns over steady joyful bendir]
+You visit the soil and soak it through;
+The river of God runs full to the brim.
+You drench every furrow, level every ridge,
+Soften the clods with spring showers,
+And bless every blade pushing into the sun.
+Even the wilderness pastures drip with plenty—
+Meadows wear thick white coats of flocks.
+
+[Chorus - Sung, triumphant soaring baritone and full low male choir, luminous wide valley reverb]
+You crown the year with your goodness!
+Your footsteps drip with rain and abundance!
+The hills are belted round with joy,
+The valleys robed in waves of grain—
+They shout for joy, yes, they sing!
+
+[Outro]
+[Sung softly, rolling bendir slows while harp rain sparkles and rich strings resolve on a glowing G major chord]
+Morning sings.
+Evening sings.
+Every valley shouts and sings.
+
+[End]

@@ -1,0 +1,99 @@
+TITLE
+Psalm 034 — Taste and See at the Cave Mouth
+
+MODEL
+Suno v6.1
+
+SUB-VIBE
+Cave-of-Adullam Taste-and-See | 80 BPM | E Major | Warm plucked oud and gentle bowed viola, marching campfire frame drum and soft flute at a firelit limestone cavern mouth | Inviting spoken counsel, warm storytelling sung verses, communal chant refrain
+
+STYLE PROMPT
+Ancient-cinematic orchestral folk, 80 BPM, E Major, warm plucked oud melody and gentle bowed viola, soft wooden bamboo flute counterlines, steady marching campfire frame drum, firelit limestone cavern mouth acoustics. Warm weathered male baritone storyteller moving from inviting fireside spoken counsel into generous sung verses and communal low male chant refrains. Humble brotherhood, glowing ember warmth, steady acoustic hope.
+
+EXCLUDE STYLES
+modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, orchestral bombast, harsh metal drums, crowd noise, clapping pop beat, fade out
+
+OPTIONAL NOTES
+- ASV Superscription: A Psalm of David; when he changed his behavior before Abimelech, who drove him away, and he departed.
+- ASV Anchors: 22 verses; 16 Jehovah references; 0 Selah; fleeing Abimelech into freedom, bless at all times, radiant faces, this poor man cried, angel of Jehovah encamping, taste and see, young lions hungry, gather children/guard tongue/pursue peace, near to brokenhearted, bones kept unbroken, redeems his servants.
+- Suggested Settings: Variety 46%, Style Influence 74%, Weirdness 20% — keep the limestone cavern warmth cozy and crackle-clean so the flute and oud sit right beside the baritone.
+- Vocal & Arrangement Arc: Brief whispered spoken intro honoring the superscription, breaking into warm storytelling sung verses, a communal campfire chant chorus, inviting elder spoken counsel, and a steady redeemed close.
+
+LYRICS
+[Intro]
+[Soft bamboo flute and plucked oud echo gently in firelit limestone]
+[Spoken - Low whisper, exhausted relief]
+Driven from Abimelech's gate, feigning madness to survive—
+Beyond the walls, inside this cave, we breathe free.
+
+[Verse 1 - Sung, warm grateful baritone over oud and campfire drum]
+I will bless Jehovah in every season,
+His praise stays steady on my mouth.
+My soul boasts only in Jehovah;
+The meek hear it and lift their heads.
+Come magnify Jehovah here beside me,
+Let all our voices raise his name as one.
+
+[Verse 2 - Sung, intimate campfire storytelling with gentle viola]
+I sought Jehovah and he answered quickly,
+Stripping the terror from my chest.
+They looked to him and grew radiant;
+No shadow of shame could dim their eyes.
+This poor man cried—Jehovah heard,
+And pulled him clear of every storm.
+
+[Chorus - Chanted and sung, warm communal male unison around the fire]
+Oh taste and see that Jehovah is good,
+Blessed is the one who hides inside his walls!
+The angel of Jehovah camps around us,
+No enemy outlasts the guard he sets.
+
+[Verse 3 - Sung, earthy warmth, soft flute above walking bendir]
+Revere Jehovah, all his gathered faithful—
+Who fears him never lacks for bread.
+The young lions roam and ache with hunger;
+Who seek Jehovah want no good.
+
+[Verse 4 - Spoken, inviting elder counsel over bare oud]
+Come close, my children, while the embers glow—
+Learn what it means to walk in awe.
+Want long bright days to taste what is good?
+Guard your tongue from malice and deceit;
+Turn away from harm and practice mercy;
+Hunt down peace, and chase it hard.
+
+[Chorus - Chanted and sung, fuller brotherhood harmonies and viola]
+Oh taste and see that Jehovah is good,
+Blessed is the one who hides inside his walls!
+The angel of Jehovah camps around us,
+No enemy outlasts the guard he sets.
+
+[Verse 5 - Sung, tender hushed reverence, drum softens under viola]
+Jehovah's eyes rest on the righteous,
+His ears bend open to their cry;
+His face sets hard against the wicked.
+He pulls in close beside the broken heart,
+And saves the spirit crushed to dust.
+
+[Instrumental Interlude - Flute and oud trade a hopeful firelit refrain]
+
+[Verse 6 - Sung, steady rising triumph in cavern warmth]
+Thick are the troubles on the faithful,
+Yet Jehovah lifts them out of all.
+He guards every bone within their frame;
+Not even one breaks in the fall.
+Evil itself will slay the wicked.
+
+[Chorus - Chanted and sung, full male choir lifting past the cave mouth]
+Oh taste and see that Jehovah is good,
+Blessed is the one who hides inside his walls!
+The angel of Jehovah camps around us,
+No enemy outlasts the guard he sets.
+
+[Outro]
+[Sung softly, steady baritone closing the circle]
+Jehovah redeems his servants' breath;
+None who hide in him will stand condemned.
+[Flute holds E major as oud and drum fade into embers]
+
+[End]
