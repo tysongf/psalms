@@ -5,19 +5,19 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Clay-Vessel Refuge Ballad | 69 BPM | B Aeolian | Wounded solo viola and steady acoustic lute, soft deep bendir and warm low cello drone in a cracked stone fortress tower | Urgent sung plea, weathered spoken lament, warm swelling choral trust
+Clay-Vessel Refuge Ballad | 69 BPM | B Aeolian | Wounded solo viola and steady acoustic lute, soft deep bendir and warm low cello drone in a cracked stone fortress tower | Urgent sung plea, weathered sung lament, warm swelling choral trust
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 69 BPM, B Aeolian mode, wounded solo viola melody over steady fingerpicked acoustic lute, warm low cello drone, soft deep bendir pulse, cracked stone fortress tower reverb. Weathered expressive male baritone storyteller joined by resonant low male choir harmonies. Intimate exhausted tension rising slowly into steadfast, battle-worn acoustic warmth and wide cathedral stillness.
+Ancient-cinematic orchestral folk, 69 BPM, B Aeolian mode, wounded solo viola melody over steady fingerpicked acoustic lute, warm low cello drone, soft deep bendir pulse, cracked stone fortress tower reverb. Weathered expressive male baritone joined by resonant low male choir harmonies. Intimate exhausted tension rising slowly into steadfast, battle-worn acoustic warmth and wide cathedral stillness. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, brass fanfare, crowd noise, clapping beat, abrupt cut, radio compression
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, brass fanfare, crowd noise, clapping beat, abrupt cut, radio compression
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of David.
 - ASV Anchors: 24 verses; 10 Jehovah references; 0 Selah; refuge & strong rock, hidden net, spirit committed to your hand, broad open place, wasted eyes and bones, broken clay vessel forgotten like the dead, terror on every side, times in your hand, shelter/pavilion from strife of tongues, courage for all who hope.
-- Suggested Settings: Variety 45%, Style Influence 75%, Weirdness 25% — keep the viola front and raw before letting the low choir widen the final third.
-- Vocal & Arrangement Arc: Opens with an urgent sung plea over lute and viola, drops into a weathered spoken-lament middle for the clay-vessel isolation, and blooms into warm choral resolve on the final pledge of courage.
+- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 25%. Keep the viola front and raw before letting the low choir widen the final third.
+- Vocal & Arrangement Arc: Opens with an urgent sung plea over lute and viola, drops into a weathered sung-lament middle for the clay-vessel isolation, and blooms into warm choral resolve on the final pledge of courage.
 
 LYRICS
 [Intro]
@@ -44,7 +44,7 @@ Let your steady face shine down on me.
 From the snare of whispering tongues,
 Hide me where the storm can never reach.
 
-[Verse 3 - Spoken, low gravelly confession over bare cello drone]
+[Verse 3 - Sung, low gravelly confession over bare cello drone]
 Have mercy, Jehovah—I am wearing thin.
 My eyes waste dry with grief, my years drain out in sighs;
 My strength fails from my fault, my bones thin to dust.
@@ -54,10 +54,10 @@ I lie like a shattered jar of clay.
 
 [Instrumental Break - Solo viola weeps one descending phrase into stone reverb]
 
-[Verse 4 - Chanted, low tense male unison, dread closing in]
+[Verse 4 - Sung chant, low tense male unison, dread closing in]
 Terror rings on every side—
 Whispering crowds plot my breath.
-[Spoken - Fierce quiet turn over one bendir strike]
+[Sung - Fierce quiet turn over one bendir strike]
 Still I trust in you, Jehovah.
 I said it plain: You are my God.
 
@@ -67,7 +67,7 @@ Let your steady face shine down on me.
 From the snare of whispering tongues,
 Hide me where the storm can never reach.
 
-[Verse 5 - Chanted, stern cadence over pulsing bendir and low strings]
+[Verse 5 - Sung chant, stern cadence over pulsing bendir and low strings]
 Silence the lying lips that mock the just;
 Mute every proud and insolent mouth.
 Let the wicked fall quiet in Sheol.
@@ -92,7 +92,7 @@ Hide me where the storm can never reach.
 [Sung gently into low choir unison, viola settles on an open fifth]
 Love Jehovah, all his faithful—
 He guards the true and pays the proud.
-[Spoken - Calm elder warmth over dying lute]
+[Sung - Calm elder warmth over dying lute]
 Be strong. Let your heart take courage,
 All who wait in hope on Jehovah.
 [Viola harmonic and bendir fade into tower silence]

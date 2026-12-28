@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Tents-of-Kedar Pilgrim's Sigh | 62 BPM | E Phrygian | Lone weathered oud, sharp aching viola, quiet slow footsteps frame drum, faint low drone in a smoky hostile border camp at dusk | Weary spoken distress, sharp warning chant, yearning peace-seeking sung close
+Tents-of-Kedar Pilgrim's Sigh | 62 BPM | E Phrygian | Lone weathered oud, sharp aching viola, quiet slow footsteps frame drum, faint low drone in a smoky hostile border camp at dusk | Weary sung distress, sharp warning chant, yearning peace-seeking sung close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk pilgrim lament, 62 BPM, E Phrygian, lone weathered oud and sharp aching bowed viola lead, quiet slow footsteps frame drum pulse, faint low wind drone, smoky hostile border camp acoustic space at dusk, single weathered expressive male baritone storyteller with sparse hushed low male chant harmonies, homesick weary tension turning toward the first step on the road.
+Ancient-cinematic orchestral folk pilgrim lament, 62 BPM, E Phrygian, lone weathered oud and sharp aching bowed viola lead, quiet slow footsteps frame drum pulse, faint low wind drone, smoky hostile border camp acoustic space at dusk, single weathered expressive male baritone with sparse hushed low male chant harmonies, homesick weary tension turning toward the first step on the road. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, joyful festival drums, brass fanfare, polished pop sheen
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, joyful festival drums, brass fanfare, polished pop sheen
 
 OPTIONAL NOTES
 - ASV Superscription: A Song of Ascents.
 - ASV Anchors: 7 verses; Jehovah=2; Selah=0; opening Song of Ascents; preserves distress crying to Jehovah, rescue from lying lips and deceitful tongue, sharp arrows of the mighty and hot juniper coals, woe of living in Meshech and tents of Kedar, long dwelling with haters of peace, "I am for peace, when I speak they are for war."
-- Suggested Settings: Variety 40%, Style Influence 75%, Weirdness 35% — hold back orchestration intentionally so this opening ascent feels smoky, spare, and aching for Jerusalem's road ahead.
-- Vocal & Arrangement Arc: Weary whispered superscription and distressed spoken prayer sharpening into a bitter warning chant on juniper coals, ending with a fragile yearning sung sigh of peace.
+- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 35%. Hold back orchestration intentionally so this opening ascent feels smoky, spare, and aching for Jerusalem's road ahead.
+- Vocal & Arrangement Arc: Weary hushed superscription and distressed sung prayer sharpening into a bitter warning chant on juniper coals, ending with a fragile yearning sung sigh of peace.
 
 LYRICS
 [Intro]
 [Instrumental - A lone weathered oud picks a sparse E Phrygian phrase over faint dusty wind drone and slow solitary footsteps tapped on a muted frame drum]
 
-[Spoken - Hushed weary baritone, dusk smoke in the throat, raw borderland stillness]
+[Sung - Hushed weary baritone, dusk smoke in the throat, raw borderland stillness]
 A Song of Ascents.
 My first step out of the valley of smoke.
 In my distress I cried aloud to Jehovah —
@@ -64,7 +64,7 @@ Woe is me, trapped long among the tents of Kedar,
 a stranger breathing ash inside Meshech!
 
 [Outro]
-[Spoken - Quiet resolute baritone, single slow footstep drum fading into rising darkness]
+[Sung - Quiet resolute baritone, single slow footstep drum fading into rising darkness]
 I am for peace.
 O Jehovah, hear me... as I take the first step home.
 

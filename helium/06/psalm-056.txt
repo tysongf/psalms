@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Tears-in-a-Bottle Marching Trust | 78 BPM | E Aeolian | Warm driving oud ostinato, resolute cello, steady walking bendir, soft ringing harp, misty border road beneath iron skies | Low anxious spoken verses, firm repeated sung chorus, grateful closing vow
+Tears-in-a-Bottle Marching Trust | 78 BPM | E Aeolian | Warm driving oud ostinato, resolute cello, steady walking bendir, soft ringing harp, misty border road beneath iron skies | Low anxious sung verses, firm repeated sung chorus, grateful closing vow
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 78 BPM, E Aeolian, warm driving plucked oud ostinato, resolute bowed cello melody, steady walking bendir drum pulse, soft ringing harp arpeggios, weathered male baritone storyteller with understated low male harmony, misty border-road open stone acoustics beneath low iron skies. Hunted forward momentum turning stubbornly steady, resolute, and quietly luminous toward the close.
+Ancient-cinematic orchestral folk, 78 BPM, E Aeolian, warm driving plucked oud ostinato, resolute bowed cello melody, steady walking bendir drum pulse, soft ringing harp arpeggios, weathered male baritone with understated low male harmony, misty border-road open stone acoustics beneath low iron skies. Hunted forward momentum turning stubbornly steady, resolute, and quietly luminous toward the close. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, arena rock drums, bright brass fanfare, crowd noise, clapping beat, glossy pop mix, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, arena rock drums, bright brass fanfare, crowd noise, clapping beat, glossy pop mix, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; set to Jonath elem rehokim. A Psalm of David. Michtam: when the Philistines took him in Gath.
 - ASV Anchors: 13 verses; Jehovah count 1 (preserved faithfully in the second refrain echoing v.10); Selah count 0; preserves Philistine capture in Gath (Jonath elem rehokim — silent dove of far-off places), enemies trampling all day, twisting words, tracking every step, numbering wanderings, tears in your bottle and written in your book, "What can flesh/man do to me?", thank-offerings, and walking in the light of the living.
-- Suggested Settings: Variety 46%, Style Influence 75%, Weirdness 29%.
-- Vocal & Arrangement Arc: Opens in low hunted spoken tension along a wet border road, locks straight into a stubborn marching chorus over driving oud and bendir, melts tenderly at the bottle-of-tears verse, and marches onward praising both God and Jehovah into living light.
+- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 29%.
+- Vocal & Arrangement Arc: Opens in low hunted sung tension along a wet border road, locks straight into a stubborn marching chorus over driving oud and bendir, melts tenderly at the bottle-of-tears verse, and marches onward praising both God and Jehovah into living light.
 
 LYRICS
 [Intro]
 [Steady walking bendir pulse emerging through misty wind, warm driving oud ostinato locked in E Aeolian, low cello bowing an unhurried minor fifth]
 
-[Spoken - Low anxious baritone, glancing over a shoulder at Gath's iron gate]
+[Sung - Low anxious baritone, glancing over a shoulder at Gath's iron gate]
 Captured inside the enemies' city.
 A silent dove pinned far from home —
 footsteps behind me in every lane.
@@ -75,7 +75,7 @@ so I may keep walking in front of God
 inside the light of the living.
 
 [Outro]
-[Sung softly into spoken cadence - Calm resolute baritone over steady walking bendir fading into distance]
+[Sung softly, opening into melody - Calm resolute baritone over steady walking bendir fading into distance]
 My tears are in your book.
 My feet stand in the light of the living.
 [Driving oud repeats twice softly, resolving on an open E ringing string]

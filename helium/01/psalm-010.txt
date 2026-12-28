@@ -5,31 +5,31 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Hidden-Face Night Vigil | 66 BPM | C Minor | low bowed contrabass drone and austere oud in a shadowed alley and deserted courtyard | raw quiet spoken indictment, brooding chant, resolute final sung prayer
+Hidden-Face Night Vigil | 66 BPM | C Minor | low bowed contrabass drone and austere oud in a shadowed alley and deserted courtyard | raw quiet sung indictment, brooding chant, resolute final sung prayer
 
 STYLE PROMPT
-ancient-cinematic orchestral folk vigil, 66 BPM, C Minor, deep bowed contrabass drone, stark austere plucked oud, irregular muted frame drum pulse, distant weeping cello sigh, weathered raw male baritone storyteller, brooding hushed male unison chant, shadowed stone alley and deserted courtyard acoustics, uneasy nocturnal indignation resolving into steadfast hushed faith
+ancient-cinematic orchestral folk vigil, 66 BPM, C Minor, deep bowed contrabass drone, stark austere plucked oud, irregular muted frame drum pulse, distant weeping cello sigh, weathered raw male baritone, brooding hushed male unison chant, shadowed stone alley and deserted courtyard acoustics, uneasy nocturnal indignation resolving into steadfast hushed faith. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fast joyful drums, brass fanfare, fade out, crowd noise
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fast joyful drums, brass fanfare, fade out, crowd noise
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 18 verses (tightly distilled); Jehovah count 5 (ASV=5); Selah none; preserves standing far off and hidden face, wicked boasting there is no God, mouth of curses, village ambush and lion crouching in covert with net, break the arm of the wicked, orphan's helper, Jehovah is King forever, steady heart of the meek, mortal of dust terrifying no more.
-- Suggested Settings: Variety 28%, Style Influence 82%, Weirdness 26% (Suno v6.1, moody shadows and irregular drum tension)
-- Vocal & Arrangement Arc: Stark whispered accusation over contrabass darkness giving way to a brooding rhythmic chant of alley ambush, rising through an urgent plea into a quiet, unshakeable sung proclamation of justice for the meek.
+- Suggested Settings: Variety 0 (Off), Style Influence 82%, Weirdness 26% (Suno v6.1, moody shadows and irregular drum tension)
+- Vocal & Arrangement Arc: Stark hushed accusation over contrabass darkness giving way to a brooding rhythmic chant of alley ambush, rising through an urgent plea into a quiet, unshakeable sung proclamation of justice for the meek.
 
 LYRICS
 [Intro]
 [Instrumental - Low bowed contrabass drags heavy across dark stone, austere oud plucks lonely minor intervals beside an irregular muted frame drum]
 
-[Verse 1 - Spoken, raw hushed wounded baritone, deserted courtyard silence between phrases]
+[Verse 1 - Sung, raw hushed wounded baritone, deserted courtyard silence between phrases]
 Why do you stand so far off, Jehovah?
 Why hide your face when trouble locks the door?
 In blazing pride the wicked hunt down the poor;
 Catch them inside the traps they laid themselves.
 
-[Verse 2 - Chanted, brooding gravelly male unison, creeping uneven frame drum]
+[Verse 2 - Sung chant, brooding gravelly male unison, creeping uneven frame drum]
 The wicked boasts of every dark appetite;
 The greedy sneers and spits upon Jehovah.
 Head tilted high, he tells himself: God never calls it in.
@@ -37,7 +37,7 @@ Every thought inside his skull repeats: there is no God.
 He whispers in his chest, I will never be shaken—
 From generation to generation, trouble cannot touch me.
 
-[Verse 3 - Chanted, tighter darker cadence, stark oud ostinato and anxious low cello]
+[Verse 3 - Sung chant, tighter darker cadence, stark oud ostinato and anxious low cello]
 Under his tongue sit venom, curses, and lies.
 He waits inside the dark folds of the village;
 Where nobody watches, he strikes the innocent down.
@@ -52,7 +52,7 @@ Do not forget the poor left in the dark.
 Why should the wicked sneer at God
 And swear you will never answer?
 
-[Verse 4 - Spoken-Sung, quiet fierce turning point, cello softens into steady resolve]
+[Verse 4 - Sung, quiet fierce turning point, cello softens into steady resolve]
 Yet you have seen it.
 You hold every bruise, every sneer, weighed in your hand.
 The helpless hand their breath straight into yours;

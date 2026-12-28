@@ -8,15 +8,15 @@ SUB-VIBE
 Shining-Face Round-Dance Blessing | 95 BPM | D Major | Lively melodic wooden flute, sparkling lyre, dancing syncopated daf, upbeat bowed viola; open harvest threshing floor at golden hour | Warm benedictory sung refrain, joyful spinning folk-chant verses
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk round-dance, 95 BPM, D Major, lively melodic wooden flute, sparkling plucked lyre, dancing syncopated daf frame drum, upbeat warm bowed viola, golden-hour open threshing-floor natural reverb. Warm weathered male baritone shifting between radiant benedictory sung refrains and joyful circular folk-chant verses with welcoming low male choir echoes, communal and sunlit.
+Ancient-cinematic orchestral folk round-dance, 95 BPM, D Major, lively melodic wooden flute, sparkling plucked lyre, dancing syncopated daf frame drum, upbeat warm bowed viola, golden-hour open threshing-floor natural reverb. Warm weathered male baritone shifting between radiant benedictory sung refrains and joyful circular folk-chant verses with welcoming low male choir echoes, communal and sunlit. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar, dark horror drone, auto-tune, female lead vocal, sluggish funeral pace, heavy distortion, synth arpeggios, arena rock drums
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, dark horror drone, auto-tune, female lead vocal, sluggish funeral pace, heavy distortion, synth arpeggios, arena rock drums
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; on stringed instruments. A Psalm, a song.
 - ASV Anchors: 7 verses; Elohistic ASV psalm (0 occurrences of Jehovah — preserves "God" and "O God" faithfully); Selah at v. 1 and v. 4; imagery: priestly face-shining benediction, way known across earth, repeating call "Let the peoples praise you, O God", nations glad because of just judgment, harvest yielded, all ends of earth revering God.
-- Suggested Settings: Variety 45%, Style Influence 75%, Weirdness 20%
+- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 20%
 - Vocal & Arrangement Arc: Warm golden benediction pauses on two rhythmic Selah breaths, spinning into joyful circular folk-chant verses and antiphonal male-choir refrains across the harvest floor before settling in glowing peace.
 
 LYRICS
@@ -38,7 +38,7 @@ Will hear what mercy you have set in motion.
 [Chorus - Sung, radiant communal baritone with warm echoing male choir, wide round-dance joy]
 Let the peoples praise you, O God!
 Let all the peoples praise you!
-[Male Choir - Echo]
+[Male Choir - Sung, Echo]
 Every voice, every tongue—let them praise you!
 Let the nations break out laughing and sing!
 
@@ -53,7 +53,7 @@ The whole world breathes easy under righteous hands.
 [Chorus - Sung, soaring radiant baritone and full low male choir, clapping daf pulse driving joy]
 Let the peoples praise you, O God!
 Let all the peoples praise you!
-[Male Choir - Echo]
+[Male Choir - Sung, Echo]
 Every voice, every tongue—let them praise you!
 Let the nations break out laughing and sing!
 

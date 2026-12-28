@@ -8,15 +8,15 @@ SUB-VIBE
 Cornerstone Gate Processional | 100 BPM | G Major | Bold brass horns, joyful oud, triumphant bowed orchestra, propulsive festival frame drums, bright cymbals at massive sunlit eastern city gates | Antiphonal call-and-response chant, bold defiant sung bridge, ringing Cornerstone chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk festival anthem, 100 BPM, G Major, bold brass horns and joyful rhythmic oud lead, triumphant bowed string orchestra, propulsive festival frame drums and bright bronze cymbals, massive sunlit eastern city gate reverb, single weathered expressive male baritone storyteller leading antiphonal low male chant choir, joyous defiant climax.
+Ancient-cinematic orchestral folk festival anthem, 100 BPM, G Major, bold brass horns and joyful rhythmic oud lead, triumphant bowed string orchestra, propulsive festival frame drums and bright bronze cymbals, massive sunlit eastern city gate reverb, single weathered expressive male baritone leading antiphonal low male chant choir, joyous defiant climax. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, sleepy ambient pad, murky mix, modern drum kit
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, sleepy ambient pad, murky mix, modern drum kit
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 29 verses; Jehovah=28; Selah=0; grand finale of the Egyptian Hallel; preserves enduring steadfast love refrain (Israel/Aaron/all who fear him), wide place after distress, refuge over princes, swarmed like bees/quenched like thorn-fire, strength and song, right hand doing valiantly, "I shall not die but live", gates of righteousness, rejected stone turned cornerstone, "This is the day Jehovah has made", Hosanna ("Save now"), cords to the altar horns.
-- Suggested Settings: Variety 45%, Style Influence 80%, Weirdness 25% — lock the propulsive festival groove and antiphonal choir cleanly so every gate-call rings out wide in sunlight.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 25%. Lock the propulsive festival groove and antiphonal choir cleanly so every gate-call rings out wide in sunlight.
 - Vocal & Arrangement Arc: Joyful antiphonal call-and-response opening driving into a fierce defiant battle bridge, opening wide through sunlit righteous gates into the ringing Cornerstone anthem.
 
 LYRICS
@@ -25,13 +25,13 @@ LYRICS
 
 [Chant - Antiphonal call-and-response, weathered baritone answered by booming male choir]
 Oh give thanks to Jehovah, for he is good!
-[Male Choir - Thunderous response]
+[Male Choir - Sung, Thunderous response]
 His steadfast love endures forever!
 Let Israel say it loud! Let Aaron's house declare!
-[Male Choir - Thunderous response]
+[Male Choir - Sung, Thunderous response]
 His steadfast love endures forever!
 All who fear Jehovah, shout it through the gate!
-[Male Choir - Thunderous response]
+[Male Choir - Sung, Thunderous response]
 His steadfast love endures forever!
 
 [Verse 1 - Striding joyous baritone, dancing oud and steady festival drums]
@@ -48,7 +48,7 @@ They flared like burning thorns, then vanished into smoke!
 In the name of Jehovah I cut them down!
 They shoved hard to bring me crashing to the dust,
 but Jehovah caught my shoulders — he is my strength and song!
-[Spoken - Fierce triumphant baritone, horns roaring behind]
+[Sung - Fierce triumphant baritone, horns roaring behind]
 I will not die! I will live,
 and tell every living soul the works of Jehovah!
 He disciplined me hard, yet never handed me to death!
@@ -78,7 +78,7 @@ This is the day Jehovah has made —
 rejoice and be glad in it!
 
 [Outro]
-[Chanted - Full joyful choir slowing into triumphant golden brass sustain and crisp final cymbal ring]
+[Sung chant - Full joyful choir slowing into triumphant golden brass sustain and crisp final cymbal ring]
 Oh give thanks to Jehovah, for he is good!
 His steadfast love endures forever!
 Forever!

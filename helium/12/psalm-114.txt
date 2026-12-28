@@ -5,19 +5,19 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Fleeing-Sea Skipping-Hills Ode | 109 BPM | G Phrygian Dominant | Galloping wild frame drums, leaping flute, fierce bowed strings, sharp pizzicato sparks, blasting ancient horns over split red sea and shaking limestone hills | Dramatic teasing spoken questions, exhilarating leaping chant, thunderous earth-tremble close
+Fleeing-Sea Skipping-Hills Ode | 109 BPM | G Phrygian Dominant | Galloping wild frame drums, leaping flute, fierce bowed strings, sharp pizzicato sparks, blasting ancient horns over split red sea and shaking limestone hills | Dramatic teasing sung questions, exhilarating leaping chant, thunderous earth-tremble close
 
 STYLE PROMPT
-Wild ancient-cinematic orchestral folk ode, 109 BPM, G Phrygian Dominant, galloping frame drums and fierce bowed strings lead, leaping reed flute, sharp pizzicato string sparks, blasting ancient ram horns, raw cavernous acoustic space of parted sea walls and shaking limestone hills, single weathered expressive male baritone storyteller with feral male chant chorus, kinetic mythic wonder and electric ecstatic energy.
+Wild ancient-cinematic orchestral folk ode, 109 BPM, G Phrygian Dominant, galloping frame drums and fierce bowed strings lead, leaping reed flute, sharp pizzicato string sparks, blasting ancient ram horns, raw cavernous acoustic space of parted sea walls and shaking limestone hills, single weathered expressive male baritone with feral male chant chorus, kinetic mythic wonder and electric ecstatic energy. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, sleepy ambient pad, smooth jazz, sterile quantization
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, sleepy ambient pad, smooth jazz, sterile quantization
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 8 verses; Jehovah=0 (Elohistic / God-of-Jacob ode — Jehovah intentionally absent, faithful to ASV phrasing "Lord" and "God of Jacob"); Selah=0; preserves Israel leaving Egypt and a foreign-tongued people, Judah as sanctuary, sea fleeing, Jordan driven back, mountains skipping like rams and hills like lambs, mocking interrogations, trembling earth, rock turned to pool and flint to fountain.
-- Suggested Settings: Variety 65%, Style Influence 70%, Weirdness 55% — use Suno v6.1-wild to let the frame drums gallop, strings leap pizzicato, and horns tear open the stone canyons.
-- Vocal & Arrangement Arc: Kinetic leaping chant launching out of Egypt into grinning, teasing spoken questions at the sea and hills, detonating into a thunderous earth-tremble hymn to the God of Jacob.
+- Suggested Settings: Variety 0 (Off), Style Influence 70%, Weirdness 55%. Use Suno v6.1-wild to let the frame drums gallop, strings leap pizzicato, and horns tear open the stone canyons.
+- Vocal & Arrangement Arc: Kinetic leaping chant launching out of Egypt into grinning, teasing sung questions at the sea and hills, detonating into a thunderous earth-tremble hymn to the God of Jacob.
 
 LYRICS
 [Intro]
@@ -35,7 +35,7 @@ The Jordan spun hard back toward its source!
 The tall mountains kicked up and skipped like rams!
 The little hills bounced like young lambs!
 
-[Spoken - Grinning theatrical weathered baritone, teasing dramatic questions, sudden sparse pizzicato]
+[Sung - Grinning theatrical weathered baritone, teasing dramatic questions, sudden sparse pizzicato]
 Wait now — hold the waves!
 What is wrong with you, O sea, that you run away?
 Why are you turning tail, wild Jordan?
@@ -50,10 +50,10 @@ turns dry flint stone into a leaping fountain!
 
 [Instrumental Break - Feral frame-drum stampede, screeching bow slashes, frantic flute leaps and brazen horn calls answering across cliffs]
 
-[Spoken to Chanted - Rising breathless intensity, drums tightening like thunder underground]
+[Sung, rising into chant - Rising breathless intensity, drums tightening like thunder underground]
 Did you think the stone would stay quiet?
 Did you think the tide could lock the door?
-[Male Choir - Shouted rhythmic chant]
+[Male Choir - Sung, Shouted rhythmic chant]
 The sea saw! The sea fled!
 The Jordan rolled back!
 The mountains shook loose!
@@ -65,7 +65,7 @@ He cracks the hard rock open to a rushing pool,
 turns dry flint stone into a leaping fountain!
 
 [Outro]
-[Chanted then Spoken - Drums drop off a cliff into echoing stone drips and shimmering water-like harp over a dying horn rumble]
+[Chanted then Sung - Drums drop off a cliff into echoing stone drips and shimmering water-like harp over a dying horn rumble]
 Rock into pool.
 Flint into spring.
 Tremble, earth — the God of Jacob has passed this way.

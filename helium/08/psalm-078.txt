@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Generations-of-Fire History Ballad | 80 BPM | D Dorian | Storytelling hammered dulcimer, oud, lush changing orchestral strings, shifting nomadic frame drum, solemn horn calls echoing inside a great evening assembly hall | Master storyteller sung-spoken chronicle, recurring covenant chant, regal shepherd close
+Generations-of-Fire History Ballad | 80 BPM | D Dorian | Lyrical hammered dulcimer, oud, lush changing orchestral strings, shifting nomadic frame drum, solemn horn calls echoing inside a great evening assembly hall | Master balladeer sung chronicle, recurring covenant chant, regal shepherd close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 80 BPM, D Dorian, hammered dulcimer, plucked oud, shifting nomadic frame drums, evolving orchestral strings, solemn horn calls, grand evening timber hall reverb. Single weathered male baritone shifting across spoken chronicle, bardic melody, low male covenant chant, and warm regal close; sweeping, sorrowful, merciful epic ballad.
+Ancient-cinematic orchestral folk, 80 BPM, D Dorian, hammered dulcimer, plucked oud, shifting nomadic frame drums, evolving orchestral strings, solemn horn calls, grand evening timber hall reverb. Single weathered male baritone shifting across sung chronicle, bardic melody, low male covenant chant, and warm regal close; sweeping, sorrowful, merciful epic ballad. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat synths, cheerful tavern jig, screaming metal vocals, crowd chatter, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat synths, cheerful tavern jig, screaming metal vocals, crowd chatter, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: Maschil of Asaph.
 - ASV Anchors: 72 verses (single-track epic distillation); Jehovah count: 2 (vv. 4, 21); Selah: 0; preserves parable opening and telling Jehovah's praises to the next generation (1–8), Ephraim's archers fleeing battle (9–11), Egypt's Zoan plagues—blood, flies, frogs, locusts, hail, thunderbolts, firstborn (12, 43–51), split sea, cloud/fire, and water from rock (13–16, 52–53), wilderness defiance, Jehovah's fire, manna ("bread of the mighty"), and quail winds/judgment (17–31), flattering mouths vs. God remembering they are flesh, a passing wind (32–39), Shiloh abandoned, ark captured, young men burned/no marriage song, priests slain/no widow's lament (56–64), warrior awakening, Judah/Zion chosen (65–69), David called from nursing ewes to shepherd Jacob (70–72).
-- Suggested Settings: Variety 55%, Style Influence 80%, Weirdness 30%
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 30%
 - Vocal & Arrangement Arc: Opens like a master bard calling the hall to listen over hammered dulcimer and oud, drives rapidly across Egypt's plagues and desert rebellion with storming strings and nomadic drums, softens sharply for mercy ("a wind that passes away"), mourns Shiloh in stark hush, erupts on solemn horn calls for Zion, and resolves peacefully into David's shepherd motif.
 
 LYRICS
 [Intro]
 [Hammered dulcimer cascades over warm D Dorian oud and low sustained strings, distant assembly horn breathes once across tall timber beams]
 
-[Spoken - Master storyteller baritone, commanding evening hush, sparse dulcimer]
+[Sung - Master balladeer baritone, commanding evening hush, sparse dulcimer]
 Give ear, my people, to this teaching—
 I open my mouth in dark riddles from the oldest days,
 What our fathers passed down so our blood would never forget.
@@ -37,7 +37,7 @@ Do not grow stubborn like the ones who fled before!
 They carried bows yet turned their backs in battle,
 Forgetting the God who split the sea from shore to shore.
 
-[Verse 1 - Sung, brisk bardic narrative, restless oud and surging dark strings]
+[Verse 1 - Sung, brisk bardic ballad, restless oud and surging dark strings]
 Ephraim armed itself with strung bows—yet broke when battle roared,
 Tearing up the covenant, forgetting Zoan's field.
 Down in Egypt he turned rivers black with blood,
@@ -52,7 +52,7 @@ Led them by cloud at noon and pillar of fire all night.
 He cracked open flinty cliffs inside the dry waste—
 Rivers poured down from stone until the desert drank!
 
-[Verse 3 - Spoken shifting to fiery sung tension, percussive oud and bitter viola]
+[Verse 3 - Sung low, shifting to fiery sung tension, percussive oud and bitter viola]
 Still they tested the Most High in the sand,
 Mocking him: "Can God set a banquet table out here?"
 So Jehovah heard, and anger lit a fire across Jacob—
@@ -74,7 +74,7 @@ Yet over and over mercy turned his burning wrath away—
 He remembered they were only flesh,
 A thin wind passing through that never blows back again.
 
-[Verse 4 - Spoken to bleak agonized chant, muted tolling drum, stark hollow viola]
+[Verse 4 - Sung to bleak agonized chant, muted tolling drum, stark hollow viola]
 He brought them home to mountains his own right hand won,
 Yet like a warped bow they bent back to carved stone idols!
 So God walked out of Shiloh's tent,
@@ -99,7 +99,7 @@ Lifted him straight from following the nursing ewes—
 To shepherd Jacob, to lead Israel, his inheritance,
 With honest integrity burning inside his heart,
 And steady skillful hands to guide them home.
-[Spoken - Soft warm evening benediction]
+[Sung - Soft warm evening benediction]
 Tell the children. Do not forget.
 
 [End]

@@ -5,19 +5,19 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Trained-Hands Peace Blessing | 91 BPM | D Dorian | Bold martial horn, snare-like frame drum softening to lush harp, driving strings turning tender | Fierce sung battle blessing, sharp spoken fleeting-man breath, lush peaceful harvest close
+Trained-Hands Peace Blessing | 91 BPM | D Dorian | Bold martial horn, snare-like frame drum softening to lush harp, driving strings turning tender | Fierce sung battle blessing, sharp sung fleeting-man breath, lush peaceful harvest close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 91 BPM, D Dorian, bold martial bronze horn and crisp snare-like frame drum opening, driving bowed strings storming through mid-section, dramatic shift to lush ten-stringed harp and warm tender legato strings for sunlit closing, fortress-wall acoustics overlooking fertile valleys, fierce weathered male baritone storyteller backed by resonant male war-choir turning warm and gentle, wild epic dynamic sweep
+Ancient-cinematic orchestral folk, 91 BPM, D Dorian, bold martial bronze horn and crisp snare-like frame drum opening, driving bowed strings storming through mid-section, dramatic shift to lush ten-stringed harp and warm tender legato strings for sunlit closing, fortress-wall acoustics overlooking fertile valleys, fierce weathered male baritone backed by resonant male war-choir turning warm and gentle, wild epic dynamic sweep. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, comedic brass, drum machine, crowd noise, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, comedic brass, drum machine, crowd noise, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of David.
 - ASV Anchors: 15 verses; Jehovah appears 4 times in ASV; 0 Selah; core imagery: rock teaching hands to war, shield/fortress, fleeting mortal shadow, heavens bowed/smoking mountains/lightning arrows, deceitful hands, ten-stringed psaltery new song, sword rescue, sons as thriving plants, daughters as palace cornerstones, full barns, sheep by ten thousands, peaceful streets, happy people whose God is Jehovah.
-- Suggested Settings: Variety 45%, Style Influence 65%, Weirdness 45%.
-- Vocal & Arrangement Arc: Launches with fierce martial battle-blessing singing over horn and frame-snare, drops to a stark spoken breath on fleeting mortality, erupts into wild storm-theophany chant, then blossoms across ten-stringed harp into a lush, warm harvest blessing.
+- Suggested Settings: Variety 0 (Off), Style Influence 65%, Weirdness 45%.
+- Vocal & Arrangement Arc: Launches with fierce martial battle-blessing singing over horn and frame-snare, drops to a stark sung breath on fleeting mortality, erupts into wild storm-theophany chant, then blossoms across ten-stringed harp into a lush, warm harvest blessing.
 
 LYRICS
 [Intro]
@@ -30,7 +30,7 @@ And drills my fingers steady for the fight—
 My shield, my fortress, my high watchtower,
 The mercy that delivers and bends nations at my heel.
 
-[Verse 2 - Spoken, sudden hushed drop, sharp dry close-mic breath over lone bowed bass]
+[Verse 2 - Sung, sudden hushed drop, sharp dry close-mic breath over lone bowed bass]
 Jehovah, what is a mortal man that you even notice him?
 What is a son of earth that you count his name?
 A breath of empty mist—
@@ -58,7 +58,7 @@ Who pulled your servant David clear of the cruel blade.
 Rescue us once more from mouths steeped in falsehood,
 From raised right hands that sell away the truth.
 
-[Bridge - Spoken-chant, warm wide proud wonder, golden strings swelling beneath harp]
+[Bridge - Sung chant, warm wide proud wonder, golden strings swelling beneath harp]
 Then our sons will stand tall like young saplings in prime spring,
 Our daughters like carved corner-pillars dressed for a palace hall.
 Our barns will bulge brimful with every harvest store,
@@ -75,7 +75,7 @@ Yes, happy are the people whose God is Jehovah.
 
 [Outro]
 [Ten-stringed harp weaves a peaceful sunlit cadence over lingering warm cellos, distant bronze horn hums soft and gentle like evening over quiet barns]
-[Spoken - Warm weathered baritone, quiet grateful breath]
+[Sung - Warm weathered baritone, quiet grateful breath]
 Blessed be Jehovah, my rock... and our peace.
 
 [End]

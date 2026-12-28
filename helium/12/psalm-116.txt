@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Cords-of-Death Release Testimony | 72 BPM | E Aeolian | Fragile intimate solo cello blossoming into warm lute and harp, slow heartbeat drum easing into open breathing pulse from dim sickbed doorway to bright street | Raw whispered rescue story, heartfelt sung gratitude, lifting cup-of-salvation chorus
+Cords-of-Death Release Testimony | 72 BPM | E Aeolian | Fragile intimate solo cello blossoming into warm lute and harp, slow heartbeat drum easing into open breathing pulse from dim sickbed doorway to bright street | Raw hushed rescue story, heartfelt sung gratitude, lifting cup-of-salvation chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk testimony ballad, 72 BPM, E Aeolian, fragile intimate solo cello opening and blossoming into warm acoustic lute and luminous harp, slow heartbeat frame drum easing into open breathing pulse, acoustic journey from dim close sickbed doorway onto bright open Jerusalem stone street, single weathered expressive male baritone storyteller joined by warm low male choir harmonies, breathless intimacy turning to overflowing joy.
+Ancient-cinematic orchestral folk testimony ballad, 72 BPM, E Aeolian, fragile intimate solo cello opening and blossoming into warm acoustic lute and luminous harp, slow heartbeat frame drum easing into open breathing pulse, acoustic journey from dim close sickbed doorway onto bright open Jerusalem stone street, single weathered expressive male baritone joined by warm low male choir harmonies, breathless intimacy turning to overflowing joy. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, cynical tone, cold mechanical drums, brass blasts
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, cynical tone, cold mechanical drums, brass blasts
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 19 verses; Jehovah=16; Selah=0; preserves "I love Jehovah because he hears my voice", cords of death and pains of Sheol, gracious/merciful God guarding the simple, soul returning to rest, eyes from tears/feet from falling, walking in the land of the living, "in my haste all men are liars", "What shall I render?", cup of salvation, precious death of his saints, snapped chains/son of your handmaid, thanksgiving sacrifice in Jerusalem's courts.
-- Suggested Settings: Variety 40%, Style Influence 75%, Weirdness 25% — keep the opening cello and whispered vocal startlingly close before letting the doorway widen to sunlit air.
-- Vocal & Arrangement Arc: Raw whispered sickbed confession expanding into heartfelt sung relief and a lifted, full-throated cup-of-salvation chorus in Jerusalem's bright courts.
+- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 25%. Keep the opening cello and hushed vocal startlingly close before letting the doorway widen to sunlit air.
+- Vocal & Arrangement Arc: Raw hushed sickbed confession expanding into heartfelt sung relief and a lifted, full-throated cup-of-salvation chorus in Jerusalem's bright courts.
 
 LYRICS
 [Intro]
 [Instrumental - A single fragile solo cello draws a trembling breath in a dim room, backed by a slow faint heartbeat on soft frame drum]
 
-[Spoken - Raw whispered weathered baritone, breathless intimacy, barely above the cello]
+[Sung - Raw hushed weathered baritone, breathless intimacy, barely above the cello]
 I love Jehovah... because he heard me.
 He leaned his ear low to my failing voice.
 As long as I still have breath, I will call his name.
@@ -52,7 +52,7 @@ and call aloud on the name of Jehovah!
 What could I pay back for kindness like this?
 My chains are snapped — I walk alive in his light!
 
-[Spoken - Wry honest confession, weathered gravelly voice, gentle cello undertone]
+[Sung - Wry honest confession, weathered gravelly voice, gentle cello undertone]
 I believed, so I spoke even when broken.
 In my panic I swore every mortal voice lies.
 Yet even there he held me steady —
@@ -63,7 +63,7 @@ is the death of every faithful one.
 O Jehovah, truly I am your servant —
 child of your handmaid, bound to your house,
 and still you struck my shackles loose!
-[Male Choir - Reverent echo]
+[Male Choir - Sung, Reverent echo]
 I pay my vows in the presence of all his people!
 
 [Verse 3 - Rising joyful sung baritone, warm lute, luminous harp, open breathing frame drum]

@@ -8,16 +8,16 @@ SUB-VIBE
 Sparrow-at-the-Altar Pilgrim Song | 82 BPM | D Major | Warm flowing ancient harp, sweet melodic cello, gentle traveling daf & light wooden flute on a rain-blessed stone road | Tender yearning sung verses, lively highway chant, radiant joyful refrain
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk pilgrim song, 82 BPM, D Major, warm flowing ancient harp arpeggios, sweet melodic solo cello, gentle traveling daf frame drum, airy wooden flute, warm weathered male baritone storyteller with glowing male choir harmonies, rain-blessed stone valley opening into sunlit courtyard resonance. Homesick tenderness blooms into joyful forward motion and golden radiant praise.
+Ancient-cinematic orchestral folk pilgrim song, 82 BPM, D Major, warm flowing ancient harp arpeggios, sweet melodic solo cello, gentle traveling daf frame drum, airy wooden flute, warm weathered male baritone with glowing male choir harmonies, rain-blessed stone valley opening into sunlit courtyard resonance. Homesick tenderness blooms into joyful forward motion and golden radiant praise. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, fade out, heavy rock drums, sarcastic tone, dissonant harsh noise
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, fade out, heavy rock drums, sarcastic tone, dissonant harsh noise
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; set to the Gittith. A Psalm of the sons of Korah.
 - ASV Anchors: 12 verses; Jehovah=7 (preserved throughout); Selah=2 (v4 altar stillness, v8 prayer breath before the shield); core imagery: lovely dwelling places, heart and flesh crying out, sparrow and swallow nesting by the altar, highways to Zion, Valley of Weeping turned to springs by early rain, strength to strength, doorkeeper vs tents of wickedness, Jehovah as sun and shield giving grace and glory.
-- Suggested Settings: Variety 40%, Style Influence 78%, Weirdness 25%
-- Vocal & Arrangement Arc: Tender homesick sung verses rise to a warm joyful refrain, rest at the first Selah beside the altar, march through a lively rhythmic pilgrim chant, pause at the second Selah for a quiet spoken prayer, and soar home in luminous harmony.
+- Suggested Settings: Variety 0 (Off), Style Influence 78%, Weirdness 25%
+- Vocal & Arrangement Arc: Tender homesick sung verses rise to a warm joyful refrain, rest at the first Selah beside the altar, march through a lively rhythmic pilgrim chant, pause at the second Selah for a quiet sung prayer, and soar home in luminous harmony.
 
 LYRICS
 [Intro]
@@ -42,7 +42,7 @@ Still singing your praise when evening falls
 
 [Instrumental Interlude - Selah, daf rests softly, harp and cello hold one luminous open chord like morning light on an altar]
 
-[Chanted - Lively rhythmic pilgrim walking chant, warm male unison over steady traveling daf]
+[Sung chant - Lively rhythmic pilgrim walking chant, warm male unison over steady traveling daf]
 Blessed is the traveler whose strength is in you
 Whose heart keeps the high roads to Zion
 Crossing the Valley of Weeping
@@ -58,7 +58,7 @@ I would rather keep the threshold gate
 At the house of my God
 Than feast in the tents of the proud
 
-[Spoken - Hushed reverent prayer over delicate cello sustain and bare breath of flute]
+[Sung - Hushed reverent prayer over delicate cello sustain and bare breath of flute]
 O Jehovah, God of hosts, hear my prayer
 Turn your ear toward me, God of Jacob
 

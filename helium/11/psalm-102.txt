@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Pelican-in-the-Ruin Fragile Lament | 57 BPM | F# Minor | Dry desolate duduk, skeletal bowed cello, sparse wood-taps yielding to grand warm strings in a crumbled desert tower | Trembling spoken grief, fragile chant, majestic sung reversal
+Pelican-in-the-Ruin Fragile Lament | 57 BPM | F# Minor | Dry desolate duduk, skeletal bowed cello, sparse wood-taps yielding to grand warm strings in a crumbled desert tower | Trembling sung grief, fragile chant, majestic sung reversal
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk lament, 57 BPM, F# Minor, dry desolate duduk solo, skeletal bowed cello harmonics, sparse cracking wood-taps, vast acoustic space like a crumbled sunlit tower over open desert, evolving into grand sweeping warm strings and deep subtle frame drum swell, weathered trembling male baritone storyteller shifting into soaring resolute baritone with distant low male choir drone, raw fragile grief turning timeless and majestic
+Ancient-cinematic orchestral folk lament, 57 BPM, F# Minor, dry desolate duduk solo, skeletal bowed cello harmonics, sparse cracking wood-taps, vast acoustic space like a crumbled sunlit tower over open desert, evolving into grand sweeping warm strings and deep subtle frame drum swell, weathered trembling male baritone shifting into soaring resolute baritone with distant low male choir drone, raw fragile grief turning timeless and majestic. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat percussion, glossy synths, cheerful brass, heavy metal, crowd noise, clapping, abrupt cut
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat percussion, glossy synths, cheerful brass, heavy metal, crowd noise, clapping, abrupt cut
 
 OPTIONAL NOTES
 - ASV Superscription: A Prayer of the afflicted, when he is overwhelmed, and poureth out his complaint before Jehovah.
 - ASV Anchors: 28 verses; Jehovah count: 8 (preserved faithfully); Selah: none; core imagery: days vanishing like smoke, bones burning like a firebrand, withered grass, pelican of the wilderness, owl of the waste places, lonely sparrow on the housetop, ashes for bread and tears in drink, reversal to Jehovah enduring forever, mercy on Zion's stones and dust, prisoner's sigh, earth and heavens worn out like a garment while Jehovah's years never end.
-- Suggested Settings: Variety Medium (45–55%), Style Influence High (75–85%), Weirdness Medium-Low (35–45%) so the fragile desert opening genuinely flowers into vast strings.
-- Vocal & Arrangement Arc: Begins with a broken whispered prayer over lonely duduk and wood-taps, moves through a stark low lament chant of wilderness birds and ashes, then expands dramatically into a grand sung anthem of eternal horizon and Zion's restoration.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 40% so the fragile desert opening genuinely flowers into vast strings.
+- Vocal & Arrangement Arc: Begins with a broken hushed prayer over lonely duduk and wood-taps, moves through a stark low lament chant of wilderness birds and ashes, then expands dramatically into a grand sung anthem of eternal horizon and Zion's restoration.
 
 LYRICS
 [Intro]
 [Lonely dry duduk drifts slowly across cracked sunlit stone reverb, skeletal bowed cello scrapes a single hollow F# minor harmonic, sparse quiet wood-taps echo like falling dust]
 
-[Spoken - Fragile hushed baritone, parched breath, overwhelmed confession over faint duduk]
+[Sung - Fragile hushed baritone, parched breath, overwhelmed confession over faint duduk]
 A prayer of the afflicted —
 overwhelmed, pouring out what is left before Jehovah.
 Hear my prayer, Jehovah; let my cry reach where you dwell.
@@ -38,7 +38,7 @@ I forget the taste of bread at my own lips.
 From the ache of my groaning,
 my skin clings tight to my ribs.
 
-[Verse 2 - Chanted, hollow fragile monotone, sparse wood-taps and mournful duduk reply]
+[Verse 2 - Sung chant, hollow fragile monotone, sparse wood-taps and mournful duduk reply]
 I am a pelican out in the waterless waste,
 an owl keeping watch in the fallen stone.
 I stay awake all night like a solitary sparrow,
@@ -73,13 +73,13 @@ you loosed the ones appointed to die.
 Write this down for the children unborn,
 so a new people wakes to praise Jehovah!
 
-[Bridge - Chanted, solemn ancient male unison swelling gently over deep strings and slow pulse]
+[Bridge - Sung chant, solemn ancient male unison swelling gently over deep strings and slow pulse]
 From the height of your sanctuary you looked down,
 from heaven Jehovah watched the bruised earth —
 to gather the peoples in Zion,
 to turn ruin back into song.
 
-[Verse 4 - Spoken turning into hushed singing, stripped back to lone warm cello and distant shimmering strings]
+[Verse 4 - Sung low, turning into hushed singing, stripped back to lone warm cello and distant shimmering strings]
 My strength thinned out halfway along the road;
 I cried, my God, do not pull me down at mid-noon —
 long ago you laid the earth's foundation,
@@ -94,7 +94,7 @@ The children of your servants will still abide here,
 their seed standing firm before your face.
 
 [Outro]
-[Spoken - Gentle steadied baritone, quiet ashes swept away in open wind, lone duduk returns softly over a resolved warm string chord]
+[Sung - Gentle steadied baritone, quiet ashes swept away in open wind, lone duduk returns softly over a resolved warm string chord]
 The sparrow still watches the roof —
 but the horizon belongs to Jehovah.
 Your years have no end.

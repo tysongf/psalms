@@ -5,24 +5,24 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Cave-of-Adullam Taste-and-See | 80 BPM | E Major | Warm plucked oud and gentle bowed viola, marching campfire frame drum and soft flute at a firelit limestone cavern mouth | Inviting spoken counsel, warm storytelling sung verses, communal chant refrain
+Cave-of-Adullam Taste-and-See | 80 BPM | E Major | Warm plucked oud and gentle bowed viola, marching campfire frame drum and soft flute at a firelit limestone cavern mouth | Inviting sung counsel, warm lyrical sung verses, communal chant refrain
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 80 BPM, E Major, warm plucked oud melody and gentle bowed viola, soft wooden bamboo flute counterlines, steady marching campfire frame drum, firelit limestone cavern mouth acoustics. Warm weathered male baritone storyteller moving from inviting fireside spoken counsel into generous sung verses and communal low male chant refrains. Humble brotherhood, glowing ember warmth, steady acoustic hope.
+Ancient-cinematic orchestral folk, 80 BPM, E Major, warm plucked oud melody and gentle bowed viola, soft wooden bamboo flute counterlines, steady marching campfire frame drum, firelit limestone cavern mouth acoustics. Warm weathered male baritone moving from inviting fireside sung counsel into generous sung verses and communal low male chant refrains. Humble brotherhood, glowing ember warmth, steady acoustic hope. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, orchestral bombast, harsh metal drums, crowd noise, clapping pop beat, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, orchestral bombast, harsh metal drums, crowd noise, clapping pop beat, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of David; when he changed his behavior before Abimelech, who drove him away, and he departed.
 - ASV Anchors: 22 verses; 16 Jehovah references; 0 Selah; fleeing Abimelech into freedom, bless at all times, radiant faces, this poor man cried, angel of Jehovah encamping, taste and see, young lions hungry, gather children/guard tongue/pursue peace, near to brokenhearted, bones kept unbroken, redeems his servants.
-- Suggested Settings: Variety 46%, Style Influence 74%, Weirdness 20% — keep the limestone cavern warmth cozy and crackle-clean so the flute and oud sit right beside the baritone.
-- Vocal & Arrangement Arc: Brief whispered spoken intro honoring the superscription, breaking into warm storytelling sung verses, a communal campfire chant chorus, inviting elder spoken counsel, and a steady redeemed close.
+- Suggested Settings: Variety 0 (Off), Style Influence 74%, Weirdness 20%. Keep the limestone cavern warmth cozy and crackle-clean so the flute and oud sit right beside the baritone.
+- Vocal & Arrangement Arc: Brief softly sung intro honoring the superscription, breaking into warm lyrical sung verses, a communal campfire chant chorus, inviting elder sung counsel, and a steady redeemed close.
 
 LYRICS
 [Intro]
 [Soft bamboo flute and plucked oud echo gently in firelit limestone]
-[Spoken - Low whisper, exhausted relief]
+[Sung - Low hush, exhausted relief]
 Driven from Abimelech's gate, feigning madness to survive—
 Beyond the walls, inside this cave, we breathe free.
 
@@ -34,7 +34,7 @@ The meek hear it and lift their heads.
 Come magnify Jehovah here beside me,
 Let all our voices raise his name as one.
 
-[Verse 2 - Sung, intimate campfire storytelling with gentle viola]
+[Verse 2 - Sung, intimate campfire lyricism with gentle viola]
 I sought Jehovah and he answered quickly,
 Stripping the terror from my chest.
 They looked to him and grew radiant;
@@ -54,7 +54,7 @@ Who fears him never lacks for bread.
 The young lions roam and ache with hunger;
 Who seek Jehovah want no good.
 
-[Verse 4 - Spoken, inviting elder counsel over bare oud]
+[Verse 4 - Sung, inviting elder counsel over bare oud]
 Come close, my children, while the embers glow—
 Learn what it means to walk in awe.
 Want long bright days to taste what is good?

@@ -5,19 +5,19 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Dragons-to-Snowflakes Cosmic Choir | 107 BPM | D Lydian | Whirling sweeping orchestra, thunder drums, high bright flutes, blazing brass swells, ringing cymbals, soaring oud | Rapid joyful spoken-chant roll call of creation, ecstatic massive choir chorus
+Dragons-to-Snowflakes Cosmic Choir | 107 BPM | D Lydian | Whirling sweeping orchestra, thunder drums, high bright flutes, blazing brass swells, ringing cymbals, soaring oud | Rapid joyful chanted roll call of creation, ecstatic massive choir chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 107 BPM, D Lydian, whirling sweeping orchestral strings, thunderous layered frame drums and timpani, high bright wooden flutes racing aloft, blazing ancient brass swells, ringing bronze cymbals, soaring rapid oud strums, vast spiraling acoustics from high heavens down to deep sea, ecstatic weathered male baritone storyteller calling a thunderous massive male choir, wild dizzying cosmic joy, explosive grand climax
+Ancient-cinematic orchestral folk, 107 BPM, D Lydian, whirling sweeping orchestral strings, thunderous layered frame drums and timpani, high bright wooden flutes racing aloft, blazing ancient brass swells, ringing bronze cymbals, soaring rapid oud strums, vast spiraling acoustics from high heavens down to deep sea, ecstatic weathered male baritone calling a thunderous massive male choir, wild dizzying cosmic joy, explosive grand climax. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, techno arpeggio, dry muted room, crowd noise, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, techno arpeggio, dry muted room, crowd noise, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: None.
 - ASV Anchors: 14 verses; Jehovah appears 6 times in ASV; 0 Selah; Final Hallel 3 of 5; core imagery: praise from heavens/heights, angels/host, sun/moon/stars, highest heavens & waters above, fixed eternal decree, earth/sea-monsters/deeps, fire/hail/snow/vapor/stormy wind, mountains/cedars/fruit trees, wild beasts/cattle/birds, kings/judges/young men/maidens/old men/children, horn of his people lifted.
-- Suggested Settings: Variety 48%, Style Influence 68%, Weirdness 45%.
-- Vocal & Arrangement Arc: Spirals down from heaven's blazing heights through rapid joyful spoken-chant roll calls of angels, stars, sea-monsters, weather, mountains, beasts, and nations, exploding repeatedly into an ecstatic D-Lydian cosmic male choir chorus.
+- Suggested Settings: Variety 0 (Off), Style Influence 68%, Weirdness 45%.
+- Vocal & Arrangement Arc: Spirals down from heaven's blazing heights through rapid joyful chanted roll calls of angels, stars, sea-monsters, weather, mountains, beasts, and nations, exploding repeatedly into an ecstatic D-Lydian cosmic male choir chorus.
 
 LYRICS
 [Intro]
@@ -29,7 +29,7 @@ Praise his name above the earth and past the tallest sky!
 He spoke a single word and every wonder woke alive—
 Jehovah stands exalted, reigning high for all time!
 
-[Verse 1 - Chanted, swift bright antiphonal roll call, flutes glittering and drums driving]
+[Verse 1 - Sung chant, swift bright antiphonal roll call, flutes glittering and drums driving]
 Praise him, all you angels in bright blazing rows,
 Praise him, every legion of the starry host!
 Praise him, golden sun and silver lantern moon,
@@ -39,7 +39,7 @@ He commanded and they stood, fixed firm by his decree.
 
 [Instrumental Interlude - Rapid oud and whirling strings spiral dizzyingly downward from bright sky harmonics into booming subterranean low brass and sea-deep timpani]
 
-[Verse 2 - Spoken-chant, rapid wild breathless momentum, thunder drums crashing on every element]
+[Verse 2 - Sung chant, rapid wild breathless momentum, thunder drums crashing on every element]
 Now answer from the earth!
 You sea-dragons turning in the unlit abyss,
 All you crushing ocean deeps!
@@ -55,12 +55,12 @@ Praise his name above the earth and past the tallest sky!
 He spoke a single word and every wonder woke alive—
 Jehovah stands exalted, reigning high for all time!
 
-[Verse 3 - Chanted, towering joyous wave, whole earth joining as tempo surges in spirit]
+[Verse 3 - Sung chant, towering joyous wave, whole earth joining as tempo surges in spirit]
 Kings of every border, nations packed from coast to coast,
 Princes holding scepters, judges weighing law!
 Young men running strong, bright maidens dancing free,
 Silver-headed elders, children laughing loud—
-[Male Choir - Massive Call and Response]
+[Male Choir - Sung, Massive Call and Response]
 Every breath under heaven, lift the name of Jehovah!
 
 [Bridge - Sung, blazing ecstatic D-Lydian crescendo climbing past the clouds]

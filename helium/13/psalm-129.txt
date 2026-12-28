@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Plowed-Back Stubborn Defiance | 84 BPM | B Dorian | Gritty raw bowed viola, taut dry oud, resolute work-song frame drum, low bass, sun-cracked stone field at high noon | Bruised spoken remembrance, tough rhythmic endurance chant, cold dry-grass curse close
+Plowed-Back Stubborn Defiance | 84 BPM | B Dorian | Gritty raw bowed viola, taut dry oud, resolute work-song frame drum, low bass, sun-cracked stone field at high noon | Bruised sung remembrance, tough rhythmic endurance chant, cold dry-grass curse close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 84 BPM, B Dorian, gritty raw bowed viola dragging rough rosin texture, taut dry plucked oud, resolute steady work-song frame drum, heavy low bowed bass drone, sun-cracked open stone field acoustic space, weathered male baritone storyteller with stern stoic male chant choir. Scarred wry stubborn defiance, scorched high-noon grit, stark unvarnished dry reverb, relentless earthy march pulse.
+Ancient-cinematic orchestral folk, 84 BPM, B Dorian, gritty raw bowed viola dragging rough rosin texture, taut dry plucked oud, resolute steady work-song frame drum, heavy low bowed bass drone, sun-cracked open stone field acoustic space, weathered male baritone with stern stoic male chant choir. Scarred wry stubborn defiance, scorched high-noon grit, stark unvarnished dry reverb, relentless earthy march pulse. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright cheerful synths, glossy pop vocals, lush romantic strings, soft lullaby tone, crowd chanting, abrupt cutoff
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright cheerful synths, glossy pop vocals, lush romantic strings, soft lullaby tone, crowd chanting, abrupt cutoff
 
 OPTIONAL NOTES
 - ASV Superscription: A Song of Ascents.
 - ASV Anchors: 8 verses; Jehovah=3 (preserved faithfully); Selah=0; afflicted from youth, let Israel now say, yet not prevailed, plowers plowing long furrows across my back, Jehovah righteous cutting cords of the wicked, shame and turning back for haters of Zion, grass on housetops withering early, empty reaper hands, withheld pilgrim blessing.
-- Suggested Settings: Variety 6/10, Style Influence 8/10, Weirdness 4/10.
-- Vocal & Arrangement Arc: Begins with bruised dry spoken testimony over raw viola scrape, locks into a tough work-song endurance chant, drives into a scarred defiant chorus, and cools to a stark sun-bleached blessing-withheld close.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 40%.
+- Vocal & Arrangement Arc: Begins with bruised dry sung testimony over raw viola scrape, locks into a tough work-song endurance chant, drives into a scarred defiant chorus, and cools to a stark sun-bleached blessing-withheld close.
 
 LYRICS
 [Intro]
 [Gritty raw viola dragging a low B Dorian note like iron over rock, resolute slow work-song frame drum striking steady, dry taut oud plucking dust]
 
-[Verse 1 - Spoken, bruised dry weathered baritone, wry half-smile over hard noon silence]
+[Verse 1 - Sung, bruised dry weathered baritone, wry half-smile over hard noon silence]
 Count the ridges down along my shoulders—
 They started early, before my beard turned dark.
 Many a time they struck me down from my youth,
@@ -31,7 +31,7 @@ Let Israel say it right now out loud:
 Many a time they drove me hard from my youth—
 Yet they still have not broken me down.
 
-[Verse 2 - Chanted, tough gritty rhythmic male unison locked to heavy work-song frame drum]
+[Verse 2 - Sung chant, tough gritty rhythmic male unison locked to heavy work-song frame drum]
 The plowers pushed their iron blades across my back,
 Carving long red furrows end to end.
 Sun baked the clay, dust stung the cut,
@@ -45,19 +45,19 @@ And Zion still breathes on the stone!
 
 [Instrumental Interlude - Taut dry oud ostinato colliding with fierce bowed viola grit over relentless low bass and frame drum]
 
-[Bridge - Chanted, hard cold steady warning, tempo taut and unbending]
+[Bridge - Sung chant, hard cold steady warning, tempo taut and unbending]
 Send back in shame, turn backward in dust,
 Every hand that hates Zion's gate.
 Make them like thin grass sprouting on a flat clay roof—
 Withered crisp before it even lifts its head.
 
-[Verse 3 - Spoken, cold dry scorched irony, drum falling thin to bare bow-scrape and dry wind]
+[Verse 3 - Sung, cold dry scorched irony, drum falling thin to bare bow-scrape and dry wind]
 No reaper fills his calloused palm with it.
 No binder tucks a single sheaf inside his coat.
 And when travelers climb this road at harvest dusk,
 Nobody pauses to lift a hand toward them—
 
-[Male Choir - Chanted echo, stark austere drop]
+[Male Choir - Sung, Chanted echo, stark austere drop]
 Not a word of peace. Not a single wish.
 
 [Chorus - Sung, weathered triumphant baritone roaring defiant above pounding frame drum and sawing viola]
@@ -67,7 +67,7 @@ Every leather cord of the wicked snapped clean,
 And Zion still breathes on the stone!
 
 [Outro]
-[Spoken - Cold calm final word under dying oud pluck and dry high-noon silence]
+[Sung - Cold calm final word under dying oud pluck and dry high-noon silence]
 Nobody passing by calls out:
 The blessing of Jehovah be on you—
 We bless you in the name of Jehovah.

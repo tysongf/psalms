@@ -5,19 +5,19 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Wonders-of-Egypt Covenant Saga | 92 BPM | G Dorian | Traveling rhythmic oud, bright hammered dulcimer, layered strings, steady caravan frame drum & occasional horn blast along desert trail | Vivid bardic storytelling, crisp recurring praise-chant refrain
+Wonders-of-Egypt Covenant Saga | 92 BPM | G Dorian | Traveling rhythmic oud, bright hammered dulcimer, layered strings, steady caravan frame drum & occasional horn blast along desert trail | Vivid bardic lyricism, crisp recurring praise-chant refrain
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk saga, 92 BPM, G Dorian, driving traveling oud, bright hammered dulcimer, layered sweeping strings, steady caravan frame drum, occasional bronze horn blast, sun-scorched desert trail acoustics from Nile reeds to Canaan rock, weathered male baritone bard with crisp rhythmic male choir chant refrains, propulsive adventurous storytelling momentum
+Ancient-cinematic orchestral folk saga, 92 BPM, G Dorian, driving traveling oud, bright hammered dulcimer, layered sweeping strings, steady caravan frame drum, occasional bronze horn blast, sun-scorched desert trail acoustics from Nile reeds to Canaan rock, weathered male baritone bard with crisp rhythmic male choir chant refrains, propulsive adventurous lyrical momentum. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, sluggish ballad tempo, harsh scream vocals, glossy modern synths, crowd noise, clapping beat, abrupt cut
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, sluggish ballad tempo, harsh scream vocals, glossy modern synths, crowd noise, clapping beat, abrupt cut
 
 OPTIONAL NOTES
 - ASV Superscription: None.
 - ASV Anchors: 45 verses (epic single-track distillation); Jehovah count: 6 (preserved faithfully); Selah: none; core imagery: Abraham/Isaac/Jacob covenant for a thousand generations, few wandering sojourners, warning kings not to touch anointed prophets, famine and Joseph in iron shackles rising to teach elders wisdom, land of Ham, Moses and Aaron, Nile plagues (darkness, blood, frogs, flies, hail/fire, locusts, firstborn), silver and gold exodus with none stumbling, cloud and night-fire, quails/heaven-bread, split rock pouring a river, closing "Praise Jehovah."
-- Suggested Settings: Variety Medium (45–55%), Style Influence High (75–85%), Weirdness Low-Medium (30–40%) so the caravan pulse drives cleanly through every historical turn.
-- Vocal & Arrangement Arc: Launches with a crisp chanted caravan summons, gallops through vivid sung-spoken storytelling from Canaan to Egypt's plagues and the split rock, punctuating each chapter with a tight male-choir praise refrain before closing in joyful desert triumph.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 35% so the caravan pulse drives cleanly through every historical turn.
+- Vocal & Arrangement Arc: Launches with a crisp chanted caravan summons, gallops through vivid sung balladry from Canaan to Egypt's plagues and the split rock, punctuating each chapter with a tight male-choir praise refrain before closing in joyful desert triumph.
 
 LYRICS
 [Intro]
@@ -29,7 +29,7 @@ Tell every nation the wonders he has done!
 He kept his oath for a thousand generations —
 seek Jehovah and his strength forevermore!
 
-[Spoken - Vivid storyteller cadence, leaning forward by the campfire, oud ticking softly beneath]
+[Sung - Vivid ballad cadence, leaning forward by the campfire, oud ticking softly beneath]
 Remember, children of Abraham, chosen seed of Jacob —
 he is Jehovah our God; his verdict reaches every border.
 
@@ -52,7 +52,7 @@ to bind stubborn princes and school the elders in wisdom.
 So Israel crossed into Egypt, Jacob camped in the land of Ham;
 their numbers roared like river reeds until Egypt learned to hate them.
 
-[Chorus - Chanted, sharp energetic male choir answering baritone over surging oud and bronze horn accent]
+[Chorus - Sung chant, sharp energetic male choir answering baritone over surging oud and bronze horn accent]
 Give thanks to Jehovah, call aloud his name!
 Tell every nation the wonders he has done!
 He kept his oath for a thousand generations —
@@ -93,7 +93,7 @@ and handed them nations and orchards to keep his laws!
 Give thanks to Jehovah, call aloud his name!
 Tell every nation the wonders he has done!
 He kept his oath for a thousand generations —
-[Spoken - Smiling breathless bardic finish as drum and oud ring out once]
+[Sung - Smiling breathless bardic finish as drum and oud ring out once]
 Praise Jehovah!
 
 [End]

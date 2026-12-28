@@ -8,22 +8,22 @@ SUB-VIBE
 Lamp-to-My-Feet Torah Suite | 69 BPM | A Dorian | Evolving solo cello, ancient harp, warm lute, soft ney, steady unhurried pilgrim frame drum, breathing strings in a long candlelit stone corridor leading to morning garden | Distilled poetic sung stanzas, recurring glowing Word chant, tender lost-sheep closing
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk meditative suite, 69 BPM, A Dorian, evolving solo cello and warm ancient harp lead, fingerpicked lute, breathy soft ney flute, steady unhurried pilgrim frame drum, gently breathing string ensemble, acoustic arc from long candlelit stone corridor into bright morning garden, single weathered expressive male baritone storyteller with soft low male chant harmonies, deep glowing architectural peace.
+Ancient-cinematic orchestral folk meditative suite, 69 BPM, A Dorian, evolving solo cello and warm ancient harp lead, fingerpicked lute, breathy soft ney flute, steady unhurried pilgrim frame drum, gently breathing string ensemble, acoustic arc from long candlelit stone corridor into bright morning garden, single weathered expressive male baritone with soft low male chant harmonies, deep glowing architectural peace. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, rushed tempo, aggressive shouting, abrupt harsh cuts
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, rushed tempo, aggressive shouting, abrupt harsh cuts
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 176 verses (22 Hebrew-letter stanzas distilled into a sweeping single-track suite); Jehovah=24; Selah=0; preserves word hidden in the heart (v11), open eyes/sojourner (v18–19), soul clinging to dust/enlarge my heart (v25/32), turn eyes from vanity (v37), speak before kings (v46), songs in house of pilgrimage (v54), midnight praise (v62), afflicted so I learned/better than gold (v67/71/72), wineskin in the smoke (v83), word settled forever in heaven (v89), sweeter than honey (v103), lamp to my feet (v105), hiding place/light unfolding (v114/130), streams of tears (v136), great spoil/seven times a day/great peace (v162/164/165), lost sheep closing (v176).
-- Suggested Settings: Variety 40%, Style Influence 75%, Weirdness 25% — allow the candlelit tempo to stay steady and patient so all four movements unfold naturally as one unbroken pilgrim walk.
-- Vocal & Arrangement Arc: Poised spoken corridor entry into distilled sung stanzas, a glowing recurring Word chant, raw weathered mid-suite anguish softening into sunrise gratitude, and a tender whispered lost-sheep closing.
+- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 25%. Allow the candlelit tempo to stay steady and patient so all four movements unfold naturally as one unbroken pilgrim walk.
+- Vocal & Arrangement Arc: Poised sung corridor entry into distilled sung stanzas, a glowing recurring Word chant, raw weathered mid-suite anguish softening into sunrise gratitude, and a tender hushed lost-sheep closing.
 
 LYRICS
 [Intro]
 [Instrumental - Solo cello sighs warm A Dorian tones down a long candlelit stone corridor; ancient harp drops softly beside a breathy ney and steady unhurried pilgrim drum]
 
-[Spoken - Poised weathered baritone, hushed dawn devotion, candlelit stone warmth]
+[Sung - Poised weathered baritone, hushed dawn devotion, candlelit stone warmth]
 Blessed are the ones who walk straight in the law of Jehovah,
 who search for him with every corner of the heart.
 Open my eyes, so I may see the wonders written in your truth.
@@ -90,7 +90,7 @@ a steady light across my path!
 Sweeter than wild honey on my tongue,
 settled forever high in heaven, O Jehovah!
 
-[Spoken - Intimate fragile baritone, all drums gone, single warm cello and harp breath]
+[Sung - Intimate fragile baritone, all drums gone, single warm cello and harp breath]
 Let my cry come close before your face, O Jehovah.
 Let my tongue sing straight of every righteous word.
 Still, when the long road turns and evening falls...

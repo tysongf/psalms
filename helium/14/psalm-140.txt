@@ -5,25 +5,25 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Serpent-Tongue Vigil Prayer | 78 BPM | F# Phrygian | Taut dry plucked oud, sharp bowed string stabs, uneasy stalking bendir, deep brooding drone in a rocky ambush pass | Urgent spoken plea, three Selah rest-pauses, upright sung close
+Serpent-Tongue Vigil Prayer | 78 BPM | F# Phrygian | Taut dry plucked oud, sharp bowed string stabs, uneasy stalking bendir, deep brooding drone in a rocky ambush pass | Urgent sung plea, three Selah rest-pauses, upright sung close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk vigil prayer, 78 BPM, F# Phrygian, taut dry plucked oud and sharp venomous bowed string stabs over an uneasy stalking bendir frame drum and deep brooding drone. Tense weathered male baritone whispering urgent survival prayers and fiercely guarded chants inside a rocky desert ambush pass at twilight with tight dry stone echoes.
+Ancient-cinematic orchestral folk vigil prayer, 78 BPM, F# Phrygian, taut dry plucked oud and sharp venomous bowed string stabs over an uneasy stalking bendir frame drum and deep brooding drone. Tense weathered male baritone softly singing urgent survival prayers and fiercely guarded chants inside a rocky desert ambush pass at twilight with tight dry stone echoes. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, happy uplifting chorus, smooth lounge jazz, crowd noise, cheering, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, happy uplifting chorus, smooth lounge jazz, crowd noise, cheering, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of David.
 - ASV Anchors: 13 verses; Jehovah x7; Selah x3 (verses 3, 5, 8); preserves evil/violent men plotting war, sharpened serpent tongues and adder poison, hidden snare/cords/net/traps along the road, Jehovah covering the head in battle, burning coals and deep pits, slanderer overthrown, justice for the needy, upright dwelling in God's presence.
-- Suggested Settings: Variety Medium-High, Style Influence Medium-High, Weirdness Medium (use v6.1-wild for razor-dry Phrygian string stabs and tense stalking silences at each Selah).
-- Vocal & Arrangement Arc: Opens with tight urgent spoken plea in ambush twilight, pauses starkly on all three Selah rests, tightens through an adder-and-snare chant, fires fierce burning-coal imprecation in the climax, and steadies into a calm resolute sung declaration that the upright dwell in Jehovah's presence.
+- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 38% (use v6.1-wild for razor-dry Phrygian string stabs and tense stalking silences at each Selah).
+- Vocal & Arrangement Arc: Opens with tight urgent sung plea in ambush twilight, pauses starkly on all three Selah rests, tightens through an adder-and-snare chant, fires fierce burning-coal imprecation in the climax, and steadies into a calm resolute sung declaration that the upright dwell in Jehovah's presence.
 
 LYRICS
 [Intro]
 [A brooding low drone hangs across a rocky twilight pass as taut dry oud plucks stalk beside sharp bowed string stabs and an uneasy bendir]
 
-[Spoken - Tight urgent weathered baritone, alert eyes scanning ridge shadows, dry tense whisper]
+[Sung - Tight urgent weathered baritone, alert eyes scanning ridge shadows, dry tense hush]
 Rescue me, O Jehovah, from the evil man;
 guard my back against the violent man.
 Inside their chests they forge dark schemes;
@@ -33,7 +33,7 @@ under their lips pools adder venom.
 
 [Instrumental Interlude - Selah, oud cuts sharply dead into dry rocky air, a single venomous string scrape decays into tense silence]
 
-[Chanted - Low clenched male unison, stalking cadence moving cautious across gravel over muffled bendir]
+[Sung chant - Low clenched male unison, stalking cadence moving cautious across gravel over muffled bendir]
 Keep me, O Jehovah, out of wicked hands;
 keep me safe from men who live by blood—
 men plotting hard to knock my ankles sideways.

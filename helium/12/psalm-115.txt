@@ -5,19 +5,19 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Not-Unto-Us Anti-Idol Anthem | 82 BPM | C Dorian | Hollow wooden clatter mocking idols opening to rich warm strings, steady resolute frame drum, strong oud chords in a stone courtyard lined with silent statues | Bold sung humility chorus, wry spoken idol-taunt, resounding communal Trust-Jehovah chant
+Not-Unto-Us Anti-Idol Anthem | 82 BPM | C Dorian | Hollow wooden clatter mocking idols opening to rich warm strings, steady resolute frame drum, strong oud chords in a stone courtyard lined with silent statues | Bold sung humility chorus, wry sung idol-taunt, resounding communal Trust-Jehovah chant
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk anthem, 82 BPM, C Dorian, hollow wooden clapper percussion opening into rich warm bowed strings, strong resonant oud chords and steady resolute frame drum, expansive stone courtyard reverb lined with silent carved statues, single weathered expressive male baritone storyteller with resounding low male chant choir, dry wry irony blossoming into defiant communal faith.
+Ancient-cinematic orchestral folk anthem, 82 BPM, C Dorian, hollow wooden clapper percussion opening into rich warm bowed strings, strong resonant oud chords and steady resolute frame drum, expansive stone courtyard reverb lined with silent carved statues, single weathered expressive male baritone with resounding low male chant choir, dry wry irony blossoming into defiant communal faith. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, goofy cartoon sounds, soft lullaby mood, pop clapping
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, goofy cartoon sounds, soft lullaby mood, pop clapping
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 18 verses; Jehovah=13; Selah=0; preserves "Not unto us, O Jehovah", nations mocking "Where is their God?", idols of silver and gold (mouths/eyes/ears/noses/hands/feet/throats lifeless, makers becoming like them), triple Trust-Jehovah call (Israel, Aaron, all who fear him — help and shield), blessing small and great, heavens belonging to Jehovah and earth to humanity, the dead in silence vs. living praise.
-- Suggested Settings: Variety 45%, Style Influence 75%, Weirdness 35% — contrast the stark, bone-dry wooden idol-section sharply against the rich, breathing warmth of the strings and oud.
-- Vocal & Arrangement Arc: Bold humble sung anthem yielding to a wry, rattling spoken taunt at silent statues, then erupting into a resounding communal triple chant of Trust-Jehovah.
+- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 35%. Contrast the stark, bone-dry wooden idol-section sharply against the rich, breathing warmth of the strings and oud.
+- Vocal & Arrangement Arc: Bold humble sung anthem yielding to a wry, rattling sung taunt at silent statues, then erupting into a resounding communal triple chant of Trust-Jehovah.
 
 LYRICS
 [Intro]
@@ -35,7 +35,7 @@ asking, "Where is this God of theirs now?"
 Our God sits high in the breathing heavens;
 whatever he pleases, his hand completes.
 
-[Spoken - Wry dry weathered baritone, sardonic deadpan pacing, only hollow wooden clacks and muted dry oud]
+[Sung - Wry dry weathered baritone, sardonic deadpan pacing, only hollow wooden clacks and muted dry oud]
 Now look at their gods — beaten silver, hammered gold,
 carved and polished by mortal thumbs.
 Mouths cut wide — they never speak a syllable.
@@ -45,7 +45,7 @@ Noses — never smelling the smoke at their feet.
 Hands that hang stiff and grip nothing.
 Feet that never step out of the alcove.
 Not even a rattle inside their carved throats.
-[Spoken - Lower, colder warning tone]
+[Sung - Lower, colder warning tone]
 And everyone who shapes them, everyone who leans on them,
 grows just as blind, just as numb, just as still.
 
@@ -53,13 +53,13 @@ grows just as blind, just as numb, just as still.
 
 [Chant - Resounding communal male call-and-response, growing bolder with every line]
 O Israel, trust in Jehovah!
-[Male Choir - Bold unison response]
+[Male Choir - Sung, Bold unison response]
 He is our help and our shield!
 House of Aaron, trust in Jehovah!
-[Male Choir - Stronger unison response]
+[Male Choir - Sung, Stronger unison response]
 He is our help and our shield!
 All who fear Jehovah, trust in Jehovah!
-[Male Choir - Full stone-courtyard roar]
+[Male Choir - Sung, Full stone-courtyard roar]
 He is our help and our shield!
 
 [Verse 2 - Warm assured sung baritone, full lush strings and buoyant oud stride]
@@ -79,7 +79,7 @@ For your steadfast love, for your unbreaking truth,
 we will bless Jehovah forevermore!
 
 [Outro]
-[Chanted to Spoken - Steadfast warm fading oud and gentle drum]
+[Chanted to Sung - Steadfast warm fading oud and gentle drum]
 Not unto us. Unto your name.
 From this hour forth and forevermore.
 Praise Jehovah.

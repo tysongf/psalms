@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Before-the-Gods Bold Gratitude | 86 BPM | E Major | Confident acoustic oud, soaring warm horns, lush orchestral strings, proud marching frame drum and clear lyre in a grand court | Fearless spoken stance, soaring chorus, tender humble close
+Before-the-Gods Bold Gratitude | 86 BPM | E Major | Confident acoustic oud, soaring warm horns, lush orchestral strings, proud marching frame drum and clear lyre in a grand court | Fearless sung stance, soaring chorus, tender humble close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk anthem, 86 BPM, E Major, confident acoustic oud, soaring warm brass horns, sweeping orchestral strings, clear lyre, and a steady proud marching frame drum. Fearless weathered male baritone storyteller backed by noble low male harmonies inside a grand echoing stone court of distant kings with bright open acoustic warmth.
+Ancient-cinematic orchestral folk anthem, 86 BPM, E Major, confident acoustic oud, soaring warm brass horns, sweeping orchestral strings, clear lyre, and a steady proud marching frame drum. Fearless weathered male baritone backed by noble low male harmonies inside a grand echoing stone court of distant kings with bright open acoustic warmth. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, drum kit, ironic tone, dark dissonant horror, arena rock, clapping crowd, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, drum kit, ironic tone, dark dissonant horror, arena rock, clapping crowd, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of David.
 - ASV Anchors: 8 verses; Jehovah x6; Selah: none; preserves whole-heart thanks before the gods, bowing toward the holy temple, word magnified above all name, strength given on the day I called, kings of the earth singing Jehovah's ways, high God regarding the lowly, saving right hand in trouble, Jehovah finishing what concerns me, lovingkindness forever.
-- Suggested Settings: Variety Medium, Style Influence High, Weirdness Low-Medium (keep clear E Major radiance, bold oud phrasing, and steady noble gait).
-- Vocal & Arrangement Arc: Opens in a fearless spoken stance in a hall of rival kings, rises through confident rhythmic chanting about answered prayer, bursts into a soaring horn-and-string sung chorus, and settles softly on an intimate plea not to forsake His own handiwork.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 28% (keep clear E Major radiance, bold oud phrasing, and steady noble gait).
+- Vocal & Arrangement Arc: Opens in a fearless sung stance in a hall of rival kings, rises through confident rhythmic chanting about answered prayer, bursts into a soaring horn-and-string sung chorus, and settles softly on an intimate plea not to forsake His own handiwork.
 
 LYRICS
 [Intro]
 [Confident acoustic oud strikes an open E Major motif over clear lyre ripples, a proud steady frame drum entering as warm horns swell distant]
 
-[Spoken - Fearless weathered baritone, calm unblinking authority standing straight in a hall of rival thrones]
+[Sung - Fearless weathered baritone, calm unblinking authority standing straight in a hall of rival thrones]
 I will thank You with my whole chest, every breath intact.
 Right in front of the gods they built from marble and pride,
 I will raise my voice and sing Your praise.
@@ -42,7 +42,7 @@ when the words of Your mouth ring through their halls!
 They will sing aloud of the ways of Jehovah,
 for towering and bright is the glory of Jehovah!
 
-[Chanted - Grave measured male unison over steady proud pulse and clear ringing lyre]
+[Sung chant - Grave measured male unison over steady proud pulse and clear ringing lyre]
 Though Jehovah sits high past the reach of every crown,
 He bends His eyes down toward the lowly man in dust.
 Yet the swollen, haughty heart?
@@ -65,7 +65,7 @@ Jehovah will finish every work He began in me.
 Your lovingkindness, O Jehovah, endures forever—
 do not abandon what Your own hands shaped.
 
-[Spoken - Quiet grateful certainty, single clear lyre chord decaying into grand stone light]
+[Sung - Quiet grateful certainty, single clear lyre chord decaying into grand stone light]
 Forsake not the work of Your own hands.
 
 [Outro]

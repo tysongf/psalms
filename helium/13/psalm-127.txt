@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Vain-Watchman Quiet-House Lullaby | 64 BPM | G Major | Warm acoustic lute, mellow low cello, gentle rocking soft drum, subtle flute breath, sunset family courtyard | Humble spoken wisdom, tender lullaby sung verses, proud quiver-full warm close
+Vain-Watchman Quiet-House Lullaby | 64 BPM | G Major | Warm acoustic lute, mellow low cello, gentle rocking soft drum, subtle flute breath, sunset family courtyard | Humble sung wisdom, tender lullaby sung verses, proud quiver-full warm close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 64 BPM, G Major, warm fingerpicked acoustic lute, mellow low bowed cello, gentle rocking soft frame drum, subtle airy wooden flute breath, timber-and-stone family courtyard at sunset, weathered male baritone storyteller with soft humming male choir harmonies. Grounded unbothered twilight peace, affectionate campfire lullaby tenderness, warm analog wood resonance, gentle natural hall depth.
+Ancient-cinematic orchestral folk, 64 BPM, G Major, warm fingerpicked acoustic lute, mellow low bowed cello, gentle rocking soft frame drum, subtle airy wooden flute breath, timber-and-stone family courtyard at sunset, weathered male baritone with soft humming male choir harmonies. Grounded unbothered twilight peace, affectionate campfire lullaby tenderness, warm analog wood resonance, gentle natural hall depth. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, aggressive percussion, dramatic trailer blasts, crowd chatter, polished radio pop, sharp cutoff
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, aggressive percussion, dramatic trailer blasts, crowd chatter, polished radio pop, sharp cutoff
 
 OPTIONAL NOTES
 - ASV Superscription: A Song of Ascents; of Solomon.
 - ASV Anchors: 5 verses; Jehovah=3 (preserved faithfully); Selah=0; unless Jehovah builds the house and guards the city, vain early rising and late rest, bread of anxious toil, giving sleep to his beloved, children as heritage and reward, arrows in a warrior's hand, full quiver speaking unashamed at the city gate.
-- Suggested Settings: Variety 4/10, Style Influence 7/10, Weirdness 2/10.
-- Vocal & Arrangement Arc: Expands the crisp Solomonic five-verse psalm into a cozy twilight meditation, moving from humble spoken wisdom to a rocking lullaby sung refrain, chanted watchman echoes, and a proud warm family close.
+- Suggested Settings: Variety 0 (Off), Style Influence 70%, Weirdness 20%.
+- Vocal & Arrangement Arc: Expands the crisp Solomonic five-verse psalm into a cozy twilight meditation, moving from humble sung wisdom to a rocking lullaby sung refrain, chanted watchman echoes, and a proud warm family close.
 
 LYRICS
 [Intro]
 [Warm fingerpicked lute rocking gently like a lantern in evening breeze, mellow low cello breathing in G Major, subtle flute sigh]
 
-[Verse 1 - Spoken, humble weathered baritone, wry quiet wisdom beside cooling timber walls]
+[Verse 1 - Sung, humble weathered baritone, wry quiet wisdom beside cooling timber walls]
 Set down the plumb line for an hour, brother.
 Unless Jehovah builds the house himself,
 Every beam we sweat to lift is stacked in vain.
@@ -36,7 +36,7 @@ Vain to sit up late eating bread of anxious toil.
 Lay your tired hands down inside the evening light—
 He gives quiet sleep to the ones he loves.
 
-[Verse 2 - Chanted, calm rhythmic low male unison, warm timber courtyard stillness]
+[Verse 2 - Sung chant, calm rhythmic low male unison, warm timber courtyard stillness]
 Let the hearth settle to amber coals.
 Let the bolted cedar gate rest in his care.
 No nervous gripping ever held tomorrow steady;
@@ -51,7 +51,7 @@ The laughter in the doorway is his own reward.
 Like straight-feathered arrows in a mighty warrior's hand
 Are the sons and daughters born in your youth.
 
-[Male Choir - Chanted echo, warm steady benediction]
+[Male Choir - Sung, Chanted echo, warm steady benediction]
 Blessed is the hearth. Full is the quiver.
 
 [Chorus - Sung, glowing affectionate baritone lifting smoothly with fuller cello and gentle choir warmth]
@@ -61,7 +61,7 @@ Lay your tired hands down inside the evening light—
 He gives quiet sleep to the ones he loves.
 
 [Outro]
-[Spoken-Sung - Low proud contented weathered baritone softening to a whisper over slow lute chords]
+[Sung - Low proud contented weathered baritone softening to a hush over slow lute chords]
 Happy is the one whose quiver is full of them—
 Never put to shame, never forced to shrink
 When speaking with enemies right at the gate.

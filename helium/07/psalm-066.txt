@@ -8,15 +8,15 @@ SUB-VIBE
 River-Crossing Crucible Shout | 91 BPM | C Mixolydian | Bold brass horn calls, ringing hammered dulcimer, driving ceremonial drums, layered strings; broad river ford and blazing stone altar | Commanding shouted chant, soaring sung testimony, noble solemn closing vow
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk anthem, 91 BPM, C Mixolydian, bold ancient brass horn calls, sparkling hammered dulcimer, driving ceremonial frame drums and low kettles, sweeping layered strings, stone altar and broad river-ford reverb. Weathered commanding male baritone swinging from shouted rallying chant into soaring sung testimony and noble solemn vow with deep male choir backing.
+Ancient-cinematic orchestral folk anthem, 91 BPM, C Mixolydian, bold ancient brass horn calls, sparkling hammered dulcimer, driving ceremonial frame drums and low kettles, sweeping layered strings, stone altar and broad river-ford reverb. Weathered commanding male baritone swinging from shouted rallying chant into soaring sung testimony and noble solemn vow with deep male choir backing. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar, synth brass, auto-tune, female lead vocal, sleepy whisper tempo, lo-fi hiss, comedic polka, fade-out outro
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, synth brass, auto-tune, female lead vocal, sleepy whisper tempo, lo-fi hiss, comedic polka, fade-out outro
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A song, a Psalm.
 - ASV Anchors: 20 verses; Elohistic ASV psalm (0 occurrences of Jehovah — preserves "God", "O God", "the Lord" faithfully); Selah at v. 4, v. 7, and v. 15; imagery: joyful noise from earth, awesome works making enemies submit, sea turned to dry land / river crossed on foot, silver refined, net and heavy burden, riders over our heads, fire and water into wide abundance, paid vows of rams/incense/bullocks/goats, heart checked against iniquity, answered prayer.
-- Suggested Settings: Variety 55%, Style Influence 80%, Weirdness 30%
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 30%
 - Vocal & Arrangement Arc: Commanding horn-led shouted chant breaks across two roaring Selah breaths into a fierce crucible verse, cools into a solemn incense-lit altar vow, and rises into noble ringing gratitude.
 
 LYRICS
@@ -60,7 +60,7 @@ Fire licked our ribs, deep waters took our chin—
 Still you pulled us out into open abundance,
 Still you kept our souls alive!
 
-[Verse 4 - Spoken into Chanted, solemn resolute baritone beside crackling stone-altar stillness]
+[Verse 4 - Sung, rising into chant, solemn resolute baritone beside crackling stone-altar stillness]
 So I walk into your house with offerings in hand;
 I will pay every vow my mouth cried out in trouble.
 Fatlings laid on stone, smoke of incense and rams,
@@ -68,7 +68,7 @@ Bullocks and goats rising up to your sky.
 
 [Instrumental Interlude - Selah, dulcimer chimes softly through curling incense drift]
 
-[Bridge - Spoken directly, warm weathered storyteller, close-mic quiet conviction]
+[Bridge - Sung directly, warm weathered singer, close-mic quiet conviction]
 Come, listen, everyone who reveres God—
 I will tell you plain what he did for my soul.
 I cried with my mouth, and praise already sat on my tongue.

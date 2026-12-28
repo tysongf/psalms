@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Wing-Shadow Night Plea | 63 BPM | A Phrygian | Close-miked bowed viola, delicate oud, muted heartbeat frame drum, warm bass pad in a quiet stone watchtower at night | Urgent hushed spoken prayer, low rhythmic chant, hopeful waking chorus
+Wing-Shadow Night Plea | 63 BPM | A Phrygian | Close-miked bowed viola, delicate oud, muted heartbeat frame drum, warm bass pad in a quiet stone watchtower at night | Urgent hushed sung prayer, low rhythmic chant, hopeful waking chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 63 BPM, A Phrygian, close-miked bowed viola and delicate plucked oud over a muted heartbeat frame drum and warm low bass pad. Quiet stone watchtower acoustics at midnight, weathered intimate male baritone storyteller weaving urgent hushed spoken prayer with low rhythmic male chant and a tender, hopeful waking chorus steeped in shadowy tension.
+Ancient-cinematic orchestral folk, 63 BPM, A Phrygian, close-miked bowed viola and delicate plucked oud over a muted heartbeat frame drum and warm low bass pad. Quiet stone watchtower acoustics at midnight, weathered intimate male baritone weaving urgent hushed sung prayer with low rhythmic male chant and a tender, hopeful waking chorus steeped in shadowy tension. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat synths, triumphant brass fanfare, heavy rock drums, crowd noise, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat synths, triumphant brass fanfare, heavy rock drums, crowd noise, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: A Prayer of David.
 - ASV Anchors: 15 verses; Jehovah count: 3 in ASV (preserved faithfully); Selah: none; core imagery: plea from unfeigned lips, night-time heart testing, steps kept from violent paths, apple of the eye, hidden under the shadow of wings, enemies swollen with pride and crouching like a lion, arise O Jehovah with sword, contrast between worldly wealth and waking satisfied with God's likeness.
-- Suggested Settings: Suno v6.1 | Variety: Low-Medium (30–35%) | Style Influence: High (75%) | Weirdness: Low-Medium (30%)
-- Vocal & Arrangement Arc: Begins with hushed urgent night-watch spoken prayer over a muted heartbeat drum, tightens into watchful low rhythmic chant as lion-like foes close in, pleads fiercely for rescue, then opens into a serene hopeful chorus longing to awake in God's face.
+- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 30%
+- Vocal & Arrangement Arc: Begins with hushed urgent night-watch sung prayer over a muted heartbeat drum, tightens into watchful low rhythmic chant as lion-like foes close in, pleads fiercely for rescue, then opens into a serene hopeful chorus longing to awake in God's face.
 
 LYRICS
 [Intro]
 [Still watchtower air, warm low bass pad breathes beneath a muted heartbeat frame drum, delicate oud picks a Phrygian figure]
 
-[Spoken - Urgent hushed baritone, close-miked honesty, bare trembling viola]
+[Sung - Urgent hushed baritone, close-miked honesty, bare trembling viola]
 Hear what is right, O Jehovah; bend close to my cry.
 Listen to a prayer that carries no deceit on its lips.
 Let my verdict come straight from your presence—
@@ -43,14 +43,14 @@ Hide me deep beneath the shadow of your wings.
 From the deadly foes who close the ring around me,
 Save me by your faithful right hand.
 
-[Chanted - Alert shadowed male unison, viola turns taut and stalking]
+[Sung chant - Alert shadowed male unison, viola turns taut and stalking]
 They wrap themselves in comfort and bloated pride;
 Their mouths roar boasts into the dark.
 They track our footsteps, eyes fixed low to drag us down—
 Like a hungry lion tense above its prey,
 A young lion crouching low in secret stone.
 
-[Spoken - Sharp urgent plea, rising intensity over swelling low strings]
+[Sung - Sharp urgent plea, rising intensity over swelling low strings]
 Arise, O Jehovah! Confront him, cast him down!
 Tear my soul clear by your drawn sword—
 From mortals by your hand, O Jehovah,

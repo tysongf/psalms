@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Weaned-Child Stillness Mini-Hymn | 53 BPM | F Major | Solo harp harmonics, breathing cello, warm room-tone drone in a quiet earthen room at dusk | Whispered confession, cradling lullaby, hushed refrain
+Weaned-Child Stillness Mini-Hymn | 53 BPM | F Major | Solo harp harmonics, breathing cello, warm room-tone drone in a quiet earthen room at dusk | Hushed confession, cradling lullaby, hushed refrain
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk mini-hymn, 53 BPM, F Major, intimate solo harp harmonics and soft breathing cello over a gentle warm room-tone drone. Weathered, hushed male baritone vocal with tender close-mic warmth and fragile sustained phrases, resting inside a quiet dim earthen room at dusk with soft stone decay and unhurried open silence between every line.
+Ancient-cinematic orchestral folk mini-hymn, 53 BPM, F Major, intimate solo harp harmonics and soft breathing cello over a gentle warm room-tone drone. Weathered, hushed male baritone vocal with tender close-mic warmth and fragile sustained phrases, resting inside a quiet dim earthen room at dusk with soft stone decay and unhurried open silence between every line. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, heavy drums, percussion hits, orchestral brass, electric guitar, auto-tune, female lead vocal, bright synths, fast tempo, crowd noise, belting, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, heavy drums, percussion hits, orchestral brass, electric guitar, auto-tune, female lead vocal, bright synths, fast tempo, crowd noise, belting, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: A Song of Ascents; of David.
 - ASV Anchors: 3 verses; Jehovah x2; Selah: none; preserves haughty heart/lofty eyes, great matters too wonderful, soul stilled and quieted like a weaned child with his mother, and Israel hoping in Jehovah forevermore.
-- Suggested Settings: Variety Low-Medium, Style Influence High, Weirdness Low (preserve hush, fragile breath, and open silence).
-- Vocal & Arrangement Arc: Opens in breathless solo harp dusk, moves from whispered spoken confession of smallness into a cradling baritone lullaby, settles into a chanted unison murmur, and fades on an unhurried hope refrain.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 20% (preserve hush, fragile breath, and open silence).
+- Vocal & Arrangement Arc: Opens in breathless solo harp dusk, moves from softly sung confession of smallness into a cradling baritone lullaby, settles into a chanted unison murmur, and fades on an unhurried hope refrain.
 
 LYRICS
 [Intro]
 [Solo harp harmonics drift into warm dusk; one breathing cello note swells softly]
 
-[Spoken - Whispered baritone, hushed confession of smallness]
+[Sung - Hushed baritone, hushed confession of smallness]
 Jehovah...
 My heart is not lifted up; my eyes do not climb high.
 I stop chasing great matters,
@@ -43,7 +43,7 @@ like a weaned child where the noise cannot reach.
 O Israel, hope in Jehovah,
 from this hour and forevermore.
 
-[Chanted - Soft monotone low male unison, breath-calm over cello drone]
+[Sung chant - Soft monotone low male unison, breath-calm over cello drone]
 Not lofty. Not proud.
 Not strained toward heights beyond my measure.
 Still. Quieted.
@@ -54,13 +54,13 @@ Every hurried question drops into the dust.
 What I tried to hold was never mine to lift.
 I breathe, and rest, and stay right here.
 
-[Chorus - Whispered-sung baritone, low warm drone, endless calm]
+[Chorus - Softly sung baritone, low warm drone, endless calm]
 I have stilled my soul and laid my striving down,
 like a weaned child where the noise cannot reach.
 O Israel, hope in Jehovah,
 from this hour and forevermore.
 
-[Spoken - Near-silent dusk sigh, fading harp harmonic]
+[Sung - Near-silent dusk sigh, fading harp harmonic]
 From this time forth... and forevermore.
 
 [Outro]

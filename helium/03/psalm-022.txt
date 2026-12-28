@@ -5,27 +5,27 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Forsaken-Cry Into Nations' Praise | 62 BPM | E Minor | Raw solo cello, weeping duduk, harp, swelling frame drums, bleak ridge to sunlit valley | Cracked spoken cry, agonized chant, soaring choir reversal
+Forsaken-Cry Into Nations' Praise | 62 BPM | E Minor | Raw solo cello, weeping duduk, harp, swelling frame drums, bleak ridge to sunlit valley | Cracked sung cry, agonized chant, soaring choir reversal
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 62 BPM, E Minor, raw solo cello and weeping duduk turning into sweeping full strings, sparse low pulse swelling to massive frame drums and luminous harp, bleak ridge acoustics widening into a sunlit valley cathedral. Weathered cracked male baritone storyteller shifting from desperate spoken cry and agonized chant into a vast soaring male choir finale.
+Ancient-cinematic orchestral folk, 62 BPM, E Minor, raw solo cello and weeping duduk turning into sweeping full strings, sparse low pulse swelling to massive frame drums and luminous harp, bleak ridge acoustics widening into a sunlit valley cathedral. Weathered cracked male baritone shifting from desperate sung cry and agonized chant into a vast soaring male choir finale. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, cheerful acoustic strum, bright synths, drum machine, opera vibrato, crowd noise, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, cheerful acoustic strum, bright synths, drum machine, opera vibrato, crowd noise, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; set to Aijaleth hash-Shahar. A Psalm of David.
 - ASV Anchors: 31 verses (distilled faithfully across the full arc); Jehovah count 6 (preserved faithfully); Selah count 0; core imagery preserved (forsaken cry, worm/reproach, mocking lip & head shake, mother's breast, bulls of Bashan, lion's jaw, poured out like water, heart like wax, potsherd strength, pierced hands and feet, counting bones, casting lots for garments, wild-ox horns answered, great assembly, ends of the earth, "He has done it").
-- Suggested Settings: Variety High, Style Influence 78%, Weirdness 35%.
-- Vocal & Arrangement Arc: Begins with a hushed whispered superscription cue, tears open in a cracked spoken cry over bleak solo cello and duduk, trudges through agonized minor chants of affliction, cracks wide open on the breath-held reversal "You have answered me," and surges into a vast luminous choir embracing all nations.
+- Suggested Settings: Variety 0 (Off), Style Influence 78%, Weirdness 35%.
+- Vocal & Arrangement Arc: Begins with a hushed superscription cue, tears open in a cracked sung cry over bleak solo cello and duduk, trudges through agonized minor chants of affliction, cracks wide open on the breath-held reversal "You have answered me," and surges into a vast luminous choir embracing all nations.
 
 LYRICS
 [Intro]
 [Bleak wind over a lone bowed cello note and weeping duduk, stark dry ridge air slowly opening into distant shadow reverb]
-[Spoken - Whispered, trembling dawn hush, bare voice before silence]
+[Sung - Hushed, trembling dawn hush, bare voice before silence]
 For the Chief Musician — set to the Hind of the Morning.
 
-[Verse 1 - Spoken breaking into raw sung cry, cracked weathered baritone, sparse solo cello and hollow air]
+[Verse 1 - Sung low, breaking into raw sung cry, cracked weathered baritone, sparse solo cello and hollow air]
 My God, my God, why have you forsaken me?
 Why are you so far from saving me, so far from the sound of my groaning?
 I cry through the daylight and you do not answer
@@ -33,12 +33,12 @@ I cry through the night and I cannot stay silent
 Yet you are holy, enthroned on the praises of Israel
 Our fathers trusted in you — they cried out, and you pulled them free
 
-[Verse 2 - Chanted, low bitter monotone over dry drone and slow pulse, bruised exhaustion]
+[Verse 2 - Sung chant, low bitter monotone over dry drone and slow pulse, bruised exhaustion]
 But I am a worm, no longer a man
 The scorn of the crowd, despised on the street
 Every eye that finds me curls its lip in laughter
 Heads wagging slowly as they spit their taunt
-[Male Choir - Cold Mocking Whisper]
+[Male Choir - Sung, Cold Mocking Hush]
 Cast yourself on Jehovah — let him rescue him
 Let him pull him down, if he loves him so
 
@@ -56,7 +56,7 @@ Pull my soul out from the shadow of the sword
 Rescue my one dear life from the grip of the dog
 Save me from the lion's roaring mouth
 
-[Verse 4 - Spoken, parched breathless agony, sparse drum thuds like a failing heartbeat, bowed dissonance]
+[Verse 4 - Sung, parched breathless agony, sparse drum thuds like a failing heartbeat, bowed dissonance]
 Strong bulls of Bashan have ringed me round
 Jaws gaping wide like a tearing lion
 I am poured out like water across the dirt
@@ -71,7 +71,7 @@ I can count every bone beneath my skin
 They look on and stare — they divide up my clothes
 And cast lots for the robe off my back
 
-[Bridge - Spoken drop to raw gasping whisper, then explosive orchestral bloom as grief cracks into sunlit wonder]
+[Bridge - Sung drop to raw gasping hush, then explosive orchestral bloom as grief cracks into sunlit wonder]
 From the roaring jaws, from the sweeping horns of the wild ox
 [Instrumental Break - Total held silence for a heartbeat, then a sudden golden harp swell and soaring major-tinged string dawn]
 [Sung - Breathless stunned baritone lifting into full voice]
@@ -98,9 +98,9 @@ The proud will feast and kneel, and those going down to dust will bow
 Even the ones who cannot keep their own breath alive
 A coming generation will serve him and tell his story
 To children not yet born, they will carry the word
-[Male Choir - Low Radiant Unison]
+[Male Choir - Sung, Low Radiant Unison]
 Declare his righteousness — he has done it
-[Baritone - Quiet Resolved Whisper]
+[Baritone - Sung, Quiet Resolved Hush]
 He has done it.
 
 [End]

@@ -5,38 +5,38 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Twenty-Six-Beats Forever Litany | 88 BPM | A Dorian | Hypnotic plucked oud riff, deep bowed bass, rising strings, unyielding bendir pulse and male choir in a long torch-lit nave | Spoken-sung call answered relentlessly by roaring choir
+Twenty-Six-Beats Forever Litany | 88 BPM | A Dorian | Hypnotic plucked oud riff, deep bowed bass, rising strings, unyielding bendir pulse and male choir in a long torch-lit nave | Sung call answered relentlessly by roaring choir
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk litany, 88 BPM, A Dorian, hypnotic repeating plucked oud riff, deep bowed bass drone, swelling orchestral strings, and an unyielding trance-like bendir frame drum pulse. Weathered male baritone storyteller calling relentlessly against a roaring low male choir inside a long torch-lit stone nave with towering vaulted echo.
+Ancient-cinematic orchestral folk litany, 88 BPM, A Dorian, hypnotic repeating plucked oud riff, deep bowed bass drone, swelling orchestral strings, and an unyielding trance-like bendir frame drum pulse. Weathered male baritone calling relentlessly against a roaring low male choir inside a long torch-lit stone nave with towering vaulted echo. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, drum kit, fast punk tempo, pop clapping, cheerleading crowd, brassy swing, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, drum kit, fast punk tempo, pop clapping, cheerleading crowd, brassy swing, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 26 verses; Jehovah x1; Selah: none; preserves the complete 26-beat call-and-response litany covering creation, great lights, Egypt and the Red Sea, wilderness guidance, Sihon and Og, Israel's heritage, rescue in low estate, food for all flesh, and the God of heaven.
-- Suggested Settings: Variety Medium, Style Influence High, Weirdness Low-Medium (lock in the hypnotic bendir pulse and relentless echoing response cadence).
-- Vocal & Arrangement Arc: Starts intimately with one spoken-sung voice and soft oud in torch-lit dusk, locks into the full 26-beat antiphonal litany growing steadily louder across cosmos, sea, and desert, and crests in a massive roaring male nave choir before resolving on one unshakeable pulse.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 28% (lock in the hypnotic bendir pulse and relentless echoing response cadence).
+- Vocal & Arrangement Arc: Starts intimately with one sung voice and soft oud in torch-lit dusk, locks into the full 26-beat antiphonal litany growing steadily louder across cosmos, sea, and desert, and crests in a massive roaring male nave choir before resolving on one unshakeable pulse.
 
 LYRICS
 [Intro]
 [A hypnotic plucked oud riff circles over a deep bowed bass drone as an unyielding bendir pulse awakens inside a long torch-lit stone nave]
 
-[Spoken - Weathered baritone call, reverent steady cadence answered softly by distant low male choir]
+[Sung - Weathered baritone call, reverent steady cadence answered softly by distant low male choir]
 Give thanks to Jehovah, for He is good—
 [Male Choir]
 For His lovingkindness endures forever!
-[Spoken - Baritone, warmer]
+[Sung - Baritone, warmer]
 Give thanks to the God of gods—
 [Male Choir]
 For His lovingkindness endures forever!
-[Spoken - Baritone, rising]
+[Sung - Baritone, rising]
 Give thanks to the Lord of lords—
 [Male Choir]
 For His lovingkindness endures forever!
 
-[Chanted - Rhythmic ancient male baritone over insistent bendir pulse and widening oud, choir answering tight]
+[Sung chant - Rhythmic ancient male baritone over insistent bendir pulse and widening oud, choir answering tight]
 To Him who alone works towering wonders—
 [Male Choir]
 For His lovingkindness endures forever!
@@ -62,7 +62,7 @@ from the first star lit to the last breath drawn!
 Through every split sea and desert road,
 His mercy outlasts the night.
 
-[Sung - Fierce storytelling baritone, bowed bass digging deeper as bendir drives harder like marching sand]
+[Sung - Fierce lyrical baritone, bowed bass digging deeper as bendir drives harder like marching sand]
 To Him who struck Egypt's firstborn down—
 [Male Choir]
 For His lovingkindness endures forever!
@@ -105,7 +105,7 @@ A homeland held by Israel His servant—
 [Male Choir]
 For His lovingkindness endures forever!
 
-[Chanted - Tenderness breaking through thunder, low choir dropping to warm chest-deep resonance]
+[Sung chant - Tenderness breaking through thunder, low choir dropping to warm chest-deep resonance]
 Who remembered us in our broken dust—
 [Male Choir]
 For His lovingkindness endures forever!

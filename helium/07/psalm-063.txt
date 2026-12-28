@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Dry-Land Thirst Nocturne | 65 BPM | A Mixolydian | Intimate dry plucked oud, warm bowed viola, soft sandy brush percussion, airy flute; starlit arid wilderness camp under cool wind | Breathless yearning spoken opening, velvety sung night-watch melody
+Dry-Land Thirst Nocturne | 65 BPM | A Mixolydian | Intimate dry plucked oud, warm bowed viola, soft sandy brush percussion, airy flute; starlit arid wilderness camp under cool wind | Breathless yearning sung opening, velvety sung night-watch melody
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk nocturne, 65 BPM, A Mixolydian, intimate dry plucked oud, warm glowing bowed viola, soft sandy brush percussion, airy wooden flute drifting through cool desert night air, wide open canyon reverb. Breathless weathered male baritone moving from parched spoken longing into velvety sung melody with quiet low male night-watch harmonies, tender and incandescent.
+Ancient-cinematic orchestral folk nocturne, 65 BPM, A Mixolydian, intimate dry plucked oud, warm glowing bowed viola, soft sandy brush percussion, airy wooden flute drifting through cool desert night air, wide open canyon reverb. Breathless weathered male baritone moving from parched sung longing into velvety sung melody with quiet low male night-watch harmonies, tender and incandescent. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar, heavy brass blast, loud war drums, auto-tune, female lead vocal, bright synths, cheerful banjo, fade-out loop
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, heavy brass blast, loud war drums, auto-tune, female lead vocal, bright synths, cheerful banjo, fade-out loop
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of David when he was in the wilderness of Judah.
 - ASV Anchors: 11 verses; Elohistic ASV psalm (0 occurrences of Jehovah — preserves "O God" and "God" faithfully); no Selah; imagery: dry weary land with no water, longing in sanctuary, steadfast love better than life, lifted hands, rich feast, remembering on bed in night watches, shadow of wings, right hand upholding, enemies given to sword and portion for foxes, lying mouths stopped.
-- Suggested Settings: Variety 45%, Style Influence 75%, Weirdness 25%
-- Vocal & Arrangement Arc: Whispered wilderness-camp spoken intro opens over dry oud into yearning velvety sung verses, glows warmly during the night-watch chorus, turns briefly grim over desert fox imagery, and ends in radiant hushed joy.
+- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 25%
+- Vocal & Arrangement Arc: Hushed wilderness-camp sung intro opens over dry oud into yearning velvety sung verses, glows warmly during the night-watch chorus, turns briefly grim over desert fox imagery, and ends in radiant hushed joy.
 
 LYRICS
 [Intro]
 [Cool desert wind murmurs past canvas and stone, intimate dry oud plucks a wandering A Mixolydian figure, soft sandy brush whispers steady time]
 
-[Whispered Spoken - Weathered male baritone, parched and close-mic, echoing Judah's wilderness]
+[Softly sung - Weathered male baritone, parched and close-mic, echoing Judah's wilderness]
 Wilderness of Judah. No spring in sight. Only stars and sand.
 
 [Verse 1 - Sung softly, dry aching baritone over bare plucked oud and warm low viola]
@@ -64,7 +64,7 @@ As long as I breathe, I bless your name;
 I lift empty hands beneath these stars to you.
 
 [Outro]
-[Spoken into soft sung cadence, dry oud slows over cooling wind and dying viola]
+[Sung low, opening into full voice, dry oud slows over cooling wind and dying viola]
 The king will rejoice in God—
 Everyone who swears by him walks tall in honor.
 And every mouth that feeds on lies

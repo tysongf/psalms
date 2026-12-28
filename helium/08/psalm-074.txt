@@ -5,31 +5,31 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Axe-and-Ashes Temple Elegy | 61 BPM | B Phrygian | Charred hollow hurdy-gurdy drone, agonized solo viola, distant muffled tolling drum, bleak harp tones inside a blackened roofless sanctuary under gray smoke | Shell-shocked whispered lament, jagged defiant spoken memory, fierce low chant plea
+Axe-and-Ashes Temple Elegy | 61 BPM | B Phrygian | Charred hollow hurdy-gurdy drone, agonized solo viola, distant muffled tolling drum, bleak harp tones inside a blackened roofless sanctuary under gray smoke | Shell-shocked hushed lament, jagged defiant sung memory, fierce low chant plea
 
 STYLE PROMPT
-Ancient-cinematic dark orchestral folk, 61 BPM, B Phrygian, charred hollow hurdy-gurdy drone, agonized raw solo viola, bleak distant harp plucks, slow muffled tolling funeral drum, vast blackened roofless stone sanctuary echo with drifting wind. Single weathered male baritone moving from shell-shocked whispered lament to jagged spoken grief and fierce ancient low male chant plea; stark, visceral, smoked-stone intensity.
+Ancient-cinematic dark orchestral folk, 61 BPM, B Phrygian, charred hollow hurdy-gurdy drone, agonized raw solo viola, bleak distant harp plucks, slow muffled tolling funeral drum, vast blackened roofless stone sanctuary echo with drifting wind. Single weathered male baritone moving from shell-shocked hushed lament to jagged sung grief and fierce ancient low male chant plea; stark, visceral, smoked-stone intensity. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, uplifting major chords, bright synths, cheerful folk fiddle, crowd noise, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, uplifting major chords, bright synths, cheerful folk fiddle, crowd noise, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: Maschil of Asaph.
 - ASV Anchors: 23 verses; Jehovah count: 1 (v. 18); Selah: 0; preserves smoking anger against the flock (1), Mount Zion ruins and roaring enemy banners (2–4), axes, hatchets, hammers destroying carved woodwork and burning every sanctuary (5–8), no prophet or sign (9), why draw back your right hand (11), sea split and Leviathan's heads crushed (13–14), day/night and summer/winter set (16–17), remember Jehovah the mockery (18), turtledove/wild beast and covenant plea (19–23).
-- Suggested Settings: Variety 65%, Style Influence 80%, Weirdness 45% (Suno v6.1-wild for raw smoked-stone acoustic intensity)
-- Vocal & Arrangement Arc: Opens in stunned ash-choked whisper above hollow hurdy-gurdy drone, erupts into jagged percussive memory of axes and burning beams, drops into desolate prophet-less silence, surges through a fierce low chant of crushed Leviathan, and finishes in defiant covenant clamor.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 45% (Suno v6.1-wild for raw smoked-stone acoustic intensity)
+- Vocal & Arrangement Arc: Opens in stunned ash-choked hush above hollow hurdy-gurdy drone, erupts into jagged percussive memory of axes and burning beams, drops into desolate prophet-less silence, surges through a fierce low chant of crushed Leviathan, and finishes in defiant covenant clamor.
 
 LYRICS
 [Intro]
 [Hollow hurdy-gurdy drone across blackened stone, muffled drum tolls slowly]
 
-[Verse 1 - Spoken, shell-shocked whisper, cracked baritone, bleak viola]
+[Verse 1 - Sung, shell-shocked hush, cracked baritone, bleak viola]
 O God, why have you cast us off forever?
 Why does anger smoke against your pasture?
 Remember Mount Zion where you dwelt—
 Walk these endless ruins, see what struck your house.
 
-[Verse 2 - Spoken to jagged cry, drum strikes like falling hatchets]
+[Verse 2 - Sung to jagged cry, drum strikes like falling hatchets]
 Enemies roared inside your assembly,
 Nailed crooked banners over your stones.
 Like woodsmen hacking cedar thickets,
@@ -45,7 +45,7 @@ No prophet left to tell how long.
 How long will mockery soak these walls?
 Why pull your right hand back inside your cloak?
 
-[Verse 4 - Chanted, fierce low male unison, driving muffled war-drum]
+[Verse 4 - Sung chant, fierce low male unison, driving muffled war-drum]
 Yet you are still my King from ancient days!
 You split the sea by sheer strength,
 Shattered sea-monsters in the black surf,
@@ -53,7 +53,7 @@ Crushed Leviathan's heads for desert beasts!
 You split fountain and torrent, dried great rivers—
 Day and night, summer and winter belong to you.
 
-[Chorus - Sung and Chanted, raw baritone, fierce male choir, agonized viola]
+[Chorus - Sung and chanted, raw baritone, fierce male choir, agonized viola]
 Remember this, O Jehovah—fools mock your ruined name!
 Do not hand your wounded dove to the jaws of beasts.
 Respect your covenant where darkness builds its den,
@@ -72,7 +72,7 @@ Arise, O God, plead your own shattered cause!
 
 [Outro]
 [Drum strikes twice; hurdy-gurdy rasps beneath cold wind]
-[Spoken - Hollow unflinching baritone through smoke]
+[Sung - Hollow unflinching baritone through smoke]
 Do not forget the roar of those who hate you—
 Their noise climbs upward without end.
 [Single bleak harp note fades to silence]

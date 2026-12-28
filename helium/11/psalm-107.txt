@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Four-Rescues Mariner-and-Desert Epic | 86 BPM | E Dorian | Shifting leads: dry oud, cave cello, gale strings & harbor harp with evolving desert-to-ocean frame drums & deep horns | Dramatic storytelling verses, iconic fourfold soaring refrain
+Four-Rescues Mariner-and-Desert Epic | 86 BPM | E Dorian | Shifting leads: dry oud, cave cello, gale strings & harbor harp with evolving desert-to-ocean frame drums & deep horns | Dramatic lyrical verses, iconic fourfold soaring refrain
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk epic, 86 BPM, E Dorian, shifting leads moving from dry desert oud to cave cello, surging gale strings with deep horns, and serene glowing harbor harp, evolving frame drums across desert waste, stone prison, raging sea, and quiet bay, weathered male baritone storyteller with soaring male choir on recurring anthemic refrains, vast elemental contrast
+Ancient-cinematic orchestral folk epic, 86 BPM, E Dorian, shifting leads moving from dry desert oud to cave cello, surging gale strings with deep horns, and serene glowing harbor harp, evolving frame drums across desert waste, stone prison, raging sea, and quiet bay, weathered male baritone with soaring male choir on recurring anthemic refrains, vast elemental contrast. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, harsh metal shrieks, cheerful pop synths, cartoon pirate shanty, crowd noise, clapping beat, abrupt cut
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, harsh metal shrieks, cheerful pop synths, cartoon pirate shanty, crowd noise, clapping beat, abrupt cut
 
 OPTIONAL NOTES
 - ASV Superscription: None.
 - ASV Anchors: 43 verses (epic single-track distillation); Jehovah count: 12 (preserved faithfully); Selah: none; core imagery: gathered from east/west/north/south, four classic rescues (desert wanderers, iron prisoners behind bronze gates, afflicted fools healed by the sent Word, storm-tossed mariners reeling like drunks brought to their desired haven), rivers turned to salt desert and wasteland to springs, princes wandering trackless dust while the needy rise, iconic fourfold refrain kept verbatim in modern English.
-- Suggested Settings: Variety Medium-High (50–60%), Style Influence High (75–85%), Weirdness Medium (35–45%) to let each of the four elemental rescues carry its own sonic color.
-- Vocal & Arrangement Arc: Launches with a joyful spoken-and-sung summons, alternates vivid elemental storytelling (desert oud, prison cello, sickbed hush, ocean tempest) with four soaring male-choir refrains, and lands in serene wise reflection by the quiet harbor.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 40% to let each of the four elemental rescues carry its own sonic color.
+- Vocal & Arrangement Arc: Launches with a joyful sung summons, alternates vivid elemental balladry (desert oud, prison cello, sickbed hush, ocean tempest) with four soaring male-choir refrains, and lands in serene wise reflection by the quiet harbor.
 
 LYRICS
 [Intro]
 [Warm wide E Dorian drone rises like dawn over open water, faint distant horn echoes across dry wind, plucked oud sets a quiet beckoning pulse]
 
-[Spoken - Warm inviting baritone, storyteller lifting his cup to the gathered circle]
+[Sung - Warm inviting baritone, singer lifting his cup to the gathered circle]
 Give thanks to Jehovah, for he is good;
 his steadfast love lasts forever.
 Let the rescued tell the story —
@@ -56,7 +56,7 @@ and for his wondrous works to the children of men!
 He shattered the gates of bronze,
 and broke the iron bars clean apart!
 
-[Verse 3 - Spoken dropping to hushed fragile sung plea, weary slow cello and faint heartbeat pulse]
+[Verse 3 - Sung dropping to hushed fragile sung plea, weary slow cello and faint heartbeat pulse]
 Fools bent double beneath the weight of their own wrong
 turned sick at the very sight of bread,
 drifting down to the hinges of death's door.
@@ -99,7 +99,7 @@ yet raises the needy high and makes their families multiply like flocks.
 
 [Outro]
 [Harbor harp shimmers gently in calm E Dorian stillness, low strings hold warm horizon chord]
-[Spoken - Quiet knowing weathered baritone, soft breath]
+[Sung - Quiet knowing weathered baritone, soft breath]
 Whoever is wise will watch these things closely —
 and ponder the steadfast love of Jehovah.
 

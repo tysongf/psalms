@@ -5,31 +5,31 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Corrupted-Night Second Witness | 67 BPM | F Phrygian | Sparse bowed contrabass harmonics, muted lute, slow echoing tomb-like frame drum, dry wind, abandoned moonlit hilltop cistern | Stark low spoken diagnosis, ghostly male unison chant, quiet longing sung outro
+Corrupted-Night Second Witness | 67 BPM | F Phrygian | Sparse bowed contrabass harmonics, muted lute, slow echoing tomb-like frame drum, dry wind, abandoned moonlit hilltop cistern | Stark low sung diagnosis, ghostly male unison chant, quiet longing sung outro
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 67 BPM, F Phrygian, sparse bowed contrabass natural harmonics, muted dark ancient lute, slow echoing tomb-like frame drum, dry hollow night wind texture, stark weathered male baritone storyteller with ghostly low male unison chant, abandoned moonlit stone cistern acoustics with eerie long tail reverb. Minimal, brooding, watch-night restraint rising briefly in stern dread before softening into hushed yearning.
+Ancient-cinematic orchestral folk, 67 BPM, F Phrygian, sparse bowed contrabass natural harmonics, muted dark ancient lute, slow echoing tomb-like frame drum, dry hollow night wind texture, stark weathered male baritone with ghostly low male unison chant, abandoned moonlit stone cistern acoustics with eerie long tail reverb. Minimal, brooding, watch-night restraint rising briefly in stern dread before softening into hushed yearning. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, cheerful strings, fast drums, upbeat brass, crowd noise, clapping beat, glossy radio polish, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, cheerful strings, fast drums, upbeat brass, crowd noise, clapping beat, glossy radio polish, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; set to Mahalath. Maschil of David.
 - ASV Anchors: 6 verses; Jehovah count 0 (Elohistic psalm — faithfully echoes God throughout; mirror psalm to Psalm 14); Selah count 0; preserves fool saying there is no God, God looking down from heaven, all turned back and filthy, eating up my people like bread, panic where no terror existed, scattered bones of the besieger, and salvation coming out of Zion for Jacob/Israel.
-- Suggested Settings: Variety 44%, Style Influence 76%, Weirdness 36%.
-- Vocal & Arrangement Arc: Begins as a stark whispered diagnosis inside dry night wind, layers into a ghostly unison chant as God scans the earth, erupts grimly over scattered besieger bones, and closes in a fragile longing sung plea for Zion's dawn.
+- Suggested Settings: Variety 0 (Off), Style Influence 76%, Weirdness 36%.
+- Vocal & Arrangement Arc: Begins as a stark hushed diagnosis inside dry night wind, layers into a ghostly unison chant as God scans the earth, erupts grimly over scattered besieger bones, and closes in a fragile longing sung plea for Zion's dawn.
 
 LYRICS
 [Intro]
 [Hollow dry wind sweeping across stone, single icy bowed contrabass harmonic, slow distant muted lute chord like water dropping in an empty cistern]
 
-[Spoken - Stark low gravelly baritone, dead-eyed sorrow, barely moving the air]
+[Sung - Stark low gravelly baritone, dead-eyed sorrow, barely moving the air]
 Listen to the quiet inside a corrupt room.
 The fool mutters under his breath,
 right inside his own chest:
 There is no God.
 
-[Verse 1 - Chanted, low grim male baritone over tomb-like slow frame drum, muted lute stalking F Phrygian steps]
+[Verse 1 - Sung chant, low grim male baritone over tomb-like slow frame drum, muted lute stalking F Phrygian steps]
 Rotten are their deeds,
 every crooked work thick with grime;
 there is not one who does good.
@@ -44,7 +44,7 @@ spoiled together down to the marrow.
 There is not one who does good —
 no, not one.
 
-[Verse 2 - Spoken into stark half-sung lament, bitter disbelief, uneven sparse drum pulse]
+[Verse 2 - Sung into stark fuller-voiced lament, bitter disbelief, uneven sparse drum pulse]
 Have the men who trade in ruin lost all sense?
 They tear my people like warm bread
 between unwashed hands,

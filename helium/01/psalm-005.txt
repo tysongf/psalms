@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Morning Reed-Flute Watch | 76 BPM | E Dorian | wooden ney flute and plucked oud in a cool stone gatehouse before sunrise | measured spoken plea, steady chant, lifted morning-light chorus
+Morning Reed-Flute Watch | 76 BPM | E Dorian | wooden ney flute and plucked oud in a cool stone gatehouse before sunrise | measured sung plea, steady chant, lifted morning-light chorus
 
 STYLE PROMPT
-ancient-cinematic orchestral folk, 76 BPM, E Dorian, breathy wooden ney flute, articulate plucked oud, muted daf frame drum pulse, warm viola sustain, weathered watchful male baritone storyteller, crisp low male chant choir, cool stone gatehouse acoustics just before dawn, austere early-hour tension rising into radiant morning resolve
+ancient-cinematic orchestral folk, 76 BPM, E Dorian, breathy wooden ney flute, articulate plucked oud, muted daf frame drum pulse, warm viola sustain, weathered watchful male baritone, crisp low male chant choir, cool stone gatehouse acoustics just before dawn, austere early-hour tension rising into radiant morning resolve. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, orchestral pop cymbals, disco beat, fade out, crowd noise
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, orchestral pop cymbals, disco beat, fade out, crowd noise
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; with the Nehiloth. A Psalm of David.
 - ASV Anchors: 12 verses; Jehovah count 5 (ASV=5); Selah none; honors Nehiloth (flutes) through wooden ney lead; preserves quiet sigh/meditation, morning prayer laid in order while keeping watch, evil cannot lodge with God, bloodthirsty and deceitful hated, entering the house by abundant mercy, straight path past enemies, open grave throat and flattering tongue, shield of favor.
-- Suggested Settings: Variety 26%, Style Influence 80%, Weirdness 22% (Suno v6.1, crisp flute breath and daf momentum)
-- Vocal & Arrangement Arc: Watchful spoken plea over lone reed flute lifting into a bright morning chorus, dropping to a stark chanted warning against open-grave deceit, and finishing with a bold sung hymn of refuge and favor.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 22% (Suno v6.1, crisp flute breath and daf momentum)
+- Vocal & Arrangement Arc: Watchful sung plea over lone reed flute lifting into a bright morning chorus, dropping to a stark chanted warning against open-grave deceit, and finishing with a bold sung hymn of refuge and favor.
 
 LYRICS
 [Intro]
 [Instrumental - Breathy wooden ney flute echoes through a cool gray stone gatehouse, crisp oud rhythm wakes softly over muted daf taps]
 
-[Verse 1 - Spoken, measured watchful baritone, ney flute answering each phrase]
+[Verse 1 - Sung, measured watchful baritone, ney flute answering each phrase]
 Give ear to my words, Jehovah.
 Weigh the heavy meditation under my breath.
 Listen close to the sound of my cry,
@@ -35,7 +35,7 @@ Before the gate unbars, I lay my prayer in order,
 Set it like wood upon the stone,
 And keep my watch toward the east.
 
-[Verse 2 - Chanted, steady austere male unison, stripped back to oud ostinato and dry daf]
+[Verse 2 - Sung chant, steady austere male unison, stripped back to oud ostinato and dry daf]
 You are not a God who takes pleasure in wickedness;
 Evil cannot lodge under your roof.
 The arrogant cannot keep their footing in your sight;
@@ -43,7 +43,7 @@ You despise every hand that works ruin,
 You crush the tongue that trades in lies—
 Jehovah shrinks back from the violent and deceitful.
 
-[Verse 3 - Spoken-Sung, reverent rising warmth, ney flute curling gently above sustained viola]
+[Verse 3 - Sung, reverent rising warmth, ney flute curling gently above sustained viola]
 But as for me, wrapped in your abundant mercy,
 I will step through the doors of your house.
 In deep awe I bow toward your holy temple.
@@ -51,7 +51,7 @@ Lead me straight, Jehovah, in your righteousness,
 Because my enemies watch every crossing.
 Flatten the crooked road before my face.
 
-[Bridge - Spoken, quiet raw indictment, low drone and uneasy muted drum heartbeat]
+[Bridge - Sung, quiet raw indictment, low drone and uneasy muted drum heartbeat]
 There is no truth kept inside their mouths;
 Their core is rot.
 Their throat gapes open like an uncovered grave,

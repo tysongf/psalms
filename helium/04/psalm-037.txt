@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Fret-Not Elder's Fireside Counsel | 64 BPM | D Mixolydian | Warm acoustic lute and mellow bowed cello, unhurried soft frame drum and gentle wind drone at an evening olive-wood fireside beneath stars | Wise spoken-sung elder storyteller, repeating chanted refrain, restful dusk close
+Fret-Not Elder's Fireside Counsel | 64 BPM | D Mixolydian | Warm acoustic lute and mellow bowed cello, unhurried soft frame drum and gentle wind drone at an evening olive-wood fireside beneath stars | Wise sung elder, repeating chanted refrain, restful dusk close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 64 BPM, D Mixolydian mode, warm fingerpicked acoustic lute and mellow deep bowed cello, unhurried soft frame drum, gentle evening wind drone, open olive-wood fireside acoustics beneath stars. Wise weathered male baritone elder storyteller blending warm spoken counsel, lyrical storytelling singing, and a calm repeating male chant refrain. Seasoned patience, golden ember stillness, unshakeable quiet peace.
+Ancient-cinematic orchestral folk, 64 BPM, D Mixolydian mode, warm fingerpicked acoustic lute and mellow deep bowed cello, unhurried soft frame drum, gentle evening wind drone, open olive-wood fireside acoustics beneath stars. Wise weathered male baritone elder blending warm sung counsel, lyrical singing, and a calm repeating male chant refrain. Seasoned patience, golden ember stillness, unshakeable quiet peace. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, frantic percussion, harsh brass, crowd noise, clapping beat, abrupt cut, dark industrial noise
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, frantic percussion, harsh brass, crowd noise, clapping beat, abrupt cut, dark industrial noise
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of David.
 - ASV Anchors: 40 verses (single-track distillation); 15 Jehovah references; 0 Selah; fret not/wither like grass, trust/delight/commit/rest in Jehovah, righteousness like noon-day light, meek inherit the land, sword enters their own heart, better a little with righteousness, smoke of burning fat, upheld when falling, "young and now am old" testimony, green tree in native soil gone when passed by, mark the upright/peaceful end, stronghold in trouble.
-- Suggested Settings: Variety 44%, Style Influence 74%, Weirdness 18% — keep the acoustic lute and low cello cozy and unhurried throughout so the repeating refrain settles like firelight wisdom.
-- Vocal & Arrangement Arc: Wise elder spoken-sung opening by the fire, rhythmic chanted refrain anchoring the long wisdom arc, warm lyric verses for contrast and lived testimony, closing in hushed restful dusk peace.
+- Suggested Settings: Variety 0 (Off), Style Influence 74%, Weirdness 18%. Keep the acoustic lute and low cello cozy and unhurried throughout so the repeating refrain settles like firelight wisdom.
+- Vocal & Arrangement Arc: Wise elder sung opening by the fire, rhythmic chanted refrain anchoring the long wisdom arc, warm lyric verses for contrast and lived testimony, closing in hushed restful dusk peace.
 
 LYRICS
 [Intro]
 [Gentle desert dusk wind drone beneath warm fingerpicked acoustic lute and mellow bowed cello in D Mixolydian, calm olive-wood fireside space]
 
-[Verse 1 - Spoken, calm weathered elder voice leaning close to the firelight, unhurried lute]
+[Verse 1 - Sung, calm weathered elder voice leaning close to the firelight, unhurried lute]
 Do not burn yourself raw over people who do wrong;
 Never envy the hands that build on crooked stone.
 Soon enough they are mown down flat like meadow grass,
@@ -45,7 +45,7 @@ He will bring your justice blazing like the noon.
 Drop the sharp ember of anger, lay down your wrath—
 Fretting only carries a heart toward ruin.
 
-[Verse 3 - Spoken-sung, quiet sharp realism over bare plucked lute and slow heartbeat drum]
+[Verse 3 - Sung, quiet sharp realism over bare plucked lute and slow heartbeat drum]
 Look around: the cruel man plots and grinds his teeth,
 Draws out his sword, bends taut his hunting bow
 To cut down the poor and trap the honest walker.
@@ -67,7 +67,7 @@ He knows their days, their home stands firm forever.
 In famine seasons they still find enough to eat,
 While Jehovah's enemies drift off like altar smoke.
 
-[Verse 5 - Spoken, deep personal testimony over lone cello note]
+[Verse 5 - Sung, deep personal testimony over lone cello note]
 A crooked borrower grabs and never pays his debt;
 The upright shares with open palms and lends in peace.
 Jehovah sets the footsteps of the one he loves—
@@ -95,7 +95,7 @@ Just a little while—the meek inherit the earth,
 And delight in a flood of unbroken peace.
 
 [Outro]
-[Spoken - Hushed dusk blessing over soft lute harmonics and fading wind drone]
+[Sung - Hushed dusk blessing over soft lute harmonics and fading wind drone]
 Study the upright soul; watch the person of peace—
 A gentle horizon waits beyond their final road.
 The rescue of the righteous rises straight from Jehovah,

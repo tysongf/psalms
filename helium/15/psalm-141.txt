@@ -5,19 +5,19 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Evening-Incense Watchful Prayer | 63 BPM | A Dorian | Curling wooden ney flute, delicate harp, warm viola, soft evening drum | Gentle sung incense plea, crisp spoken vow, steadfast calm ending
+Evening-Incense Watchful Prayer | 63 BPM | A Dorian | Curling wooden ney flute, delicate harp, warm viola, soft evening drum | Gentle sung incense plea, crisp sung vow, steadfast calm ending
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 63 BPM, A Dorian, curling wooden ney flute lead, delicate acoustic harp arpeggios, warm expressive viola, soft even evening frame drum, gentle low bowed drone, twilight stone rooftop acoustics smelling of smoke, weathered male baritone storyteller with subtle low male unison choir, hushed intimate warmth, lingering cathedral reverb, measured contemplative pacing, organic acoustic mix
+Ancient-cinematic orchestral folk, 63 BPM, A Dorian, curling wooden ney flute lead, delicate acoustic harp arpeggios, warm expressive viola, soft even evening frame drum, gentle low bowed drone, twilight stone rooftop acoustics smelling of smoke, weathered male baritone with subtle low male unison choir, hushed intimate warmth, lingering cathedral reverb, measured contemplative pacing, organic acoustic mix. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, brass fanfare, rushing tempo, crowd noise, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, brass fanfare, rushing tempo, crowd noise, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of David.
 - ASV Anchors: 10 verses; Jehovah appears 3 times in ASV; 0 Selah; core imagery: evening incense & lifted hands, guard at the door of the lips, refusing wicked feasts, righteous reproof as oil on the head, bones plowed at Sheol's mouth, eyes on Jehovah, escaping hidden snares and nets.
-- Suggested Settings: Variety 30%, Style Influence 70%, Weirdness 25%.
-- Vocal & Arrangement Arc: Opens with curling ney and hushed sung incense plea, narrows into a crisp spoken vow over drone and soft drum, darkens into low unison chant at Sheol's trench, and settles into a steadfast calm sung refuge.
+- Suggested Settings: Variety 0 (Off), Style Influence 70%, Weirdness 25%.
+- Vocal & Arrangement Arc: Opens with curling ney and hushed sung incense plea, narrows into a crisp sung vow over drone and soft drum, darkens into low unison chant at Sheol's trench, and settles into a steadfast calm sung refuge.
 
 LYRICS
 [Intro]
@@ -35,13 +35,13 @@ Keep strict guard at the door of my lips.
 Before a restless word escapes into the twilight,
 Hold my tongue steady inside your peace.
 
-[Verse 2 - Spoken, crisp disciplined low voice, near-close mic, harp notes sparse and deliberate]
+[Verse 2 - Sung, crisp disciplined low voice, near-close mic, harp notes sparse and deliberate]
 Do not bend my heart toward any crooked work,
 Or let me share the table of those who deal in deceit.
 Do not let me taste the honey of their feasts—
 Keep my appetite plain and my conscience unbent.
 
-[Verse 3 - Chanted, measured male unison over warm viola drone, solemn and receptive]
+[Verse 3 - Sung chant, measured male unison over warm viola drone, solemn and receptive]
 Let a just man strike me—I will call it kindness;
 Let him correct me—it rests like warm oil on my head.
 My head will not pull back from honest reproof,
@@ -49,7 +49,7 @@ Even while the wicked conspire, my prayer keeps watch.
 
 [Instrumental Interlude - Evening drum steadies, ney flute traces a smoky curling lament, viola drops dark and resonant]
 
-[Verse 4 - Spoken-chant, gritty hushed baritone, bare frame drum pulse, dark subterranean tension]
+[Verse 4 - Sung chant, gritty hushed baritone, bare frame drum pulse, dark subterranean tension]
 Their rulers are hurled down the sheer ribs of the rock,
 Yet my words will ring back clear and sweet.
 Like a blade plowing deep through broken clods of earth,
@@ -67,15 +67,15 @@ In you I take refuge—do not leave my soul bare.
 Keep my feet clear of the trap they laid in the dust,
 From the hidden wires strung along the stone path.
 
-[Male Choir - Low Resonant Chant]
+[Male Choir - Sung, Low Resonant Chant]
 Let them fall inside the nets they wove themselves.
 
-[Verse 5 - Spoken, calm unwavering resolve, single soft drumbeat]
+[Verse 5 - Sung, calm unwavering resolve, single soft drumbeat]
 While I step cleanly past the snare into evening air.
 
 [Outro]
 [Ney flute rises like thin silver smoke into stone rooftop dusk, single harp harmonic and deep drone fading naturally into stillness]
-[Whispered - Weathered baritone, quiet dusk peace]
+[Sung very softly - Weathered baritone, quiet dusk peace]
 My eyes are on you, Jehovah. Keep the door of my lips.
 
 [End]

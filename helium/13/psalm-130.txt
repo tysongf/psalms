@@ -5,19 +5,19 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Out-of-the-Depths Watchman Song | 54 BPM | A Minor | Deep subterranean bowed cello, lonely harp drops, slow ticking drum lifting to warm string glow, dark ravine facing eastern skyline | Hollow sung plea from the pit, patient spoken waiting, glowing dawn redemption chorus
+Out-of-the-Depths Watchman Song | 54 BPM | A Minor | Deep subterranean bowed cello, lonely harp drops, slow ticking drum lifting to warm string glow, dark ravine facing eastern skyline | Hollow sung plea from the pit, patient sung waiting, glowing dawn redemption chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 54 BPM, A Minor, deep subterranean bowed cello drone, lonely echoing harp drops, barely-there slow ticking frame drum gradually opening into warm glowing bowed string swells, dark deep ravine reverb brightening toward eastern dawn skyline, weathered male baritone storyteller with hushed male choir resolving warm. Cavernous longing transforming gently into luminous forgiving morning hope, spacious aching dynamic arc.
+Ancient-cinematic orchestral folk, 54 BPM, A Minor, deep subterranean bowed cello drone, lonely echoing harp drops, barely-there slow ticking frame drum gradually opening into warm glowing bowed string swells, dark deep ravine reverb brightening toward eastern dawn skyline, weathered male baritone with hushed male choir resolving warm. Cavernous longing transforming gently into luminous forgiving morning hope, spacious aching dynamic arc. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, club synths, fast tempo, frantic drums, distortion, crowd noise, radio compression, sudden cutoff
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, club synths, fast tempo, frantic drums, distortion, crowd noise, radio compression, sudden cutoff
 
 OPTIONAL NOTES
 - ASV Superscription: A Song of Ascents.
 - ASV Anchors: 8 verses; Jehovah=5 (preserved faithfully); Selah=0; crying from the depths, attentive ears, if Jehovah kept a ledger of sins who could stand, forgiveness that he may be feared, soul waiting on Jehovah's word, more than watchmen waiting for morning, steadfast lovingkindness and plenteous redemption, redeeming Israel from all iniquities.
-- Suggested Settings: Variety 5/10, Style Influence 8/10, Weirdness 2/10.
-- Vocal & Arrangement Arc: Emerges from hollow sung pleading deep in the ravine, drops to stark trembling spoken confession, lingers in patient watchman chanting, and climbs slowly into a golden dawn-lit choir chorus of redemption.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 20%.
+- Vocal & Arrangement Arc: Emerges from hollow sung pleading deep in the ravine, drops to stark trembling sung confession, lingers in patient watchman chanting, and climbs slowly into a golden dawn-lit choir chorus of redemption.
 
 LYRICS
 [Intro]
@@ -29,7 +29,7 @@ Far beneath the lantern line, where gravel hides the sky.
 Lord, bend down and hear my ragged voice—
 Let your ears stay turned toward every broken plea.
 
-[Verse 2 - Spoken, stark trembling confession near silence, bare low cello holding its breath]
+[Verse 2 - Sung, stark trembling confession near silence, bare low cello holding its breath]
 If you, Jehovah, kept a mark against every crooked step,
 Written in iron ink across the night—
 O Lord, tell me honestly... who could ever stand?
@@ -49,7 +49,7 @@ My soul waits, Jehovah, for your word.
 More than watchmen straining toward the eastern grey,
 Yes, more than watchmen waiting for the morning.
 
-[Verse 3 - Chanted, quiet unhurried male unison mirroring a sentinel's steady pulse through the last cold hour]
+[Verse 3 - Sung chant, quiet unhurried male unison mirroring a sentinel's steady pulse through the last cold hour]
 I wait for Jehovah—all my soul stays quiet.
 Hands resting on the cold stone parapet.
 Watch the black ridge thin to indigo,
@@ -67,7 +67,7 @@ My soul waits, Jehovah, for your word.
 More than watchmen straining toward the eastern grey,
 Yes, more than watchmen waiting for the morning.
 
-[Male Choir - Chanted echo, serene radiant promise]
+[Male Choir - Sung, Chanted echo, serene radiant promise]
 He will redeem Israel from all his iniquities.
 
 [Outro]

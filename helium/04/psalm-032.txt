@@ -5,31 +5,31 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Unburied-Bones Forgiveness Song | 70 BPM | C Mixolydian | Dry muted oud opening into luminous harp and cello, sparse pulse transforming into gentle rolling daf in a quiet desert camp after rain | Low confessional spoken weight, three Selah breaths, buoyant singing joy
+Unburied-Bones Forgiveness Song | 70 BPM | C Mixolydian | Dry muted oud opening into luminous harp and cello, sparse pulse transforming into gentle rolling daf in a quiet desert camp after rain | Low confessional sung weight, three Selah breaths, buoyant singing joy
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 70 BPM, C Mixolydian mode, dry muted oud opening gradually into luminous Celtic harp and warm bowed cello, sparse wood pulse transforming into gentle rolling daf percussion, desert camp after rain acoustics. Weathered male baritone storyteller shifting from dry confessional phrasing to buoyant sunlit melody with light male choir echoes. Unburdened organic glow, spacious natural air, warm acoustic resonance.
+Ancient-cinematic orchestral folk, 70 BPM, C Mixolydian mode, dry muted oud opening gradually into luminous Celtic harp and warm bowed cello, sparse wood pulse transforming into gentle rolling daf percussion, desert camp after rain acoustics. Weathered male baritone shifting from dry confessional phrasing to buoyant sunlit melody with light male choir echoes. Unburdened organic glow, spacious natural air, warm acoustic resonance. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, distorted guitar, auto-tune, female lead vocal, pop falsetto, shiny synths, heavy brass, stadium drums, crowd noise, clapping pop beat, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, distorted guitar, auto-tune, female lead vocal, pop falsetto, shiny synths, heavy brass, stadium drums, crowd noise, clapping pop beat, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of David. Maschil.
 - ASV Anchors: 11 verses; 4 Jehovah references; 3 Selah marks (vv. 4, 5, 7); forgiven transgression, silent groaning bones & summer drought, unhidden confession, floodwaters unable to reach, hiding place with songs of deliverance, horse/mule bit and bridle warning, joy of the upright.
-- Suggested Settings: Variety 48%, Style Influence 72%, Weirdness 24% — let the first half stay parched and sparse so the post-Selah harp and rolling daf feel like actual rain.
-- Vocal & Arrangement Arc: Dry confessional spoken opening over muted oud, punctuated by three distinct Selah instrumental breaths, blossoming after confession into buoyant sung joy and communal warmth.
+- Suggested Settings: Variety 0 (Off), Style Influence 72%, Weirdness 24%. Let the first half stay parched and sparse so the post-Selah harp and rolling daf feel like actual rain.
+- Vocal & Arrangement Arc: Dry confessional sung opening over muted oud, punctuated by three distinct Selah instrumental breaths, blossoming after confession into buoyant sung joy and communal warmth.
 
 LYRICS
 [Intro]
 [Dry muted oud plucks lonely hesitant notes over parched desert wind ambience, quiet stone stillness before rain]
 
-[Verse 1 - Spoken, hushed awe over sparse low cello sustain]
+[Verse 1 - Sung, hushed awe over sparse low cello sustain]
 Blessed is the one whose rebellion is lifted,
 Whose stain is folded out of sight.
 Blessed the heart where Jehovah keeps no ledger,
 Where the spirit holds no hidden mask.
 
-[Verse 2 - Spoken, heavy weathered confession, close dry mic, aching weight over muted oud]
+[Verse 2 - Sung, heavy weathered confession, close dry mic, aching weight over muted oud]
 While I kept silence, my bones wore thin,
 Wasting beneath my groaning all day long.
 Day and night your hand pressed hard against me,
@@ -37,7 +37,7 @@ My moisture evaporated like the drought of summer.
 
 [Instrumental Interlude - Selah, dry oud note fades to parched silence, single soft sigh of wind over low cello]
 
-[Verse 3 - Chanted, slow trembling baritone breaking open, first distant drop of harp]
+[Verse 3 - Sung chant, slow trembling baritone breaking open, first distant drop of harp]
 So I laid my sin bare before you,
 I buried my guilt no longer in the dark.
 I said, I will confess my wrongs to Jehovah—
@@ -59,7 +59,7 @@ You keep me safe beneath the open sky.
 
 [Instrumental Interlude - Selah, rolling daf steadies while harp and oud weave cool rain-washed melody, whispered quiet breath]
 
-[Verse 5 - Spoken, wise gentle counsel, calm eyes-on-the-horizon tone over soft harp]
+[Verse 5 - Sung, wise gentle counsel, calm eyes-on-the-horizon tone over soft harp]
 I will teach you and mark out the road you walk;
 I will counsel you with my eye held steady on you.
 Do not be stubborn like the horse or mule,
@@ -81,7 +81,7 @@ You keep me safe beneath the open sky.
 [Sung with smiling weathered joy, joined by open male unison over ringing harp and daf slowing]
 Be glad in Jehovah, rejoice you upright,
 Raise a shout of joy, every honest heart.
-[Male Choir - Soft joyful echo]
+[Male Choir - Sung, Soft joyful echo]
 Songs of deliverance, ringing round the camp.
 [Final warm harp arpeggio and single hand-brushed daf ring out naturally into calm night air]
 

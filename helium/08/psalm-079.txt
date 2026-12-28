@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Vultures-and-Walls Mourning Cry | 59 BPM | F# Minor | Keening solo Armenian duduk, bleak contrabass, slow funeral processional frame drum, sparse lyre amidst fallen stone walls in pale cold rain | Cracked anguished spoken elegy, rhythmic grieving chant, stubborn vow of praise
+Vultures-and-Walls Mourning Cry | 59 BPM | F# Minor | Keening solo Armenian duduk, bleak contrabass, slow funeral processional frame drum, sparse lyre amidst fallen stone walls in pale cold rain | Cracked anguished sung elegy, rhythmic grieving chant, stubborn vow of praise
 
 STYLE PROMPT
-Ancient-cinematic orchestral lament folk, 59 BPM, F# Minor, keening solo Armenian duduk, bleak sustained contrabass drone, slow funeral processional frame drum, sparse dry lyre plucks, cold rain-soaked fallen stone wall reverb. Single weathered male baritone moving from cracked anguished spoken elegy through raw rhythmic grieving male chant into a stubborn, unyielding vow of praise; sparse, devastating, honest sorrow.
+Ancient-cinematic orchestral lament folk, 59 BPM, F# Minor, keening solo Armenian duduk, bleak sustained contrabass drone, slow funeral processional frame drum, sparse dry lyre plucks, cold rain-soaked fallen stone wall reverb. Single weathered male baritone moving from cracked anguished sung elegy through raw rhythmic grieving male chant into a stubborn, unyielding vow of praise; sparse, devastating, honest sorrow. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat major chords, glossy synths, brisk dance tempo, crowd cheering, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat major chords, glossy synths, brisk dance tempo, crowd cheering, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of Asaph.
 - ASV Anchors: 13 verses; Jehovah count: 1 (v. 5); Selah: 0; preserves invading nations defiling temple and laying Jerusalem in heaps (1), dead left for birds and beasts, blood poured like water with no burial (2–3), neighbors' scoffing (4), "How long, O Jehovah?" (5), wrath poured on nations ignoring his name (6–7), plea not to recall ancestors' sins and swift mercy (8–9), nations sneering "Where is their God?" (10), prisoner's sigh and those appointed to die (11), sevenfold reproach returned (12), closing vow of sheep thanking him forever (13).
-- Suggested Settings: Variety 55%, Style Influence 80%, Weirdness 35%
-- Vocal & Arrangement Arc: Opens in pale rain with a keening solo duduk and cracked spoken witness to unburied slaughter, drags forward with a heavy funeral drum behind raw accusing lament, settles into hushed plea for prisoners, and holds a stubborn quiet vow on sparse lyre.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 35%
+- Vocal & Arrangement Arc: Opens in pale rain with a keening solo duduk and cracked sung witness to unburied slaughter, drags forward with a heavy funeral drum behind raw accusing lament, settles into hushed plea for prisoners, and holds a stubborn quiet vow on sparse lyre.
 
 LYRICS
 [Intro]
 [Pale cold rain murmurs on broken stone, keening solo Armenian duduk cries slowly over a bleak F# Minor contrabass drone, one distant funeral drum beat]
 
-[Verse 1 - Spoken, cracked anguished baritone, breathless shock, sparse duduk and rain]
+[Verse 1 - Sung, cracked anguished baritone, breathless shock, sparse duduk and rain]
 O God, the nations poured inside your inheritance,
 They trampled your holy temple, piled Jerusalem into heaps.
 They threw the bodies of your servants out to circling birds,
@@ -50,7 +50,7 @@ For we have been beaten low, past speaking.
 Help us, God of our rescue, for your own name's weight,
 Wipe our ruin clean, forgive us for your glory's sake.
 
-[Bridge - Chanted, stark heavy funeral cadence, slow drum strikes beneath urgent baritone]
+[Bridge - Sung chant, stark heavy funeral cadence, slow drum strikes beneath urgent baritone]
 Make the nations watch your vengeance answer spilled blood,
 Let the sigh of the chained prisoner climb straight to your ear!
 By your immense strength, pull back the ones marked out to die—
@@ -69,7 +69,7 @@ While all the mocking nations sneer, "Where is their God?"
 So we, your people—the sheep still left inside your pasture—
 Will give you thanks across the smoke, forever.
 From child to grandchild, we will keep telling your praise.
-[Spoken - Weary unbroken whisper]
+[Sung - Weary unbroken hush]
 Even from these broken stones.
 
 [End]

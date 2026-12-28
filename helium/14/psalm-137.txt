@@ -5,25 +5,25 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Babylon-Willows Broken-Harp Elegy | 58 BPM | D Phrygian | Lonely weeping lyre, keening duduk, heavy slow river-tomb drum turning jagged on a muddy riverbank beneath willows | Broken spoken memory, silenced harp chant, raw shattering curse
+Babylon-Willows Broken-Harp Elegy | 58 BPM | D Phrygian | Lonely weeping lyre, keening duduk, heavy slow river-tomb drum turning jagged on a muddy riverbank beneath willows | Broken sung memory, silenced harp chant, raw shattering curse
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk elegy turning stark and fierce, 58 BPM, D Phrygian, lonely raw weeping lyre and keening Armenian duduk over a heavy slow river-tomb frame drum that fractures jagged at the climax. Broken weathered male baritone moving from hollow whispered grief to guttural furious defiance beside muddy foreign riverbanks and drooping willows.
+Ancient-cinematic orchestral folk elegy turning stark and fierce, 58 BPM, D Phrygian, lonely raw weeping lyre and keening Armenian duduk over a heavy slow river-tomb frame drum that fractures jagged at the climax. Broken weathered male baritone moving from hollow hushed grief to guttural furious defiance beside muddy foreign riverbanks and drooping willows. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar metal, auto-tune, female lead vocal, bright synths, happy uplifting chorus, glossy production, cheerful strings, crowd applause, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar metal, auto-tune, female lead vocal, bright synths, happy uplifting chorus, glossy production, cheerful strings, crowd applause, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 9 verses; Jehovah x2; Selah: none; un-sanitized faithfulness from weeping beside Babylon's rivers and hanging harps on willows, mocked for a song of Zion, right hand and tongue oath, Edom crying "Raze it!", and the brutal closing curse on Babylon's daughter and little ones dashed against the rock.
-- Suggested Settings: Variety Medium-High, Style Influence Medium-High, Weirdness Medium (harness v6.1-wild for fragile weeping timber fracturing into raw violent fury).
-- Vocal & Arrangement Arc: Opens in broken spoken sobs over lonely duduk and slack lyre, settles into a bitter silenced-harp chant, turns sharply into a blazing covenant curse chorus, and shatters raw on the final un-sanitized cry against Edom and Babylon.
+- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 38% (harness v6.1-wild for fragile weeping timber fracturing into raw violent fury).
+- Vocal & Arrangement Arc: Opens in broken sung sobs over lonely duduk and slack lyre, settles into a bitter silenced-harp chant, turns sharply into a blazing covenant curse chorus, and shatters raw on the final un-sanitized cry against Edom and Babylon.
 
 LYRICS
 [Intro]
 [A keening wooden duduk cries over muddy water sound while an unpolished lyre plucks slow fragile D Phrygian tones beneath drooping willows]
 
-[Spoken - Broken hushed weathered baritone, drained grief heavy in the throat, long trembling breaths]
+[Sung - Broken hushed weathered baritone, drained grief heavy in the throat, long trembling breaths]
 By the rivers of Babylon...
 we sat down on the wet mud.
 And we wept.
@@ -32,7 +32,7 @@ our chests tore open beside those foreign waters.
 On the bent branches of the willows in that river
 we hung up our silent harps.
 
-[Chanted - Bitter weary low male unison, dragged slow tempo, heavy river-tomb drum striking like muffled earth]
+[Sung chant - Bitter weary low male unison, dragged slow tempo, heavy river-tomb drum striking like muffled earth]
 Our captors demanded a song from our bruised mouths.
 The men who burned our walls demanded laughter:
 Sing us one of the songs of Zion!
@@ -53,7 +53,7 @@ if I ever lift a single joy above Jerusalem!
 
 [Instrumental Interlude - Weeping lyre snaps silent; a deep jagged drum pulse creeps closer, bowed bass scraping dark Phrygian grit]
 
-[Spoken - Cold shaking fury, weathered voice dropping low and razor-edged, sparse ominous low drone]
+[Sung - Cold shaking fury, weathered voice dropping low and razor-edged, sparse ominous low drone]
 Remember, O Jehovah, the day of Jerusalem.
 Remember the sons of Edom standing on the smoke-black ridge,
 cheering while the cedar roofs fell in,
@@ -68,7 +68,7 @@ Happy is the hand that grabs your little ones
 and dashes them
 against the rock!
 
-[Chanted - Stark exhausted male unison echo, cold hollow fury hanging inside bleeding stone reverb]
+[Sung chant - Stark exhausted male unison echo, cold hollow fury hanging inside bleeding stone reverb]
 Remember Edom.
 Remember Babylon.
 Remember the ash.

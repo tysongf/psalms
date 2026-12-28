@@ -8,22 +8,22 @@ SUB-VIBE
 Unshaken-Heart Lantern Wisdom | 74 BPM | D Dorian | Warm fingerpicked lute, steady bowed viola, calm walking frame drum, glowing harp notes in a lantern-lit stone home surrounded by dark | Assured sung portrait, crisp chanted blessing, warm peaceful close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk wisdom ballad, 74 BPM, D Dorian, warm fingerpicked lute and steady bowed viola lead, calm walking frame drum pulse, glowing acoustic harp harmonics, intimate lantern-lit stone house reverb surrounded by night stillness, single weathered expressive male baritone storyteller backed by warm low male chant harmonies, steady quiet resilience and grounded warmth.
+Ancient-cinematic orchestral folk wisdom ballad, 74 BPM, D Dorian, warm fingerpicked lute and steady bowed viola lead, calm walking frame drum pulse, glowing acoustic harp harmonics, intimate lantern-lit stone house reverb surrounded by night stillness, single weathered expressive male baritone backed by warm low male chant harmonies, steady quiet resilience and grounded warmth. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, frantic tempo, theatrical bombast, brass fanfare
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, frantic tempo, theatrical bombast, brass fanfare
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 10 verses; Jehovah=3; Selah=0; companion acrostic to Psalm 111; preserves blessed fear of Jehovah, mighty descendants, wealth and enduring righteousness, light rising in darkness, gracious lender upholding justice, unshaken heart fearless of evil tidings, gifts scattered to the needy, horn exalted, and the wicked gnashing teeth and melting away.
-- Suggested Settings: Variety 35%, Style Influence 75%, Weirdness 25% — let the lute and viola stay close-miked and amber-warm against dark stone silence.
-- Vocal & Arrangement Arc: Quietly spoken lamp-lit opening into assured sung portrait stanzas, a crisp chanted unshaken-heart vow, and a warm peaceful blessing settling over dusk.
+- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 25%. Let the lute and viola stay close-miked and amber-warm against dark stone silence.
+- Vocal & Arrangement Arc: Quietly sung lamp-lit opening into assured sung portrait stanzas, a crisp chanted unshaken-heart vow, and a warm peaceful blessing settling over dusk.
 
 LYRICS
 [Intro]
 [Instrumental - Warm fingerpicked lute figure glows like an oil lamp in a quiet stone room, low bowed viola holding a steady D Dorian drone while a calm frame drum walks softly beneath]
 
-[Spoken - Warm weathered baritone, quiet evening steadiness, intimate close mic]
+[Sung - Warm weathered baritone, quiet evening steadiness, intimate close mic]
 Praise Jehovah.
 Blessed is the one who stands in awe of Jehovah,
 whose heart delights deep inside his commands.
@@ -56,7 +56,7 @@ until the shadow of their foes clears from the gate.
 Generous hands. Scattered seed.
 Given freely to the needy.
 Their horn rises high in honor.
-[Spoken - Low gravelly baritone, stark honest edge, viola drops low]
+[Sung - Low gravelly baritone, stark honest edge, viola drops low]
 The wicked watch it rise and burn with grief;
 they gnash their teeth and melt like wax in flame,
 and everything they hungered for turns to ash.

@@ -5,37 +5,37 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Whirlwind-of-Enemies War-Litany | 99 BPM | G Phrygian Dominant | Whirling rapid oud runs, pounding nomadic war drums, screaming bowed violas & sweeping horn swells in a dust-choked desert pass | Taut whispered roll-call, ferocious accelerating chant, blazing wind-fire chorus
+Whirlwind-of-Enemies War-Litany | 99 BPM | G Phrygian Dominant | Whirling rapid oud runs, pounding nomadic war drums, screaming bowed violas & sweeping horn swells in a dust-choked desert pass | Taut hushed roll-call, ferocious accelerating chant, blazing wind-fire chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk war-litany, 99 BPM, G Phrygian Dominant, whirling rapid oud tremolos, pounding nomadic war drums, piercing bowed violas, sweeping low horn swells, gritty weathered male baritone storyteller with fierce male unison choir, dry dust-choked desert canyon acoustics turning volcanic. Taut conspiratorial dread whips relentlessly into gale-force percussion and roaring storm brass.
+Ancient-cinematic orchestral folk war-litany, 99 BPM, G Phrygian Dominant, whirling rapid oud tremolos, pounding nomadic war drums, piercing bowed violas, sweeping low horn swells, gritty weathered male baritone with fierce male unison choir, dry dust-choked desert canyon acoustics turning volcanic. Taut conspiratorial dread whips relentlessly into gale-force percussion and roaring storm brass. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, fade out, polished radio sheen, cheerful strings, hip hop flow
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, fade out, polished radio sheen, cheerful strings, hip hop flow
 
 OPTIONAL NOTES
 - ASV Superscription: A song. A Psalm of Asaph.
 - ASV Anchors: 18 verses; Jehovah=2 (preserved in Bridge and final Chorus); Selah=1 (v8, ominous war-horn stillness before the storm breaks); core imagery: God breaking silence, ten-nation pact (Edom, Ishmaelites, Moab, Hagarenes, Gebal, Ammon, Amalek, Philistia, Tyre, Assyria/children of Lot), Midian, Sisera & Jabin at Kishon, Endor, Oreb/Zeeb, Zebah/Zalmunna, whirling dust, stubble in the wind, forest fire scorching mountains, shame leading them to seek Jehovah's name.
-- Suggested Settings: Variety 60%, Style Influence 75%, Weirdness 50%
-- Vocal & Arrangement Arc: Taut whispered plea and conspiratorial roll-call of enemy tents pause at Selah, ignite into a ferocious accelerating battle chant, and tear upward into a blazing storm-fire chorus invoking Jehovah's name.
+- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 50%
+- Vocal & Arrangement Arc: Taut hushed plea and conspiratorial roll-call of enemy tents pause at Selah, ignite into a ferocious accelerating battle chant, and tear upward into a blazing storm-fire chorus invoking Jehovah's name.
 
 LYRICS
 [Intro]
 [Hot desert wind hisses across dry canyon rock, a rapid muted oud pulse ticks faster beneath distant pounding nomadic war drums]
 
-[Spoken - Taut urgent whisper, close gritty baritone over pulsing low string drone]
+[Sung - Taut urgent hush, close gritty baritone over pulsing low string drone]
 O God, do not stay silent
 Do not fold your hands and keep still
 Listen to the ridge — your enemies roar
 They lift their heads and sharpen the dark
 
-[Verse 1 - Spoken moving into sinister hushed chant, sneaking low oud and stalking hand drums]
+[Verse 1 - Sung low, moving into sinister hushed chant, sneaking low oud and stalking hand drums]
 They lay crafty counsel against your hidden ones
 Saying, Come, wipe them off the scroll of nations
 Let the name of Israel turn to rumor and ash
 With one dark oath they bind their banners against you
 
-[Chanted - Rapid conspiratorial roll-call, male unison tightening step by step, war drums swelling]
+[Sung chant - Rapid conspiratorial roll-call, male unison tightening step by step, war drums swelling]
 Tents of Edom and the Ishmaelites
 Moab and the fierce Hagarenes
 Gebal, Ammon, and Amalek
@@ -80,7 +80,7 @@ Stand as the Most High over all the earth
 
 [Outro]
 [Rapid oud cuts cleanly on a single brutal war-drum hit, wind whistles away into cold canyon stone]
-[Spoken - Breathless iron whisper]
+[Sung - Breathless iron hush]
 You alone
 Most High over all the earth
 

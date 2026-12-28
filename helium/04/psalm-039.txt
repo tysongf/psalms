@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Bridle-and-Breath Vapor Elegy | 55 BPM | G Minor | Sparse glass-like harp harmonics and lone viola, barely audible finger-brushed frame drum and long drone in a misty silent ash-strewn courtyard | Taut whispered vow, aching spoken reflection on brevity, fragile sung plea
+Bridle-and-Breath Vapor Elegy | 55 BPM | G Minor | Sparse glass-like harp harmonics and lone viola, barely audible finger-brushed frame drum and long drone in a misty silent ash-strewn courtyard | Taut hushed vow, aching sung reflection on brevity, fragile sung plea
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 55 BPM, G Minor, sparse glass-like high harp harmonics and lonely expressive solo viola, barely audible finger-brushed frame drum, long hushed low drone, misty ash-strewn silent courtyard acoustics. Restrained weathered male baritone shifting from taut whispered vow to aching spoken philosophy on mortal brevity and a fragile sung plea. Stark meditative elegance, wide ghostly air, fragile warmth.
+Ancient-cinematic orchestral folk, 55 BPM, G Minor, sparse glass-like high harp harmonics and lonely expressive solo viola, barely audible finger-brushed frame drum, long hushed low drone, misty ash-strewn silent courtyard acoustics. Restrained weathered male baritone shifting from taut hushed vow to aching sung philosophy on mortal brevity and a fragile sung plea. Stark meditative elegance, wide ghostly air, fragile warmth. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright pop synths, loud drums, bombastic brass, rock energy, crowd noise, clapping beat, heavy distortion
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright pop synths, loud drums, bombastic brass, rock energy, crowd noise, clapping beat, heavy distortion
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician, Jeduthun. A Psalm of David.
 - ASV Anchors: 13 verses; 2 Jehovah references; 2 Selah marks (vv. 5, 11); bridle on mouth before the wicked, mute silence until inner fire burns, days as handbreadths / vapor, walking in shadow / heaping wealth blindly, "what wait I for / hope in thee", silent under your hand, beauty consumed like a moth, tears & stranger/sojourner like ancestors, spare me before I am no more.
-- Suggested Settings: Variety 42%, Style Influence 76%, Weirdness 26% — honor the hushed negative space; let the glass harp harmonics and Selah pauses carry real weight.
-- Vocal & Arrangement Arc: Opens with a taut whispered vow of silence that breaks open into aching spoken reflection on mortality, punctuated by two stark Selah rests, dissolving into a fragile sung elegy.
+- Suggested Settings: Variety 0 (Off), Style Influence 76%, Weirdness 26%. Honor the hushed negative space; let the glass harp harmonics and Selah pauses carry real weight.
+- Vocal & Arrangement Arc: Opens with a taut hushed vow of silence that breaks open into aching sung reflection on mortality, punctuated by two stark Selah rests, dissolving into a fragile sung elegy.
 
 LYRICS
 [Intro]
 [Misty silent ash-strewn courtyard drone; three sparse glass-like harp harmonics drift through cold fog beside a barely audible finger-brushed frame drum]
 
-[Verse 1 - Spoken, taut hushed vow held tight between clenched teeth over lone low drone]
+[Verse 1 - Sung, taut hushed vow held tight between clenched teeth over lone low drone]
 I swore I would watch every road I stepped upon,
 Keep my tongue caged behind an iron bridle
 Whenever the wicked lingered in the court.
@@ -33,7 +33,7 @@ Yet underneath my quiet, grief boiled hot.
 My chest caught fire; while I kept brooding, embers flared;
 And finally my tongue broke free.
 
-[Verse 2 - Spoken-sung, aching fragile wonder descending slowly over lone weeping viola]
+[Verse 2 - Sung, aching fragile wonder descending slowly over lone weeping viola]
 Jehovah, show me the edge where my road ends,
 Measure out the small handful of my days—
 Let me feel how paper-thin my frame truly is.
@@ -44,7 +44,7 @@ Every mortal living is a puff of winter breath.
 
 [Instrumental Interlude - Selah, sparse glass harp harmonic hangs over mist and ash, dying quietly into one whispered breath]
 
-[Verse 3 - Chanted, stark ghostly male monotone swaying gently with brushed frame drum]
+[Verse 3 - Sung chant, stark ghostly male monotone swaying gently with brushed frame drum]
 Every soul drifts through the market like a passing shadow,
 Restless and frantic for a puff of wind.
 He stacks his silver high against the wall,
@@ -56,7 +56,7 @@ All my hope rests quietly in you.
 Pull me clear of every sin I carry,
 Do not hang me as a joke for fools.
 
-[Verse 4 - Spoken, quiet defeated submission giving way to fragile pleading]
+[Verse 4 - Sung, quiet defeated submission giving way to fragile pleading]
 I shut my mouth and made no protest—
 Because the hand that struck was yours.
 Yet lift this heavy blow away from off my ribs;
@@ -80,7 +80,7 @@ Pull me clear of every sin I carry,
 Do not hang me as a joke for fools.
 
 [Outro]
-[Spoken - Barely breathed close plea fading into open mist]
+[Sung - Barely breathed close plea fading into open mist]
 Ease your gaze and let me draw one steady breath again,
 Before I step outside the gate and am no more.
 [Two high glass-like harp harmonics and lone viola fade completely into quiet misty silence]

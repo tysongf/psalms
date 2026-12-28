@@ -5,25 +5,25 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Lightning-Isles Reign Fanfare | 103 BPM | E Phrygian Dominant | Blazing brass fanfares, crackling hammered dulcimer, wild strings, rolling thunder drums, bright ringing chimes along a dark volcanic coastline | Thunderous spoken awe, surging elemental chant, blazing joyful sung chorus
+Lightning-Isles Reign Fanfare | 103 BPM | E Phrygian Dominant | Blazing brass fanfares, crackling hammered dulcimer, wild strings, rolling thunder drums, bright ringing chimes along a dark volcanic coastline | Thunderous sung awe, surging elemental chant, blazing joyful sung chorus
 
 STYLE PROMPT
-Raw ancient-cinematic orchestral folk fanfare, 103 BPM, E Phrygian Dominant, blazing low brass fanfares, crackling hammered dulcimer, wild surging bowed strings, rolling thunder kettle drums, bright high ringing chimes. Weathered commanding male baritone with fierce low male choir, dark volcanic coastline lit by sudden lightning, volcanic majesty cracking open into incandescent joy.
+Raw ancient-cinematic orchestral folk fanfare, 103 BPM, E Phrygian Dominant, blazing low brass fanfares, crackling hammered dulcimer, wild surging bowed strings, rolling thunder kettle drums, bright high ringing chimes. Weathered commanding male baritone with fierce low male choir, dark volcanic coastline lit by sudden lightning, volcanic majesty cracking open into incandescent joy. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar, synth leads, auto-tune, female lead vocal, sleepy acoustic ballad, gentle lullaby, smooth lounge jazz, fade out, crowd applause
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, synth leads, auto-tune, female lead vocal, sleepy acoustic ballad, gentle lullaby, smooth lounge jazz, fade out, crowd applause
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 12 verses; Jehovah count: 6 (ASV vv. 1, 5, 8, 9, 10, 12); Selah: None (0); core imagery: Jehovah reigns/multitude of isles glad, clouds and darkness round him, righteousness and justice foundation of throne, fire before him, lightnings light the world, mountains melt like wax, heavens declare righteousness, carved images put to shame, Zion and daughters of Judah glad, hate evil/preserves saints, light sown for the righteous, gladness for upright in heart
-- Suggested Settings: Variety High, Style Influence High, Weirdness Medium-High
-- Vocal & Arrangement Arc: Thunderous spoken awe ignites wild brass fanfare and blazing choruses, elemental chanting drives through lightning and melting peaks, then shimmering chimes brighten into radiant closing praise.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 50%
+- Vocal & Arrangement Arc: Thunderous sung awe ignites wild brass fanfare and blazing choruses, elemental chanting drives through lightning and melting peaks, then shimmering chimes brighten into radiant closing praise.
 
 LYRICS
 [Intro]
 [Instrumental - Deep rolling thunder drums rumble along a dark volcanic shore, crackling hammered dulcimer sparks in E Phrygian Dominant, blazing brass fanfare splits the gloom]
 
-[Spoken - Thunderous close baritone, breathless awe over low crackling strings]
+[Sung - Thunderous close baritone, breathless awe over low crackling strings]
 Jehovah reigns!
 Let the whole earth break open—
 let the distant scattering of islands catch the spark and sing!
@@ -40,15 +40,15 @@ consuming every rival in the heat.
 His lightnings split the sky from rim to rim;
 the earth saw blinding fire—and shook for him.
 
-[Chanted - Elemental surging male unison choir, pounding heavy cadence over rolling thunder]
+[Sung chant - Elemental surging male unison choir, pounding heavy cadence over rolling thunder]
 The mountains melted down like candle wax!
-[Male Choir - Echo]
+[Male Choir - Sung, Echo]
 Like molten wax!
-[Chanted - Rising pitch, wild strings trembling rapidly]
+[Sung chant - Rising pitch, wild strings trembling rapidly]
 Before the burning face of Jehovah!
-[Male Choir - Echo]
+[Male Choir - Sung, Echo]
 Lord of all the earth!
-[Chanted - Vast monumental ring with bright chimes piercing brass]
+[Sung chant - Vast monumental ring with bright chimes piercing brass]
 The heavens cry aloud his righteousness;
 every tribe alive has stared upon his light!
 
@@ -77,7 +77,7 @@ Be glad in Jehovah, upright ones, and sing—
 give thanks to the holy name of the blazing King!
 
 [Outro]
-[Spoken - Fierce warm baritone settling over sparkling chimes and fading low brass chord]
+[Sung - Fierce warm baritone settling over sparkling chimes and fading low brass chord]
 Light is sown... gladness wakes.
 Bless his holy name.
 

@@ -5,25 +5,25 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Silent-No-More Imprecatory Fury | 89 BPM | F Phrygian | Searing bowed contrabass, jagged oud, dissonant low horns & merciless frame drum collapsing into fragile hush in an ash-wind canyon | Raw unforgiving spoken fury, brutal accelerating chant, aching depleted sung plea
+Silent-No-More Imprecatory Fury | 89 BPM | F Phrygian | Searing bowed contrabass, jagged oud, dissonant low horns & merciless frame drum collapsing into fragile hush in an ash-wind canyon | Raw unforgiving sung fury, brutal accelerating chant, aching depleted sung plea
 
 STYLE PROMPT
-Ancient-cinematic dark orchestral folk lament, 89 BPM, F Phrygian, searing bowed contrabass, jagged percussive oud, dissonant low bronze horns, merciless pounding frame drum collapsing into fragile silence, ash-wind canyon acoustics under crimson sky, raw gravelly male baritone shifting from biting fury and blistering low male chant to broken depleted plea, scorched bitter intensity
+Ancient-cinematic dark orchestral folk lament, 89 BPM, F Phrygian, searing bowed contrabass, jagged percussive oud, dissonant low bronze horns, merciless pounding frame drum collapsing into fragile silence, ash-wind canyon acoustics under crimson sky, raw gravelly male baritone shifting from biting fury and blistering low male chant to broken depleted plea, scorched bitter intensity. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, radio sheen, cheerful major chords, glossy synths, playful drums, crowd noise, clapping, abrupt cut
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, radio sheen, cheerful major chords, glossy synths, playful drums, crowd noise, clapping, abrupt cut
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of David.
 - ASV Anchors: 31 verses; Jehovah count: 7 (preserved faithfully); Selah: none; raw un-sanitized imprecatory core kept honest: lying tongues, evil repaid for good, wicked accuser at his right hand, prayer turned into sin, short days, office taken, fatherless children begging in ruins, extortioners looting his labor, family sin remembered before Jehovah, curse worn like clothing, soaked in like water and oil in bones — then the sudden devastated collapse into fasting weakness, locust-tossed frailty, wagging heads, and final plea to Jehovah standing at the right hand of the needy.
-- Suggested Settings: Variety High (60–70%), Style Influence Medium-High (70–80%), Weirdness Medium-High (50–60%) on v6.1-wild to preserve jagged Phrygian teeth and raw human break.
-- Vocal & Arrangement Arc: Snaps open with blistering spoken fury over jagged oud, surges into a brutal accelerating imprecatory chant on pounding drums and dissonant horns, suddenly shatters into fragile hushed fasting lament, and rebuilds into scarred fierce hope in Jehovah.
+- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 55% on v6.1-wild to preserve jagged Phrygian teeth and raw human break.
+- Vocal & Arrangement Arc: Snaps open with blistering sung fury over jagged oud, surges into a brutal accelerating imprecatory chant on pounding drums and dissonant horns, suddenly shatters into fragile hushed fasting lament, and rebuilds into scarred fierce hope in Jehovah.
 
 LYRICS
 [Intro]
 [Bruised ash-wind sweeps canyon stone, searing bowed contrabass saws a grinding F Phrygian drone, jagged dry oud slashes off-beat while dissonant low horn moans softly]
 
-[Spoken - Raw gravelly baritone, teeth clenched, blistering stillness before the storm]
+[Sung - Raw gravelly baritone, teeth clenched, blistering stillness before the storm]
 Do not stay silent, God of my praise!
 They opened lying mouths against my name,
 circled me with poisoned breath, fought me for nothing.
@@ -55,7 +55,7 @@ Let his father's guilt hang unwashed before Jehovah,
 and never erase his mother's stain —
 wipe the memory of them off the face of the earth!
 
-[Bridge - Spoken cold and razor-sharp, drum drops to taut heartbeat thud, jagged oud echoes]
+[Bridge - Sung cold and razor-sharp, drum drops to taut heartbeat thud, jagged oud echoes]
 Because he forgot what kindness looked like.
 He hunted down the poor man, the empty-handed,
 the broken-hearted — just to finish the kill.
@@ -93,7 +93,7 @@ drape them in humiliation like a heavy cloak.
 [Sung - Quiet fierce gratitude rising among the crowd]
 I will thank Jehovah aloud with my mouth;
 in the thick of the crowd I will praise his name!
-[Spoken - Firm low resolve as wind dies out]
+[Sung - Firm low resolve as wind dies out]
 Because he stands at the right hand of the needy —
 to snatch his soul from the ones who pass sentence.
 

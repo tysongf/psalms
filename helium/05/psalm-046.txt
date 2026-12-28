@@ -5,25 +5,25 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Earth-Melting Be-Still Anthem | 83 BPM | D Minor | heavy seismic low drums and raw low brass collapsing into lone harp and bare silence inside a fortress river city | bold rhythmic chant, surging sung refuge refrain, hushed whispered Be Still
+Earth-Melting Be-Still Anthem | 83 BPM | D Minor | heavy seismic low drums and raw low brass collapsing into lone harp and bare silence inside a fortress river city | bold rhythmic chant, surging sung refuge refrain, hushed Be Still
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 83 BPM, D Minor, seismic low frame drums and raw brass swells, tremolo bowed strings, sudden cuts to bare stone silence and lone harp, fortress-city river reverb. Commanding weathered male baritone shifting from fierce rhythmic chant to surging male choir anthem and hushed whispered decree. Wild contrasts from cataclysmic weight to crystalline stillness.
+Ancient-cinematic orchestral folk, 83 BPM, D Minor, seismic low frame drums and raw brass swells, tremolo bowed strings, sudden cuts to bare stone silence and lone harp, fortress-city river reverb. Commanding weathered male baritone shifting from fierce rhythmic chant to surging male choir anthem and hushed decree. Wild contrasts from cataclysmic weight to crystalline stillness. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, pop falsetto, dubstep drops, industrial noise, drum kit, glossy choir, crowd chatter
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, pop falsetto, dubstep drops, industrial noise, drum kit, glossy choir, crowd chatter
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of the sons of Korah; set to Alamoth. A Song.
 - ASV Anchors: 11 verses; Jehovah count 3 (used 5 times in lyrics across the repeated refuge chorus, echoing vv. 7, 8, 11); Selah count 3 (after vv. 3, 7, 11); key images preserved—God our refuge and strength, mountains falling into the sea, roaring waters, river gladdening the city of God, nations raging and earth melting at his voice, Jehovah of hosts/God of Jacob refrain, snapped spears and burned chariots, stark "Be still, and know that I am God".
-- Suggested Settings: Variety High (62%), Style Influence High (84%), Weirdness Medium (42%). Model: Suno v6.1-wild for extreme cataclysm-to-silence contrast.
-- Vocal & Arrangement Arc: Thunderous rhythmic chant over earthquake drums and tremolo strings halts into three Selah breaths, turns radiant at the city river, shatters completely to lone harp silence for the whispered "Be still," and seals in massive low male choir resolve.
+- Suggested Settings: Variety 0 (Off), Style Influence 84%, Weirdness 42%. Model: Suno v6.1-wild for extreme cataclysm-to-silence contrast.
+- Vocal & Arrangement Arc: Thunderous rhythmic chant over earthquake drums and tremolo strings halts into three Selah breaths, turns radiant at the city river, shatters completely to lone harp silence for the hushed "Be still," and seals in massive low male choir resolve.
 
 LYRICS
 [Intro]
 [Seismic low war drums rumble like shifting bedrock; tremolo cellos and dark low brass rise in D minor against rushing fortress river acoustics]
 
-[Verse 1 - Chanted, fierce commanding baritone, pounding seismic drums and jagged tremolo strings]
+[Verse 1 - Sung chant, fierce commanding baritone, pounding seismic drums and jagged tremolo strings]
 God is our refuge, God is our iron strength,
 a very present help when trouble tears the ground!
 Therefore we refuse to fear, though the whole earth slides away,
@@ -50,7 +50,7 @@ Jehovah holds the walls until the storm comes to an end!
 
 [Instrumental Interlude - Selah, brass and choir shear off into hollow fortress reverb; a lone plucked harp hangs in empty air]
 
-[Verse 3 - Spoken turning stern rhythmic chant, dry low timpani taps and taut strings]
+[Verse 3 - Sung low, turning stern rhythmic chant, dry low timpani taps and taut strings]
 Come, stare upon the works of Jehovah—
 the desolations he has carved across the earth!
 He makes all wars fall silent to the farthest rim of land;
@@ -58,7 +58,7 @@ he snaps the drawn bow clean in two, he splits the iron spear,
 he feeds the battle chariots into the blazing fire!
 
 [Breakdown - Sudden razor silence, instruments vanish completely except faint cathedral air]
-[Spoken - Hushed awe-struck baritone, slow razor-sharp stillness, lone distant harp note after each phrase]
+[Sung - Hushed awe-struck baritone, slow razor-sharp stillness, lone distant harp note after each phrase]
 Be still... and know that I am God.
 I will be exalted among the nations.
 I will be exalted in the earth.

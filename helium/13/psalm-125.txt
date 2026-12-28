@@ -8,15 +8,15 @@ SUB-VIBE
 Ring-of-Mountains Unmoved Peace | 65 BPM | C Mixolydian | Deep sustaining bowed basses, warm hammered dulcimer, grounded slow ceremonial drum, calm flute, misty limestone plateau | Unhurried steadfast sung core, crisp chanted warning, peaceful benediction close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 65 BPM, C Mixolydian, deep sustaining bowed double basses, shimmering warm hammered dulcimer, grounded slow ceremonial frame drum, calm wooden flute, vast misty limestone plateau reverb, weathered male baritone storyteller with grounded low male choir harmonies. Granite steadfast poise, noble balanced stillness, warm ancient resonance rolling from peak to peak in calm unhurried cadence.
+Ancient-cinematic orchestral folk, 65 BPM, C Mixolydian, deep sustaining bowed double basses, shimmering warm hammered dulcimer, grounded slow ceremonial frame drum, calm wooden flute, vast misty limestone plateau reverb, weathered male baritone with grounded low male choir harmonies. Granite steadfast poise, noble balanced stillness, warm ancient resonance rolling from peak to peak in calm unhurried cadence. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, frantic percussion, glossy radio mix, brass fanfare, crowd cheering, sudden stop
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, frantic percussion, glossy radio mix, brass fanfare, crowd cheering, sudden stop
 
 OPTIONAL NOTES
 - ASV Superscription: A Song of Ascents.
 - ASV Anchors: 5 verses; Jehovah=4 (preserved faithfully); Selah=0; those trusting Jehovah like unmovable Mount Zion, mountains surrounding Jerusalem like Jehovah surrounding his people forevermore, scepter of wickedness not resting on righteous allotment, do good to upright hearts, crooked ways turned aside, peace upon Israel.
-- Suggested Settings: Variety 4/10, Style Influence 8/10, Weirdness 2/10.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 20%.
 - Vocal & Arrangement Arc: Expands the concise five-verse psalm with spacious granite stillness, anchoring on a steadfast sung core, sharpening briefly into a crisp chanted moral warning, and closing in a hushed valley-wide benediction.
 
 LYRICS
@@ -38,24 +38,24 @@ From this time forth and forevermore.
 
 [Instrumental Interlude - Calm wooden flute tracing the skyline above steady dulcimer chords and deep slow drum]
 
-[Verse 2 - Chanted, crisp measured male unison, sober and unwavering over taut low strings]
+[Verse 2 - Sung chant, crisp measured male unison, sober and unwavering over taut low strings]
 The heavy iron scepter of wicked men
 Will not stay lodged on the righteous field,
 So upright hands stay clean of the bribe,
 So tired hearts refuse the crooked road.
 
-[Spoken - Low solemn wisdom, close and quiet as wind pauses on the ridge]
+[Sung - Low solemn wisdom, close and quiet as wind pauses on the ridge]
 Do good, O Jehovah, to the ones who do good—
 To quiet, honest, upright hearts
 Who walk straight when nobody watches.
 
-[Verse 3 - Chanted, firmer rhythmic warning over solemn frame-drum cadence and deep bowed bass]
+[Verse 3 - Sung chant, firmer rhythmic warning over solemn frame-drum cadence and deep bowed bass]
 But those who bend off down crooked paths,
 Trading the trail for shadow and deceit,
 Jehovah will lead them out with the wicked—
 Away from the ring, away from the stone.
 
-[Male Choir - Chanted echo, calm and final]
+[Male Choir - Sung, Chanted echo, calm and final]
 Stand straight on the ridge. Trust in the rock.
 
 [Chorus - Sung, expansive peaceful baritone rising over lush bowed basses, dulcimer shimmer, and male choir]

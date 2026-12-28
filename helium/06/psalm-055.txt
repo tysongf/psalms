@@ -5,19 +5,19 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Dove-Wings Betrayal Elegy | 73 BPM | G Harmonic Minor | Fluttering tremolo harp, weeping duduk, sharp bowed strings, uneasy uneven frame drum, brooding bass drone, crowded hostile walled city at nightfall | Gasping spoken wish for wings, searing betrayed lament, calm cast-burden chorus
+Dove-Wings Betrayal Elegy | 73 BPM | G Harmonic Minor | Fluttering tremolo harp, weeping duduk, sharp bowed strings, uneasy uneven frame drum, brooding bass drone, crowded hostile walled city at nightfall | Gasping sung wish for wings, searing betrayed lament, calm cast-burden chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 73 BPM, G harmonic minor, fluttering tremolo ancient harp, weeping solo duduk, sharp close-miked bowed strings, uneasy uneven frame drum, brooding low contrabass drone, weathered expressive male baritone storyteller with subtle low male choir support, echoing walled stone city acoustics at nightfall. Suffocating restless dread breaking into searing heartbreak before settling into steady nocturnal trust.
+Ancient-cinematic orchestral folk, 73 BPM, G harmonic minor, fluttering tremolo ancient harp, weeping solo duduk, sharp close-miked bowed strings, uneasy uneven frame drum, brooding low contrabass drone, weathered expressive male baritone with subtle low male choir support, echoing walled stone city acoustics at nightfall. Suffocating restless dread breaking into searing heartbreak before settling into steady nocturnal trust. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, smooth jazz sax, upbeat dance drums, crowd noise, clapping beat, cheerful pop choir, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, smooth jazz sax, upbeat dance drums, crowd noise, clapping beat, cheerful pop choir, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; on stringed instruments. Maschil of David.
 - ASV Anchors: 23 verses; Jehovah count 2 (preserved faithfully in v.16 and v.22); Selah count 2 (placed after v.7 and v.19); preserves restlessness, terrors of death, wings like a dove to the wilderness, violence prowling the walls, betrayal by an equal/companion walking together to God's house, Sheol judgment, butter-smooth mouth hiding drawn swords, evening/morning/noon prayer, and casting your burden on Jehovah.
-- Suggested Settings: Variety 52%, Style Influence 76%, Weirdness 35%.
-- Vocal & Arrangement Arc: Shifts from gasping spoken terror inside a hostile city, through a searing weeping-duduk betrayal lament, across two stark Selah drops, into a firm, steadying sung chorus promising Jehovah holds the weight.
+- Suggested Settings: Variety 0 (Off), Style Influence 76%, Weirdness 35%.
+- Vocal & Arrangement Arc: Shifts from gasping sung terror inside a hostile city, through a searing weeping-duduk betrayal lament, across two stark Selah drops, into a firm, steadying sung chorus promising Jehovah holds the weight.
 
 LYRICS
 [Intro]
@@ -31,7 +31,7 @@ my heart twists sore inside my ribs.
 Terrors of death drop on my shoulders,
 shaking and horror swallow the street.
 
-[Spoken - Gasping wish over fluttering harp, duduk sighing far]
+[Sung - Gasping wish over fluttering harp, duduk sighing far]
 Oh, that I had wings like a dove —
 I would fly far out and rest,
 lodge alone in the silent wilderness,
@@ -85,7 +85,7 @@ and Jehovah will save me from the war.
 He will never let the righteous fall.
 
 [Outro]
-[Spoken softly - Exhausted calm, dove-like harp fading into night air]
+[Sung softly - Exhausted calm, dove-like harp fading into night air]
 Evening... morning... and noon.
 He redeemed my soul in peace.
 [Gentle duduk breath and low G harmonic dissolve]

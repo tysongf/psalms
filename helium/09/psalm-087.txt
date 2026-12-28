@@ -5,19 +5,19 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Born-in-Zion City Roster | 77 BPM | E Lydian | Crystalline santur, floating airy flute, light ceremonial frame drum & rich warm drone in a sunlit echoing gate | Cryptic joyful spoken naming, circling buoyant male choir chant, fountain sung close
+Born-in-Zion City Roster | 77 BPM | E Lydian | Crystalline santur, floating airy flute, light ceremonial frame drum & rich warm drone in a sunlit echoing gate | Cryptic joyful sung naming, circling buoyant male choir chant, fountain sung close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 77 BPM, E Lydian, crystalline hammered santur, floating airy wooden flute, light ceremonial frame drum, rich sustained warm low string drone, resonant weathered male baritone storyteller with buoyant circling male choir, sunlit stone city gate echoing beside living fountains. Shimmering mystical wonder glides gracefully into celebratory cosmopolitan warmth.
+Ancient-cinematic orchestral folk, 77 BPM, E Lydian, crystalline hammered santur, floating airy wooden flute, light ceremonial frame drum, rich sustained warm low string drone, resonant weathered male baritone with buoyant circling male choir, sunlit stone city gate echoing beside living fountains. Shimmering mystical wonder glides gracefully into celebratory cosmopolitan warmth. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, harsh brass, fade out, dark industrial distortion, trap hi-hats, bright synths, rock drums
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, harsh brass, fade out, dark industrial distortion, trap hi-hats, bright synths, rock drums
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of the sons of Korah; a Song.
 - ASV Anchors: 7 verses; Jehovah=2 (preserved faithfully); Selah=2 (v3 glowing city echo, v6 ink drying on the registry); core imagery: foundation on holy mountains, Jehovah loving Zion's gates more than Jacob's tents, glorious things spoken of the city of God, Rahab (Egypt), Babylon, Philistia, Tyre, Ethiopia named as "born there," Most High establishing her, Jehovah counting the peoples in his book, singers and dancers saying "All my fountains are in you."
-- Suggested Settings: Variety 45%, Style Influence 78%, Weirdness 34%
-- Vocal & Arrangement Arc: Mystical sunlit sung opening settles at the first Selah, pivots to a cryptic joyful spoken naming of distant nations, swells into a circling buoyant male choir roster chant, pauses as the ledger closes at the second Selah, and crowns with a dancing sung fountain refrain.
+- Suggested Settings: Variety 0 (Off), Style Influence 78%, Weirdness 34%
+- Vocal & Arrangement Arc: Mystical sunlit sung opening settles at the first Selah, pivots to a cryptic joyful sung naming of distant nations, swells into a circling buoyant male choir roster chant, pauses as the ledger closes at the second Selah, and crowns with a dancing sung fountain refrain.
 
 LYRICS
 [Intro]
@@ -33,7 +33,7 @@ O city of the living God
 
 [Instrumental Interlude - Selah, shimmering santur decay hangs across sunlit arches while fountain water murmurs in stone]
 
-[Spoken - Cryptic joyful baritone, close warm storyteller turning his gaze to far horizons]
+[Sung - Cryptic joyful baritone, close warm singer turning his gaze to far horizons]
 Listen to the registry he reads aloud
 I will count Rahab and Babylon
 Among the nations that know my name
@@ -41,10 +41,10 @@ Look closely at Philistia and sea-walled Tyre
 Even distant Ethiopia rises in the ledger
 Hear the verdict over every border
 
-[Male Choir - Buoyant circling echo]
+[Male Choir - Sung, Buoyant circling echo]
 This one was born there
 
-[Chanted - Circling joyful male unison over dancing frame drum and fluttering flute]
+[Sung chant - Circling joyful male unison over dancing frame drum and fluttering flute]
 Yes, of Zion the whisper runs wide
 This one and that one was born inside her walls
 And the Most High himself sets her stones upright
@@ -52,7 +52,7 @@ Jehovah writes down the roll of the peoples
 Dipping his reed by the sunlit gate
 Marking every stranger as a child of home
 
-[Male Choir - Bright hushed echo]
+[Male Choir - Sung, Bright hushed echo]
 This one was born there
 
 [Instrumental Interlude - Selah, drum stops for a breath of bright wonder, flute draws a single crystalline line across open air]

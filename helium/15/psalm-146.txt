@@ -5,19 +5,19 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Borrowed-Breath Poor-Man's Hymn | 94 BPM | C Mixolydian | Bright plucked oud, joyous flute, warm cello, crisp uplifting frame drum, light claps | Clear spoken warning against princes, warm rising sung list of justice, soaring close
+Borrowed-Breath Poor-Man's Hymn | 94 BPM | C Mixolydian | Bright plucked oud, joyous flute, warm cello, crisp uplifting frame drum, light claps | Clear sung warning against princes, warm rising sung list of justice, soaring close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 94 BPM, C Mixolydian, bright plucked oud melody, joyous wooden flute dancing overhead, warm rhythmic cello, crisp uplifting frame drum with natural handclaps, sunlit open village marketplace acoustics at bright noon, earthy weathered male baritone storyteller backed by warm village male chorus, liberating humble triumph, buoyant acoustic energy, clear spacious natural reverb
+Ancient-cinematic orchestral folk, 94 BPM, C Mixolydian, bright plucked oud melody, joyous wooden flute dancing overhead, warm rhythmic cello, crisp uplifting frame drum with natural handclaps, sunlit open village marketplace acoustics at bright noon, earthy weathered male baritone backed by warm village male chorus, liberating humble triumph, buoyant acoustic energy, clear spacious natural reverb. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, dark brooding drone, glossy studio polish, crowd noise, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, dark brooding drone, glossy studio polish, crowd noise, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: None.
 - ASV Anchors: 10 verses; Jehovah appears 11 times in ASV; 0 Selah; Final Hallel opens; core imagery: praise Jehovah O my soul, praising while I have any being, do not trust princes whose breath returns to clay and plans die that day, God of Jacob, maker of heaven/earth/sea, justice for oppressed, food for hungry, freeing prisoners, opening blind eyes, raising bowed down, guarding sojourners/widow/fatherless, reigning forever.
-- Suggested Settings: Variety 38%, Style Influence 72%, Weirdness 24%.
-- Vocal & Arrangement Arc: Opens with bright jubilant sung Hallel over plucked oud and noon-day claps, shifts to a sharp earthy spoken warning against mortal princes, builds a joyful chanted-and-sung litany of Jehovah's justice, and crowns Zion with a soaring Mixolydian reign.
+- Suggested Settings: Variety 0 (Off), Style Influence 72%, Weirdness 24%.
+- Vocal & Arrangement Arc: Opens with bright jubilant sung Hallel over plucked oud and noon-day claps, shifts to a sharp earthy sung warning against mortal princes, builds a joyful chanted-and-sung litany of Jehovah's justice, and crowns Zion with a soaring Mixolydian reign.
 
 LYRICS
 [Intro]
@@ -29,7 +29,7 @@ As long as I draw breath I will sing out his name;
 While there is still a flicker of being inside my chest,
 I will spend my whole voice singing praise to my God.
 
-[Verse 2 - Spoken, blunt dry folk wisdom, frame drum strips down to crisp steady pulse and lone oud]
+[Verse 2 - Sung, blunt dry folk wisdom, frame drum strips down to crisp steady pulse and lone oud]
 Do not hang your trust on princes in fine robes,
 Or on any mortal man who holds no rescue in his palm.
 His borrowed breath slips out, he drops back to his clay—
@@ -53,9 +53,9 @@ Jehovah loves the righteous who walk without guile.
 
 [Verse 4 - Sung, tender fierce warmth, male choir answering each phrase]
 Jehovah shields the stranger walking far from home,
-[Male Choir - Warm Unison Echo]
+[Male Choir - Sung, Warm Unison Echo]
 He guards the orphan child and steadies the widow!
-[Baritone - Firm Rising Tone]
+[Baritone - Sung, Firm Rising Tone]
 He keeps their footing firm against the storm—
 While every crooked road the wicked boast of tumbles upside down!
 

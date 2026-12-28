@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Every-Hem-of-Darkness Wonder | 67 BPM | B Minor | Close-miked breathy harp, warm solo viola swelling into shimmering cosmos, subtle heartbeat drum across starfield and silent room | Awed whispered closeness, sweeping flight verses, humble final search plea
+Every-Hem-of-Darkness Wonder | 67 BPM | B Minor | Close-miked breathy harp, warm solo viola swelling into shimmering cosmos, subtle heartbeat drum across starfield and silent room | Awed hushed closeness, sweeping flight verses, humble final search plea
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk odyssey, 67 BPM, B Minor, close-miked breathy harp and intimate solo viola expanding slowly into a shimmering wide string orchestra over a subtle heartbeat frame drum. Weathered awed male baritone shifting from fragile close-mic whisper to sweeping cosmic wonder inside an infinite starfield folding back into one quiet silent room.
+Ancient-cinematic orchestral folk odyssey, 67 BPM, B Minor, close-miked breathy harp and intimate solo viola expanding slowly into a shimmering wide string orchestra over a subtle heartbeat frame drum. Weathered awed male baritone shifting from fragile close-mic hush to sweeping cosmic wonder inside an infinite starfield folding back into one quiet silent room. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, sci-fi lasers, heavy rock drums, brass bombast, crowd noise, cheering, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, sci-fi lasers, heavy rock drums, brass bombast, crowd noise, cheering, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of David.
 - ASV Anchors: 24 verses; Jehovah x3; Selah: none; preserves searched/known in sitting and rising, word before tongue, hemmed behind and before, heaven/Sheol, wings of morning to uttermost sea, darkness shining like day, knit in mother's womb, fearfully and wonderfully made, unformed frame and days written in book, thoughts more than sand, raw loyalty against bloodthirsty haters of Jehovah, humble closing plea to be searched and led everlasting.
-- Suggested Settings: Variety Medium-High, Style Influence High, Weirdness Medium (let close-mic intimacy swell seamlessly into cosmic string breadth then fold back small).
-- Vocal & Arrangement Arc: Starts as a hushed whispered confession inside a silent dark room, climbs on solo viola into vast sky-and-sea sung flight, turns tender and microscopic inside the womb, flashes fierce and righteous against bloodthirsty mockers, and folds back into a bare humble closing prayer.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 38% (let close-mic intimacy swell seamlessly into cosmic string breadth then fold back small).
+- Vocal & Arrangement Arc: Starts as a hushed confession inside a silent dark room, climbs on solo viola into vast sky-and-sea sung flight, turns tender and microscopic inside the womb, flashes fierce and righteous against bloodthirsty mockers, and folds back into a bare humble closing prayer.
 
 LYRICS
 [Intro]
 [Close-miked breathy harp notes drop into a dark silent room while a single warm solo viola draws one slow intimate breath over a faint heartbeat drum]
 
-[Spoken - Awed close-mic whispered baritone, vulnerable wonder, near-silence between thoughts]
+[Sung - Awed close-mic hushed baritone, vulnerable wonder, near-silence between thoughts]
 O Jehovah, You have searched me through and known me.
 You know when I sit heavy on the bench, and when I stand up.
 You read my thoughts while they are still far down the road.
@@ -65,7 +65,7 @@ Your eyes beheld my unformed shape;
 every day meant for me stood written in Your book
 before a single dawn had walked across the sky.
 
-[Chanted - Soft mesmerized male unison over drifting harp arpeggios like falling beach sand]
+[Sung chant - Soft mesmerized male unison over drifting harp arpeggios like falling beach sand]
 How precious are Your thoughts toward me, O God—
 how vast their sum!
 Count them, and they outnumber every grain of sand.
@@ -74,7 +74,7 @@ I am still right here with You.
 
 [Instrumental Interlude - Shimmering strings snap tense and dark in B Minor, low cello digging hard]
 
-[Spoken - Sharp grave moral heat, weathered baritone hardening without shrinking, dry low pulse]
+[Sung - Sharp grave moral heat, weathered baritone hardening without shrinking, dry low pulse]
 Surely You will strike down the wicked, O God—
 step away from my door, you men stained with blood!
 They spit cheap venom against Your name for sport.

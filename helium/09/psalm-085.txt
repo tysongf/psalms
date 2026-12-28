@@ -5,19 +5,19 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Mercy-Meets-Truth Reconciliation | 68 BPM | F Lydian | Silky bowed string quartet, glowing acoustic lute, velvet frame drum & gentle harp ripples in a dewy post-winter valley | Warm humbled sung plea, hushed spoken listening line, luminous reconciliation chorus
+Mercy-Meets-Truth Reconciliation | 68 BPM | F Lydian | Silky bowed string quartet, glowing acoustic lute, velvet frame drum & gentle harp ripples in a dewy post-winter valley | Warm humbled sung plea, hushed sung listening line, luminous reconciliation chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 68 BPM, F Lydian, silky bowed string quartet, glowing acoustic lute, velvet soft frame drum, gentle water-like harp ripples, tender weathered male baritone storyteller with soft warm male choir harmonies, dewy open valley acoustics after winter thaw. Humbled contrition parts gently into listening stillness and radiant healing wonder.
+Ancient-cinematic orchestral folk, 68 BPM, F Lydian, silky bowed string quartet, glowing acoustic lute, velvet soft frame drum, gentle water-like harp ripples, tender weathered male baritone with soft warm male choir harmonies, dewy open valley acoustics after winter thaw. Humbled contrition parts gently into listening stillness and radiant healing wonder. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, fade out, aggressive war drums, heavy brass, stark dissonance
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, fade out, aggressive war drums, heavy brass, stark dissonance
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of the sons of Korah.
 - ASV Anchors: 13 verses; Jehovah=4 (preserved throughout); Selah=1 (v2, quiet thaw after forgiveness); core imagery: favor returning to the land, captivity of Jacob restored, iniquity covered, anger drawn back, plea to revive us again, "I will hear what God Jehovah will speak," speaking peace without returning to folly, salvation near, glory dwelling in our land, mercy and truth meeting, righteousness and peace kissing, truth springing from earth, land yielding harvest, righteousness making his footsteps a road.
-- Suggested Settings: Variety 38%, Style Influence 80%, Weirdness 28%
-- Vocal & Arrangement Arc: Humbled sung remembrance exhales at Selah, softens into a tender chanted plea for revival, halts for a hushed spoken listening cue, and opens into an F-Lydian luminous chorus of mercy, truth, and kissed peace.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 28%
+- Vocal & Arrangement Arc: Humbled sung remembrance exhales at Selah, softens into a tender chanted plea for revival, halts for a hushed sung listening cue, and opens into an F-Lydian luminous chorus of mercy, truth, and kissed peace.
 
 LYRICS
 [Intro]
@@ -43,7 +43,7 @@ So your people may rejoice in you
 Show us your steady mercy, O Jehovah
 And lay salvation in our open hands
 
-[Spoken - Hushed expectant stillness, close baritone barely above a soft lute harmonic]
+[Sung - Hushed expectant stillness, close baritone barely above a soft lute harmonic]
 Let me be quiet now
 I will listen to what God Jehovah will speak
 He will speak peace to his people and his faithful ones
@@ -69,7 +69,7 @@ Truth breaks green out of the earth
 And righteousness looks down from heaven
 
 [Outro]
-[Chanted softly turning to gentle hummed fade, glowing lute and warm quartet trailing along a quiet road]
+[Sung softly as a chant, turning to gentle hummed fade, glowing lute and warm quartet trailing along a quiet road]
 Righteousness walks ahead of him
 And turns his footsteps into a path to walk in
 

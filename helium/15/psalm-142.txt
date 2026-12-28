@@ -5,34 +5,34 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Cave-of-Refuge Solo Echo | 55 BPM | G Phrygian | Stark lone close-miked oud, echoing hollow cello, natural stone reverb hits | Raw cracked spoken loneliness, echoing cavern chant, hopeful breakout sung close
+Cave-of-Refuge Solo Echo | 55 BPM | G Phrygian | Stark lone close-miked oud, echoing hollow cello, natural stone reverb hits | Raw cracked sung loneliness, echoing cavern chant, hopeful breakout sung close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 55 BPM, G Phrygian, stark lone close-miked oud, echoing hollow cello harmonics, dripping dark cavern acoustics, deep stone reverb impacts marking slow space, weathered cracked male baritone storyteller with sparse distant cavern male echo, bare intimate raw honesty, sparse brooding minimal arrangement, organic close-mic texture dissolving into wide stone tail
+Ancient-cinematic orchestral folk, 55 BPM, G Phrygian, stark lone close-miked oud, echoing hollow cello harmonics, dripping dark cavern acoustics, deep stone reverb impacts marking slow space, weathered cracked male baritone with sparse distant cavern male echo, bare intimate raw honesty, sparse brooding minimal arrangement, organic close-mic texture dissolving into wide stone tail. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, dense orchestration, loud drums, brass fanfare, crowd noise, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, dense orchestration, loud drums, brass fanfare, crowd noise, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: Maschil of David, when he was in the cave; a Prayer.
 - ASV Anchors: 7 verses; Jehovah appears 3 times in ASV; 0 Selah; core imagery: crying aloud from a cave, poured-out complaint, overwhelmed spirit yet path known, hidden snare, no one at the right hand caring, refuge failed, prison walls opening, righteous gathering round.
-- Suggested Settings: Variety 35%, Style Influence 68%, Weirdness 35%.
-- Vocal & Arrangement Arc: Opens with an ultra-intimate whispered cave superscription, fractures into raw cracked spoken loneliness over dripping oud and hollow cello, deepens into echoing cavern chant, and breaks open into a close, defiant sung plea of release.
+- Suggested Settings: Variety 0 (Off), Style Influence 68%, Weirdness 35%.
+- Vocal & Arrangement Arc: Opens with an ultra-intimate hushed cave superscription, fractures into raw cracked sung loneliness over dripping oud and hollow cello, deepens into echoing cavern chant, and breaks open into a close, defiant sung plea of release.
 
 LYRICS
 [Intro]
 [Hollow stone cave reverb, faint steady water drops, one stark close-miked oud string plucked in G Phrygian and left to decay against rock]
-[Whispered - Raw hushed baritone, echoing weakly off narrow stone]
+[Sung very softly - Raw hushed baritone, echoing weakly off narrow stone]
 A maskil of David... alone in the cave. A prayer.
 
-[Verse 1 - Spoken, cracked dry close-miked voice, trembling raw honesty, silence between lines]
+[Verse 1 - Sung, cracked dry close-miked voice, trembling raw honesty, silence between lines]
 I cry with my own voice to Jehovah.
 With my voice I pour out every complaint before him,
 I spill the raw weight of my trouble across cold rock.
 When my spirit collapsed inside my chest,
 Still you knew the hidden shape of my road.
 
-[Verse 2 - Chanted, stark echoing baritone in G Phrygian, lone hollow cello scraping low drone]
+[Verse 2 - Sung chant, stark echoing baritone in G Phrygian, lone hollow cello scraping low drone]
 Along the trail where I have to walk,
 They buried a snare in the dirt beneath my heel.
 Look to my right hand—look hard—
@@ -48,7 +48,7 @@ You alone remain when every stone falls cold.
 
 [Instrumental Interlude - Cello bends a mournful Phrygian sigh, oud answers with three clipped desperate notes, long cavernous echo]
 
-[Verse 3 - Spoken, fragile gasping low delivery, near-whisper intensifying to raw plea]
+[Verse 3 - Sung, fragile gasping low delivery, near-hush intensifying to raw plea]
 Bend low to my cry, for I am dragged down to the floor.
 Pull me clear from hunters stronger than my arms,
 Stronger than my breath, closing in across the ridge.
@@ -70,7 +70,7 @@ Because you dealt generously with the man in the rock.
 
 [Outro]
 [Close-miked oud plays one fragile ascending phrase that catches bright open air beyond the cave mouth, hollow cello settles into a steady low G drone]
-[Spoken - Quiet battered baritone, faint steadying warmth]
+[Sung - Quiet battered baritone, faint steadying warmth]
 Out of the cave. Back to the living.
 
 [End]

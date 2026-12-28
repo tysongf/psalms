@@ -8,15 +8,15 @@ SUB-VIBE
 Burned-Vineyard Return Refrain | 66 BPM | G Aeolian | Mournful ney flute, aching bowed cello, slow rolling bendir, delicate plucked oud across a misty terraced hillside of blackened vines | Pleading sung shepherd verses, three-part swelling Make-Your-Face-Shine chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 66 BPM, G Aeolian, mournful wooden ney flute, aching bowed solo cello, delicate plucked oud, slow rolling bendir frame drum, misty terraced hillside reverb at gray dawn. Single weathered male baritone singing tender pleading shepherd verses, sparse hushed spoken grief, and a swelling three-part escalating chorus joined by deep warm male harmonies; longing, bruised, pastoral urgency.
+Ancient-cinematic orchestral folk, 66 BPM, G Aeolian, mournful wooden ney flute, aching bowed solo cello, delicate plucked oud, slow rolling bendir frame drum, misty terraced hillside reverb at gray dawn. Single weathered male baritone singing tender pleading shepherd verses, sparse hushed sung grief, and a swelling three-part escalating chorus joined by deep warm male harmonies; longing, bruised, pastoral urgency. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright glossy pop synths, fast aggressive drums, cheerful major banjo, crowd noise, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright glossy pop synths, fast aggressive drums, cheerful major banjo, crowd noise, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician, set to Shoshanim Eduth. A Psalm of Asaph.
 - ASV Anchors: 19 verses; Jehovah count: 2 (vv. 4, 19); Selah: 0; preserves Shepherd of Israel leading Joseph above the cherubim (1–2), threefold escalating refrain (v. 3 "O God", v. 7 "O God of hosts", v. 19 "O Jehovah God of hosts"), bread of tears and overflowing tear-cup (5), mocking neighbors (6), vine carried from Egypt shading mountains like cedars of God from sea to River (8–11), torn walls, wild boar ravaging, burned and cut down (12–16), hand on the man at your right hand / son of man raised strong (17), vow not to turn back once revived (18).
-- Suggested Settings: Variety 50%, Style Influence 80%, Weirdness 25%
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 25%
 - Vocal & Arrangement Arc: Opens with mournful ney flute and tender sung plea to the Shepherd of Israel, escalates across three returning chorus statements matching the ASV's rising divine names, darkens in the burned-vineyard oud elegy, and reaches full aching choir intensity on "O Jehovah God of hosts."
 
 LYRICS
@@ -36,7 +36,7 @@ And we will be saved, we will walk whole again.
 How long, O Jehovah God of hosts,
 Will your anger smoke against our very prayers?
 
-[Verse 2 - Spoken softening to raw aching sung grief, slow rolling bendir enters]
+[Verse 2 - Sung low, softening to raw aching sung grief, slow rolling bendir enters]
 You fed us slabs of bread soaked deep in tears,
 You poured tears by the bowl until we drank them full.
 You turned us into quarrels for our neighbors,
@@ -59,7 +59,7 @@ Now every stranger walking past plucks it bare,
 Wild boar from the dark woods root and chew its trunk,
 And beasts of the field graze down the green shoot.
 
-[Bridge - Chanted, urgent trembling plea rising into firm resolve, drums beating deeper]
+[Bridge - Sung chant, urgent trembling plea rising into firm resolve, drums beating deeper]
 Look down from heaven, God of hosts, visit this blackened vine!
 See the root your own right hand pressed into soil,
 Scorched red by fire, hacked straight to the stump—
@@ -77,7 +77,7 @@ Make your face shine down, and we will be saved!
 
 [Outro]
 [Choir dissolves cleanly to lone mournful ney flute and one warm plucked oud harmonic]
-[Spoken - Whispered hopeful longing across misty blackened hills]
+[Sung - Hushed hopeful longing across misty blackened hills]
 Restore us. Shine upon this vine.
 And we will call upon your name.
 

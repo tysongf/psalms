@@ -5,25 +5,25 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Darkness-My-Only-Friend Abyss | 52 BPM | C# Phrygian | Cavernous sub-bass bowed drone, broken solo duduk, glacial muffled pulse & ghostly harmonics in a lightless stone pit | Hollow dead-voiced spoken despair, bleak low chant, ending unresolved on darkness
+Darkness-My-Only-Friend Abyss | 52 BPM | C# Phrygian | Cavernous sub-bass bowed drone, broken solo duduk, glacial muffled pulse & ghostly harmonics in a lightless stone pit | Hollow dead-voiced sung despair, bleak low chant, ending unresolved on darkness
 
 STYLE PROMPT
-Ancient-cinematic dark orchestral folk lament, 52 BPM, C# Phrygian, cavernous sub-bass bowed contrabass drone, broken weeping solo duduk, glacial dragging muffled frame drum pulse, ghostly high string harmonics, hollow weathered male baritone storyteller with bleak distant male drone choir, lightless subterranean stone pit reverb. Unsparing suffocating weight drifts ever deeper into cold unresolved stillness.
+Ancient-cinematic dark orchestral folk lament, 52 BPM, C# Phrygian, cavernous sub-bass bowed contrabass drone, broken weeping solo duduk, glacial dragging muffled frame drum pulse, ghostly high string harmonics, hollow weathered male baritone with bleak distant male drone choir, lightless subterranean stone pit reverb. Unsparing suffocating weight drifts ever deeper into cold unresolved stillness. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright major chords, hopeful swell, uplifting choir, fade out, happy percussion, brass fanfare
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright major chords, hopeful swell, uplifting choir, fade out, happy percussion, brass fanfare
 
 OPTIONAL NOTES
 - ASV Superscription: A Song, a Psalm of the sons of Korah; for the Chief Musician; set to Mahalath Leannoth. Maschil of Heman the Ezrahite.
 - ASV Anchors: 18 verses; Jehovah=4 (preserved throughout); Selah=2 (v7 drowning wave-weight, v10 unanswering grave); core imagery: day and night cry, soul full of troubles near Sheol, counted among the pit, cast off among the dead, lowest pit and dark deeps, waves of wrath, friends recoiling / shut in, wasting eyes and outstretched hands, rhetorical questions about wonders in the dark and land of forgetfulness, morning prayer ignored, affliction from youth, terrors surrounding like floodwater, lover and friend pushed away, ending starkly on "darkness."
-- Suggested Settings: Variety 55%, Style Influence 76%, Weirdness 52%
-- Vocal & Arrangement Arc: Hollow spoken breath from the pit gives way to a bleak dragging chant of drowning waves, sinks at both Selahs into dead unanswered silence, rises briefly in trembling raw sung anguish toward a hidden face, and collapses unresolved into whispered darkness.
+- Suggested Settings: Variety 0 (Off), Style Influence 76%, Weirdness 52%
+- Vocal & Arrangement Arc: Hollow sung breath from the pit gives way to a bleak dragging chant of drowning waves, sinks at both Selahs into dead unanswered silence, rises briefly in trembling raw sung anguish toward a hidden face, and collapses unresolved into hushed darkness.
 
 LYRICS
 [Intro]
-[A cavernous sub-bass bowed drone scrapes deep beneath earth, one broken solo duduk breathes a cracked C# Phrygian sigh, cold moisture echoes through lightless stone]
+[Cavernous sub-bass bowed drone, one broken solo duduk breathes a cracked C# Phrygian sigh]
 
-[Spoken - Hollow dead-voiced baritone, parched quiet desperation over sub-bass drone]
+[Verse 1 - Sung, hollow low baritone, parched quiet desperation over sub-bass drone]
 O Jehovah, God of my salvation
 I have cried out day and night before you
 Let my prayer pass through the stone
@@ -31,7 +31,7 @@ Bend your ear toward this broken cry
 My soul is filled to the brim with ruin
 My life hangs right on the lip of Sheol
 
-[Verse 1 - Chanted low and lifeless, bleak male monotone drone trailing glacial muffled pulse]
+[Verse 2 - Sung low and lifeless, bleak male drone trailing glacial muffled pulse]
 They count me among the ones going down to the pit
 I stand like a man with no strength left
 Turned loose among the dead
@@ -47,19 +47,19 @@ Every wave of yours rolls over my head
 I am walled inside and cannot walk out
 My own eyes waste away with grief
 
-[Instrumental Interlude - Selah, heavy submerged thud fades into suffocating subterranean silence, broken duduk trembles once and falls flat]
+[Instrumental Interlude - Heavy submerged thud fades into silence, broken duduk trembles once and falls flat]
 
-[Verse 2 - Spoken, cracked quiet bitterness, near total silence]
+[Verse 3 - Sung, cracked quiet bitterness, near total silence]
 You drove my companions far from my door
 You made me a thing they shrink from in disgust
 I call on you every single day, O Jehovah
 I spread both hands out toward the ceiling of rock
 
-[Chanted - Bleak questioning litany, hollow unison dropping pitch after pitch]
+[Sung - Bleak questioning litany, hollow unison dropping pitch after pitch]
 Will you show wonders to the dead
 Will the shadows rise up and sing your praise
 
-[Instrumental Interlude - Selah, cold stone echo gives back nothing, only the lowest contrabass hair scratching in the dark]
+[Instrumental Interlude - Lowest contrabass scratching in the dark]
 
 [Bridge - Sung trembling and spent, desolate wounded melody barely rising before breaking down]
 Is your mercy told inside the grave
@@ -71,7 +71,7 @@ And at morning my prayer climbs toward you
 Jehovah, why do you throw away my soul
 Why do you turn your face out of sight
 
-[Verse 3 - Spoken turning cold and numb, dragging sub-bass rising like black water]
+[Verse 4 - Sung, cold and numb, dragging sub-bass rising like black water]
 I have worn affliction since I was young
 Your terrors tear my mind apart
 Your fierce wrath has passed clean over me
@@ -79,8 +79,7 @@ Your dread cuts me loose from the shore
 They close around me like water all day long
 They ring me in together on every side
 
-[Outro]
-[Solo duduk breaks off mid-note; drone drains down into cold stone silence; baritone speaks flatly, utterly unresolved]
+[Outro - Sung, flat and utterly unresolved, duduk breaks off mid-note, drone drains into silence]
 Lover and friend you have put far from me
 And darkness
 Darkness is my only friend

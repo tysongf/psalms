@@ -5,19 +5,19 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Breathless-Idols Storm & Praise | 91 BPM | D Mixolydian | Bright santur, rolling storm strings, bold oud, driving ceremonial frame drums and chimes in an open-sky stone court | Commanding sung call, wry spoken idol litany, booming chorus
+Breathless-Idols Storm & Praise | 91 BPM | D Mixolydian | Bright santur, rolling storm strings, bold oud, driving ceremonial frame drums and chimes in an open-sky stone court | Commanding sung call, wry sung idol litany, booming chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk anthem, 91 BPM, D Mixolydian, bright metallic santur, rolling storm strings, bold plucked oud, and driving steady ceremonial frame drums with high chimes. Commanding weathered male baritone storyteller rising against a booming male courtyard choir inside a broad echoing open-sky stone court drenched in crisp natural reverb.
+Ancient-cinematic orchestral folk anthem, 91 BPM, D Mixolydian, bright metallic santur, rolling storm strings, bold plucked oud, and driving steady ceremonial frame drums with high chimes. Commanding weathered male baritone rising against a booming male courtyard choir inside a broad echoing open-sky stone court drenched in crisp natural reverb. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, trap hi-hats, drum kit, comedic tone, crowd chatter, disco grooves, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, trap hi-hats, drum kit, comedic tone, crowd chatter, disco grooves, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 21 verses; Jehovah x19; Selah: none; preserves servants in house/courts, Jacob chosen, vapors rising/lightning for rain/wind from treasuries, Egypt's firstborn and Pharaoh, Sihon and Og and Canaan's kingdoms, memorial name forever, silver-and-gold breathless idols, houses of Israel/Aaron/Levi/fearers blessing Jehovah from Zion/Jerusalem.
-- Suggested Settings: Variety Medium-High, Style Influence High, Weirdness Low-Medium (preserve crisp santur sparkle, rolling storm contrast, and dry wry bite on idols).
-- Vocal & Arrangement Arc: Launches with bold sung Hallelujah over santur and driving frame drums, sweeps through storm and exodus verses, pivots sharply into a dry wry spoken idol litany over sparse chimes, and erupts into a booming fourfold house-of-Israel chorus.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 28% (preserve crisp santur sparkle, rolling storm contrast, and dry wry bite on idols).
+- Vocal & Arrangement Arc: Launches with bold sung Hallelujah over santur and driving frame drums, sweeps through storm and exodus verses, pivots sharply into a dry wry sung idol litany over sparse chimes, and erupts into a booming fourfold house-of-Israel chorus.
 
 LYRICS
 [Intro]
@@ -50,7 +50,7 @@ handing their fields to Israel as an inheritance.
 
 [Instrumental Interlude - Storm strings crest and drop suddenly into sparse ticking santur notes and a cold ringing chime]
 
-[Spoken - Wry dry weathered baritone, sharp quiet irony cutting through minimal stone echoes and faint muted oud]
+[Sung - Wry dry weathered baritone, sharp quiet irony cutting through minimal stone echoes and faint muted oud]
 Now look at the gods the nations parade through their streets:
 silver and gold, beaten flat by tired human hands.
 They have carved mouths—yet never speak a word.
@@ -61,7 +61,7 @@ And listen well:
 everyone who molds them shrinks down just like them—
 every soul who trusts in dead metal goes silent and hollow.
 
-[Chanted - Firm rising male unison choir, steady ancient litany gathering momentum with crisp frame drums and oud]
+[Sung chant - Firm rising male unison choir, steady ancient litany gathering momentum with crisp frame drums and oud]
 Jehovah judges His people and pities His servants.
 House of Israel, bless Jehovah!
 House of Aaron, bless Jehovah!

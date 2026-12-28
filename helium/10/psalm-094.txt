@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-How-Long-Wicked Judicial Cry | 79 BPM | B Minor | Stern plucked oud, taut driving viola, firm marching frame drum, deep horn sustain in an echoing stone forum | Piercing spoken questions, stern prophetic chant, reassuring tender sung turn
+How-Long-Wicked Judicial Cry | 79 BPM | B Minor | Stern plucked oud, taut driving viola, firm marching frame drum, deep horn sustain in an echoing stone forum | Piercing sung questions, stern prophetic chant, reassuring tender sung turn
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 79 BPM, B Minor, stern plucked oud, taut driving bowed viola, firm marching frame drum, deep grave horn sustain. Weathered dramatic male baritone storyteller with stark low male chant backing, echoing stone courthouse forum acoustics, sharp indignant tension turning unexpectedly into warm tender solace and granite refuge.
+Ancient-cinematic orchestral folk, 79 BPM, B Minor, stern plucked oud, taut driving bowed viola, firm marching frame drum, deep grave horn sustain. Weathered dramatic male baritone with stark low male chant backing, echoing stone courthouse forum acoustics, sharp indignant tension turning unexpectedly into warm tender solace and granite refuge. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar, synth pop, auto-tune, female lead vocal, cheerful bounce, brass party fanfare, falsetto, fade out, crowd noise
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, synth pop, auto-tune, female lead vocal, cheerful bounce, brass party fanfare, falsetto, fade out, crowd noise
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 23 verses; Jehovah count: 11 (ASV vv. 1, 3, 5, 7, 11, 12, 14, 17, 18, 22, 23); Selah: None (0); core imagery: God of vengeance shine forth, how long shall the wicked triumph, crush widow/sojourner/fatherless, "Jehovah will not see", ear-planter and eye-former, thoughts are vanity, chastened man blessed, who will rise for me, foot slipping held up by kindness, multitude of thoughts comforted, throne of mischief by statute, high tower and rock of refuge
-- Suggested Settings: Variety Medium, Style Influence High, Weirdness Low-Medium
-- Vocal & Arrangement Arc: Stark spoken courtroom indictment cuts into driving chanted questions and defiant oud pulses, breaking open into a deeply tender sung confession of mercy before ending on firm judicial resolve.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 28%
+- Vocal & Arrangement Arc: Stark sung courtroom indictment cuts into driving chanted questions and defiant oud pulses, breaking open into a deeply tender sung confession of mercy before ending on firm judicial resolve.
 
 LYRICS
 [Intro]
 [Instrumental - Taut single viola note in B Minor echoes across a bare stone forum, stern plucked oud strikes a judicial ostinato, firm slow frame drum marches beneath]
 
-[Spoken - Piercing gravelly baritone, stark prophetic gravity over deep horn sustain]
+[Sung - Piercing gravelly baritone, stark prophetic gravity over deep horn sustain]
 O Jehovah, God to whom vengeance belongs—
 God of vengeance, shine forth!
 Rise up, Judge of all the earth,
@@ -41,7 +41,7 @@ and slay the fatherless with cold debate.
 They sneer behind their marble walls and say:
 "Jehovah does not see, Jacob's God looks away."
 
-[Spoken - Sharp courtroom interrogation, rising tension, frame drum snapping beneath each question]
+[Sung - Sharp courtroom interrogation, rising tension, frame drum snapping beneath each question]
 Think hard, you dull-eyed fools among the crowd!
 When will you learn to hear beyond the proud?
 The One who planted every ear—will he not hear?
@@ -49,7 +49,7 @@ The One who shaped the seeing eye—does he not see clear?
 The One who corrects nations—won't he call them to account?
 Jehovah knows the thoughts of men are drifting vapor from a fount.
 
-[Chanted - Grave ancient male unison over pulsing viola and solemn horn drone]
+[Sung chant - Grave ancient male unison over pulsing viola and solemn horn drone]
 Blessed the man you discipline, Jehovah,
 taught through your law when storms blow over—
 given quiet rest through bitter days,
@@ -84,7 +84,7 @@ He turns their own deceit against their crown—
 Jehovah our God will cut the wicked down.
 
 [Outro]
-[Spoken - Low steady baritone over fading oud harmonic and distant stone-forum echo]
+[Sung - Low steady baritone over fading oud harmonic and distant stone-forum echo]
 Justice returns to the upright heart.
 Wait for the Judge.
 

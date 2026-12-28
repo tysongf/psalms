@@ -5,19 +5,19 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Star-Dome Wonder Nocturne | 62 BPM | C Lydian | shimmering ancient harp and high bowed harmonics on an open hilltop beneath vast night sky | hushed spoken wonder, gentle rising sung melody, wide choir refrain
+Star-Dome Wonder Nocturne | 62 BPM | C Lydian | shimmering ancient harp and high bowed harmonics on an open hilltop beneath vast night sky | hushed sung wonder, gentle rising sung melody, wide choir refrain
 
 STYLE PROMPT
-ancient-cinematic orchestral folk nocturne, 62 BPM, C Lydian, shimmering ancient harp arpeggios, crystalline high bowed string harmonics, warm deep contrabass swell, soft unhurried frame drum heartbeat, weathered awe-filled male baritone storyteller, expansive warm low male choir refrain, open hilltop night sky acoustics, spacious luminous stillness and humble cosmic wonder
+ancient-cinematic orchestral folk nocturne, 62 BPM, C Lydian, shimmering ancient harp arpeggios, crystalline high bowed string harmonics, warm deep contrabass swell, soft unhurried frame drum heartbeat, weathered awe-filled male baritone, expansive warm low male choir refrain, open hilltop night sky acoustics, spacious luminous stillness and humble cosmic wonder. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, aggressive war drums, harsh brass, fast tempo, fade out, crowd noise
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, aggressive war drums, harsh brass, fast tempo, fade out, crowd noise
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; set to the Gittith. A Psalm of David.
 - ASV Anchors: 9 verses; Jehovah count 2 (ASV=2); Selah none; honors Gittith's radiant lifted mode in C Lydian; preserves majestic inclusio bookend (v1 and v9), strength from babes and infants, fingerwork skies/moon/stars, what is humanity, little lower than God, crowned with glory, flocks/oxen/beasts/birds/fish crossing paths of the sea.
-- Suggested Settings: Variety 24%, Style Influence 82%, Weirdness 20% (Suno v6.1, crystalline harp air and warm cosmic depth)
-- Vocal & Arrangement Arc: Wide choir-framed inclusio chorus enclosing hushed spoken wonder beneath the star dome, lifting into a tender melodic hymn of human dignity and creaturely dominion before returning to the open sky refrain.
+- Suggested Settings: Variety 0 (Off), Style Influence 82%, Weirdness 20% (Suno v6.1, crystalline harp air and warm cosmic depth)
+- Vocal & Arrangement Arc: Wide choir-framed inclusio chorus enclosing hushed sung wonder beneath the star dome, lifting into a tender melodic hymn of human dignity and creaturely dominion before returning to the open sky refrain.
 
 LYRICS
 [Intro]
@@ -29,13 +29,13 @@ How majestic is your name in all the earth.
 You hung your glory high across the heavens,
 Brighter than every lantern built by hand.
 
-[Verse 1 - Spoken-Sung, quiet wondering baritone, sparse harp plucks and gentle heartbeat drum]
+[Verse 1 - Sung, quiet wondering baritone, sparse harp plucks and gentle heartbeat drum]
 Out of the mouths of babes and nursing infants,
 You forged a strength no armored army cracks—
 Enough to silence every enemy,
 To quiet the avenger where he stands.
 
-[Verse 2 - Spoken, hushed trembling awe, contrabass breathing wide beneath floating string harmonics]
+[Verse 2 - Sung, hushed trembling awe, contrabass breathing wide beneath floating string harmonics]
 When I tilt my head back toward your skies—
 All of it, the work of your fingers—
 The curved moon glowing pale,

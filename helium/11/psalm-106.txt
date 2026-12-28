@@ -5,19 +5,19 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Rebellion-and-Mercy Long Confession | 75 BPM | C Dorian | Grave low cello, mournful oud, warm brass responses & heavy slow caravan drum softening to humble pulse in a wide dusty basin under overcast sky | Honest spoken confession, heavy lament chant, enduring sung close
+Rebellion-and-Mercy Long Confession | 75 BPM | C Dorian | Grave low cello, mournful oud, warm brass responses & heavy slow caravan drum softening to humble pulse in a wide dusty basin under overcast sky | Honest sung confession, heavy lament chant, enduring sung close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk confession, 75 BPM, C Dorian, grave low bowed cello lead, mournful expressive oud, warm solemn low brass responses, heavy slow caravan frame drum softening later into a humble steady pulse, wide dusty basin acoustic space beneath overcast sky, weathered repentant male baritone storyteller backed by somber low male choir chant, weary shame lifting gradually into relentless enduring grace and resonant choral amen
+Ancient-cinematic orchestral folk confession, 75 BPM, C Dorian, grave low bowed cello lead, mournful expressive oud, warm solemn low brass responses, heavy slow caravan frame drum softening later into a humble steady pulse, wide dusty basin acoustic space beneath overcast sky, weathered repentant male baritone backed by somber low male choir chant, weary shame lifting gradually into relentless enduring grace and resonant choral amen. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat synths, cheerful brass pop, metal guitar, crowd noise, clapping beat, abrupt cut
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat synths, cheerful brass pop, metal guitar, crowd noise, clapping beat, abrupt cut
 
 OPTIONAL NOTES
 - ASV Superscription: None.
 - ASV Anchors: 48 verses (epic single-track distillation); Jehovah count: 11 (preserved faithfully); Selah: none; core imagery: "We have sinned with our fathers," Red Sea rebellion and rescue, craving with leanness sent to soul, Dathan/Abiram swallowed by earth, golden calf at Horeb (ox eating grass), Moses standing in the breach, Baal-peor and Phinehas halting the plague, Meribah, idols becoming a snare and shedding innocent children's blood, captivity turning to pity, gathering from the nations, closing Amen and Praise Jehovah.
-- Suggested Settings: Variety Medium (45–55%), Style Influence High (75–85%), Weirdness Low-Medium (30–40%) to preserve grave penitent weight and warm brass redemption.
-- Vocal & Arrangement Arc: Opens with an ancient weary sung-spoken hallelujah that falls into stark spoken national confession, trudges through heavy chanted cycles of rebellion and plague, pauses warmly on Moses in the breach, and lifts into a humble hopeful choir benediction.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 35% to preserve grave penitent weight and warm brass redemption.
+- Vocal & Arrangement Arc: Opens with an ancient weary sung hallelujah that falls into stark sung national confession, trudges through heavy chanted cycles of rebellion and plague, pauses warmly on Moses in the breach, and lifts into a humble hopeful choir benediction.
 
 LYRICS
 [Intro]
@@ -31,7 +31,7 @@ or sing the full measure of his praise?
 Remember me, Jehovah, when you favor your people;
 step close with your rescue when the night runs thick.
 
-[Spoken - Raw sober confession, close-miked weathered baritone, drum stops briefly]
+[Sung - Raw sober confession, close-miked weathered baritone, drum stops briefly]
 We have sinned alongside our fathers.
 We turned crooked, we carried guilt, we broke what was clean.
 
@@ -41,7 +41,7 @@ Jehovah, remember your covenant with broken dust!
 We forgot your wonders almost before the dust settled,
 yet your mercy still answers when we cry.
 
-[Verse 2 - Chanted, heavy dragging caravan drum, mournful oud plucking sharp warnings]
+[Verse 2 - Sung chant, heavy dragging caravan drum, mournful oud plucking sharp warnings]
 At the edge of the Red Sea they refused to understand,
 blind to the ocean of your kindness behind them.
 Still you rebuked the tide and walked them dry across the deep,
@@ -93,7 +93,7 @@ Save us, Jehovah our God, gather us from the nations,
 to give thanks to your holy name and triumph in your praise!
 Blessed be Jehovah, the God of Israel,
 from everlasting to everlasting —
-[Spoken - Solemn low unison echo, drum fades into wide dust]
+[Sung - Solemn low unison echo, drum fades into wide dust]
 Let all the people say, Amen.
 Praise Jehovah.
 

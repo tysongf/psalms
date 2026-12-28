@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Midnight-House King's Vow | 72 BPM | E Aeolian | Crisp solo lute, focused bowed viola, tight rim-drum & low cello drone in a quiet lamp-lit royal study | Spoken oath, disciplined chant, steady sung refrain
+Midnight-House King's Vow | 72 BPM | E Aeolian | Crisp solo lute, focused bowed viola, tight rim-drum & low cello drone in a quiet lamp-lit royal study | Sung oath, disciplined chant, steady sung refrain
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 72 BPM, E Aeolian, crisp solo lute ostinato, focused bowed viola melody, tight measured rim-drum pulse, low warm cello drone, subtle quiet room resonance in a lamp-lit stone study, weathered intimate male baritone storyteller with disciplined low male unison backing, austere sharp-eyed atmosphere, noble restraint, steady dignified dynamics fading softly into ember stillness
+Ancient-cinematic orchestral folk, 72 BPM, E Aeolian, crisp solo lute ostinato, focused bowed viola melody, tight measured rim-drum pulse, low warm cello drone, subtle quiet room resonance in a lamp-lit stone study, weathered intimate male baritone with disciplined low male unison backing, austere sharp-eyed atmosphere, noble restraint, steady dignified dynamics fading softly into ember stillness. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, stadium drums, heavy brass fanfare, crowd noise, clapping beat, abrupt cut
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, stadium drums, heavy brass fanfare, crowd noise, clapping beat, abrupt cut
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of David.
 - ASV Anchors: 8 verses; Jehovah count: 2 (preserved faithfully, plus echoes of "city of Jehovah"); Selah: none; core imagery: mercy and justice, walking upright inside one's own house, rejecting base things and hidden slanderers, eyes fixed on the faithful, morning-by-morning cleansing of the city.
-- Suggested Settings: Variety Low-Medium (30–40%), Style Influence High (75–85%), Weirdness Low-Medium (25–35%) to preserve crisp intimate restraint.
-- Vocal & Arrangement Arc: Opens with a quiet spoken midnight vow over solo lute, tightens into disciplined chanted household decrees on rim-drum, rises into a poised sung baritone refrain with subtle male unison, and settles back into spoken morning watchfulness.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 30% to preserve crisp intimate restraint.
+- Vocal & Arrangement Arc: Opens with a quiet sung midnight vow over solo lute, tightens into disciplined chanted household decrees on rim-drum, rises into a poised sung baritone refrain with subtle male unison, and settles back into sung morning watchfulness.
 
 LYRICS
 [Intro]
 [Solo crisp lute plucks a spare E Aeolian pattern beside a low sustained cello drone, quiet lamp-lit stone room reverb, faint wooden rim-tap setting a slow pulse]
 
-[Spoken - Low gravelly baritone, close-miked, quiet lamp-lit resolve, lute alone]
+[Sung - Low gravelly baritone, close-miked, quiet lamp-lit resolve, lute alone]
 A psalm of David —
 spoken while the house is dark,
 before the first gate opens,
@@ -43,7 +43,7 @@ I keep my house clean for the dawn.
 The crooked path will never cling to my hands,
 Jehovah, hold my gate when night is long.
 
-[Verse 2 - Chanted, stern rhythmic male baritone over tight rim-drum pulse and low cello drone]
+[Verse 2 - Sung chant, stern rhythmic male baritone over tight rim-drum pulse and low cello drone]
 A twisted heart must step back from my doorway;
 I will not learn the grammar of deceit.
 The whisperer who poisons his neighbor in the dark —
@@ -57,7 +57,7 @@ I keep my house clean for the dawn.
 The crooked path will never cling to my hands,
 Jehovah, hold my gate when night is long.
 
-[Verse 3 - Spoken into half-chant, calm authoritative tone, cello warms, rim-drum steady]
+[Verse 3 - Sung into half-chant, calm authoritative tone, cello warms, rim-drum steady]
 My eyes will search the land for faithful shoulders,
 that honest hands may dwell inside my walls.
 Whoever walks the unbent road will serve beside me;
@@ -73,7 +73,7 @@ no gilded lie in the city of Jehovah.
 [Instrumental Interlude - Solo viola weaves a spare solemn melody over lute arpeggios, dying down to a single cello note]
 
 [Outro]
-[Spoken - Hushed, firm, weathered baritone, close breath, lute gently decaying]
+[Sung - Hushed, firm, weathered baritone, close breath, lute gently decaying]
 Morning by morning, I will cut away the wicked of the land,
 clear every crooked trade from the city of Jehovah.
 I will sing of steady love and clean justice —

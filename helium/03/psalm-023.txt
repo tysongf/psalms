@@ -5,31 +5,31 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Still-Waters Shepherd Pastoral | 61 BPM | D Major | Warm solo cello, gentle ancient harp, velvet viola bed, soft bamboo flute, quiet brook meadow | Tender conversational sung-spoken baritone, hushed valley tension, glowing final hymn
+Still-Waters Shepherd Pastoral | 61 BPM | D Major | Warm solo cello, gentle ancient harp, velvet viola bed, soft bamboo flute, quiet brook meadow | Tender intimate sung baritone, hushed valley tension, glowing final hymn
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 61 BPM, D Major, warm solo cello and gentle ancient harp lead, velvet viola bed, soft bamboo flute breath, open green meadow acoustics beside a quiet clear brook with subtle warm reverb. Weathered intimate male baritone storyteller blending tender conversational spoken phrasing with unhurried melodic singing and quiet low male drone harmonies.
+Ancient-cinematic orchestral folk, 61 BPM, D Major, warm solo cello and gentle ancient harp lead, velvet viola bed, soft bamboo flute breath, open green meadow acoustics beside a quiet clear brook with subtle warm reverb. Weathered intimate male baritone with tender unhurried melodic phrasing and quiet low male drone harmonies. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, heavy war drums, harsh brass, bright synths, drum machine, crowd noise, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, heavy war drums, harsh brass, bright synths, drum machine, crowd noise, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of David.
 - ASV Anchors: 6 verses; Jehovah count 2 (preserved faithfully); Selah count 0; core imagery preserved (shepherd, lack nothing, green pastures, still waters, restored soul, paths of righteousness, valley of the shadow of death, rod and staff, table before enemies, anointed head, overflowing cup, goodness and lovingkindness, dwelling in Jehovah's house forever).
-- Suggested Settings: Variety Low-Medium, Style Influence 76%, Weirdness 22%.
-- Vocal & Arrangement Arc: Opens intimately with solo harp and bamboo flute over quiet brook warmth, carries unhurried conversational sung-spoken verses, tightens to a hushed fearless spoken whisper in the dark valley, and resolves into a glowing hymn of home with soft low male drone.
+- Suggested Settings: Variety 0 (Off), Style Influence 76%, Weirdness 22%.
+- Vocal & Arrangement Arc: Opens intimately with solo harp and bamboo flute over quiet brook warmth, carries unhurried intimate sung verses, tightens to a hushed fearless sung hush in the dark valley, and resolves into a glowing hymn of home with soft low male drone.
 
 LYRICS
 [Intro]
-[Gentle ancient harp notes drift slowly across a warm solo cello hum, soft bamboo flute breathing like wind over meadow grass]
+[Gentle ancient harp notes drift slowly across a warm solo cello hum, soft bamboo flute]
 
 [Chorus - Sung, tender unhurried male baritone, warm intimate closeness, harp and velvet violas]
-Jehovah is my shepherd — I will not lack a thing
+Jehovah is my shepherd, I will not lack a thing
 He makes me lie down where the green pastures bend
 He leads me out slowly beside still waters
 And brings my tired soul home again
 
-[Verse 1 - Spoken fading gently into soft melody, calm grateful storyteller, sparse harp plucking]
+[Verse 1 - Sung, soft low melody, calm and grateful, sparse harp plucking]
 I have walked miles with nothing left to carry
 Chasing dust roads that never kept their word
 Still he restores my soul, quiet as dawn on stone
@@ -37,14 +37,14 @@ He sets my feet on the paths of righteousness
 Not because I earned the way
 But for the honor of his own name
 
-[Verse 2 - Spoken, hushed low baritone, viola bed darkens gently as warm cello holds steady, fearless hush]
+[Verse 2 - Sung, hushed low baritone, viola bed darkens gently, warm cello holds steady, fearless]
 Even though I walk through the valley of the shadow of death
 Where stone crowds close and every lantern fades
-I will fear no evil — because you are with me
+I will fear no evil, because you are with me
 Your rod to guard the trail, your staff to pull me near
 They are my comfort in the dark
 
-[Instrumental Interlude - Soft bamboo flute rises out of shadow into sunlit D Major warmth, gentle harp ripples like clear moving water]
+[Instrumental Interlude - Soft bamboo flute rises out of shadow into sunlit D Major warmth, gentle harp ripples]
 
 [Verse 3 - Sung, broadening warm baritone with quiet awe, glowing bowed strings and faint low male drone]
 You lay a table right in front of my enemies
@@ -52,20 +52,17 @@ Unhurried bread, peace where swords once stood
 You anoint my dust-worn head with fragrant oil
 My cup keeps running over at the brim
 
-[Chorus - Sung, luminous grounded baritone joined by subtle warm low male unison harmony, full velvet strings]
-Jehovah is my shepherd — I will not lack a thing
+[Chorus - Sung, luminous grounded baritone joined by warm low male unison harmony, full velvet strings]
+Jehovah is my shepherd, I will not lack a thing
 He makes me lie down where the green pastures bend
 He leads me out slowly beside still waters
 And brings my tired soul home again
 
-[Outro]
-[Chanted softly into peaceful spoken blessing, harp slowing down to a single glowing harmonic]
+[Outro - Sung softly, harp slowing down to a single glowing harmonic]
 Surely goodness and unfailing mercy will follow after me
 Every single day of my life
 And I will dwell in the house of Jehovah
-[Male Choir - Soft Distant Drone Hum]
 Forever and ever
-[Baritone - Bare Warm Whisper]
-Home, forever.
+Home, forever
 
 [End]

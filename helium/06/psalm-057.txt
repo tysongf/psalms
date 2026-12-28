@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Lions'-Den Dawn Awakening | 76 BPM | D Dorian | Low cello cave-drone blooming into soaring lyre and harp, soft muffled pulse exploding into bright morning frame drums, deep echoing limestone cave mouth at dawn | Whispered sheltered prayer, swelling awake-the-dawn sung chorus
+Lions'-Den Dawn Awakening | 76 BPM | D Dorian | Low cello cave-drone blooming into soaring lyre and harp, soft muffled pulse exploding into bright morning frame drums, deep echoing limestone cave mouth at dawn | Hushed sheltered prayer, swelling awake-the-dawn sung chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 76 BPM, D Dorian, deep low cello cave-drone blooming into radiant plucked lyre and sweeping harp arpeggios, soft muffled frame drum bursting into crisp bright morning daf percussion, weathered male baritone storyteller backed by swelling warm male choir harmonies, deep echoing limestone cave mouth opening straight into clear dawn sky. Dramatic shadow-to-sunrise crescendo built on warm acoustic shimmer.
+Ancient-cinematic orchestral folk, 76 BPM, D Dorian, deep low cello cave-drone blooming into radiant plucked lyre and sweeping harp arpeggios, soft muffled frame drum bursting into crisp bright morning daf percussion, weathered male baritone backed by swelling warm male choir harmonies, deep echoing limestone cave mouth opening straight into clear dawn sky. Dramatic shadow-to-sunrise crescendo built on warm acoustic shimmer. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, pop brass stabs, electronic risers, crowd noise, clapping beat, compressed loudness war, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, pop brass stabs, electronic risers, crowd noise, clapping beat, compressed loudness war, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; set to Al-tash-heth. A Psalm of David. Michtam; when he fled from Saul, in the cave.
 - ASV Anchors: 11 verses; Jehovah count 0 (Elohistic psalm — faithfully uses O God, God Most High, and Lord); Selah count 2 (placed after v.3 and v.6); preserves hiding in the cave from Saul, shadow of your wings until calamities pass, lions with teeth like spears/arrows and sharp sword tongues, net and pit trapping the hunters themselves, steadfast heart ("my heart is fixed"), waking psaltery and harp at dawn, and exalted above the heavens.
-- Suggested Settings: Variety 50%, Style Influence 75%, Weirdness 32%.
-- Vocal & Arrangement Arc: Begins trapped inside a hushed limestone cave with whispered plea over dark cello drone, pauses dramatically through two Selah breaths, then erupts at v.7–8 as lyre, harp, bright morning frame drums, and male choir summon the sunrise.
+- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 32%.
+- Vocal & Arrangement Arc: Begins trapped inside a hushed limestone cave with hushed plea over dark cello drone, pauses dramatically through two Selah breaths, then erupts at v.7–8 as lyre, harp, bright morning frame drums, and male choir summon the sunrise.
 
 LYRICS
 [Intro]
 [Deep echoing limestone cave drone on low D cello, faint water drip, muted muffled frame drum pulsing like a hidden heartbeat in darkness]
 
-[Spoken - Whispered sheltered plea, tight close baritone inside cold cave stone]
+[Sung - Hushed sheltered plea, tight close baritone inside cold cave stone]
 Footsteps outside the cave mouth.
 Do not destroy — stay still, breathe low.
 Only the shadow of your wings hides me now.

@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Arrow-and-Mountain Firmness | 72 BPM | A Dorian | Hammered dulcimer, bowed viola, taut oud pulse, soft deep tom in a high wind-carved granite outcrop | Measured sung resolve, taut spoken taunt, rising skyward chorus
+Arrow-and-Mountain Firmness | 72 BPM | A Dorian | Hammered dulcimer, bowed viola, taut oud pulse, soft deep tom in a high wind-carved granite outcrop | Measured sung resolve, taut sung taunt, rising skyward chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 72 BPM, A Dorian, resonant hammered dulcimer and bowed viola over a taut oud pulse and soft deep tom. Spacious cathedral-meets-cliffside acoustics evoking high wind-carved stone, weathered expressive male baritone storyteller with crystalline diction and restrained low male unison harmonies, tense stillness expanding into defiant, skyward choral resolve.
+Ancient-cinematic orchestral folk, 72 BPM, A Dorian, resonant hammered dulcimer and bowed viola over a taut oud pulse and soft deep tom. Spacious cathedral-meets-cliffside acoustics evoking high wind-carved stone, weathered expressive male baritone with crystalline diction and restrained low male unison harmonies, tense stillness expanding into defiant, skyward choral resolve. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, fast rock drums, fade out, crowd cheering, comedic tone
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, fast rock drums, fade out, crowd cheering, comedic tone
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of David.
 - ASV Anchors: 7 verses; Jehovah count: 5 in ASV (preserved faithfully); Selah: none; core imagery: fleeing like a bird to the mountain, wicked bending the bow in darkness, crumbling foundations, Jehovah enthroned in his holy temple testing humanity, burning wind and brimstone cup, the upright beholding his face.
-- Suggested Settings: Suno v6.1 | Variety: Low-Medium (30–40%) | Style Influence: High (75%) | Weirdness: Low (20–30%)
-- Vocal & Arrangement Arc: Opens with wind-swept hammered dulcimer and taut spoken counsel to flee, anchors into measured baritone resolve, rises to an unshaken skyward chorus, turns austere over storming viola for judgment, and settles into luminous calm.
+- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 25%
+- Vocal & Arrangement Arc: Opens with wind-swept hammered dulcimer and taut sung counsel to flee, anchors into measured baritone resolve, rises to an unshaken skyward chorus, turns austere over storming viola for judgment, and settles into luminous calm.
 
 LYRICS
 [Intro]
 [High wind over stone reverb, lone hammered dulcimer notes ring like ice on granite, faint deep tom breath]
 
-[Spoken - Weathered low baritone, quiet steel, steady oud pulse beneath]
+[Sung - Weathered low baritone, quiet steel, steady oud pulse beneath]
 In Jehovah I take my refuge.
 Why do you tell my soul:
 Flee like a hunted bird back to your mountain?
@@ -52,7 +52,7 @@ Like flint held steady to the blade.
 Yet violence and every wicked hand
 His very soul abhors.
 
-[Chanted - Stern grim male baritone with bowed viola swell, metallic dulcimer strikes]
+[Sung chant - Stern grim male baritone with bowed viola swell, metallic dulcimer strikes]
 Snares shall rain upon the wicked—
 Fire and sulfur, a scorching desert wind,
 The bitter measure poured into their cup.

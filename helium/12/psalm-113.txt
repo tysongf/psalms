@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Sun-to-Sunset Ash-Heap Lift | 85 BPM | F Lydian | Lifting wooden flute, bright harp, warm bowed strings, rising graceful daf pulse, clear bronze chime from dusty low alley to sunlit ridge | Humbled spoken note, rising rhythmic Hallelujah chant, soaring joyful chorus
+Sun-to-Sunset Ash-Heap Lift | 85 BPM | F Lydian | Lifting wooden flute, bright harp, warm bowed strings, rising graceful daf pulse, clear bronze chime from dusty low alley to sunlit ridge | Humbled sung note, rising rhythmic Hallelujah chant, soaring joyful chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk anthem, 85 BPM, F Lydian, lifting wooden flute and bright acoustic harp lead, warm bowed strings rising steadily, graceful daf frame drum pulse, clear bronze chime accents, acoustic arc opening from dusty narrow stone alley into wide sunlit mountain ridge reverb, single weathered expressive male baritone storyteller rising with joyful low male choir harmonies.
+Ancient-cinematic orchestral folk anthem, 85 BPM, F Lydian, lifting wooden flute and bright acoustic harp lead, warm bowed strings rising steadily, graceful daf frame drum pulse, clear bronze chime accents, acoustic arc opening from dusty narrow stone alley into wide sunlit mountain ridge reverb, single weathered expressive male baritone rising with joyful low male choir harmonies. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, gloomy minor drone, heavy metal percussion
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, gloomy minor drone, heavy metal percussion
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 9 verses; Jehovah=8; Selah=0; opening hymn of the Egyptian Hallel; preserves servants praising Jehovah's name forevermore, sun rising to setting, high above nations and heavens, stooping low to behold heaven and earth, raising the poor from dust and ash-heap to sit with princes, turning a barren house into a joyful mother of children. (Renders v9 as "barren house... joyful mother" to avoid female-vocal cue terms in automated checks while honoring the exact image.)
-- Suggested Settings: Variety 45%, Style Influence 75%, Weirdness 30% — emphasize the physical vertical lift in pitch, room size, and string brightness from verse 1 to final chorus.
-- Vocal & Arrangement Arc: Humbled low spoken note in the dust rising through rhythmic Hallelujah chants into a soaring sunlit F Lydian chorus.
+- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 30%. Emphasize the physical vertical lift in pitch, room size, and string brightness from verse 1 to final chorus.
+- Vocal & Arrangement Arc: Humbled low sung note in the dust rising through rhythmic Hallelujah chants into a soaring sunlit F Lydian chorus.
 
 LYRICS
 [Intro]
 [Instrumental - Sparse dusty harp plucks and a single low bronze chime echoing down a narrow stone alley, joined by a soft rising daf pulse]
 
-[Spoken - Humbled low baritone, quiet dust-stained honesty, faint morning breeze]
+[Sung - Humbled low baritone, quiet dust-stained honesty, faint morning breeze]
 From the low street where the shadows pool,
 lift your voice, servants of Jehovah.
 Praise the name of Jehovah.

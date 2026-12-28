@@ -8,22 +8,22 @@ SUB-VIBE
 Steadfast-Heart Dawn Awakening | 93 BPM | A Major | Driving plucked lyre, proud horn lines, crisp strings, brisk marching frame drum & shimmering tambour on morning battlements | Bold sung vow, rhythmic nation-chant, fearless triumphant chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk anthem, 93 BPM, A Major, driving plucked ancient lyre, proud warm brass horn lines, crisp energetic bowed strings, brisk marching frame drum and shimmering tambour rattle, cool open morning battlements overlooking distant ridges, bold weathered male baritone storyteller leading a fierce disciplined male choir nation-chant, bright braced fearless sunrise energy with clean heroic resolution
+Ancient-cinematic orchestral folk anthem, 93 BPM, A Major, driving plucked ancient lyre, proud warm brass horn lines, crisp energetic bowed strings, brisk marching frame drum and shimmering tambour rattle, cool open morning battlements overlooking distant ridges, bold weathered male baritone leading a fierce disciplined male choir nation-chant, bright braced fearless sunrise energy with clean heroic resolution. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, sleepy ambient tempo, gloomy sludge, bright electronic synths, crowd noise, clapping beat, abrupt cut
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, sleepy ambient tempo, gloomy sludge, bright electronic synths, crowd noise, clapping beat, abrupt cut
 
 OPTIONAL NOTES
 - ASV Superscription: A Song, A Psalm of David.
 - ASV Anchors: 13 verses; Jehovah count: 1 (preserved faithfully — also echoes "O God" matching the psalm's composite text from Psalms 57 and 60); Selah: none; core imagery: steadfast heart, waking harp and lyre at dawn, praising Jehovah among nations, mercy above the heavens, divine oracle claiming Shechem/Succoth/Gilead/Manasseh/Ephraim (helmet)/Judah (scepter), Moab as washpot, shoe cast on Edom, shout over Philistia, vain help of man, fighting valiantly through God.
-- Suggested Settings: Variety Low-Medium (35–45%), Style Influence High (75–85%), Weirdness Low-Medium (25–35%) to keep the morning march tight, bright, and resolute.
-- Vocal & Arrangement Arc: Breaks open with a crisp spoken dawn wake-up call, gallops into a bold sung vow of praise over lyre and tambour, shifts to a hard-edged chanted territorial oracle, and crowns the piece with a fearless male-choir victory refrain.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 30% to keep the morning march tight, bright, and resolute.
+- Vocal & Arrangement Arc: Breaks open with a crisp sung dawn wake-up call, gallops into a bold sung vow of praise over lyre and tambour, shifts to a hard-edged chanted territorial oracle, and crowns the piece with a fearless male-choir victory refrain.
 
 LYRICS
 [Intro]
 [Cool dawn wind brushes stone battlements, a bright plucked lyre sparks a crisp 93 BPM A Major pattern, shimmering tambour shakes once, brisk frame drum steps forward beside warm distant horns]
 
-[Spoken - Braced bright baritone, cold sunrise breath, lyre ticking boldly beneath]
+[Sung - Braced bright baritone, cold sunrise breath, lyre ticking boldly beneath]
 My heart is anchored, O God.
 No hesitation left in my chest.
 Wake up, harp! Wake up, lyre —
@@ -70,7 +70,7 @@ rise up, O God, and hold the ground!
 
 [Outro]
 [Tambour and marching frame drum taper down to brisk solo lyre and one warm lingering horn chord over bright morning air]
-[Spoken - Firm quiet grin, morning breeze across battlements]
+[Sung - Firm quiet grin, morning breeze across battlements]
 My heart is anchored, O God.
 I will wake the dawn.
 

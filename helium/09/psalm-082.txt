@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Council-of-Judges Stark Rebuke | 63 BPM | C Phrygian | Glacial bowed string harmonics, cavernous brass drone, sparse iron-heavy drum hits & dry harp in a marble cloud-hall | Cold authoritative spoken decree, austere unison chant, ringing final cry
+Council-of-Judges Stark Rebuke | 63 BPM | C Phrygian | Glacial bowed string harmonics, cavernous brass drone, sparse iron-heavy drum hits & dry harp in a marble cloud-hall | Cold authoritative sung decree, austere unison chant, ringing final cry
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 63 BPM, C Phrygian, glacial bowed string harmonics, cavernous low brass drone, sparse heavy iron-toned frame drum strikes, dry plucked ancient harp, deep weathered male baritone storyteller with stark male unison choir, towering marble courtroom reverb above clouds. Cold austere tension builds from hushed verdict into thunderous final petition.
+Ancient-cinematic orchestral folk, 63 BPM, C Phrygian, glacial bowed string harmonics, cavernous low brass drone, sparse heavy iron-toned frame drum strikes, dry plucked ancient harp, deep weathered male baritone with stark male unison choir, towering marble courtroom reverb above clouds. Cold austere tension builds from hushed verdict into thunderous final petition. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, cheerful brass, bright synths, fade out, fast drums, pop groove, lounge jazz
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, cheerful brass, bright synths, fade out, fast drums, pop groove, lounge jazz
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of Asaph.
 - ASV Anchors: 8 verses; Elohistic psalm — ASV Jehovah=0 (faithfully uses God / Most High); Selah=1 (v2, chilling gavel silence); core imagery: God standing in the assembly of gods, unjust judgment favoring the wicked, rescuing poor/fatherless/destitute, rulers walking in darkness, earth's foundations shaking, sons of the Most High dying like mortal men, God inheriting all nations.
-- Suggested Settings: Variety 35%, Style Influence 82%, Weirdness 35%
-- Vocal & Arrangement Arc: Cold authoritative spoken indictment opens inside the marble hall, pauses at Selah, shifts to austere unison chanting of justice commands, drops to a chilling whispered sentence, and erupts into an urgent sung final cry.
+- Suggested Settings: Variety 0 (Off), Style Influence 82%, Weirdness 35%
+- Vocal & Arrangement Arc: Cold authoritative sung indictment opens inside the marble hall, pauses at Selah, shifts to austere unison chanting of justice commands, drops to a chilling hushed sentence, and erupts into an urgent sung final cry.
 
 LYRICS
 [Intro]
 [Cavernous low brass drone swells through towering marble reverb, two glacial high string harmonics hang frozen in air, one heavy iron-toned drum strike falls like a gavel]
 
-[Spoken - Cold authoritative baritone, measured courtroom stillness over low drone]
+[Sung - Cold authoritative baritone, measured courtroom stillness over low drone]
 God takes his stand inside the council of the mighty
 In the ring of judges, he weighs every throne
 How long will you bend the scales for gold
@@ -31,7 +31,7 @@ How long will you shelter the face of the wicked
 
 [Instrumental Interlude - Selah, total hanging silence inside stone arches, one dry harp string rings and dies slowly]
 
-[Chanted - Austere low male unison over slow heavy single drum strikes and stark harp notes]
+[Sung chant - Austere low male unison over slow heavy single drum strikes and stark harp notes]
 Defend the poor and the fatherless child
 Bring true justice to the broken and bare
 Pull the crushed and needy out of the dust
@@ -43,7 +43,7 @@ Beneath the blind who walk in night
 They neither know nor understand
 While justice bleeds outside the light
 
-[Verse 1 - Spoken, hushed devastating verdict, bowed harmonics trembling coldly]
+[Verse 1 - Sung, hushed devastating verdict, bowed harmonics trembling coldly]
 I myself once said: you are gods
 Every one of you sons of the Most High
 Look at your robes of linen and iron

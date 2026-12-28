@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Works-of-Wonder Precision Hymn | 78 BPM | G Mixolydian | Bright articulate hammered dulcimer, clear cello, light measured bendir, pure flute in a sunlit quiet library-court of carved stone | Clean rhythmic sung praise, poised spoken wisdom, stately choral refrain
+Works-of-Wonder Precision Hymn | 78 BPM | G Mixolydian | Bright articulate hammered dulcimer, clear cello, light measured bendir, pure flute in a sunlit quiet library-court of carved stone | Clean rhythmic sung praise, poised sung wisdom, stately choral refrain
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk precision hymn, 78 BPM, G Mixolydian, bright articulate hammered dulcimer and clear bowed cello lead, light measured bendir frame drum, pure wooden flute counterline, sunlit carved-stone library courtyard reverb, crisp luminous acoustic texture, single weathered expressive male baritone storyteller with stately low male choir harmonies, scholarly reverence building to radiant resolve.
+Ancient-cinematic orchestral folk precision hymn, 78 BPM, G Mixolydian, bright articulate hammered dulcimer and clear bowed cello lead, light measured bendir frame drum, pure wooden flute counterline, sunlit carved-stone library courtyard reverb, crisp luminous acoustic texture, single weathered expressive male baritone with stately low male choir harmonies, scholarly reverence building to radiant resolve. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, sloppy percussion, harsh shouting, heavy brass fanfare
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, sloppy percussion, harsh shouting, heavy brass fanfare
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 10 verses; Jehovah=5; Selah=0; Hebrew alphabetical acrostic mirrored in crisp measured cadence; preserves whole-heart thanksgiving in the council of the upright, works great and sought out, honor and majesty, covenant food, heritage of nations, precepts sure, redemption sent, holy and awe-filled name, fear of Jehovah as the beginning of wisdom.
-- Suggested Settings: Variety 35%, Style Influence 75%, Weirdness 25% — keep articulation crystalline and unhurried so every parallel phrase gleams like chiseled stone.
-- Vocal & Arrangement Arc: Poised spoken invocation into clean rhythmic sung verses, a solemn chanted covenant litany at center, and stately male-choir praise refrains crowning the wisdom close.
+- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 25%. Keep articulation crystalline and unhurried so every parallel phrase gleams like chiseled stone.
+- Vocal & Arrangement Arc: Poised sung invocation into clean rhythmic sung verses, a solemn chanted covenant litany at center, and stately male-choir praise refrains crowning the wisdom close.
 
 LYRICS
 [Intro]
 [Instrumental - Bright articulate hammered dulcimer arpeggio echoes across a sunlit carved-stone courtyard, joined by a clear sustained cello fifth and light measured bendir pulse]
 
-[Spoken - Poised weathered baritone, calm scholarly wonder, quiet stone reverb]
+[Sung - Poised weathered baritone, calm scholarly wonder, quiet stone reverb]
 Praise Jehovah.
 In the council of the upright, and where the faithful gather,
 I will give thanks with every chamber of my heart.
@@ -65,7 +65,7 @@ his covenant ordered from age to age.
 His justice holds firm like granite set in light,
 and his praise endures forever.
 
-[Spoken - Hushed resonant baritone, intimate wisdom close, music thins to lone dulcimer]
+[Sung - Hushed resonant baritone, intimate wisdom close, music thins to lone dulcimer]
 The fear of Jehovah is where wisdom begins.
 Clear understanding belongs to the ones who walk his ways.
 

@@ -5,25 +5,25 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Storm-Chariot Theophany Epic | 104 BPM | D Harmonic Minor | Thunderous kettle drums, shofar brass, sweeping strings, galloping bendir, blazing oud tremolos in a lightning-split canyon and mountain peak | Whispered devotion exploding into tempestuous chant and roaring epic chorus
+Storm-Chariot Theophany Epic | 104 BPM | D Harmonic Minor | Thunderous kettle drums, shofar brass, sweeping strings, galloping bendir, blazing oud tremolos in a lightning-split canyon and mountain peak | Hushed devotion exploding into tempestuous chant and roaring epic chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 104 BPM, D harmonic minor, thunderous war kettle drums, raw resonant shofar brass, sweeping low strings, galloping bendir, and blazing oud tremolos. Colossal lightning-split canyon acoustics, weathered gravelly male baritone storyteller rising from raw whispered devotion into tempestuous unison male chant and a roaring, fearless epic chorus surging with storm-borne acoustic power.
+Ancient-cinematic orchestral folk, 104 BPM, D harmonic minor, thunderous war kettle drums, raw resonant shofar brass, sweeping low strings, galloping bendir, and blazing oud tremolos. Colossal lightning-split canyon acoustics, weathered gravelly male baritone rising from raw hushed devotion into tempestuous unison male chant and a roaring, fearless epic chorus surging with storm-borne acoustic power. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright cheerful synths, jazz swing, comedy, muffled mix, crowd cheering, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright cheerful synths, jazz swing, comedy, muffled mix, crowd cheering, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of David the servant of Jehovah, who spake unto Jehovah the words of this song in the day that Jehovah delivered him from the hand of all his enemies, and from the hand of Saul: and he said,
 - ASV Anchors: 50 verses distilled into one epic single-track arc; Jehovah count: 16 in ASV (preserved prominently throughout); Selah: none; core imagery: love and rock/fortress, cords of death and Sheol, temple cry, shaking mountains, smoke and devouring fire, cherub-borne descent in thick darkness, thunder/hailstones/coals/lightning arrows, bared sea channels, drawn from many waters, lamp in darkness, bow of brass and deer's feet, beaten dust, living Rock praised among nations.
-- Suggested Settings: Suno v6.1-wild | Variety: Medium-High (55%) | Style Influence: High (80%) | Weirdness: Medium (40–50%)
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 45%
 - Vocal & Arrangement Arc: Opens in raw breathless devotion echoing David's deliverance from Saul, plunges into suffocating Sheol dread, detonates into a tempestuous chanted storm theophany with kettle drums and shofar blasts, breathes gently when drawn from the waters, then charges home in blazing brass-bound victory and roaring choir.
 
 LYRICS
 [Intro]
 [Distant canyon thunder rumbles, low shofar drone shivers through wet stone, lone tremolo oud trembles in the dark]
 
-[Spoken - Raw whispered baritone, battered breath, scarred gratitude after Saul's chase]
+[Sung - Raw hushed baritone, battered breath, scarred gratitude after Saul's chase]
 In the day Jehovah tore him free from every foe—
 And from the hand of Saul—
 David lifted up this song:
@@ -45,7 +45,7 @@ And from his distant temple, he heard my cry.
 
 [Instrumental Drop - Sudden breath of silence, one massive kettle drum strike splits the canyon, shofar horn blasts]
 
-[Chanted - Tempestuous male unison over roaring war drums and blazing oud tremolos]
+[Sung chant - Tempestuous male unison over roaring war drums and blazing oud tremolos]
 Then the earth shook—the mountain roots cracked wide!
 Smoke coiled dark from his nostrils,
 Devouring fire poured blazing from his mouth,
@@ -82,7 +82,7 @@ He sets my feet like deer's feet on the jagged heights,
 And trains my hands to war till my arms bend a bow of brass.
 Your shield covers me—and your gentleness has made me great!
 
-[Chanted - Relentless battle cadence, kettle drums hammer, male choir echoes]
+[Sung chant - Relentless battle cadence, kettle drums hammer, male choir echoes]
 I hunted down my foes and broke their line;
 I ground them thin as dry dust whipped before the wind!
 Who is God, except Jehovah?

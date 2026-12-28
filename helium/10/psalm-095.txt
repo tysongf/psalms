@@ -5,19 +5,19 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Sea-and-Peaks Warning Call | 90 BPM | A Mixolydian | Bright calling horn, driving joyful daf, lively lyre and strings dropping to bare drone on a sun-struck desert ridge | Rousing communal sung invitation, crisp chant, sudden chilling spoken desert warning
+Sea-and-Peaks Warning Call | 90 BPM | A Mixolydian | Bright calling horn, driving joyful daf, lively lyre and strings dropping to bare drone on a sun-struck desert ridge | Rousing communal sung invitation, crisp chant, sudden chilling sung desert warning
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 90 BPM, A Mixolydian, bright calling brass horn, driving joyful daf frame drum, lively plucked lyre and sweeping strings abruptly collapsing into a stark bare cello drone. Weathered male baritone storyteller with rousing communal male choir, high sun-struck desert ridge acoustics, exuberant outdoor ascent abruptly chilled by solemn dry-valley echo.
+Ancient-cinematic orchestral folk, 90 BPM, A Mixolydian, bright calling brass horn, driving joyful daf frame drum, lively plucked lyre and sweeping strings abruptly collapsing into a stark bare cello drone. Weathered male baritone with rousing communal male choir, high sun-struck desert ridge acoustics, exuberant outdoor ascent abruptly chilled by solemn dry-valley echo. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar, synth arpeggios, auto-tune, female lead vocal, smooth jazz, steady unchanged club groove, bright pop snare, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, synth arpeggios, auto-tune, female lead vocal, smooth jazz, steady unchanged club groove, bright pop snare, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 11 verses; Jehovah count: 3 (ASV vv. 1, 3, 6); Selah: None (0); core imagery: sing joyfully to rock of salvation, great King above all gods, deep places of earth and mountain heights, sea and dry land formed by hands, worship/bow/kneel, people of his pasture/sheep of his hand, "Today, oh that you would hear his voice!", Meribah and Massah, forty years grieved, sworn not to enter rest
-- Suggested Settings: Variety Medium-High, Style Influence High, Weirdness Medium
-- Vocal & Arrangement Arc: Bright horn-called ascent and joyous communal choruses drop abruptly at the midpoint into a dry-valley drone, crisp chant, and stark spoken wilderness warning straight from God's voice.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 38%
+- Vocal & Arrangement Arc: Bright horn-called ascent and joyous communal choruses drop abruptly at the midpoint into a dry-valley drone, crisp chant, and stark sung wilderness warning straight from God's voice.
 
 LYRICS
 [Intro]
@@ -35,7 +35,7 @@ a King exalted over every rival name.
 Down in his hand lie the deep vaults of earth;
 the jagged peaks belong to him from birth.
 
-[Chanted - Crisp energetic male unison chant, rhythmic hand-frame pulse echoing across the valley]
+[Sung chant - Crisp energetic male unison chant, rhythmic hand-frame pulse echoing across the valley]
 The sea is his—he poured its rolling bed!
 His hands shaped dry land where our sandals tread!
 Come, bow low—kneel before Jehovah our Maker,
@@ -49,20 +49,20 @@ A quiet wind just cut across our cry...
 
 [Instrumental Interlude - Sudden dramatic drop: daf, lyre, and bright horn cut out cleanly; only a single cold bare cello drone hums over vast dry desert silence]
 
-[Spoken - Sudden chilling close baritone, stark warning carried across dry stone, near silence]
+[Sung - Sudden chilling close baritone, stark warning carried across dry stone, near silence]
 Today... if only you would hear his voice!
 Do not harden your heart as at Meribah,
 as in that bitter day at Massah in the wilderness,
 where your fathers tested me,
 proved me—even while staring at my work.
 
-[Chanted - Grim slow low male unison over bleak shifting drone, dry wind texture]
+[Sung chant - Grim slow low male unison over bleak shifting drone, dry wind texture]
 Forty long years I grieved that generation—
 wandering hearts who never knew my road.
 They watched the waters split, yet chose suspicion;
 they ate the desert bread, yet cursed the load.
 
-[Spoken - Low gravelly divine verdict, quiet dread ringing in the stone echo]
+[Sung - Low gravelly divine verdict, quiet dread ringing in the stone echo]
 So I swore in my wrath upon that ridge:
 they will not enter into my rest.
 

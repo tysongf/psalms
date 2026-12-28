@@ -5,32 +5,32 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Refined-Silver Warning Lament | 70 BPM | B Minor | Sparse plucked lute, dry bowed cello, metallic sistrum shimmer, slow frame drum in an echoing emptied cedar assembly hall | Sharp spoken observation, low unison chant, glowing sung promise
+Refined-Silver Warning Lament | 70 BPM | B Minor | Sparse plucked lute, dry bowed cello, metallic sistrum shimmer, slow frame drum in an echoing emptied cedar assembly hall | Sharp sung observation, low unison chant, glowing sung promise
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 70 BPM, B minor, sparse plucked lute and dry bowed cello punctuated by subtle metallic sistrum shimmer and slow frame drum. Stark echoing cedar-hall acoustics, weathered male baritone storyteller moving from close crisp speech into solemn unison male chant and a warm glowing baritone pledge, taut dynamic restraint with crystalline silver-like upper harmonics.
+Ancient-cinematic orchestral folk, 70 BPM, B minor, sparse plucked lute and dry bowed cello punctuated by subtle metallic sistrum shimmer and slow frame drum. Stark echoing cedar-hall acoustics, weathered male baritone moving from close crisp singing into solemn unison male chant and a warm glowing baritone pledge, taut dynamic restraint with crystalline silver-like upper harmonics. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, distorted electric guitar, auto-tune, female lead vocal, bright pop synths, heavy brass bombast, upbeat dance percussion, crowd noise, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, distorted electric guitar, auto-tune, female lead vocal, bright pop synths, heavy brass bombast, upbeat dance percussion, crowd noise, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; set to the Sheminith. A Psalm of David.
 - ASV Anchors: 8 verses; Jehovah count: 5 in ASV (preserved faithfully); Selah: none; core imagery: faithful vanishing, double-hearted flattery, boastful tongues claiming "our lips are our own", Jehovah rising for the sighing needy, pure words refined like silver seven times in an earthen furnace, wicked walking freely where vileness is praised.
-- Suggested Settings: Suno v6.1 | Variety: Low-Medium (30%) | Style Influence: High (75%) | Weirdness: Low-Medium (30%)
-- Vocal & Arrangement Arc: Begins with stark dry speech in an emptied hall, locks into bitter low male chant for boastful tongues, breaks open with divine voice and glowing sung promise over shimmering sistrum, then closes in watchful sober resolve.
+- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 30%
+- Vocal & Arrangement Arc: Begins with stark dry singing in an emptied hall, locks into bitter low male chant for boastful tongues, breaks open with divine voice and glowing sung promise over shimmering sistrum, then closes in watchful sober resolve.
 
 LYRICS
 [Intro]
 [Hollow cedar-hall silence, single dry cello bow stroke, sparse plucked lute motif, faint metallic sistrum shimmer]
 
-[Spoken - Sharp weathered baritone, close-miked and weary, aching honesty]
+[Sung - Sharp weathered baritone, close-miked and weary, aching honesty]
 Help, Jehovah.
 The faithful have vanished from among us.
 The honest grow rare beneath the sun.
 Neighbor speaks hollow lies to neighbor,
 Flattering lips, a divided heart.
 
-[Chanted - Low austere male unison over slow frame drum, measured and piercing]
+[Sung chant - Low austere male unison over slow frame drum, measured and piercing]
 Jehovah will silence every flattering mouth,
 And sever the tongue that swells with pride.
 They boast aloud:
@@ -44,7 +44,7 @@ Refined seven times till the dross is gone.
 Every promise keeps its gleam
 When every human vow turns dust.
 
-[Verse 2 - Spoken turning slowly into stern melodic baritone, heavy slow drumbeat]
+[Verse 2 - Sung low, turning slowly into stern melodic baritone, heavy slow drumbeat]
 Because the poor are crushed down in the dust,
 Because the needy sigh without a friend—
 "Now I will arise," says Jehovah,
@@ -63,13 +63,13 @@ Every promise keeps its gleam
 When every human vow turns dust.
 
 [Outro]
-[Spoken - Quiet watchful baritone, lute drops to single lingering notes, cedar reverb]
+[Sung - Quiet watchful baritone, lute drops to single lingering notes, cedar reverb]
 Still the wicked prowl on every side
 Whenever vileness wears a crown of honor.
 Yet the furnace burns clean.
 Your word stands unbent.
 
-[Chanted - Faint male unison whisper echoing away]
+[Sung chant - Faint male unison hush echoing away]
 Seven times refined.
 
 [Final dry cello harmonic and metallic sistrum decay]

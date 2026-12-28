@@ -8,22 +8,22 @@ SUB-VIBE
 Sabbath-Ten-String Palm Hymn | 83 BPM | G Major | Rich plucked ten-string lyre, warm lute, lush cellos, gentle swinging daf, airy flute in a palm-framed sunlit courtyard | Grateful morning-to-evening sung verses, buoyant rhythmic Sabbath chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 83 BPM, G Major, rich plucked ten-string lyre, warm acoustic lute, lush bowed cellos, gentle swinging daf frame drum, airy wooden flute. Weathered warm male baritone with soft male chorus harmonies, shaded sunlit courtyard framed by tall palms, woody unhurried reverb, buoyant Sabbath gratitude growing deep and evergreen.
+Ancient-cinematic orchestral folk, 83 BPM, G Major, rich plucked ten-string lyre, warm acoustic lute, lush bowed cellos, gentle swinging daf frame drum, airy wooden flute. Weathered warm male baritone with soft male chorus harmonies, shaded sunlit courtyard framed by tall palms, woody unhurried reverb, buoyant Sabbath gratitude growing deep and evergreen. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar, synth pads, auto-tune, female lead vocal, heavy metal drums, frantic tempo, dark horror drone, fade out, crowd applause
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, synth pads, auto-tune, female lead vocal, heavy metal drums, frantic tempo, dark horror drone, fade out, crowd applause
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm, a Song for the sabbath day.
 - ASV Anchors: 15 verses; Jehovah count: 7 (ASV vv. 1, 4, 5, 8, 9, 13, 15); Selah: None (0); core imagery: morning lovingkindness and nightly faithfulness, ten-string instrument/psaltery/solemn harp, deep thoughts, wicked like grass, exalted wild-ox horn, fresh oil, palm tree and cedar of Lebanon, planted in Jehovah's courts, green fruit in old age, upright rock
-- Suggested Settings: Variety Medium, Style Influence High, Weirdness Low
-- Vocal & Arrangement Arc: Gentle spoken Sabbath cue opens into woody sung gratitude, a buoyant choral refrain, a grounded chanted contrast on fleeting wickedness, and lush evergreen final praise.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 20%
+- Vocal & Arrangement Arc: Gentle sung Sabbath cue opens into woody sung gratitude, a buoyant choral refrain, a grounded chanted contrast on fleeting wickedness, and lush evergreen final praise.
 
 LYRICS
 [Intro]
 [Instrumental - Sunlit ten-string lyre motif in G Major, warm lute chords, airy flute breath, gentle swinging daf entering in a stone courtyard]
 
-[Spoken - Warm unhurried baritone, soft grateful smile in the voice over plucked lyre]
+[Sung - Warm unhurried baritone, soft grateful smile in the voice over plucked lyre]
 A song for the Sabbath day.
 Rest your hands from labor, and listen to the wood and strings.
 
@@ -39,7 +39,7 @@ let the solemn harp murmur the weight of your name.
 Your handiwork fills me with gladness today;
 I shout at the wonders your fingers display.
 
-[Chanted - Reflective rhythmic baritone, calm ancient cadence over warm cello drone]
+[Sung chant - Reflective rhythmic baritone, calm ancient cadence over warm cello drone]
 How vast are your works, O Jehovah, how wide—
 your thoughts are a deep sea no folly can stride.
 The dull-hearted miss it; the fool cannot see:
@@ -69,7 +69,7 @@ and climb like the cedars that Lebanon won.
 Deep-rooted and planted inside Jehovah's courts,
 they thrive where the house of our God holds its forts.
 
-[Chanted - Steady reverent male unison, glowing and rooted over bowed strings]
+[Sung chant - Steady reverent male unison, glowing and rooted over bowed strings]
 Even bent with the years they will still carry fruit,
 fresh sap in the branches, green fire at the root.
 They rise to declare that Jehovah is true,

@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Hermon-Dew Unity Meditation | 60 BPM | C Lydian | Gliding bowed string pads, liquid harp droplets, soft frame pulse, airy woodwind in a cool cedar grove | Tender spoken marvel, flowing unison chant, lingering benediction
+Hermon-Dew Unity Meditation | 60 BPM | C Lydian | Gliding bowed string pads, liquid harp droplets, soft frame pulse, airy woodwind in a cool cedar grove | Tender sung marvel, flowing unison chant, lingering benediction
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk meditation, 60 BPM, C Lydian, gliding bowed string pads and liquid harp droplets drifting alongside a soft slow frame pulse and warm airy woodwind. Weathered gentle male baritone joined by smooth low male unison harmonies, luminous and fragrant with dew inside a cool cedar grove washed in open cathedral mist.
+Ancient-cinematic orchestral folk meditation, 60 BPM, C Lydian, gliding bowed string pads and liquid harp droplets drifting alongside a soft slow frame pulse and warm airy woodwind. Weathered gentle male baritone joined by smooth low male unison harmonies, luminous and fragrant with dew inside a cool cedar grove washed in open cathedral mist. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar, aggressive drums, distorted bass, auto-tune, female lead vocal, harsh brass, fast tempo, bright synths, crowd noise, clapping, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, aggressive drums, distorted bass, auto-tune, female lead vocal, harsh brass, fast tempo, bright synths, crowd noise, clapping, fade out
 
 OPTIONAL NOTES
 - ASV Superscription: A Song of Ascents; of David.
 - ASV Anchors: 3 verses; Jehovah x1; Selah: none; preserves brothers dwelling in unity, precious oil running down Aaron's beard to the skirt of his garments, dew of Hermon falling upon the mountains of Zion, Jehovah commanding the blessing of life forevermore.
-- Suggested Settings: Variety Low-Medium, Style Influence High, Weirdness Low (accentuate luminous C Lydian sheen and liquid harp decay).
-- Vocal & Arrangement Arc: Enters on glistening harp droplets and airy woodwind, opens with tender spoken marvel, unfolds into a warm flowing unison male chant, blossoms into a radiant sung chorus, and settles into a lingering dew-soft benediction.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 20% (accentuate luminous C Lydian sheen and liquid harp decay).
+- Vocal & Arrangement Arc: Enters on glistening harp droplets and airy woodwind, opens with tender sung marvel, unfolds into a warm flowing unison male chant, blossoms into a radiant sung chorus, and settles into a lingering dew-soft benediction.
 
 LYRICS
 [Intro]
 [Liquid harp droplets shimmer in cedar mist; gliding C Lydian strings and airy woodwind wake dawn]
 
-[Spoken - Tender hushed baritone, quiet marvel]
+[Sung - Tender hushed baritone, quiet marvel]
 Behold... how good it is,
 and how sweet to the bones—
 when brothers dwell together in unity.
@@ -41,7 +41,7 @@ Like the dew of Hermon falling on Zion's hills,
 for there Jehovah commanded the blessing—
 life forevermore.
 
-[Chanted - Smooth low male unison over string pads and harp ripple]
+[Sung chant - Smooth low male unison over string pads and harp ripple]
 From snowy Hermon down to Zion's ridge,
 cold morning silver drinking every stone.
 Where brothers drop their fists and share one table,
@@ -54,7 +54,7 @@ Like the dew of Hermon falling on Zion's hills,
 for there Jehovah commanded the blessing—
 life forevermore.
 
-[Spoken - Whispered serene benediction, airy woodwind fading]
+[Sung - Hushed serene benediction, airy woodwind fading]
 There Jehovah commanded the blessing...
 even life forevermore.
 

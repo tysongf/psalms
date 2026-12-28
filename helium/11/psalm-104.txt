@@ -8,22 +8,22 @@ SUB-VIBE
 Garment-of-Light Creation Saga | 88 BPM | A Lydian | Sweeping cinematic strings, swirling ney, playful santur, shifting world frame drums & harp across mountains, forests, and sea | Breathtaking sung tapestry, lively chanted creatures stanza, serene close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk creation epic, 88 BPM, A Lydian, sweeping luminous strings, swirling breathy ney flute, sparkling santur, shifting organic frame drums and glowing harp, panoramic outdoor acoustics from mountain springs through cedar forests to open sea, weathered male baritone storyteller with vibrant male choir accents, teeming wondrous cosmic dance
+Ancient-cinematic orchestral folk creation epic, 88 BPM, A Lydian, sweeping luminous strings, swirling breathy ney flute, sparkling santur, shifting organic frame drums and glowing harp, panoramic outdoor acoustics from mountain springs through cedar forests to open sea, weathered male baritone with vibrant male choir accents, teeming wondrous cosmic dance. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
 
 EXCLUDE STYLES
-modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, industrial noise, metal drums, dark horror drones, plastic synths, crowd noise, clapping, abrupt cut
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, industrial noise, metal drums, dark horror drones, plastic synths, crowd noise, clapping, abrupt cut
 
 OPTIONAL NOTES
 - ASV Superscription: None.
 - ASV Anchors: 35 verses (epic single-track distillation); Jehovah count: 10 (preserved faithfully); Selah: none; core imagery: clothed in light, heavens like a curtain, clouds as chariot, winds as messengers, waters fleeing thunder, springs for wild donkeys, bread/wine/oil, cedars of Lebanon and stork's nest, wild goats and rock badgers, moon and young lions at night, wide sea with ships and Leviathan, Spirit renewing the ground, smoking mountains, closing "Bless Jehovah, O my soul."
-- Suggested Settings: Variety Medium (45–55%), Style Influence High (75–85%), Weirdness Medium (35–45%) to let A Lydian wonder dance brightly between scenes.
-- Vocal & Arrangement Arc: Opens with hushed spoken awe before bursting into a sweeping sung creation hymn, dances through a lively chanted stanza of creatures and seasons, plunges briefly into night-and-Leviathan drama, and settles into joyful sunlit resolve.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 40% to let A Lydian wonder dance brightly between scenes.
+- Vocal & Arrangement Arc: Opens with hushed sung awe before bursting into a sweeping sung creation hymn, dances through a lively chanted stanza of creatures and seasons, plunges briefly into night-and-Leviathan drama, and settles into joyful sunlit resolve.
 
 LYRICS
 [Intro]
 [Sparkling santur cascades open A Lydian light across wide open mountain air, a breathy swirling ney flute rises above glowing harp and sweeping shimmering strings]
 
-[Spoken - Hushed awe, weathered baritone gazing upward, ney echoing softly]
+[Sung - Hushed awe, weathered baritone gazing upward, ney echoing softly]
 Bless Jehovah, O my soul.
 Jehovah my God — how vast you are,
 dressed in honor, wrapped in the bright morning.
@@ -84,7 +84,7 @@ hide your face and breath fails back to dust;
 breathe out your Spirit and new life wakes,
 renewing the skin of the whole ground!
 
-[Verse 4 - Sung, noble bright majesty, warm brass whisper beneath strings, steady uplifting rhythm]
+[Verse 4 - Sung, noble bright majesty, warm brass hush beneath strings, steady uplifting rhythm]
 Let the glory of Jehovah endure forever;
 let Jehovah take delight in what he made.
 One glance and the earth begins to tremble;
@@ -96,10 +96,10 @@ every spoiler gone from under the bright sky.
 
 [Outro]
 [Instruments thin gradually back to playful sparkling santur and lone airy ney flute drifting over quiet water-like harp]
-[Spoken - Serene, smiling, reverent weathered baritone]
+[Sung - Serene, smiling, reverent weathered baritone]
 May my quiet thought be sweet to him —
 I will rejoice in Jehovah.
-[Male Choir - Soft Resonant Close]
+[Male Choir - Sung, Soft Resonant Close]
 Bless Jehovah, O my soul.
 Praise Jehovah.
 
