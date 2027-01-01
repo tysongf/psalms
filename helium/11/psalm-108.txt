@@ -8,7 +8,7 @@ SUB-VIBE
 Steadfast-Heart Dawn Awakening | 93 BPM | A Ionian | Driving plucked lyre, proud silver trumpet lines, crisp plucked strings, brisk marching frame drum & shimmering timbrel on morning battlements | Bold sung vow, rhythmic nation-chant, fearless triumphant chorus
 
 STYLE PROMPT
-Ancient Israelite sung psalm anthem, 93 BPM, A Ionian, driving plucked ancient kinnor lyre, proud warm silver trumpet lines, crisp energetic plucked strings, brisk marching tof frame drum and shimmering timbrel rattle, cool open morning battlements overlooking distant ridges, bold weathered male baritone leading a fierce disciplined male choir nation-chant, bright braced fearless sunrise energy with clean heroic resolution. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Lyre, silver trumpet and frame drum, ancient Middle Eastern folk dawn march, sparse, acoustic, dry field recording, one male baritone, bold, steadfast, brisk, 93 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, sleepy ambient tempo, gloomy sludge, bright electronic synths, crowd noise, clapping beat, abrupt cut, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

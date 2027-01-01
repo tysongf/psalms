@@ -8,7 +8,7 @@ SUB-VIBE
 Asleep-God Defeated Army Lament | 76 BPM | C Phrygian | Solemn ram's horns fading into dry lyre and low plucked strings in an ash-covered camp | Proud sung history, bitter sung bewilderment, desperate hushed cry to wake
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 76 BPM, C Phrygian, solemn weathered ram's horns fading into dry resonant kinnor lyre and dark low plucked strings, heavy slow war-march tof frame drum halting into vast hollow silence, smoky open-air ash-camp reverb. Expressive gritty male baritone shifting from proud chanted history to raw bewildered sung lament and hushed agonized plea, sparse deep male unison backing. Stark raw tragic weight. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Ram's horn, lyre and frame drum, ancient Middle Eastern folk lament, sparse, acoustic, dry field recording, one male baritone, proud turning bitter, walking pace, 76 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright fanfare, upbeat dance drums, cheerful synths, pop falsetto, glossy sheen, crowd cheering, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

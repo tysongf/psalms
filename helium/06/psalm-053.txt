@@ -8,7 +8,7 @@ SUB-VIBE
 Corrupted-Night Second Witness | 67 BPM | F Phrygian | Sparse low harp harmonics, muted lyre, slow echoing tomb-like frame drum, dry wind, abandoned moonlit hilltop cistern | Stark low sung diagnosis, ghostly male unison chant, quiet longing sung outro
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 67 BPM, F Phrygian, sparse low nevel harp natural harmonics, muted dark kinnor lyre, slow echoing tomb-like tof frame drum, dry hollow night wind texture, stark weathered male baritone with ghostly low male unison chant, abandoned moonlit stone cistern acoustics with eerie long tail reverb. Minimal, brooding, watch-night restraint rising briefly in stern dread before softening into hushed yearning. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo low harp and frame drum, ancient Middle Eastern folk lament, sparse, acoustic, dry field recording, one male baritone, stark, hollow, walking pace, 67 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, cheerful strings, fast drums, upbeat brass, crowd noise, clapping beat, glossy radio polish, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

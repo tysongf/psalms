@@ -8,7 +8,7 @@ SUB-VIBE
 Wonders-of-Egypt Covenant Saga | 92 BPM | G Dorian | Traveling rhythmic lyre, bright ten-string harp, layered plucked strings, steady caravan frame drum & occasional ram's horn blast along desert trail | Vivid bardic lyricism, crisp recurring praise-chant refrain
 
 STYLE PROMPT
-Ancient Israelite sung psalm saga, 92 BPM, G Dorian, driving traveling kinnor lyre, bright ten-string asor harp, layered sweeping plucked strings, steady caravan tof frame drum, occasional ram's horn blast, sun-scorched desert trail acoustics from Nile reeds to Canaan rock, weathered male baritone bard with crisp rhythmic male choir chant refrains, propulsive adventurous lyrical momentum. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Lyre, ten-string harp and frame drum, ancient Middle Eastern folk caravan ballad, sparse, acoustic, dry field recording, one male baritone, vivid, bardic, brisk, 92 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, sluggish ballad tempo, harsh scream vocals, glossy modern synths, crowd noise, clapping beat, abrupt cut, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

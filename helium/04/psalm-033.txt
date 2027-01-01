@@ -8,7 +8,7 @@ SUB-VIBE
 Ten-Stringed Creation Jubilate | 96 BPM | A Mixolydian | Bright lyre and virtuosic ten-string harp, crisp multi-layered frame drums and lively plucked strings in a high sun-filled festival courtyard | Exuberant sung call, crisp rhythmic unison chant, soaring celebratory chorus
 
 STYLE PROMPT
-Ancient Israelite temple music, 96 BPM, A Mixolydian, bright kinnor lyre, sparkling ten-string asor harp, deep nevel harp, crisp layered tof frame drums, sun-filled high stone festival courtyard acoustics. Exuberant weathered male baritone leading crisp rhythmic male unison chants and soaring celebratory refrains. Golden clarity, vibrant acoustic energy, buoyant natural reverberation. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
+Ten-string harp, lyre and frame drums, ancient Middle Eastern temple festival song, acoustic, open-air field recording, male baritone answered by men's choir in unison, exuberant, bright, brisk, 96 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, disco beat, bright synth brass, rock drums, crowd screaming, clapping pop track, dark horror drone, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies

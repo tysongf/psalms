@@ -8,7 +8,7 @@ SUB-VIBE
 Babylon-Willows Broken-Harp Elegy | 58 BPM | D Phrygian | Keening double reed pipe, lyres hung silent, heavy slow river-tomb drum turning jagged on a muddy riverbank beneath willows | Broken sung memory, silenced harp chant, raw shattering curse
 
 STYLE PROMPT
-Ancient Israelite sung psalm elegy turning stark and fierce, 58 BPM, D Phrygian, keening halil double reed pipe alone, lyres silent, over a heavy slow river-tomb tof frame drum that fractures jagged at the climax. Broken weathered male baritone moving from hollow hushed grief to guttural furious defiance beside muddy foreign riverbanks and drooping willows. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo double reed pipe and frame drum, ancient Middle Eastern folk lament, sparse, acoustic, dry field recording, one male baritone, raw, grieving turning furious, slow, 58 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar metal, auto-tune, female lead vocal, bright synths, happy uplifting chorus, glossy production, cheerful strings, crowd applause, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
@@ -44,7 +44,7 @@ in a strange and bloody land?
 The strings are damp with exile ash;
 the wood hangs dead above the silt.
 
-[Chorus - Raw defiant baritone rising through stark low plucked strings, frame drum cracking hard beneath the oath]
+[Chorus - Raw defiant baritone rising through stark low reed-pipe drone, frame drum cracking hard beneath the oath]
 If I forget you, O Jerusalem,
 let my right hand forget its skill!
 Let my tongue stick dry to the roof of my mouth,
@@ -60,7 +60,7 @@ cheering while the cedar roofs fell in,
 screaming:
 Raze it! Raze it down to the bare foundation stones!
 
-[Sung - Shattering furious baritone, cracked raw chest voice pouring un-sanitized grief and vengeance over jagged crashing drums and screaming plucked strings]
+[Sung - Shattering furious baritone, cracked raw chest voice pouring un-sanitized grief and vengeance over jagged crashing drums and screaming double reed pipe]
 O daughter of Babylon, marked for destruction—
 blessed be the man who pays you back
 every blow you dealt to us!

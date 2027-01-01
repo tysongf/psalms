@@ -8,7 +8,7 @@ SUB-VIBE
 Eyes-to-the-Hills Night Watch | 66 BPM | D Ionian | Warm plucked ancient harp, steady comforting low reed pipe, soft frame drum, airy reed flute, moonlit mountain pass | Lifted questioning sung verses, steadying sung assurance, luminous guardian refrain
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 66 BPM, D Ionian, warm plucked ancient nevel harp, steady comforting low reed-pipe drone, soft unceasing tof frame-drum walking pulse, airy reed flute, stone-court reverb, weathered male baritone with hushed male unison choir. Alert yet serene pilgrim road atmosphere, crisp pale moonlight drifting across a quiet mountain pass, gentle dynamic swell into warm protective radiance. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo harp and low reed pipe, ancient Middle Eastern folk pilgrim song, sparse, acoustic, dry field recording, one male baritone, reassuring, moonlit, walking pace, 66 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808 bass, electric guitar, auto-tune, bright synths, female lead vocal, pop falsetto, drum kit, glossy compression, harsh cymbals, crowd noise, abrupt cutoff, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

@@ -8,7 +8,7 @@ SUB-VIBE
 Abyss-to-Fountain Contrast Poem | 66 BPM | G Aeolian | Shadowy low reed-pipe drone expanding to soaring plucked strings, sparse stone percussion opening into lush harp in a deep dark canyon widening beneath clouds | Low sung portrait of deceit, shimmering celestial sung chorus
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 66 BPM, G Aeolian mode, shadowy low reed-pipe drone and sparse stone percussion expanding into soaring plucked strings and lush nevel harp, deep canyon acoustics widening beneath sunlit clouds. Weathered male baritone moving from low bleak sung phrasing into radiant celestial melody with luminous male choir swells. Vast dynamic contrast, mythic clarity. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo low reed-pipe drone and harp, ancient Middle Eastern folk song, sparse, acoustic, dry field recording, one male baritone, dark opening to light, walking pace, 66 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, shiny synths, busy rock drums, club bass, crowd noise, clapping beat, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

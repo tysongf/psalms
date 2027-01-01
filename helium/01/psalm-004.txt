@@ -8,7 +8,7 @@ SUB-VIBE
 Lamp Evening Lullaby-Prayer | 60 BPM | G Dorian | Fingerpicked lyre and warm low harp on a lamplit clay rooftop at night | Intimate sung verses, soft hummed chant, tender sung close
 
 STYLE PROMPT
-Ancient Israelite sung psalm lullaby, 60 BPM, G Dorian, fingerpicked kinnor lyre, warm rich solo low nevel harp, soft low harp drone, delicate clay rattle breath, weathered tender male baritone, quiet low male hummed choir in unison, intimate lamplit clay rooftop acoustics at dusk, gentle unhurried evening warmth, raw organic close breath and wood texture. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo lyre and low harp, ancient Middle Eastern folk lullaby, sparse, acoustic, dry field recording, one male baritone, intimate, peaceful, slow, 60 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, heavy war drums, harsh brass, fast tempo, fade out, crowd noise, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

@@ -8,7 +8,7 @@ SUB-VIBE
 Storm-Chariot Theophany Epic | 104 BPM | D Phrygian | Thunderous deep frame drums, shofar, sweeping plucked strings, galloping frame drum, blazing lyre tremolos in a lightning-split canyon and mountain peak | Hushed devotion exploding into tempestuous chant and roaring epic chorus
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 104 BPM, D Phrygian, thunderous deep war tof frame drums, raw resonant shofar, sweeping low plucked strings, galloping frame drum, and blazing kinnor lyre tremolos. Colossal lightning-split canyon acoustics, weathered gravelly male baritone rising from raw hushed devotion into tempestuous unison male chant and a roaring, fearless epic chorus surging with storm-borne acoustic power. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Frame drums, shofar and lyre, ancient Middle Eastern folk epic chant, acoustic, dry field recording, one male baritone, stormy, triumphant, fast, 104 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright cheerful synths, jazz swing, comedy, muffled mix, crowd cheering, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

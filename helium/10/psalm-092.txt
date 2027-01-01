@@ -8,7 +8,7 @@ SUB-VIBE
 Sabbath-Ten-String Palm Hymn | 83 BPM | G Ionian | Rich plucked ten-string harp, warm lyre, lush low reed pipes, gentle swinging frame drum, airy reed flute in a palm-framed sunlit courtyard | Grateful morning-to-evening sung verses, buoyant rhythmic Sabbath chorus
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 83 BPM, G Ionian, rich plucked ten-string asor harp, warm kinnor lyre, lush low halil reed pipes, gentle swinging tof frame drum, airy reed flute. Weathered warm male baritone with soft male voices in unison, shaded sunlit courtyard framed by tall palms, woody unhurried reverb, buoyant Sabbath gratitude growing deep and evergreen. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Ten-string harp, reed flute and frame drum, ancient Middle Eastern folk sabbath song, sparse, acoustic, dry field recording, one male baritone, buoyant, grateful, walking pace, 83 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, synth pads, auto-tune, female lead vocal, heavy metal drums, frantic tempo, dark horror drone, fade out, crowd applause, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

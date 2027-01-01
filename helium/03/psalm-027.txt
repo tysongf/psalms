@@ -8,7 +8,7 @@ SUB-VIBE
 One-Thing Sanctuary Beacon | 78 BPM | G Lydian | Soaring low reed pipe lead, sparkling harp arpeggios, rolling war-to-peace frame drums, full plucked strings, lit sanctuary above storm clouds | Bold sung declaration, defiant full-voiced defiance, hushed yearning bridge
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 78 BPM, G Lydian, soaring low halil reed pipe lead and sparkling nevel harp arpeggios, rolling tof frame drums shifting from martial tension to open peace, warm full plucked strings, high lit sanctuary chamber above distant storm clouds. Weathered fearless male baritone shifting from bold sung declaration and defiant sung lines into a hushed yearning bridge and glowing sung close. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Low reed pipe, harp and frame drum, ancient Middle Eastern folk song, sparse, acoustic, dry field recording, one male baritone, bold, yearning, walking pace, 78 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, lo-fi distortion, drum machine, crowd noise, clapping pop beat, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

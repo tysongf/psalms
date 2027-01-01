@@ -8,7 +8,7 @@ SUB-VIBE
 Twenty-Six-Beats Forever Litany | 88 BPM | A Dorian | Hypnotic plucked lyre riff, deep harp, rising plucked strings, unyielding frame drum pulse and male choir in a long torch-lit hall | Sung call answered relentlessly by roaring choir
 
 STYLE PROMPT
-Ancient Israelite temple music litany, 88 BPM, A Dorian, hypnotic repeating plucked kinnor lyre riff, deep reed-pipe drone, swelling plucked strings, and an unyielding trance-like tof frame drum pulse. Weathered male baritone calling relentlessly against a roaring low male choir inside a long torch-lit stone hall with towering vaulted echo. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
+Lyre and frame drum, ancient Middle Eastern temple call-and-response litany, acoustic, open-air field recording, male baritone answered by men's choir in unison, hypnotic, relentless, brisk, 88 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, drum kit, fast punk tempo, pop clapping, cheerleading crowd, brassy swing, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies

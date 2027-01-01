@@ -8,7 +8,7 @@ SUB-VIBE
 Cornerstone Gate Processional | 100 BPM | G Ionian | Bold silver trumpets, joyful lyre, triumphant temple ensemble, propulsive festival frame drums, bright cymbals at massive sunlit eastern city gates | Antiphonal call-and-response chant, bold defiant sung bridge, ringing Cornerstone chorus
 
 STYLE PROMPT
-Ancient Israelite temple music festival anthem, 100 BPM, G Ionian, bold silver trumpets and joyful rhythmic kinnor lyre lead, triumphant plucked strings, propulsive festival tof frame drums and bright bronze cymbals, massive sunlit eastern city gate reverb, single weathered expressive male baritone leading antiphonal low male chant choir, joyous defiant climax. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
+Silver trumpets, lyre and frame drums, ancient Middle Eastern temple gate processional, acoustic, open-air field recording, male baritone answered by men's choir in unison, triumphant, ringing, fast, 100 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, sleepy ambient pad, murky mix, modern drum kit, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies

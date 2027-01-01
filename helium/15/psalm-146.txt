@@ -8,7 +8,7 @@ SUB-VIBE
 Borrowed-Breath Poor-Man's Hymn | 94 BPM | C Mixolydian | Bright plucked lyre, joyous reed flute, warm low reed pipe, crisp uplifting frame drum, light claps | Clear sung warning against princes, warm rising sung list of justice, soaring close
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 94 BPM, C Mixolydian, bright plucked kinnor lyre melody, joyous reed flute dancing overhead, warm rhythmic low halil reed pipe, crisp uplifting tof frame drum with natural handclaps, sunlit open village marketplace acoustics at bright noon, earthy weathered male baritone backed by warm village male chorus, liberating humble triumph, buoyant acoustic energy, clear spacious natural reverb. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Lyre, reed flute and frame drum, ancient Middle Eastern folk village song, sparse, acoustic, dry field recording, one male baritone, bright, earthy, brisk, 94 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, dark brooding drone, glossy studio polish, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

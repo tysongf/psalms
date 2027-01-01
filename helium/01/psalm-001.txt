@@ -8,7 +8,7 @@ SUB-VIBE
 Waterside Wisdom Meditation | 64 BPM | D Dorian | Warm lyre and solo low reed pipe in a sunlit stone courtyard beside water | Hushed sung verses with chanted contrast and warm sung refrain
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 64 BPM, D Dorian, warm solo kinnor lyre, resonant low halil reed pipe melody, delicate ancient nevel harp arpeggios, soft unhurried tof frame drum pulse, weathered male baritone, subtle low male unison chant, warm acoustic wood resonance, sunlit stone courtyard reverb beside moving water, grounded contemplative timbre, organic live chamber dynamics. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo lyre and low reed pipe, ancient Middle Eastern folk song, sparse, acoustic, dry field recording, one male baritone, calm, wise, slow, 64 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, drum kit, glossy compression, crowd noise, fade out, pop falsetto, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

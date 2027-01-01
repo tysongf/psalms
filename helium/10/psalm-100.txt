@@ -8,7 +8,7 @@ SUB-VIBE
 Thanksgiving-Gate Processional | 101 BPM | G Ionian | Warm open lyre, soaring plucked strings, bright reed flute, bouncing joyful frame drum, celebratory hand pulse in an open sunlit stone archway | Rousing sung welcome, bright singable anthem chorus, joyous fading chant
 
 STYLE PROMPT
-Ancient Israelite temple music processional, 101 BPM, G Ionian, warm open kinnor lyre, soaring sunlit plucked strings, bright singing reed flute, bouncing joyful tof frame drum, celebratory hand-clapped acoustic pulse. Weathered warm male baritone with jubilant open male choir, sunlit stone archway welcoming gathered crowds, effortless radiant hospitality and timeless gratitude. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
+Lyre, reed flute and frame drum, ancient Middle Eastern temple processional song, acoustic, open-air field recording, male baritone answered by men's choir in unison, joyful, welcoming, fast, 101 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, synth chords, auto-tune, female lead vocal, dark minor brooding, harsh distortion, slow mournful dirge, fade out, crowd screaming, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies

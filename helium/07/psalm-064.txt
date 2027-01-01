@@ -8,7 +8,7 @@ SUB-VIBE
 Secret-Arrow Warning Hush | 71 BPM | B Phrygian | Tense plucked strings, hushed reed flute, nervous ticking frame rim shifting to one decisive deep hit; narrow shadowed corridor and quiet square | Taut conspiratorial singing, crisp chanted warning, bright sung relief
 
 STYLE PROMPT
-Ancient Israelite sung psalm warning song, 71 BPM, B Phrygian, taut dry plucked strings, breathy hushed reed flute, nervous ticking tof frame-drum rimshot building toward massive decisive low drum strikes and bright modal string release, narrow stone corridor acoustics opening to open sky. Weathered male baritone shifting from hushed conspiratorial singing to crisp chanted warning and clear relieved sung melody. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Harp, reed flute and frame drum, ancient Middle Eastern folk chant, sparse, acoustic, dry field recording, one male baritone, hushed, watchful, walking pace, 71 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, glossy synth bass, auto-tune, female lead vocal, sluggish ballad tempo, cheerful acoustic strum, club groove, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

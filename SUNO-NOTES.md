@@ -1,8 +1,32 @@
 # Suno test notes
 
+## Short style prompts, 2026-12-31
+
+All 150 style prompts are now one line: two or three plain instrument names (six for Psalm 150), the kind of song, the recording style, the voice, a mood and the tempo. The long versions are in git at commit `8bd9fde`.
+
+- **Why:** the long prompts were tested on 3, 23, 24, 46, 88, 137 and 150. Short prompts were then tested on 23, 24, 137 and 150, with everything else unchanged.
+- **Result:** Suno's audio checker called both long-prompt takes of 137 "produced and cinematic" and both short-prompt takes "sparse". 150 also moved from "produced" to "acoustic", with the choir mainly in unison. It found no clear difference for 23 or 24. The other 146 short prompts are untested.
+- **Possible model effect:** the two that improved (137, 150) use v6.1-wild; the two that did not (23, 24) use v6.1. Two of each is too few to be sure.
+- **Endings:** the checker heard both short takes of 24 and take B of 150 stop before the last line finished.
+- **The checker is unreliable on instruments.** It gave different answers about the same take and once called a male voice female. Listen before deciding.
+- **Dropped from the style line:** mode names, Hebrew instrument names and room descriptions. Modes remain in the lyric directions.
+- **Choir:** the 30 communal psalms ask for a men's choir in unison. The long prompts also allowed octaves and open fifths, and 46 and 150 came back in fuller harmony.
+- **Psalm 67 is blocked.** Suno refused it for "copyrighted material", and a new style prompt will not fix that. The chorus probably needs rewording.
+- **Psalm 137** lost its last line, "Remember the ash", in some takes.
+
+| Psalm | Long style prompt | Short style prompt |
+|---|---|---|
+| 3 | [A](https://suno.com/song/8488b7f2-77ff-4c0b-a400-babd6f5fc75e), [B](https://suno.com/song/13cf6313-0860-4b11-a58a-839cf23f0fc9) | |
+| 23 | [A](https://suno.com/song/d72cd4f4-6a74-42ed-b465-8c699430498e), [B](https://suno.com/song/535684f7-d809-4418-a15b-a4e614df8735) | [A](https://suno.com/song/4b7a7c6e-cd12-4b4a-af00-dee1fabe0a28), [B](https://suno.com/song/0713c137-30df-4cc6-94b6-6b1dc3b3b7b9) |
+| 24 | [A](https://suno.com/song/fda974ed-fab4-405b-8526-38bcfa7988b3), [B](https://suno.com/song/df03b6b6-f654-4dbc-aac2-7dffa9af155e) | [A](https://suno.com/song/eb0943bd-3c42-45cf-8399-1b6a5aadb6e5), [B](https://suno.com/song/28b6cf5e-9c49-4d64-a59d-b0f724978e86) |
+| 46 | [A](https://suno.com/song/4d6e1ec5-ec0c-48ea-9d06-3665aa91351b), [B](https://suno.com/song/235ac485-887f-4884-b190-a740713f85e3) | |
+| 88 | [A](https://suno.com/song/76ecd2dd-3fa1-4444-968c-81536ef49981), [B](https://suno.com/song/75058ff6-e916-413b-9b31-1161bf504ad1) | |
+| 137 | [A](https://suno.com/song/4ce3d1aa-80fe-42e8-bae2-bc67b4ff8ec3), [B](https://suno.com/song/85c4a592-9fa4-42b6-91a9-b0ad5d0c009f) | [A](https://suno.com/song/36e43483-e662-46e5-8af6-3cb8a9b37062), [B](https://suno.com/song/a9dd7655-6d11-4284-afb7-e810d767cf48) |
+| 150 | [A](https://suno.com/song/d634da33-28bc-4cf3-b0ff-01b7975f84dd), [B](https://suno.com/song/5f358043-1c06-4618-a1ce-17b41b3ccb3c) | [A](https://suno.com/song/45ded1b5-3776-4875-8aa9-c21487c02ff1), [B](https://suno.com/song/2f036cac-fb49-4fc8-9936-9b799b09de7f) |
+
 ## Historical revision, 2026-12-31
 
-This replaces some of the choices recorded further down. None of these revised prompts has been run in Suno yet.
+This replaces some of the choices recorded further down. Seven were then run in Suno (see above).
 
 - **Selah is no longer sung.** The word is gone from every lyrics box, including the bracket directions, where Suno can pick it up. The pause stays as an instrumental interlude marked "no vocals". "Higgaion", "Shiggaion", "maskil" and "For the Chief Musician" were also being sung and are gone. The Selah verse numbers remain in Optional Notes for reference.
 - **Stacked harmonies removed.** 120 psalms use a single, undoubled lead with any answering voices in unison. 30 communal psalms keep a men's choir in unison, octaves and open fifths: 24, 29, 33, 46, 47, 48, 66, 68, 81, 87, 95 to 100, 113, 115, 117, 118, 122, 132, 134, 135, 136, 145, 147 to 150.

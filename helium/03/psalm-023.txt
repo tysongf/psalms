@@ -8,7 +8,7 @@ SUB-VIBE
 Still-Waters Shepherd Pastoral | 61 BPM | D Ionian | Warm solo low reed pipe, gentle ancient harp, velvet reed pipe bed, soft reed flute, quiet brook meadow | Tender intimate sung baritone, hushed valley tension, glowing final hymn
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 61 BPM, D Ionian, warm solo low halil reed pipe and gentle ancient nevel harp lead, velvet reed pipe bed, soft reed flute breath, open green meadow acoustics beside a quiet clear brook with subtle warm reverb. Weathered intimate male baritone with tender unhurried melodic phrasing and quiet low male voices in unison. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo harp and reed flute, ancient Middle Eastern folk song, sparse, acoustic, dry field recording, one male baritone, tender, slow, 61 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, heavy war drums, harsh brass, bright synths, drum machine, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

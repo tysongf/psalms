@@ -8,7 +8,7 @@ SUB-VIBE
 Ashen Midnight Penitence | 54 BPM | E Phrygian | Weeping solo lyre and sparse low harp in a damp subterranean stone vault | Trembling sung confession, sighing chant, sudden bright sung release
 
 STYLE PROMPT
-Ancient Israelite sung psalm lament, 54 BPM, E Phrygian, weeping solo kinnor lyre, sparse raw low nevel harp, deep distant tof frame-drum breath, fragile quiet harp harmonics, weathered broken male baritone, barely-there sighing male choir drone, damp subterranean stone vault reverb, stark aching fragility unfolding into sudden warm daylight release. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo lyre and low harp, ancient Middle Eastern folk lament, sparse, acoustic, dry field recording, one male baritone, weeping, exhausted, slow, 54 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, upbeat percussion, stadium rock drums, fade out, crowd noise, joyful pop whistle, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

@@ -8,7 +8,7 @@ SUB-VIBE
 New-Song Earth-Trembling Hymn | 98 BPM | C Ionian | Soaring plucked strings, dancing harp, celebratory reed flute, exuberant multi-layered frame drums, small bronze cymbals on a vast open plain | Sweeping jubilant sung melody, crisp rhythmic earth-call chant, wide radiant choir
 
 STYLE PROMPT
-Ancient Israelite temple music hymn, 98 BPM, C Ionian, soaring plucked strings, dancing sweeping nevel harp, celebratory reed flute, exuberant layered tof frame drums, small bronze cymbals. Weathered joyful male baritone with wide radiant male choir in octaves, vast open plain echoing to distant coastlines, bright panoramic reverb, unstoppable communal celebration from verse to sky. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
+Harp, reed flute and frame drums, ancient Middle Eastern temple festival song, acoustic, open-air field recording, male baritone answered by men's choir in unison, sweeping, jubilant, brisk, 98 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, synth brass, auto-tune, female lead vocal, dark dirge, moody whisper track, metal drums, fade out, crowd cheering, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies

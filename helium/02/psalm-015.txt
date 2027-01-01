@@ -8,7 +8,7 @@ SUB-VIBE
 Threshold Liturgical Catechism | 65 BPM | G Mixolydian | Clear ancient harp, solo reed flute, gentle frame drum walk, soft low reed pipe fifths on sun-bleached temple threshold steps | Call-and-response sung question, chanted answer, serene sung blessing
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 65 BPM, G Mixolydian, clear plucked ancient nevel harp and breathy solo reed flute over a gentle walking tof frame drum and soft open low halil reed pipe fifths. Clean sunlit limestone threshold acoustics, warm weathered male baritone leading sacred call-and-response with calm measured singing, disciplined male unison chant, and serene luminous sung resolution. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo harp and reed flute, ancient Middle Eastern folk hymn, sparse, acoustic, dry field recording, one male baritone, clear, serene, walking pace, 65 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, dark metal distortion, theatrical opera, aggressive brass, bright synths, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

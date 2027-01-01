@@ -8,7 +8,7 @@ SUB-VIBE
 Only-Silence Anchor Hymn | 57 BPM | C Dorian | Deep calm drone, sparse low reed pipe fifths, warm lyre, soft wood breath and harp; still subterranean cistern reflecting lamp light | Hushed resolute chanted verses, steady unmoving sung refrain
 
 STYLE PROMPT
-Ancient Israelite sung psalm hymn, 57 BPM, C Dorian, deep resonant low reed-pipe drone, sparse low halil reed pipe fifths, warm dry kinnor lyre, delicate nevel harp plucks, subtle reed flute breath, vast stone cistern reverb reflecting lamp stillness. Hushed weathered male baritone moving between measured chanted lines and a calm unmoving sung refrain, iron stillness and steady unwavering clarity. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo low reed pipe and lyre, ancient Middle Eastern folk hymn, sparse, acoustic, dry field recording, one male baritone, still, unmoved, slow, 57 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, heavy rock drums, trap beats, 808s, frantic tempo, electric guitar, auto-tune, female lead vocal, bright synths, dramatic shouting, clapping pop beat, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

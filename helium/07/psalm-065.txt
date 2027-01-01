@@ -8,7 +8,7 @@ SUB-VIBE
 Silence-and-Harvest Valley Hymn | 79 BPM | G Ionian | Flowing harp rain-patterns, rich warm plucked strings, rolling celebratory frame drum, lively lyre; wet emerald terraced hills in spring | Hushed awe-filled intro, lush golden sung verses, joyful leaping harvest chorus
 
 STYLE PROMPT
-Ancient Israelite sung psalm hymn, 79 BPM, G Ionian, flowing arpeggiated nevel harp rain-patterns, rich warm sweeping plucked strings, lively plucked kinnor lyre, rolling celebratory tof frame drum, expansive open terraced-valley reverb after spring rain. Warm weathered male baritone moving from hushed reverent intro to golden sung verses and joyful full-voiced harvest chorus with warm low male voices in unison. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Harp, lyre and frame drum, ancient Middle Eastern folk harvest song, sparse, acoustic, dry field recording, one male baritone, lush, joyful, walking pace, 79 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, dark dissonant horror drone, auto-tune, female lead vocal, harsh distortion, synth pop brass, sluggish funeral dirge, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

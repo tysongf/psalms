@@ -8,7 +8,7 @@ SUB-VIBE
 Cracked-Earth Rallying Banner | 81 BPM | A Phrygian | Low booming war drums, bruised low ram's-horn drone, stark plucked lyre, tense low reed pipes, split windswept valley of torn tents | Stunned sung grief, gripping marching chant, stoic resolute sung finish
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 81 BPM, A Phrygian, low booming war drums, bruised warm low ram's-horn drone, stark dry plucked kinnor lyre, tense rhythmic low halil reed pipes, gritty weathered male baritone backed by stoic low male marching choir, vast split windswept valley acoustics. Reeling battle-shock grief tightening steadily into grim iron discipline and unflinching resolute forward march. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+War drums, ram's horn and lyre, ancient Middle Eastern folk battle lament, acoustic, dry field recording, one male baritone, stunned, resolute, walking pace, 81 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, triumphant bright Hollywood fanfare, glossy pop drums, crowd noise, clapping beat, auto-tuned choir, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

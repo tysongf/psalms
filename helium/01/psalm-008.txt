@@ -8,7 +8,7 @@ SUB-VIBE
 Star-Dome Wonder Nocturne | 62 BPM | C Lydian | Shimmering ancient harp and high harp harmonics on an open hilltop beneath vast night sky | Hushed sung wonder, gentle rising sung melody, wide choir refrain
 
 STYLE PROMPT
-Ancient Israelite sung psalm nocturne, 62 BPM, C Lydian, shimmering ancient nevel harp arpeggios, crystalline high harp harmonics, warm deep harp swell, soft unhurried tof frame drum heartbeat, weathered awe-filled male baritone, expansive warm low male choir refrain, open hilltop night sky acoustics, spacious luminous stillness and humble cosmic wonder. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo harp and frame drum, ancient Middle Eastern folk night song, sparse, acoustic, dry field recording, one male baritone, hushed wonder, slow, 62 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, aggressive war drums, harsh brass, fast tempo, fade out, crowd noise, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

@@ -8,7 +8,7 @@ SUB-VIBE
 Shining-Face Round-Dance Blessing | 95 BPM | D Ionian | Lively melodic lyre, sparkling harp, dancing syncopated frame drum; open harvest threshing floor at golden hour | Warm benedictory sung refrain, joyful spinning folk-chant verses
 
 STYLE PROMPT
-Ancient Israelite sung psalm round-dance, 95 BPM, D Ionian, lively melodic kinnor lyre, sparkling nevel harp, dancing syncopated tof frame drum, golden-hour open threshing-floor natural reverb. Warm weathered male baritone shifting between radiant benedictory sung refrains and joyful circular folk-chant verses with welcoming low male choir echoes, communal and sunlit. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Lyre, harp and frame drum, ancient Middle Eastern folk round dance, sparse, acoustic, dry field recording, one male baritone, sunlit, joyful, brisk, 95 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, dark horror drone, auto-tune, female lead vocal, sluggish funeral pace, heavy distortion, synth arpeggios, arena rock drums, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

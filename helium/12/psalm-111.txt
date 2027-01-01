@@ -8,7 +8,7 @@ SUB-VIBE
 Works-of-Wonder Precision Hymn | 78 BPM | G Mixolydian | Bright articulate ten-string harp, clear low reed pipe, light measured frame drum, pure reed flute in a sunlit quiet scribes' courtyard of carved stone | Clean rhythmic sung praise, poised sung wisdom, stately sung refrain
 
 STYLE PROMPT
-Ancient Israelite sung psalm precision hymn, 78 BPM, G Mixolydian, bright articulate ten-string asor harp and clear low halil reed pipe lead, light measured tof frame drum, pure reed flute counterline, sunlit carved-stone scribes' courtyard reverb, crisp luminous acoustic texture, single weathered expressive male baritone with stately low male voices in unison, scholarly reverence building to radiant resolve. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Ten-string harp, reed flute and frame drum, ancient Middle Eastern folk hymn, sparse, acoustic, dry field recording, one male baritone, clear, poised, walking pace, 78 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, sloppy percussion, harsh shouting, heavy brass fanfare, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

@@ -8,7 +8,7 @@ SUB-VIBE
 Green-Olive-Tree Indictment | 77 BPM | C Phrygian | Razor-sharp dry lyre, tense reed pipe, snapping rim-drum pulse shifting to warm harp bed, dark cedar hall opening into sunlit olive orchard | Venomous sung rebuke, cold chant, serene flourishing sung closing
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 77 BPM, C Phrygian, razor-sharp dry plucked kinnor lyre, tense solo halil reed pipe, crisp snapping rim-drum pulse opening into warm sunlit nevel harp bed, weathered male baritone with tight low male unison chant responses, dark cedar hall acoustics expanding into open olive orchard air. Incisive rhythmic tension melting gradually into spacious rooted warmth and golden acoustic resonance. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Lyre, reed pipe and frame drum, ancient Middle Eastern folk song, sparse, acoustic, dry field recording, one male baritone, sharp turning serene, walking pace, 77 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, glossy ballad piano, frantic rock drums, crowd noise, clapping beat, stadium reverb wash, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

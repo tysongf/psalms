@@ -8,7 +8,7 @@ SUB-VIBE
 Darkness-My-Only-Friend Abyss | 52 BPM | C# Phrygian | Cavernous low reed-pipe drone, broken solo double reed pipe, glacial muffled pulse & ghostly harmonics in a lightless stone pit | Hollow dead-voiced sung despair, bleak low chant, ending unresolved on darkness
 
 STYLE PROMPT
-Ancient Israelite dark sung psalm lament, 52 BPM, C# Phrygian, cavernous low reed-pipe drone, broken weeping solo halil double reed pipe, glacial dragging muffled tof frame drum pulse, ghostly high nevel harp harmonics, hollow weathered male baritone with bleak distant male drone choir, lightless subterranean stone pit reverb. Unsparing suffocating weight drifts ever deeper into cold unresolved stillness. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo double reed pipe and low reed-pipe drone, ancient Middle Eastern folk lament, sparse, acoustic, dry field recording, one male baritone, hollow, hopeless, slow, 52 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright major chords, hopeful swell, uplifting choir, fade out, happy percussion, brass fanfare, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

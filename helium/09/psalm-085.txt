@@ -8,7 +8,7 @@ SUB-VIBE
 Mercy-Meets-Truth Reconciliation | 68 BPM | F Lydian | Silky plucked strings, glowing lyre, velvet frame drum & gentle harp ripples in a dewy post-winter valley | Warm humbled sung plea, hushed sung listening line, luminous reconciliation chorus
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 68 BPM, F Lydian, silky plucked strings, glowing kinnor lyre, velvet soft tof frame drum, gentle water-like nevel harp ripples, tender weathered male baritone with soft warm male voices in unison, dewy open valley acoustics after winter thaw. Humbled contrition parts gently into listening stillness and radiant healing wonder. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Lyre, harp and frame drum, ancient Middle Eastern folk song, sparse, acoustic, dry field recording, one male baritone, gentle, reconciled, walking pace, 68 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, fade out, aggressive war drums, heavy brass, stark dissonance, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

@@ -8,7 +8,7 @@ SUB-VIBE
 Out-of-the-Depths Watchman Song | 54 BPM | A Aeolian | Deep subterranean low reed pipe, lonely harp drops, slow ticking drum lifting to warm string glow, dark ravine facing eastern skyline | Hollow sung plea from the pit, patient sung waiting, glowing dawn redemption chorus
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 54 BPM, A Aeolian, deep subterranean low reed-pipe drone, lonely echoing nevel harp drops, barely-there slow ticking tof frame drum gradually opening into warm glowing string swells, dark deep ravine reverb brightening toward eastern dawn skyline, weathered male baritone with hushed male choir resolving warm. Cavernous longing transforming gently into luminous forgiving morning hope, spacious aching dynamic arc. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo low reed pipe and harp, ancient Middle Eastern folk lament, sparse, acoustic, dry field recording, one male baritone, deep, patient, hopeful, slow, 54 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, club synths, fast tempo, frantic drums, distortion, crowd noise, radio compression, sudden cutoff, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

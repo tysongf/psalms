@@ -8,7 +8,7 @@ SUB-VIBE
 Forsaken-Cry Into Nations' Praise | 62 BPM | E Aeolian | Raw solo low reed pipe, weeping double reed pipe, harp, swelling frame drums, bleak ridge to sunlit valley | Cracked sung cry, agonized chant, soaring choir reversal
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 62 BPM, E Aeolian, raw solo low halil reed pipe and weeping halil double reed pipe turning into sweeping full plucked strings, sparse low pulse swelling to massive tof frame drums and luminous nevel harp, bleak ridge acoustics widening into a sunlit valley. Weathered cracked male baritone shifting from desperate sung cry and agonized chant into a vast soaring male choir finale. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo low reed pipe and harp, ancient Middle Eastern folk lament, sparse, acoustic, dry field recording, one male baritone, forsaken, rising to praise, slow, 62 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, cheerful acoustic strum, bright synths, drum machine, opera vibrato, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

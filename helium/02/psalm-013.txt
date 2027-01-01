@@ -8,7 +8,7 @@ SUB-VIBE
 Four-Times How Long Lament | 58 BPM | F Aeolian | Haunting solo low reed pipe, hesitant lyre, breathy reed flute swells, sparse hand drum in a still olive grove at midnight | Aching sung cries, broken slow chant, radiant brightening sung outro
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 58 BPM, F Aeolian brightening into warm resolve, haunting close solo low halil reed pipe and hesitant plucked kinnor lyre with long breathy reed flute swells and sparse soft hand drum. Intimate midnight olive-grove reverb, raw weathered male baritone gliding from fragile hushed singing and slow aching chant into luminous, full-hearted warmth. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo low reed pipe and lyre, ancient Middle Eastern folk lament, sparse, acoustic, dry field recording, one male baritone, aching, turning bright, slow, 58 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, pop falsetto belts, bright synths, brisk tempo, orchestral bombast, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

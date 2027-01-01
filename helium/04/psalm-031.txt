@@ -8,7 +8,7 @@ SUB-VIBE
 Clay-Vessel Refuge Ballad | 69 BPM | B Aeolian | Wounded solo reed pipe and steady lyre, soft deep frame drum and warm low reed-pipe drone in a cracked stone fortress tower | Urgent sung plea, weathered sung lament, warm swelling sung trust
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 69 BPM, B Aeolian mode, wounded solo halil reed pipe melody over steady fingerpicked kinnor lyre, warm low reed-pipe drone, soft deep tof frame drum pulse, cracked stone fortress tower reverb. Weathered expressive male baritone joined by resonant low male voices in unison. Intimate exhausted tension rising slowly into steadfast, battle-worn acoustic warmth and wide stone-hall stillness. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo reed pipe and lyre, ancient Middle Eastern folk ballad, sparse, acoustic, dry field recording, one male baritone, wounded, trusting, walking pace, 69 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, brass fanfare, crowd noise, clapping beat, abrupt cut, radio compression, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

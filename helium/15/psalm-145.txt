@@ -8,7 +8,7 @@ SUB-VIBE
 Generation-to-Generation Royal Praise | 89 BPM | F Ionian | Grand cascading ten-string harp, rich plucked strings, warm reed flute, dignified frame drum pulse, glowing silver trumpets | Stately sung royal opening, sweeping layered choir chant, everlasting praise chorus
 
 STYLE PROMPT
-Ancient Israelite temple music, 89 BPM, F Ionian, grand cascading ten-string asor harp lead, rich soaring plucked strings, warm reed flute, dignified tof frame drum pulse, glowing regal silver trumpet swells, sunlit stone avenue acoustics stretching past the horizon, noble weathered male baritone backed by sweeping layered male choir, radiant boundless warmth, majestic unhurried momentum, full stone-hall shimmer. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
+Ten-string harp, reed flute and frame drum, ancient Middle Eastern temple royal hymn, acoustic, open-air field recording, male baritone answered by men's choir in unison, dignified, generous, brisk, 89 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, frantic tempo, punk energy, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies

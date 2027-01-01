@@ -8,7 +8,7 @@ SUB-VIBE
 Gate-of-Zion Victory Chronicle | 88 BPM | D Mixolydian | Bright ten-string harp and layered low reed pipes in a broad limestone city gate plaza | Lyrical sung verses, crisp male chant hook, bold triumphant chorus
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 88 BPM, D Mixolydian, bright ten-string asor harp, layered warm low halil reed pipes, marching tof frame drum, noble silver trumpet fifths, weathered commanding male baritone, crisp unified male chant choir, broad sunlit limestone city gate plaza acoustics, triumphant historical chronicle grounded in solemn justice. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Ten-string harp, reed pipe and frame drum, ancient Middle Eastern folk victory song, sparse, acoustic, dry field recording, one male baritone, bold, grateful, brisk, 88 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, frantic metal drums, cheesy fanfare, fade out, crowd applause, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

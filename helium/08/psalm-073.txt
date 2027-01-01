@@ -8,7 +8,7 @@ SUB-VIBE
 Slipping-Feet Sanctuary Turn | 65 BPM | D Aeolian | Gritty low harp shifting to transcendent warm plucked strings, hesitant uneven drum resolving into open floating harp, hushed temple doorway after stormy dusk | Honest bitter sung confession, pivoting stunned silence, glowing sung revelation
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 65 BPM, D Aeolian, gritty low nevel harp, hesitant uneven tof frame drum, fragile muted kinnor lyre shifting seamlessly into transcendent warm plucked strings and open floating harp, hushed post-storm temple doorway reverb. Single weathered male baritone shifting from raw bitter sung confession through stunned silence into glowing, tender sung awe with subtle warm male choir drone on the closing revelation. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo low harp and frame drum, ancient Middle Eastern folk song, sparse, acoustic, dry field recording, one male baritone, bitter turning radiant, walking pace, 65 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat synths, cheerful country groove, aggressive metal screaming, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

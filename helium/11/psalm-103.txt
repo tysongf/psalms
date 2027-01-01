@@ -8,7 +8,7 @@ SUB-VIBE
 As-Far-As-East Forgiveness Hymn | 81 BPM | D Ionian | Lush warm full ensemble, glowing harp, gentle lifting frame drum & radiant high reed flute in a vast morning valley | Tender inner sung command, soaring sung chorus, radiant male choir refrain
 
 STYLE PROMPT
-Ancient Israelite sung psalm hymn, 81 BPM, D Ionian, lush warm plucked strings, glowing nevel harp arpeggios, gentle lifting tof frame drum, radiant high reed flute, vast sunlit morning valley reverb, weathered warm male baritone soaring full-hearted with luminous low-and-mid male voices in unison, generous golden paternal warmth, sweeping uplifting arc. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Harp, reed flute and frame drum, ancient Middle Eastern folk hymn, sparse, acoustic, dry field recording, one male baritone, radiant, grateful, walking pace, 81 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, harsh dissonance, aggressive drums, heavy brass, bright synths, crowd noise, clapping, abrupt cut, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

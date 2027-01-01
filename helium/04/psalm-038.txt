@@ -8,7 +8,7 @@ SUB-VIBE
 Heavy-Arrows Feverish Lament | 56 BPM | D Phrygian | Groaning low reed pipe and trembling double reed pipe, dragging heartbeat deep frame drums and sparse mute plucked strings in a dim cold sickroom behind shut door | Gasping broken sung confession, slow heavy chant, quiet fragile plea
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 56 BPM, D Phrygian mode, groaning low halil reed pipe and trembling halil double reed pipe, dragging sparse heartbeat deep tof frame drums, cold muted low plucked strings, dim cramped stone sickroom acoustics behind a shut door. Exhausted breathless weathered male baritone moving through gasping sung confession, heavy ancient chant, and a quiet fragile prayer. Raw feverish grief, stark intimacy, heavy silence. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo double reed pipe and low drum, ancient Middle Eastern folk lament, sparse, acoustic, dry field recording, one male baritone, feverish, broken, slow, 56 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, upbeat rhythms, heroic brass, stadium drums, crowd noise, cheering, lush pop reverb, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

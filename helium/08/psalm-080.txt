@@ -8,7 +8,7 @@ SUB-VIBE
 Burned-Vineyard Return Refrain | 66 BPM | G Aeolian | Mournful reed flute, aching low reed pipe, slow rolling frame drum, delicate plucked lyre across a misty terraced hillside of blackened vines | Pleading sung shepherd verses, threefold swelling Make-Your-Face-Shine chorus
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 66 BPM, G Aeolian, mournful reed flute, aching solo low halil reed pipe, delicate plucked kinnor lyre, slow rolling tof frame drum, misty terraced hillside reverb at gray dawn. Single weathered male baritone singing tender pleading shepherd verses, sparse hushed sung grief, and a swelling threefold escalating chorus joined by deep warm male voices in unison; longing, bruised, pastoral urgency. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Reed flute, lyre and frame drum, ancient Middle Eastern folk lament, sparse, acoustic, dry field recording, one male baritone, mournful, pleading, walking pace, 66 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright glossy pop synths, fast aggressive drums, cheerful major banjo, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

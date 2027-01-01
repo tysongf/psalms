@@ -8,7 +8,7 @@ SUB-VIBE
 Chasing-Shadow Fugitive Prayer | 98 BPM | G Phrygian | Driving frame drums and jagged reed pipe on a dusty canyon ridge under twilight | Restless rapid sung verses, fierce rhythmic chant, resolute sung bridge
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 98 BPM, G Phrygian, driving taut tof frame drums, jagged halil reed pipe, percussive plucked kinnor lyre ostinato, ominous low ram's-horn drone, weathered urgent male baritone, sharp fierce male chant choir, dusty twilight canyon ridge acoustics, relentless hunted tension climbing toward blazing moral vindication. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo frame drum and reed pipe, ancient Middle Eastern folk chant, sparse, acoustic, dry field recording, one male baritone, restless, urgent, brisk, 98 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, breezy acoustic folk, comedy tone, fade out, crowd cheering, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

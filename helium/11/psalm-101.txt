@@ -8,7 +8,7 @@ SUB-VIBE
 Midnight-House King's Vow | 72 BPM | E Aeolian | Crisp solo lyre, focused reed pipe, tight rim-drum & low reed-pipe drone in a quiet lamp-lit royal study | Sung oath, disciplined chant, steady sung refrain
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 72 BPM, E Aeolian, crisp solo kinnor lyre ostinato, focused halil reed pipe melody, tight measured rim-drum pulse, warm low reed-pipe drone, subtle quiet room resonance in a lamp-lit stone study, weathered intimate male baritone with disciplined low male unison backing, austere sharp-eyed atmosphere, noble restraint, steady dignified dynamics fading softly into ember stillness. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo lyre and reed pipe, ancient Middle Eastern folk vow song, sparse, acoustic, dry field recording, one male baritone, disciplined, noble, walking pace, 72 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, stadium drums, heavy brass fanfare, crowd noise, clapping beat, abrupt cut, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

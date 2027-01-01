@@ -8,7 +8,7 @@ SUB-VIBE
 Ancient-Doors Processional | 94 BPM | D Mixolydian | Ceremonial shofar horn, marching frame drums, full plucked strings, ringing lyre, steep limestone temple gates | Solemn processional chant, echoing sung challenge, roaring antiphonal choir
 
 STYLE PROMPT
-Ancient Israelite temple music, 94 BPM, D Mixolydian, ceremonial shofar horn and marching tof frame drums lead, full plucked strings and ringing kinnor lyre open fifths, steep limestone temple gate acoustics with towering stone reverb. Weathered authoritative male baritone leading solemn processional chant and sung challenge answered by a roaring antiphonal deep male choir. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
+Shofar, frame drums and lyre, ancient Middle Eastern temple processional, acoustic, open-air field recording, male baritone answered by men's choir in unison, solemn, roaring, brisk, 94 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, lo-fi crackle, drum machine, crowd noise, clapping pop beat, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies

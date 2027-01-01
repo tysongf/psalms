@@ -8,7 +8,7 @@ SUB-VIBE
 River-Crossing Crucible Shout | 91 BPM | C Mixolydian | Bold silver trumpet calls, ringing ten-string harp, driving ceremonial drums, layered plucked strings; broad river ford and blazing stone altar | Commanding shouted chant, soaring sung testimony, noble solemn closing vow
 
 STYLE PROMPT
-Ancient Israelite temple music anthem, 91 BPM, C Mixolydian, bold silver trumpet calls, sparkling ten-string asor harp, driving ceremonial tof frame drums and low deep frame drums, sweeping layered plucked strings, stone altar and broad river-ford reverb. Weathered commanding male baritone swinging from shouted rallying chant into soaring sung testimony and noble solemn vow with deep male choir backing. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
+Silver trumpets, ten-string harp and drums, ancient Middle Eastern temple festival song, acoustic, open-air field recording, male baritone answered by men's choir in unison, bold, grateful, brisk, 91 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, synth brass, auto-tune, female lead vocal, sleepy whisper tempo, lo-fi hiss, comedic polka, fade-out outro, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies

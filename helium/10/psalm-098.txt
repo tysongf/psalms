@@ -8,7 +8,7 @@ SUB-VIBE
 Clapping-Rivers Victory Fanfare | 106 BPM | D Ionian | Cascading harp river-runs, shofar, bright plucked strings, joyful galloping frame drum, sparkling small bronze cymbals in a sunlit river valley | Exuberant sung proclamation, joyous clapping-cadence chant, vast triumphant chorus
 
 STYLE PROMPT
-Ancient Israelite temple music fanfare, 106 BPM, D Ionian, cascading nevel harp river-runs, ringing ancient shofar, bright sweeping plucked strings, joyful galloping tof frame drum, sparkling small bronze cymbals. Exuberant weathered male baritone with vast triumphant male choir, sunlit stone valley where rushing rivers roar to the sea, sparkling celebratory clarity and oceanic exultation. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
+Harp, shofar and frame drum, ancient Middle Eastern temple victory song, acoustic, open-air field recording, male baritone answered by men's choir in unison, exuberant, rushing, fast, 106 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, synth drop, auto-tune, female lead vocal, dark minor dirge, muffled lo-fi, slow ballad, fade out, crowd cheering, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies

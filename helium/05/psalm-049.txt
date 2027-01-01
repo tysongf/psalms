@@ -8,7 +8,7 @@ SUB-VIBE
 Grave-Equalizer Riddle Song | 71 BPM | F Dorian | Deep hypnotic low reed-pipe drone, stark lyre, hollow rim taps, low harp inside an echoing stone valley | Incisive sung riddle, haunting chanted refrain, solemn sung wisdom close
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 71 BPM, F Dorian, deep hypnotic low reed-pipe drone, stark dry plucked kinnor lyre, hollow wooden rim taps, heavy low nevel harp, cavernous stone valley acoustics. Incisive weathered male baritone sage shifting between razor-clear sung riddle, haunting monotonous male chant refrain, and solemn melodic redemption line. Ancient austere wisdom, stark rhythmic ticking of mortality, resonant drone stillness. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo lyre and low reed-pipe drone, ancient Middle Eastern folk riddle song, sparse, acoustic, dry field recording, one male baritone, hypnotic, grave, walking pace, 71 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, pop falsetto, cheerful brass, glossy orchestral sheen, fast dance beat, upbeat synths, crowd noise, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

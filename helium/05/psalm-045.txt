@@ -8,7 +8,7 @@ SUB-VIBE
 Ivory-Palace Royal Wedding Ode | 89 BPM | A Lydian | Shimmering ten-string harp, warm harp, silky plucked strings in an incense-filled cedar and ivory hall | Lyrical courtly sung prologue, lush sung wedding anthem, regal sung refrain
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 89 BPM, A Lydian, shimmering ten-string asor harp, warm golden nevel harp, silky plucked strings, graceful tof frame drum dance pulse, airy reed flute, lush cedar-and-ivory palace hall acoustics. Warm dignified male baritone blending lyrical courtly sung prologue with opulent melodic singing and regal low male voices in unison. Fragrant radiant elegance, crisp plucked shimmer, flowing processional sway. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Ten-string harp, reed flute and frame drum, ancient Middle Eastern folk wedding song, sparse, acoustic, dry field recording, one male baritone, courtly, lush, brisk, 89 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, pop falsetto, cheap synth brass, wedding march organ, drum kit, dark horror drone, heavy distortion, crowd chatter, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

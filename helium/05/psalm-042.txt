@@ -8,7 +8,7 @@ SUB-VIBE
 Pant-for-Water Exile Song | 69 BPM | E Aeolian | Flowing harp water-arpeggios and aching low reed pipe in misty northern headwaters near Hermon | Thirsty sung verses, echoing self-addressed sung refrain, rising hope chorus
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 69 BPM, E Aeolian, flowing nevel harp water-arpeggios and aching solo low halil reed pipe, rolling distant waterfall low tof frame drum, breathy reed flute, misty outdoor mountain canyon reverb. Weathered expressive male baritone moving between parched melodic yearning, hushed self-addressed sung questioning, and surging low male choir hope. Lush natural acoustic decay, fluid tidal dynamics. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo harp and low reed pipe, ancient Middle Eastern folk lament, sparse, acoustic, dry field recording, one male baritone, thirsty, longing, walking pace, 69 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, pop falsetto, snappy snare, club reverb, crowd cheering, cheerful strumming, abrupt cutoff, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

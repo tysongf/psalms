@@ -8,7 +8,7 @@ SUB-VIBE
 Rain-King Peace Vision | 74 BPM | F Ionian | Lush sweeping plucked strings, sparkling ten-string harp, stately deep frame drums, flowing reed flute over a vast fertile river valley | Majestic sung vision, sweeping regal sung verses, vast benedictory choir close
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 74 BPM, F Ionian, lush sweeping plucked strings, sparkling ten-string asor harp, flowing reed flute, stately deep tof frame drums, wide panoramic valley reverb. Single weathered male baritone leading majestic sung vision, sweeping regal sung melodies, and a vast deep male benedictory choir; soaring, luminous, cascading warmth evoking abundance and enduring peace from mountain crest to distant sea. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Ten-string harp, reed flute and frame drum, ancient Middle Eastern folk royal song, sparse, acoustic, dry field recording, one male baritone, majestic, peaceful, walking pace, 74 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright glossy synths, punk energy, dissonant horror strings, crowd cheering, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

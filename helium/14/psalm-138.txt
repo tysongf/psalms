@@ -8,7 +8,7 @@ SUB-VIBE
 Before-the-Gods Bold Gratitude | 86 BPM | E Ionian | Confident harp, soaring warm silver trumpets, lush plucked strings, proud marching frame drum and clear lyre in a grand court | Fearless sung stance, soaring chorus, tender humble close
 
 STYLE PROMPT
-Ancient Israelite sung psalm anthem, 86 BPM, E Ionian, confident nevel harp, soaring warm silver trumpets, sweeping plucked strings, clear kinnor lyre, and a steady proud marching tof frame drum. Fearless weathered male baritone backed by noble low male voices in unison inside a grand echoing stone court of distant kings with bright open acoustic warmth. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Harp, silver trumpet and frame drum, ancient Middle Eastern folk song, sparse, acoustic, dry field recording, one male baritone, fearless, grateful, brisk, 86 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, drum kit, ironic tone, dark dissonant horror, arena rock, clapping crowd, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

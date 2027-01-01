@@ -8,7 +8,7 @@ SUB-VIBE
 Trained-Hands Peace Blessing | 91 BPM | D Dorian | Bold ram's horn, crisp frame drum softening to lush harp, driving plucked strings turning tender | Fierce sung battle blessing, sharp sung fleeting-man breath, lush peaceful harvest close
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 91 BPM, D Dorian, bold ram's horn and crisp tof frame drum opening, driving plucked strings storming through mid-section, dramatic shift to lush ten-stringed nevel harp and warm tender plucked strings for sunlit closing, fortress-wall acoustics overlooking fertile valleys, fierce weathered male baritone backed by resonant male war-choir turning warm and gentle, wild epic dynamic sweep. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Ram's horn, harp and frame drum, ancient Middle Eastern folk battle song, sparse, acoustic, dry field recording, one male baritone, fierce turning tender, brisk, 91 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, comedic brass, drum machine, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

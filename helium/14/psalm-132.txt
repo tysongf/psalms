@@ -8,7 +8,7 @@ SUB-VIBE
 Ephrathah-Field Ark Processional | 81 BPM | D Dorian | Stately marching frame drums, warm silver trumpets, rich plucked strings, plucked lyre in a pine-fringed ridge | Remembering sung oath, processional chant, lamp-and-crown chorus
 
 STYLE PROMPT
-Ancient Israelite temple music processional, 81 BPM, D Dorian, stately marching tof frame drums, warm silver trumpets, rich plucked strings, and resonant plucked kinnor lyre. Weathered authoritative male baritone backed by solemn male processional choir, carrying regal acoustic weight along a pine-fringed ridge with deep stone-hall warmth and gleaming trumpet resonance. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
+Frame drums, silver trumpet and lyre, ancient Middle Eastern temple processional, acoustic, open-air field recording, male baritone answered by men's choir in unison, stately, solemn, walking pace, 81 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fast tempo, drum kit, cheering crowd, opera vibrato, comical horn blasts, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies

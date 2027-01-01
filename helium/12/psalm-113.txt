@@ -8,7 +8,7 @@ SUB-VIBE
 Sun-to-Sunset Ash-Heap Lift | 85 BPM | F Lydian | Lifting reed flute, bright harp, warm plucked strings, rising graceful frame drum pulse, clear small bronze cymbals from dusty low alley to sunlit ridge | Humbled sung note, rising rhythmic Hallelujah chant, soaring joyful chorus
 
 STYLE PROMPT
-Ancient Israelite temple music anthem, 85 BPM, F Lydian, lifting reed flute and bright acoustic nevel harp lead, warm plucked strings rising steadily, graceful tof frame drum pulse, clear small bronze cymbals accents, acoustic arc opening from dusty narrow stone alley into wide sunlit mountain ridge reverb, single weathered expressive male baritone rising with joyful low male choir in octaves. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
+Reed flute, harp and frame drum, ancient Middle Eastern temple festival song, acoustic, open-air field recording, male baritone answered by men's choir in unison, lifting, joyful, brisk, 85 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, gloomy minor drone, heavy metal percussion, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies

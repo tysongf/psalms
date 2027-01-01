@@ -8,7 +8,7 @@ SUB-VIBE
 Hermon-Dew Unity Meditation | 60 BPM | C Lydian | Gliding low male drone, liquid harp droplets, soft frame pulse, airy reed flute in a cool cedar grove | Tender sung marvel, flowing unison chant, lingering benediction
 
 STYLE PROMPT
-Ancient Israelite sung psalm meditation, 60 BPM, C Lydian, gliding low male drone and liquid nevel harp droplets drifting alongside a soft slow frame pulse and warm airy reed flute. Weathered gentle male baritone joined by smooth low male voices in unison, luminous and fragrant with dew inside a cool cedar grove washed in open mist. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo harp and reed flute, ancient Middle Eastern folk meditation, sparse, acoustic, dry field recording, one male baritone, gentle, flowing, slow, 60 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, aggressive drums, distorted bass, auto-tune, female lead vocal, harsh brass, fast tempo, bright synths, crowd noise, clapping, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

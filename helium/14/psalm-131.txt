@@ -8,7 +8,7 @@ SUB-VIBE
 Weaned-Child Stillness Mini-Hymn | 53 BPM | F Ionian | Solo harp harmonics, breathing low reed pipe, warm room-tone drone in a quiet earthen room at dusk | Hushed confession, cradling lullaby, hushed refrain
 
 STYLE PROMPT
-Ancient Israelite sung psalm mini-hymn, 53 BPM, F Ionian, intimate solo nevel harp harmonics and soft breathing low halil reed pipe over a gentle warm room-tone drone. Weathered, hushed male baritone vocal with tender close warmth and fragile sustained phrases, resting inside a quiet dim earthen room at dusk with soft stone decay and unhurried open silence between every line. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo harp and low reed pipe, ancient Middle Eastern folk lullaby, sparse, acoustic, dry field recording, one male baritone, still, quiet, slow, 53 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, heavy drums, percussion hits, orchestral brass, electric guitar, auto-tune, female lead vocal, bright synths, fast tempo, crowd noise, belting, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

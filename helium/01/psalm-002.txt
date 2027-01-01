@@ -8,7 +8,7 @@ SUB-VIBE
 Iron Scepter Coronation War-Chant | 92 BPM | D Phrygian | Deep war frame drums and silver trumpet swells in an echoing mountain valley | Commanding full-voiced defiance, rhythmic male war-chant, thunderous sung climax
 
 STYLE PROMPT
-Ancient Israelite sung psalm war-chant, 92 BPM, D Phrygian, pounding deep tof frame drums, ominous silver trumpet swells, jagged tremolo low plucked strings, low reed-pipe drone, weathered fierce male baritone, raw unison male warrior choir, vast echoing mountain valley acoustics, dramatic rising silver trumpets and percussive momentum, gritty ancient coronation power. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo war drums and silver trumpet, ancient Middle Eastern folk war chant, acoustic, dry field recording, one male baritone, defiant, commanding, brisk, 92 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, dubstep bass, electric guitar, auto-tune, female lead vocal, bright synths, playful percussion, acoustic lullaby, fade out, crowd cheering, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

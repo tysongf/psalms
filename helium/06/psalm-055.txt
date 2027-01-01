@@ -8,7 +8,7 @@ SUB-VIBE
 Dove-Wings Betrayal Elegy | 73 BPM | G Phrygian | Fluttering tremolo harp, weeping lyre, sharp plucked strings, uneasy uneven frame drum, brooding low harp drone, crowded hostile walled city at nightfall | Gasping sung wish for wings, searing betrayed lament, calm cast-burden chorus
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 73 BPM, G Phrygian, fluttering tremolo ancient nevel harp, weeping solo kinnor lyre, sharp close plucked strings, uneasy uneven tof frame drum, brooding low harp drone, weathered expressive male baritone with subtle low male choir support, echoing walled stone city acoustics at nightfall. Suffocating restless dread breaking into searing heartbreak before settling into steady nocturnal trust. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo harp and lyre, ancient Middle Eastern folk lament, sparse, acoustic, dry field recording, one male baritone, fluttering, betrayed, walking pace, 73 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, smooth jazz sax, upbeat dance drums, crowd noise, clapping beat, cheerful pop choir, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

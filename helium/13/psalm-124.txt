@@ -8,7 +8,7 @@ SUB-VIBE
 Broken-Snare Flood Escape | 96 BPM | E Dorian | Driving plucked lyre, jubilant agile reed pipe, snappy frame drum, swirling timbrel, high sunny bank above rocky gorge | Dramatic sung what-if, brisk breathless chant, soaring escaped-bird chorus
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 96 BPM, E Dorian, driving plucked kinnor lyre, jubilant agile halil reed pipe, snappy bouncing tof frame drum, swirling bronze timbrel, sunlit mountain-gorge acoustic space, weathered male baritone with tight spirited male choir. Rush of grateful exhilaration above foaming rocky rapids, taut suspense erupting into buoyant airborne release, bright crisp plucked strings, warm reverberant depth. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Lyre, reed pipe and frame drum, ancient Middle Eastern folk escape song, sparse, acoustic, dry field recording, one male baritone, breathless, jubilant, brisk, 96 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, distorted electric guitar, auto-tune, female lead vocal, heavy metal drums, bright synths, polished pop vocals, crowd roar, whistle sounds, abrupt cutoff, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

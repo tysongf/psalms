@@ -8,7 +8,7 @@ SUB-VIBE
 Bridle-and-Breath Vapor Elegy | 55 BPM | G Aeolian | Sparse harp harmonics and lone reed pipe, barely audible finger-brushed frame drum and long drone in a misty silent ash-strewn courtyard | Taut hushed vow, aching sung reflection on brevity, fragile sung plea
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 55 BPM, G Aeolian, sparse high nevel harp harmonics and lonely expressive solo halil reed pipe, barely audible finger-brushed tof frame drum, long hushed low drone, misty ash-strewn silent courtyard acoustics. Restrained weathered male baritone shifting from taut hushed vow to aching sung philosophy on mortal brevity and a fragile sung plea. Stark meditative elegance, wide ghostly air, fragile warmth. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo harp and reed pipe, ancient Middle Eastern folk elegy, sparse, acoustic, dry field recording, one male baritone, fragile, hushed, slow, 55 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright pop synths, loud drums, bombastic brass, rock energy, crowd noise, clapping beat, heavy distortion, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

@@ -8,7 +8,7 @@ SUB-VIBE
 Betrayed-Friend Blessing-to-Amen | 68 BPM | C Ionian | Compassionate solo low reed pipe and delicate lyre in a still lamplit stone house opening into a grand hall | Gentle sung blessing, stung sung betrayal, soaring final double-Amen choir
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 68 BPM, C Ionian, tender compassionate solo low halil reed pipe and delicate plucked kinnor lyre, warm low plucked-string bed, soft brushed tof frame drum, warm stone-hall acoustics expanding into grand reverberant hall. Intimate weathered male baritone shifting from gentle lamenting song to stung sung confession, closing with solemn low male voices in unison. Organic acoustic warmth, slow unhurried phrasing, rich wood resonance. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo low reed pipe and lyre, ancient Middle Eastern folk song, sparse, acoustic, dry field recording, one male baritone, compassionate, stung, walking pace, 68 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, pop falsetto, drum kit, hi-hats, radio compression, crowd noise, abrupt cutoff, cheesy strings, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

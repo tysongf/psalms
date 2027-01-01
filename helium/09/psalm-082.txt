@@ -8,7 +8,7 @@ SUB-VIBE
 Council-of-Judges Stark Rebuke | 63 BPM | C Phrygian | Slow, icy harp harmonics, cavernous low ram's-horn drone, sparse iron-heavy drum hits & dry harp in a limestone cloud-hall | Cold authoritative sung decree, austere unison chant, ringing final cry
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 63 BPM, C Phrygian, slow, icy nevel harp harmonics, cavernous low ram's-horn drone, sparse heavy iron-toned tof frame drum strikes, dry plucked ancient harp, deep weathered male baritone with stark male unison choir, towering limestone courtroom reverb above clouds. Cold austere tension builds from hushed verdict into thunderous final petition. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo harp and ram's-horn drone, ancient Middle Eastern folk judgment chant, sparse, acoustic, dry field recording, one male baritone, cold, austere, slow, 63 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, cheerful brass, bright synths, fade out, fast drums, pop groove, lounge jazz, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

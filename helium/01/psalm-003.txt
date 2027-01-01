@@ -8,7 +8,7 @@ SUB-VIBE
 Dawn Fugitive Shield-Prayer | 68 BPM | A Aeolian | Plucked ancient lyre and mournful reed pipe in a windswept desert ravine at dawn | Hushed intro, sung lament, steadying sung chorus
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 68 BPM, A Aeolian, plucked ancient kinnor lyre, mournful solo halil reed pipe, sparse tof frame drum taps, deep sustained low reed-pipe drone, weathered expressive male baritone, hushed intimate male voices in unison, windswept desert ravine acoustics at first light, anxious fragile hush shifting into steady quiet courage. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo lyre and reed pipe, ancient Middle Eastern folk lament, sparse, acoustic, dry field recording, one male baritone, anxious turning steady, walking pace, 68 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fast rock drums, stadium brass, fade out, crowd noise, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

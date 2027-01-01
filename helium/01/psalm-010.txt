@@ -8,7 +8,7 @@ SUB-VIBE
 Hidden-Face Night Vigil | 66 BPM | C Aeolian | Low reed-pipe drone and austere lyre in a shadowed alley and deserted courtyard | Raw quiet sung indictment, brooding chant, resolute final sung prayer
 
 STYLE PROMPT
-Ancient Israelite sung psalm vigil, 66 BPM, C Aeolian, deep reed-pipe drone, stark austere plucked kinnor lyre, irregular muted tof frame drum pulse, distant weeping low halil reed pipe sigh, weathered raw male baritone, brooding hushed male unison chant, shadowed stone alley and deserted courtyard acoustics, uneasy nocturnal indignation resolving into steadfast hushed faith. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo lyre and low reed-pipe drone, ancient Middle Eastern folk lament, sparse, acoustic, dry field recording, one male baritone, brooding, austere, walking pace, 66 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fast joyful drums, brass fanfare, fade out, crowd noise, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

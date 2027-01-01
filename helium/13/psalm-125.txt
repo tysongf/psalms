@@ -8,7 +8,7 @@ SUB-VIBE
 Ring-of-Mountains Unmoved Peace | 65 BPM | C Mixolydian | Deep sustaining low harps, warm ten-string harp, grounded slow ceremonial drum, calm reed flute, misty limestone plateau | Unhurried steadfast sung core, crisp chanted warning, peaceful benediction close
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 65 BPM, C Mixolydian, deep sustaining low nevel harps, shimmering warm ten-string asor harp, grounded slow ceremonial tof frame drum, calm reed flute, vast misty limestone plateau reverb, weathered male baritone with grounded low male voices in unison. Granite steadfast poise, noble balanced stillness, warm ancient resonance rolling from peak to peak in calm unhurried cadence. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Low harp, reed flute and slow drum, ancient Middle Eastern folk pilgrim song, sparse, acoustic, dry field recording, one male baritone, grounded, peaceful, walking pace, 65 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, frantic percussion, glossy radio mix, brass fanfare, crowd cheering, sudden stop, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

@@ -8,7 +8,7 @@ SUB-VIBE
 Vultures-and-Walls Mourning Cry | 59 BPM | F# Aeolian | Keening solo double reed pipe, bleak low harp, slow funeral processional frame drum, sparse lyre amidst fallen stone walls in pale cold rain | Cracked anguished sung elegy, rhythmic grieving chant, stubborn vow of praise
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 59 BPM, F# Aeolian, keening solo halil double reed pipe, bleak sustained low reed-pipe drone, slow funeral processional tof frame drum, sparse dry kinnor lyre plucks, cold rain-soaked fallen stone wall reverb. Single weathered male baritone moving from cracked anguished sung elegy through raw rhythmic grieving male chant into a stubborn, unyielding vow of praise; sparse, devastating, honest sorrow. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo double reed pipe and frame drum, ancient Middle Eastern folk funeral lament, sparse, acoustic, dry field recording, one male baritone, anguished, bleak, slow, 59 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat major chords, glossy synths, brisk dance tempo, crowd cheering, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

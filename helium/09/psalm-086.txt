@@ -8,7 +8,7 @@ SUB-VIBE
 Undivided-Heart Humble Prayer | 64 BPM | A Aeolian | Close warm solo lyre, delicate low reed pipe, minimal soft frame drum taps & breathing plucked strings in a lamp-lit corner room | Earnest sung confession, heartfelt flowing sung melody, steady bowed-head refrain
 
 STYLE PROMPT
-Ancient Israelite sung psalm prayer, 64 BPM, A Aeolian, close warm solo kinnor lyre, delicate expressive low halil reed pipe, minimal soft tof frame drum taps, gentle breathing plucked strings, weathered intimate male baritone with subtle low male voices in unison, quiet lamp-lit stone corner room with close warm reverb. Plain humility rises tenderly into steady unhurried devotion. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo lyre and low reed pipe, ancient Middle Eastern folk prayer, sparse, acoustic, dry field recording, one male baritone, humble, close, slow, 64 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, fade out, loud orchestral bombast, harsh percussion, fast tempo, stadium crowd, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

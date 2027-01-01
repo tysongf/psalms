@@ -8,7 +8,7 @@ SUB-VIBE
 Broken-Bow Lion's Lair Hymn | 76 BPM | E Dorian | Ringing harp over deep brooding low plucked strings, sparse monumental single drum strikes, ram's horn echo across a silent morning battlefield littered with snapped arrows | Hushed awestruck singing, echoing solemn chant, reverent silent finish
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 76 BPM, E Dorian, clear ringing concert nevel harp over deep brooding low plucked strings, sparse monumental single war-drum strikes, distant muted ram's horn echo, wide cold morning battlefield reverb. Single weathered male baritone moving from hushed awestruck singing through echoing solemn male chant to a reverent silent close; still, radiant, victorious dread hanging over quiet fields after the roar. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo harp and frame drum, ancient Middle Eastern folk hymn, sparse, acoustic, dry field recording, one male baritone, awestruck, solemn, walking pace, 76 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, fast chaotic drums, bright cheerful synths, pop clapping beat, crowd cheering, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

@@ -8,7 +8,7 @@ SUB-VIBE
 Clap-Hands Coronation March | 108 BPM | G Mixolydian | Joyous layered hand-drums, bright frame drum, silver trumpets, plucked lyre on a sun-blazed hilltop terrace | Shouting rhythmic chant call, jubilant belted baritone chorus, roaring communal clap-pulse
 
 STYLE PROMPT
-Ancient Israelite temple music, 108 BPM, G Mixolydian, joyous layered hand-drums, crisp communal handclaps, bright tof frame drum, gleaming silver trumpets, driving plucked kinnor lyre, jubilant plucked strings, sun-blazed hilltop terrace reverb. Energetic weathered male baritone shifting between sung herald calls, rhythmic chant, and full-chested jubilant melody with roaring male crowd choir. Propulsive coronation celebration. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
+Hand drums, handclaps and silver trumpets, ancient Middle Eastern temple coronation march, acoustic, open-air field recording, male baritone answered by men's choir in unison, jubilant, shouting, fast, 108 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, pop falsetto, synth brass, funk bass, drum kit, dark drone, studio clap loops, abrupt cutoff, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies

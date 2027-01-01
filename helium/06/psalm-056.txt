@@ -8,7 +8,7 @@ SUB-VIBE
 Tears-in-a-Bottle Marching Trust | 78 BPM | E Aeolian | Warm driving lyre ostinato, resolute low reed pipe, steady walking frame drum, soft ringing harp, misty border road beneath iron skies | Low anxious sung verses, firm repeated sung chorus, grateful closing vow
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 78 BPM, E Aeolian, warm driving plucked kinnor lyre ostinato, resolute low halil reed pipe melody, steady walking tof frame drum pulse, soft ringing nevel harp arpeggios, weathered male baritone with understated low male voices in unison, misty border-road open stone acoustics beneath low iron skies. Hunted forward momentum turning stubbornly steady, resolute, and quietly luminous toward the close. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Lyre, low reed pipe and frame drum, ancient Middle Eastern folk walking song, sparse, acoustic, dry field recording, one male baritone, anxious, trusting, walking pace, 78 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, arena rock drums, bright brass fanfare, crowd noise, clapping beat, glossy pop mix, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

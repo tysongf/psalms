@@ -8,7 +8,7 @@ SUB-VIBE
 Deep-Waters Drowning Lament | 60 BPM | C Aeolian | Submerged murky low reed-pipe drone, weeping double reed pipe, heavy waterlogged deep frame-drum pulses, brittle low reed pipe scrapes; cold rushing dark cistern walls | Choked sung drowning cries, searing raw curse-chant, battered final sung hope
 
 STYLE PROMPT
-Ancient Israelite sung psalm dark lament, 60 BPM, C Aeolian, submerged murky low reed-pipe drone, weeping raw halil double reed pipe, heavy waterlogged deep tof frame-drum pulses, brittle scraping low halil reed pipe notes, cold dark rushing cistern reverb. Weathered breathless male baritone shifting from choked sung drowning cries into searing raw curse-chant and a battered bruised sung prayer for rescue, unsparing and visceral. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo double reed pipe and low drum, ancient Middle Eastern folk lament, sparse, acoustic, dry field recording, one male baritone, drowning, desperate, slow, 60 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, bright upbeat brass, cheerful major melodies, auto-tune, female lead vocal, polished radio smoothness, sunny synth pads, dance beat, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

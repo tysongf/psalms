@@ -8,7 +8,7 @@ SUB-VIBE
 Plowed-Back Stubborn Defiance | 84 BPM | B Dorian | Gritty raw reed pipe, taut dry lyre, resolute work-song frame drum, low drone, sun-cracked stone field at high noon | Bruised sung remembrance, tough rhythmic endurance chant, cold dry-grass curse close
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 84 BPM, B Dorian, gritty raw halil reed pipe with a rough rasp, taut dry plucked kinnor lyre, resolute steady work-song tof frame drum, heavy low reed-pipe drone, sun-cracked open stone field acoustic space, weathered male baritone with stern stoic male chant choir. Scarred wry stubborn defiance, scorched high-noon grit, stark unvarnished dry reverb, relentless earthy march pulse. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Reed pipe, lyre and frame drum, ancient Middle Eastern folk work song, sparse, acoustic, dry field recording, one male baritone, gritty, stubborn, walking pace, 84 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright cheerful synths, glossy pop vocals, lush romantic strings, soft lullaby tone, crowd chanting, abrupt cutoff, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

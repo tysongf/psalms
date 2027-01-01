@@ -8,7 +8,7 @@ SUB-VIBE
 Serpent-Tongue Vigil Prayer | 78 BPM | F# Phrygian | Taut dry plucked lyre, sharp lyre stabs, uneasy stalking frame drum, deep brooding drone in a rocky ambush pass | Urgent sung plea, three instrumental rest-pauses, upright sung close
 
 STYLE PROMPT
-Ancient Israelite sung psalm vigil prayer, 78 BPM, F# Phrygian, taut dry plucked kinnor lyre and sharp lyre stabs over an uneasy stalking tof frame drum and deep brooding drone. Tense weathered male baritone softly singing urgent survival prayers and fiercely guarded chants inside a rocky desert ambush pass at twilight with tight dry stone echoes. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo lyre and frame drum, ancient Middle Eastern folk vigil prayer, sparse, acoustic, dry field recording, one male baritone, uneasy, taut, walking pace, 78 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, happy uplifting chorus, smooth lounge jazz, crowd noise, cheering, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

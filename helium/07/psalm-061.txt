@@ -8,7 +8,7 @@ SUB-VIBE
 World's-End High-Rock Cry | 63 BPM | G Dorian | Lone soaring lyre, vast low harp harmonics, distant frame drum thunder, delicate harp; sheer seaside cliff at edge of earth | Far-flung longing sung call, resonant wide-sky sung chorus
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 63 BPM, G Dorian, lone soaring kinnor lyre and vast low nevel harp harmonics, delicate ringing harp, distant low tof frame drum swells, windswept coastal cliff reverb. Weathered expressive male baritone rising from raw sung prayer into wide-sky sung melody with soft low male voices in unison, vast, lonely, and fiercely sheltered. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo lyre and harp, ancient Middle Eastern folk song, sparse, acoustic, dry field recording, one male baritone, far-off, longing, slow, 63 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, synth pads, auto-tune, female lead vocal, falsetto belting, cheerful upbeat groove, crowd applause, abrupt DJ cut, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

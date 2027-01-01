@@ -8,7 +8,7 @@ SUB-VIBE
 Miry-Pit New-Song Testimony | 79 BPM | F Ionian | Muddy low drone clearing into bright lyre and plucked strings, slow deep drum rising to brisk steady frame drum in a damp stone pit opening onto broad plaza | Heavy sung recall, triumphant sung chorus, urgent final sung plea
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 79 BPM, F Ionian, muddy low reed-pipe drone clearing into bright golden kinnor lyre and soaring plucked strings, slow heavy drum building to brisk steady tof frame drum, damp stone pit opening onto a sunlit broad plaza. Weathered male baritone shifting from heavy sung recall into a triumphant sung chorus and urgent final plea. Redemption momentum, stone-to-sunlight warmth. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo lyre and frame drum, ancient Middle Eastern folk song, sparse, acoustic, dry field recording, one male baritone, heavy rising to triumphant, walking pace, 79 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, shiny synths, disco percussion, crowd noise, clapping pop beat, abrupt cut, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

@@ -8,7 +8,7 @@ SUB-VIBE
 Sparrow-at-the-Altar Pilgrim Song | 82 BPM | D Ionian | Warm flowing ancient harp, sweet melodic low reed pipe, gentle traveling frame drum & light reed flute on a rain-blessed stone road | Tender yearning sung verses, lively highway chant, radiant joyful refrain
 
 STYLE PROMPT
-Ancient Israelite sung psalm pilgrim song, 82 BPM, D Ionian, warm flowing ancient nevel harp arpeggios, sweet melodic solo low halil reed pipe, gentle traveling tof frame drum, airy reed flute, warm weathered male baritone with glowing male voices in unison, rain-blessed stone valley opening into sunlit courtyard resonance. Homesick tenderness blooms into joyful forward motion and golden radiant praise. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Harp, low reed pipe and frame drum, ancient Middle Eastern folk pilgrim song, sparse, acoustic, dry field recording, one male baritone, sweet, yearning, walking pace, 82 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, fade out, heavy rock drums, sarcastic tone, dissonant harsh noise, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

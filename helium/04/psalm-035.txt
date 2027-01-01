@@ -8,7 +8,7 @@ SUB-VIBE
 Spear-and-Shield Contender's Cry | 93 BPM | A Phrygian | Aggressive low harp and pounding frame drums, sharp lyre plucks and tense ram's horns in an echoing rocky battleground pass | Biting sung indictment, fierce driving chant, vow-of-praise sung ending
 
 STYLE PROMPT
-Raw ancient Israelite sung psalm, 93 BPM, A Phrygian mode, aggressive gritty low nevel harp ostinato, pounding layered tof frame drums, sharp kinnor lyre plucks, tense ram's horns, echoing rocky battleground pass acoustics. Fierce weathered male baritone moving from biting sung indictment to relentless driving unison war chants and a burning vow-of-praise ending. Dangerous betrayed urgency, dry stone resonance. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Low harp, ram's horn and frame drum, ancient Middle Eastern folk war chant, sparse, acoustic, dry field recording, one male baritone, biting, fierce, brisk, 93 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar metal riffs, auto-tune, female lead vocal, bright synths, cheerful brass, polished pop choir, crowd cheering, fade out, lullaby mood, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

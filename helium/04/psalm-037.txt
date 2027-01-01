@@ -8,7 +8,7 @@ SUB-VIBE
 Fret-Not Elder's Fireside Counsel | 64 BPM | D Mixolydian | Warm lyre and mellow low reed pipe, unhurried soft frame drum and gentle wind drone at an evening olive-wood fireside beneath stars | Wise sung elder, repeating chanted refrain, restful dusk close
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 64 BPM, D Mixolydian mode, warm fingerpicked kinnor lyre and mellow deep halil reed pipe, unhurried soft tof frame drum, gentle evening wind drone, open olive-wood fireside acoustics beneath stars. Wise weathered male baritone elder blending warm sung counsel, lyrical singing, and a calm repeating male chant refrain. Seasoned patience, golden ember stillness, unshakeable quiet peace. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo lyre and low reed pipe, ancient Middle Eastern folk fireside song, sparse, acoustic, dry field recording, one male baritone, wise, patient, slow, 64 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, frantic percussion, harsh brass, crowd noise, clapping beat, abrupt cut, dark industrial noise, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

@@ -8,7 +8,7 @@ SUB-VIBE
 Fleeing-Sea Skipping-Hills Ode | 109 BPM | G Phrygian | Galloping wild frame drums, leaping reed flute, fierce plucked strings, sharp plucked sparks, blasting ram's horns over split red sea and shaking limestone hills | Dramatic teasing sung questions, exhilarating leaping chant, thunderous earth-tremble close
 
 STYLE PROMPT
-Wild ancient Israelite sung psalm ode, 109 BPM, G Phrygian, galloping tof frame drums and fierce plucked strings lead, leaping reed flute, sharp plucked string sparks, blasting ram's horns, raw cavernous acoustic space of parted sea walls and shaking limestone hills, single weathered expressive male baritone with feral male chant chorus, kinetic mythic wonder and fierce ecstatic energy. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Frame drums, reed flute and ram's horn, ancient Middle Eastern folk dance chant, sparse, acoustic, dry field recording, one male baritone, galloping, teasing, fast, 109 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, sleepy ambient pad, smooth jazz, sterile quantization, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

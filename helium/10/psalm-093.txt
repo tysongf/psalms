@@ -8,7 +8,7 @@ SUB-VIBE
 Mighty-Breakers Throne Anthem | 94 BPM | D Mixolydian | Crashing oceanic deep frame drums, towering silver trumpets, surging string ostinatos, ringing ten-string harp on a sea-spray headland | Booming stately sung proclamation, thunderous rhythmic chant, soaring granite-firm refrain
 
 STYLE PROMPT
-Raw ancient Israelite sung psalm anthem, 94 BPM, D Mixolydian, crashing oceanic deep tof frame drums, towering silver trumpets, surging string ostinatos, bright ringing ten-string asor harp. Booming weathered male baritone with thunderous low male unison choir, vast sea-spray headland acoustics under storm clouds, granite-firm wild majesty and roaring coastal reverb. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Frame drums, silver trumpet and ten-string harp, ancient Middle Eastern folk hymn, sparse, acoustic, dry field recording, one male baritone, towering, oceanic, brisk, 94 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, synth bass, auto-tune, female lead vocal, delicate lullaby, acoustic coffeehouse, bright pop horns, fade out, crowd cheering, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

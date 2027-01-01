@@ -8,7 +8,7 @@ SUB-VIBE
 Arrow-and-Mountain Firmness | 72 BPM | A Dorian | Ten-string harp, reed pipe, taut lyre pulse, soft low frame drum in a high wind-carved granite outcrop | Measured sung resolve, taut sung taunt, rising skyward chorus
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 72 BPM, A Dorian, resonant ten-string asor harp and halil reed pipe over a taut kinnor lyre pulse and soft low tof frame drum. Spacious cliffside acoustics evoking high wind-carved stone, weathered expressive male baritone with crystalline diction and restrained low male voices in unison, tense stillness expanding into defiant, skyward sung resolve. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Lyre, reed pipe and frame drum, ancient Middle Eastern folk song, sparse, acoustic, dry field recording, one male baritone, resolute, taut, walking pace, 72 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, fast rock drums, fade out, crowd cheering, comedic tone, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

@@ -8,7 +8,7 @@ SUB-VIBE
 Refined-Silver Warning Lament | 70 BPM | B Aeolian | Sparse plucked lyre, dry low reed pipe, metallic sistrum shimmer, slow frame drum in an echoing emptied cedar assembly hall | Sharp sung observation, low unison chant, glowing sung promise
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 70 BPM, B Aeolian, sparse plucked kinnor lyre and dry low halil reed pipe punctuated by subtle metallic sistrum shimmer and slow tof frame drum. Stark echoing cedar-hall acoustics, weathered male baritone moving from close crisp singing into solemn unison male chant and a warm glowing baritone pledge, taut dynamic restraint with crystalline silver-like upper harmonics. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo lyre and low reed pipe, ancient Middle Eastern folk lament, sparse, acoustic, dry field recording, one male baritone, dry, sober, walking pace, 70 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, distorted electric guitar, auto-tune, female lead vocal, bright pop synths, heavy brass bombast, upbeat dance percussion, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

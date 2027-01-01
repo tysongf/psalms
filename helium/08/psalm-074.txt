@@ -8,7 +8,7 @@ SUB-VIBE
 Axe-and-Ashes Temple Elegy | 61 BPM | B Phrygian | Charred hollow low reed-pipe drone, agonized solo reed pipe, distant muffled tolling drum, bleak harp tones inside a blackened roofless sanctuary under gray smoke | Shell-shocked hushed lament, jagged defiant sung memory, fierce low chant plea
 
 STYLE PROMPT
-Ancient Israelite dark sung psalm, 61 BPM, B Phrygian, charred hollow low reed-pipe drone, agonized raw solo halil reed pipe, bleak distant nevel harp plucks, slow muffled tolling funeral drum, vast blackened roofless stone sanctuary echo with drifting wind. Single weathered male baritone moving from shell-shocked hushed lament to jagged sung grief and fierce ancient low male chant plea; stark, visceral, smoked-stone intensity. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo reed pipe and low reed-pipe drone, ancient Middle Eastern folk elegy, sparse, acoustic, dry field recording, one male baritone, charred, desolate, slow, 61 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, uplifting major chords, bright synths, cheerful folk fiddle, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

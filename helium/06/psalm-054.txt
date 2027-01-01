@@ -8,7 +8,7 @@ SUB-VIBE
 Stranger-Arrows Quiet Plea | 74 BPM | B Dorian | Taut solo harp, agile plucked lyre, light stealthy frame drum, low string sustain, dry Judean wilderness rocks at dusk | Urgent hushed plea, crisp sung vow, warm grateful closing cadence
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 74 BPM, B Dorian, taut solo nevel harp, agile plucked kinnor lyre motif, light stealthy tof frame drum pulse, warm low harp sustain, weathered male baritone with subtle low male voices in unison, dry Judean wilderness stone acoustics at dusk with open canyon tail. Tight cornered urgency opening steadily into grounded relief and a warm grateful acoustic close. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Harp, lyre and frame drum, ancient Middle Eastern folk prayer, sparse, acoustic, dry field recording, one male baritone, tense, grateful, walking pace, 74 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, heavy epic brass, bombastic rock drums, crowd noise, clapping beat, artificial shimmer reverb, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

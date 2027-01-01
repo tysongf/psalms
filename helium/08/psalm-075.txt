@@ -8,7 +8,7 @@ SUB-VIBE
 Wine-Cup-of-Justice Proclamation | 78 BPM | G Phrygian | Resonant low ram's-horn drone, sharp plucked lyre, grave ceremonial deep frame-drum strikes, tense reed pipe inside a dim pillared judgment hall at midnight | Calm sung proclamation, booming low-voice oracle chant, proud solemn chorus
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 78 BPM, G Phrygian, resonant low ram's-horn drone, sharp plucked kinnor lyre, tense low halil reed pipe ostinato, grave ceremonial deep tof frame-drum strikes, cavernous pillared midnight judgment hall reverb. Single weathered male baritone shifting from calm sung proclamation to booming low-voice oracle chant and proud solemn chorus joined by deep male unison choir; measured, ominous, poised sovereignty. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Lyre, ram's horn and frame drum, ancient Middle Eastern folk proclamation, sparse, acoustic, dry field recording, one male baritone, grave, sovereign, walking pace, 78 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat synths, cheerful brass fanfare, rapid double-kick metal, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

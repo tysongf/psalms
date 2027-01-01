@@ -8,7 +8,7 @@ SUB-VIBE
 Dry-Land Thirst Nocturne | 65 BPM | A Mixolydian | Intimate dry plucked lyre, warm reed pipe, soft sandy brush percussion, airy reed flute; starlit arid wilderness camp under cool wind | Breathless yearning sung opening, velvety sung night-watch melody
 
 STYLE PROMPT
-Ancient Israelite sung psalm nocturne, 65 BPM, A Mixolydian, intimate dry plucked kinnor lyre, warm glowing halil reed pipe, soft sandy brush percussion, airy reed flute drifting through cool desert night air, wide open canyon reverb. Breathless weathered male baritone moving from parched sung longing into velvety sung melody with quiet low male night-watch voices in unison, tender and incandescent. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo lyre and reed flute, ancient Middle Eastern folk night song, sparse, acoustic, dry field recording, one male baritone, thirsting, tender, walking pace, 65 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, heavy brass blast, loud war drums, auto-tune, female lead vocal, bright synths, cheerful banjo, fade-out loop, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

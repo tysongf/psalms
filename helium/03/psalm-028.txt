@@ -8,7 +8,7 @@ SUB-VIBE
 Silent-Rock Cry Into Shield Song | 75 BPM | C Dorian | Deep harp, austere plucked lyre, slow heavy frame drum shifting to lively frame drum, echoing cliff face under heavy clouds | Desperate sung call, taut chant, radiant joyous sung turn
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 75 BPM, C Dorian, deep nevel harp and austere plucked kinnor lyre lead, slow heavy tof frame drum shifting into a lively frame drum celebration, echoing cliff face acoustics beneath gathering storm clouds. Weathered male baritone breaking from desperate sung call and taut chant into a radiant joyous sung proclamation with warm male voices in unison. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Lyre, harp and frame drum, ancient Middle Eastern folk prayer, sparse, acoustic, dry field recording, one male baritone, desperate turning joyful, walking pace, 75 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, lo-fi hiss, drum machine, crowd noise, clapping pop beat, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

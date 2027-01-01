@@ -8,7 +8,7 @@ SUB-VIBE
 Lead-Me-Out Morning Sequel | 72 BPM | E Dorian | Bright rising reed flute and nimble lyre on a winding hill path toward sunlit stone | Pointed sung plea, echoing refrain from Psalm 42, lifted harp-lit chorus
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 72 BPM, E Dorian, bright rising reed flute and nimble plucked kinnor lyre, light steady tof frame drum, glowing halil reed pipe unison, warm open hillside morning acoustics. Weathered male baritone shifting from urgent sung courtroom plea to radiant lifted song joined by warm low male voices in unison. Crisp dawn air, intimate wooden clarity, gentle forward stride. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo reed flute and lyre, ancient Middle Eastern folk song, sparse, acoustic, dry field recording, one male baritone, pleading, lifting, walking pace, 72 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, pop falsetto, heavy rock drums, grim horror drone, muddy low end, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

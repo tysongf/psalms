@@ -8,7 +8,7 @@ SUB-VIBE
 Sun-Runner Sky & Torah Hymn | 86 BPM | D Ionian | Cascading ten-string harp, soaring plucked strings, crisp frame drum gallop, warm harp on a wide sun-drenched eastern horizon | Luminous wordless chant intro, bright sung verses, crystalline hushed-then-soaring close
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 86 BPM, D Ionian, cascading ten-string asor harp and soaring plucked strings propelled by a crisp tof frame drum gallop and warm shimmering nevel harp. Wide sun-drenched eastern horizon acoustics, weathered radiant male baritone opening with luminous wordless male chant, sweeping into bright expansive melody, and closing in crystalline intimate warmth. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo ten-string harp and frame drum, ancient Middle Eastern folk hymn, sparse, acoustic, dry field recording, one male baritone, radiant, soaring, brisk, 86 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, dark brooding metal, harsh dissonance, retro synths, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

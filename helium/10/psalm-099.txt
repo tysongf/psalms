@@ -8,7 +8,7 @@ SUB-VIBE
 Cherubim-Tremble threefold-holy hymn | 71 BPM | F# Dorian | Deep stone-hall silver trumpets, shimmering plucked strings, lone lyre, monumental slow drum hits in a smoke-filled soaring sanctuary | Solemn reverent sung warning, repeating Holy-Is-He low choir chant, luminous sung close
 
 STYLE PROMPT
-Raw ancient Israelite temple music threefold-holy hymn, 71 BPM, F# Dorian, deep stone-hall silver trumpets, shimmering high plucked strings, lone austere plucked kinnor lyre, monumental slow tof frame drum hits. Solemn weathered male baritone with vast low male choir chanting octaves, smoke-filled soaring inner sanctuary acoustics, enormous stone reverb tail, incandescent awe and hushed trembling holiness. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
+Lyre, silver trumpets and slow drum, ancient Middle Eastern temple holy hymn, acoustic, open-air field recording, male baritone answered by men's choir in unison, solemn, reverent, walking pace, 71 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, bright pop synths, auto-tune, female lead vocal, upbeat dance groove, cheerful whistling, fast snare fills, fade out, crowd noise, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies

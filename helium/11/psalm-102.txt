@@ -8,7 +8,7 @@ SUB-VIBE
 Pelican-in-the-Ruin Fragile Lament | 57 BPM | F# Aeolian | Dry desolate double reed pipe, skeletal low reed pipe, sparse wood-taps yielding to grand warm plucked strings in a crumbled desert tower | Trembling sung grief, fragile chant, majestic sung reversal
 
 STYLE PROMPT
-Ancient Israelite sung psalm lament, 57 BPM, F# Aeolian, dry desolate halil double reed pipe solo, skeletal low halil reed pipe notes, sparse cracking wood-taps, vast acoustic space like a crumbled sunlit tower over open desert, evolving into grand sweeping warm plucked strings and deep subtle tof frame drum swell, weathered trembling male baritone shifting into soaring resolute baritone with distant low male choir drone, raw fragile grief turning timeless and majestic. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo double reed pipe and low reed pipe, ancient Middle Eastern folk lament, sparse, acoustic, dry field recording, one male baritone, desolate, fragile, slow, 57 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat percussion, glossy synths, cheerful brass, heavy metal, crowd noise, clapping, abrupt cut, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

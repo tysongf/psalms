@@ -8,7 +8,7 @@ SUB-VIBE
 Full-Cup Inheritance Song | 71 BPM | F Lydian | Glowing lyre, melodic low reed pipe, soft frame drum groove, sparkling harp flourishes in a lush shaded vineyard terrace | Affectionate sung verses, meditative chant, buoyant joyful refrain
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 71 BPM, F Lydian, glowing warm kinnor lyre and melodic low halil reed pipe riding a soft swaying tof frame drum groove with sparkling nevel harp flourishes. Sun-dappled shaded vineyard terrace acoustics, warm weathered male baritone shifting smoothly between affectionate sung verses, peaceful meditative chant, and a buoyant, quietly radiant chorus backed by soft low male hums. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Lyre, low reed pipe and frame drum, ancient Middle Eastern folk song, sparse, acoustic, dry field recording, one male baritone, warm, content, walking pace, 71 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, dark dissonant metal, harsh brass, fast rock percussion, bright synths, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

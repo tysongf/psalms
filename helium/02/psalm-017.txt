@@ -8,7 +8,7 @@ SUB-VIBE
 Wing-Shadow Night Plea | 63 BPM | A Phrygian | Close reed pipe, delicate lyre, muted heartbeat frame drum, warm low male drone in a quiet stone watchtower at night | Urgent hushed sung prayer, low rhythmic chant, hopeful waking chorus
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 63 BPM, A Phrygian, close halil reed pipe and delicate plucked kinnor lyre over a muted heartbeat tof frame drum and warm low male drone. Quiet stone watchtower acoustics at midnight, weathered intimate male baritone weaving urgent hushed sung prayer with low rhythmic male chant and a tender, hopeful waking chorus steeped in shadowy tension. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo lyre and reed pipe, ancient Middle Eastern folk night prayer, sparse, acoustic, dry field recording, one male baritone, close, urgent, slow, 63 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat synths, triumphant brass fanfare, heavy rock drums, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

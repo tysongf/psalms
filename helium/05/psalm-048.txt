@@ -8,7 +8,7 @@ SUB-VIBE
 Watchtower-of-Zion City Hymn | 85 BPM | E Ionian | Bright ten-string harp, soaring warm silver trumpets, full plucked strings, crisp processional frame drum and ringing harp on sunlit white-stone ramparts | Stately sung marvel, proud rhythmic march chant, circling tower chorus
 
 STYLE PROMPT
-Ancient Israelite temple music, 85 BPM, E Ionian, bright ten-string asor harp, soaring warm silver trumpets, sweeping plucked strings, crisp processional tof frame drum, ringing golden nevel harp, sunlit white-stone rampart acoustics. Stately weathered male baritone blending reverent hymn melody, dramatic rhythmic chant, and calm sung elder melody with proud male choir refrain. Gleaming architectural grandeur, majestic stride. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
+Ten-string harp, silver trumpets and frame drum, ancient Middle Eastern temple city hymn, acoustic, open-air field recording, male baritone answered by men's choir in unison, stately, proud, brisk, 85 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, pop falsetto, synth pads, drum kit, murky dark mix, horror dissonance, cheerful ukulele, crowd chatter, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies

@@ -8,7 +8,7 @@ SUB-VIBE
 Sackcloth-to-Dancing Dedication | 84 BPM | A Ionian | Lively lyre melody, glowing plucked strings, warm syncopated frame drum, ringing harp, bright timbered hall lit by morning sun | Somber hushed sorrow shifting into spirited sung joy and lively refrain
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 84 BPM, A Ionian, lively plucked kinnor lyre melody and glowing plucked strings lead, warm syncopated tof frame drum groove and ringing nevel harp open fifths, bright timbered cedar hall flooded with morning sunlight. Weathered expressive male baritone moving from scarred hushed sorrow into breathless grateful singing, spirited joyful refrain, and warm male choir praise. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo lyre and frame drum, ancient Middle Eastern folk dance song, sparse, acoustic, dry field recording, one male baritone, sorrow turning to joy, walking pace, 84 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, heavy battle metal, dark doom drone, bright synths, drum machine, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

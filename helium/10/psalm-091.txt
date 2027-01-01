@@ -8,7 +8,7 @@ SUB-VIBE
 Shadow-of-Wings Night Fortress | 66 BPM | D Dorian | Warm low reed pipe, soft sweeping harp, heartbeat frame drum, subtle low male drone in a quiet walled shelter | Intimate sung promises, steady warm sung refuge refrain, deep divine-voice close
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 66 BPM, D Dorian, warm resonant low halil reed pipe, soft sweeping nevel harp, steady calm heartbeat tof frame drum, subtle distant low male drone. Weathered male baritone with hushed low male unison drone, stone-walled night shelter acoustics, wide gentle reverb, unhurried protective warmth, rising from intimate stillness to steady fearless conviction. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo harp and low reed pipe, ancient Middle Eastern folk night song, sparse, acoustic, dry field recording, one male baritone, sheltered, steady, walking pace, 66 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, distorted bass, auto-tune, female lead vocal, pop falsetto, bright synths, fast tempo, snare rolls, fade out, crowd noise, clapping beat, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

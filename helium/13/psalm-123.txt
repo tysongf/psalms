@@ -8,7 +8,7 @@ SUB-VIBE
 Watching-Eyes Mercy Humility | 56 BPM | G Aeolian | Delicate high harp harmonics, warm solitary lyre, brushed frame drum, deep sustaining low reed pipe, sunlit stone doorstep | Hushed patient sung gaze, quiet repeating mercy chant, tender fading sung plea
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 56 BPM, G Aeolian, delicate high nevel harp harmonics, warm solitary ancient kinnor lyre, almost-silent brushed tof frame drum, deep sustaining low reed-pipe drone, wide natural stone reverb, weathered male baritone with faint hushed male voices in unison. Intimate quiet tension on a sunlit doorstep as proud footsteps echo past, restrained austere poise, patient ache unfolding into tender stillness. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo harp and low reed pipe, ancient Middle Eastern folk prayer, sparse, acoustic, dry field recording, one male baritone, patient, humble, slow, 56 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, lush orchestral bombast, loud brass, fast drums, bright synths, radio polish, crowd noise, clapping beat, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

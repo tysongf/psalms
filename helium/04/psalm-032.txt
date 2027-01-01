@@ -8,7 +8,7 @@ SUB-VIBE
 Unburied-Bones Forgiveness Song | 70 BPM | C Mixolydian | Dry muted lyre opening into luminous harp and low reed pipe, sparse pulse transforming into gentle rolling frame drum in a quiet desert camp after rain | Low confessional sung weight, three instrumental breaths, buoyant singing joy
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 70 BPM, C Mixolydian mode, dry muted kinnor lyre opening gradually into luminous nevel harp and warm low halil reed pipe, sparse wood pulse transforming into gentle rolling tof frame drum percussion, desert camp after rain acoustics. Weathered male baritone shifting from dry confessional phrasing to buoyant sunlit melody with light male choir echoes. Unburdened organic glow, spacious natural air, warm acoustic resonance. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Lyre, harp and frame drum, ancient Middle Eastern folk song, sparse, acoustic, dry field recording, one male baritone, parched turning relieved, walking pace, 70 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, distorted guitar, auto-tune, female lead vocal, pop falsetto, shiny synths, heavy brass, stadium drums, crowd noise, clapping pop beat, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

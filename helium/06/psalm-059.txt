@@ -8,7 +8,7 @@ SUB-VIBE
 Howling-Wall Night Watch | 82 BPM | F Phrygian | Stalking low lyre bassline, eerie high reed pipe, prowling uneven frame drum breaking into sunrise frame drum, shadowed stone city walls at the middle watch | Low menacing sung imagery, defiant sung chorus, bright morning fortress refrain
 
 STYLE PROMPT
-Raw ancient Israelite sung psalm, 82 BPM, F Phrygian, stalking low kinnor lyre bassline, eerie sliding high halil reed pipe, prowling uneven tof frame drum breaking into bright sunrise frame drum, gritty weathered male baritone with stark low male unison chant, shadowed stone city wall acoustics at the middle watch opening to clear dawn. Menacing tension and sharp mockery erupting into defiant morning praise. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Low lyre, reed pipe and frame drum, ancient Middle Eastern folk night chant, sparse, acoustic, dry field recording, one male baritone, prowling, defiant, walking pace, 82 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, polished Disney strings, cheerful pop vocals, crowd noise, clapping beat, heavy synth bass, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

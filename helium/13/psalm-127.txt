@@ -8,7 +8,7 @@ SUB-VIBE
 Vain-Watchman Quiet-House Lullaby | 64 BPM | G Ionian | Warm lyre, mellow low reed pipe, gentle rocking soft drum, subtle reed flute breath, sunset family courtyard | Humble sung wisdom, tender lullaby sung verses, proud quiver-full warm close
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 64 BPM, G Ionian, warm fingerpicked kinnor lyre, mellow low halil reed pipe, gentle rocking soft tof frame drum, subtle airy reed flute breath, timber-and-stone family courtyard at sunset, weathered male baritone with soft humming male voices in unison. Grounded unbothered twilight peace, affectionate campfire lullaby tenderness, warm wood resonance, gentle natural hall depth. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Solo lyre and low reed pipe, ancient Middle Eastern folk lullaby, sparse, acoustic, dry field recording, one male baritone, gentle, content, slow, 64 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, aggressive percussion, dramatic trailer blasts, crowd chatter, polished radio pop, sharp cutoff, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

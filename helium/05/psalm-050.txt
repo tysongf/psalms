@@ -8,7 +8,7 @@ SUB-VIBE
 Courtroom-of-Fire Summons | 87 BPM | A Phrygian | Piercing shofar horn blasts, stark plucked strings, crackling low deep frame drums, taut dry lyre inside a vast sun-blind desert courtroom canyon | Booming prophetic sung decree, severe rhythmic chant, burning final warning
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 87 BPM, A Phrygian, piercing ancient shofar horn blasts, stark jagged plucked strings, crackling deep tof frame-drum thunder, taut dry kinnor lyre, vast sun-blind desert courtroom canyon reverb. Booming weathered male baritone shifting from commanding prophetic sung decree to severe rhythmic chant and burning final warning with austere low male unison hits. Dramatic juridical tension, blazing dry air. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Shofar, frame drum and lyre, ancient Middle Eastern folk prophetic chant, sparse, acoustic, dry field recording, one male baritone, severe, burning, brisk, 87 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, cheerful brass, pop falsetto, ambient fluff, club reverb, dance beat, crowd applause, glossy trailer synths, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies

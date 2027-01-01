@@ -8,7 +8,7 @@ SUB-VIBE
 Generations-of-Fire History Ballad | 80 BPM | D Dorian | Lyrical ten-string harp, lyre, lush changing plucked strings, shifting nomadic frame drum, solemn ram's horn calls echoing inside a great evening assembly hall | Master balladeer sung chronicle, recurring covenant chant, regal shepherd close
 
 STYLE PROMPT
-Ancient Israelite sung psalm, 80 BPM, D Dorian, ten-string asor harp, plucked kinnor lyre, shifting nomadic tof frame drums, evolving plucked strings, solemn ram's horn calls, grand evening timber hall reverb. Single weathered male baritone shifting across sung chronicle, bardic melody, low male covenant chant, and warm regal close; sweeping, sorrowful, merciful epic ballad. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
+Ten-string harp, lyre and frame drum, ancient Middle Eastern folk story ballad, sparse, acoustic, dry field recording, one male baritone, commanding, vivid, walking pace, 80 BPM
 
 EXCLUDE STYLES
 spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat synths, cheerful tavern jig, screaming metal vocals, crowd chatter, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
