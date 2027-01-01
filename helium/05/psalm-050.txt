@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Courtroom-of-Fire Summons | 87 BPM | A Harmonic Minor | piercing shofar horn blasts, stark bowed strings, crackling low kettle thunder, taut dry oud inside a vast sun-blind desert courtroom canyon | booming prophetic sung decree, severe rhythmic chant, burning final warning
+Courtroom-of-Fire Summons | 87 BPM | A Phrygian | Piercing shofar horn blasts, stark plucked strings, crackling low deep frame drums, taut dry lyre inside a vast sun-blind desert courtroom canyon | Booming prophetic sung decree, severe rhythmic chant, burning final warning
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 87 BPM, A Harmonic Minor, piercing ancient shofar horn blasts, stark jagged bowed strings, crackling kettle-drum thunder, taut dry oud, vast sun-blind desert courtroom canyon reverb. Booming weathered male baritone shifting from commanding prophetic sung decree to severe rhythmic chant and burning final warning with austere low male unison hits. Dramatic juridical tension, blazing dry air. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 87 BPM, A Phrygian, piercing ancient shofar horn blasts, stark jagged plucked strings, crackling deep tof frame-drum thunder, taut dry kinnor lyre, vast sun-blind desert courtroom canyon reverb. Booming weathered male baritone shifting from commanding prophetic sung decree to severe rhythmic chant and burning final warning with austere low male unison hits. Dramatic juridical tension, blazing dry air. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, cheerful brass, pop falsetto, ambient fluff, club reverb, dance beat, crowd applause, glossy trailer synths
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, cheerful brass, pop falsetto, ambient fluff, club reverb, dance beat, crowd applause, glossy trailer synths, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of Asaph.
 - ASV Anchors: 23 verses; Jehovah count 1 (preserved once in exact opening line from v.1: "The Mighty One, God, Jehovah, has spoken"); Selah count 1 (after v. 6); key images preserved—fire devouring and tempest, Zion perfection of beauty, heaven and earth called to court, covenant by sacrifice, cattle on a thousand hills, do I eat bulls' flesh, sacrifice of thanksgiving, calling in trouble, wicked reciting statutes yet siding with thieves/adulterers/slander, "I kept silence so you thought I was like you", fierce warning and closing salvation promise.
 - Suggested Settings: Variety 0 (Off), Style Influence 85%, Weirdness 32%.
-- Vocal & Arrangement Arc: Shofar blast summons heaven and earth to court in thunderous sung decree, halts at Selah before God's own testimony, turns stern and rhythmic questioning hollow sacrifice, boils into scorching prophetic indictment of hypocrites, and seals with thanksgiving and severe warning.
+- Vocal & Arrangement Arc: Shofar blast summons heaven and earth to court in thunderous sung decree, halts at instrumental pause before God's own testimony, turns stern and rhythmic questioning hollow sacrifice, boils into scorching prophetic indictment of hypocrites, and seals with thanksgiving and severe warning.
 
 LYRICS
 [Intro]
-[Piercing shofar horn blasts across a desert canyon; kettle thunder rolls beneath stark A harmonic minor strings]
+[Piercing shofar horn blasts across a desert canyon; deep frame-drum rolls beneath stark A Phrygian plucked strings]
 
-[Verse 1 - Sung, booming prophetic baritone, kettle rumble and taut oud]
+[Verse 1 - Sung, booming prophetic baritone, deep frame-drum rumble and taut lyre]
 The Mighty One, God, Jehovah, has spoken!
 He calls the earth from rising sun to setting red.
 Out of Zion, perfection of beauty, God shines forth!
@@ -31,7 +31,7 @@ Our God comes—he does not keep silence:
 devouring fire runs before his face,
 a raging tempest whirls around his feet!
 
-[Verse 2 - Sung chant, severe baritone with grim male unison, taut strings]
+[Verse 2 - Sung chant, severe baritone with grim male unison, taut plucked strings]
 He summons heaven above and earth below,
 to stand as court while judging his own people:
 "Gather my faithful together before me—
@@ -39,9 +39,9 @@ those who sealed a covenant by sacrifice!"
 The skies declare his burning righteousness,
 for God himself is seated here as Judge.
 
-[Instrumental Interlude - Selah, thunder cuts to desert wind and one dry string harmonic]
+[Instrumental Interlude - no vocals, thunder cuts to desert wind and one dry harp harmonics]
 
-[Verse 3 - Sung, cutting authority, sparse dry oud]
+[Verse 3 - Sung, cutting authority, sparse dry lyre]
 Listen, my people; O Israel, I testify against you:
 I am God, your God—I do not fault your altars,
 nor claim a bull or goat from your stone pens.
@@ -50,13 +50,13 @@ I know every bird perched on the mountain ridge.
 If hungry, I would never ask your hand—
 do I eat bulls' flesh, or drink the blood of goats?
 
-[Chorus - Sung half-chanted, scorching baritone, male choir hits, kettle pulse]
+[Chorus - Sung half-chanted, scorching baritone, male choir hits, deep frame-drum pulse]
 Offer up to God the sacrifice of thanksgiving!
 Pay your vows unbroken to the Most High in the fire!
 Call upon my name inside the day of trouble—
 I will deliver you, and you will honor me!
 
-[Verse 4 - Sung low, turning fierce chant, jagged bowed strings]
+[Verse 4 - Sung low, turning fierce chant, jagged plucked strings]
 To the wicked God speaks hard:
 "Why recite my laws with my covenant on your lips,
 when you despise correction and toss my words behind you?
@@ -65,7 +65,7 @@ your tongue weaves deceit, slandering your own mother's son!
 I kept silent—and you thought I was just like you.
 Now I rebuke you, and lay every deed before your eyes!"
 
-[Bridge - Sung over slamming kettle hit and shofar warning]
+[Bridge - Sung over slamming deep frame-drum hit and shofar warning]
 Consider this right now, you who forget God—
 before I tear you apart with none to rescue!
 
@@ -76,6 +76,6 @@ Whoever walks in thankfulness brings honor to my name—
 to the one who sets his road straight, I show the salvation of God!
 
 [Outro]
-[Final scorching shofar blast echoes across stone wind, ending on one low kettle boom]
+[Final scorching shofar blast echoes across stone wind, ending on one low deep frame-drum boom]
 
 [End]

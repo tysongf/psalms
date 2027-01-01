@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Silent-Rock Cry Into Shield Song | 75 BPM | C Dorian | Deep bowed bass, austere plucked oud, slow heavy frame drum shifting to lively daf, echoing cliff face under heavy clouds | Desperate sung call, taut chant, radiant joyous sung turn
+Silent-Rock Cry Into Shield Song | 75 BPM | C Dorian | Deep harp, austere plucked lyre, slow heavy frame drum shifting to lively frame drum, echoing cliff face under heavy clouds | Desperate sung call, taut chant, radiant joyous sung turn
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 75 BPM, C Dorian, deep bowed contrabass and austere plucked oud lead, slow heavy frame drum shifting into a lively daf celebration, echoing cliff face acoustics beneath gathering storm clouds. Weathered male baritone breaking from desperate sung call and taut minor chant into a radiant joyous sung proclamation with warm male harmonies. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 75 BPM, C Dorian, deep nevel harp and austere plucked kinnor lyre lead, slow heavy tof frame drum shifting into a lively frame drum celebration, echoing cliff face acoustics beneath gathering storm clouds. Weathered male baritone breaking from desperate sung call and taut chant into a radiant joyous sung proclamation with warm male voices in unison. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, lo-fi hiss, drum machine, crowd noise, clapping pop beat, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, lo-fi hiss, drum machine, crowd noise, clapping pop beat, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of David.
 - ASV Anchors: 9 verses; Jehovah count 5 (preserved faithfully); Selah count 0; core imagery preserved (my rock do not be deaf, silent/pit, lifting hands to holy oracle, wicked speaking peace with mischief inside, pay them according to their deeds, break down not build up, blessed be Jehovah, strength and shield, stronghold for his anointed, save/bless/shepherd them forever).
 - Suggested Settings: Variety 0 (Off), Style Influence 76%, Weirdness 29%.
-- Vocal & Arrangement Arc: Starts starkly at a wind-blown cliff face with desperate sung plea over bowed bass and dry oud, tightens into a taut chant against double-faced treachery, cracks open onto a lively daf rhythm for a joyous sung proclamation of shield and strength, closing in a warm shepherd prayer.
+- Vocal & Arrangement Arc: Starts starkly at a wind-blown cliff face with desperate sung plea over low harp and dry lyre, tightens into a taut chant against double-faced treachery, cracks open onto a lively frame drum rhythm for a joyous sung proclamation of shield and strength, closing in a warm shepherd prayer.
 
 LYRICS
 [Intro]
-[Deep bowed contrabass scrapes a brooding cliff-face drone while austere plucked oud strikes slow hollow notes beneath heavy distant thunder-like frame drum]
+[Deep harp scrapes a brooding cliff-face drone while austere plucked lyre strikes slow hollow notes beneath heavy distant thunder-like frame drum]
 
-[Verse 1 - Sung, desperate echoing plea leaning out across stone, bare bass and wind-like silence]
+[Verse 1 - Sung, desperate echoing plea leaning out across stone, bare low harp and wind-like silence]
 To you, O Jehovah, I call aloud
 My Rock — do not turn deaf toward my cry
 If you stay silent over me today
@@ -31,7 +31,7 @@ I will sink down like those who drop into the pit
 Hear the voice of my pleading when I lift my hands
 Reaching straight toward your holy inner room
 
-[Verse 2 - Sung chant, taut severe minor cadence, slow heavy frame drum marking stark warning]
+[Verse 2 - Sung chant, taut severe cadence, slow heavy frame drum marking stark warning]
 Do not drag me off beside the wicked
 Beside the smooth-tongued makers of harm
 Who speak soft peace into a neighbor's ear
@@ -42,15 +42,15 @@ Because they ignore every work of Jehovah
 And shrug off the craft of his hands
 He will tear them down — and never build them up
 
-[Instrumental Turn - Brief breath of silence broken by a bright snap of oud and a sudden lively syncopated daf groove lifting out of shadow]
+[Instrumental Turn - Brief breath of silence broken by a bright snap of lyre and a sudden lively syncopated frame drum groove lifting out of shadow]
 
-[Chorus - Sung, radiant joyful baritone bursting open in relief, warm low male choir rising behind full strings]
+[Chorus - Sung, radiant joyful baritone bursting open in relief, warm low male choir rising behind full plucked strings]
 Blessed be Jehovah — he heard the voice of my cry!
 Jehovah is my strength and my shield
 My heart trusted in him, and help came running
 So my heart leaps up, and with my song I praise him
 
-[Verse 3 - Sung, generous confident stride, bright oud dancing beside lush bowed strings and lively daf]
+[Verse 3 - Sung, generous confident stride, bright lyre dancing beside lush plucked strings and lively frame drum]
 No more cliff silence, no more sliding stone
 The Rock spoke back and put my feet on firm ground
 Jehovah is the strength of his people
@@ -63,7 +63,7 @@ My heart trusted in him, and help came running
 So my heart leaps up, and with my song I praise him
 
 [Outro]
-[Sung softly as a chant, opening into tender open prayer, lively daf slowing to a single steady heartbeat beneath warm strings]
+[Sung softly as a chant, opening into tender open prayer, lively frame drum slowing to a single steady heartbeat beneath warm plucked strings]
 Save your people, O Jehovah, bless your own inheritance
 Be their shepherd across the long ridge
 [Male Choir - Warm Low Drone Unison]

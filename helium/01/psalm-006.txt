@@ -5,37 +5,37 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Ashen Midnight Penitence | 54 BPM | E Phrygian | weeping solo Armenian duduk and sparse bowed cello in a damp subterranean stone vault | trembling sung confession, sighing chant, sudden bright sung release
+Ashen Midnight Penitence | 54 BPM | E Phrygian | Weeping solo lyre and sparse low harp in a damp subterranean stone vault | Trembling sung confession, sighing chant, sudden bright sung release
 
 STYLE PROMPT
-ancient-cinematic orchestral folk lament, 54 BPM, E Phrygian, weeping solo Armenian duduk, sparse raw bowed cello, deep distant kettle breath, fragile quiet harp harmonics, weathered broken male baritone, barely-there sighing male choir drone, damp subterranean stone vault reverb, stark aching fragility unfolding into sudden warm daylight release. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm lament, 54 BPM, E Phrygian, weeping solo kinnor lyre, sparse raw low nevel harp, deep distant tof frame-drum breath, fragile quiet harp harmonics, weathered broken male baritone, barely-there sighing male choir drone, damp subterranean stone vault reverb, stark aching fragility unfolding into sudden warm daylight release. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, upbeat percussion, stadium rock drums, fade out, crowd noise, joyful pop whistle
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, upbeat percussion, stadium rock drums, fade out, crowd noise, joyful pop whistle, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; on stringed instruments, set to the Sheminith. A Psalm of David.
 - ASV Anchors: 10 verses; Jehovah count 8 (ASV=8); Selah none; honors Sheminith (lower eighth/octave) with deep subterranean baritone and cello; preserves withered strength, trembling bones, how long, no remembrance in death/Sheol, bed flooded with tears, eye worn thin with grief, abrupt shift ordering evildoers to depart, Jehovah hears weeping/supplication/prayer, sudden shame of foes.
 - Suggested Settings: Variety 0 (Off), Style Influence 82%, Weirdness 28% (Suno v6.1, haunting breath and dramatic tonal pivot)
-- Vocal & Arrangement Arc: Fragile trembling sung confession over weeping duduk and damp vault echo, descending into weary sighing chant before breaking abruptly into defiant clarity and a warm, tear-washed sung release.
+- Vocal & Arrangement Arc: Fragile trembling sung confession over weeping lyre and damp vault echo, descending into weary sighing chant before breaking abruptly into defiant clarity and a warm, tear-washed sung release.
 
 LYRICS
 [Intro]
-[Instrumental - Lone weeping Armenian duduk trails long aching breath through a damp stone vault, sparse low bowed cello shivers in deep reverb]
+[Instrumental - Lone weeping lyre trails long aching breath through a damp stone vault, sparse low harp shivers in deep reverb]
 
-[Verse 1 - Sung, trembling bruised baritone, near silence except cello drone]
+[Verse 1 - Sung, trembling bruised baritone, near silence except low harp drone]
 Jehovah, do not rebuke me in your anger.
 Do not strike me while your fury burns hot.
 Have mercy on me, Jehovah—I am withered down to bone.
 Heal me, Jehovah; my very bones are shaking.
 My soul is torn loose with terror.
 
-[Chorus - Sung, aching raw sighing baritone with faint low male moan harmony, sparse harp harmonic]
+[Chorus - Sung, aching raw sighing baritone with faint low male voices in unison, sparse harp harmonic]
 How long, Jehovah, until you return?
 Turn back to me and rescue my soul;
 Save me for the sake of your faithful love.
 
-[Verse 2 - Sung, faint hollow hush, duduk drops to a bleak low register]
+[Verse 2 - Sung, faint hollow hush, lyre drops to a bleak low register]
 For in death no mouth remembers your name.
 Down in the silence of Sheol, who can lift you thanks?
 I am worn raw with groaning.
@@ -44,9 +44,9 @@ Drench my couch in bitter tears.
 My eye blurs and ages early from grief,
 Wasted away from watching every enemy at the door.
 
-[Instrumental Interlude - Long heavy kettle breath and solitary dying cello note hanging in darkness]
+[Instrumental Interlude - Long heavy deep frame-drum breath and solitary dying low harp note hanging in darkness]
 
-[Bridge - Sung low, turning fierce and clear, cold air breaks, crisp upright cello chord]
+[Bridge - Sung low, turning fierce and clear, cold air breaks, crisp upright low harp open fifth]
 Step back from me—leave my house,
 Every single worker of evil.
 Stop your whispering beside my bed:
@@ -59,12 +59,12 @@ Jehovah receives my prayer—
 No night can lock me out of his mercy.
 
 [Outro]
-[Chanted-Sung - Low calm certainty fading into vaulted stone, duduk returning warm and softened]
+[Chanted-Sung - Low calm certainty fading into vaulted stone, lyre returning warm and softened]
 Let every enemy tremble and be put to shame.
 Watch them stumble back, turned around in a single breath,
 Put to shame in the sudden light of morning.
 Jehovah has heard my prayer.
 
-[Instrumental Fade - Gentle harp harmonic glowing bright beside a hushed resolving duduk line]
+[Instrumental Fade - Gentle harp harmonic glowing bright beside a hushed resolving lyre line]
 
 [End]

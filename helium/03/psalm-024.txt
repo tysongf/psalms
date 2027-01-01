@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Ancient-Doors Processional | 94 BPM | D Mixolydian | Ceremonial shofar horn, marching frame drums, full bowed strings, ringing lyre, steep marble temple gates | Solemn processional chant, echoing sung challenge, roaring antiphonal choir
+Ancient-Doors Processional | 94 BPM | D Mixolydian | Ceremonial shofar horn, marching frame drums, full plucked strings, ringing lyre, steep limestone temple gates | Solemn processional chant, echoing sung challenge, roaring antiphonal choir
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 94 BPM, D Mixolydian, ceremonial shofar horn and marching frame drums lead, full bowed strings and ringing lyre chords, steep marble temple gate acoustics with towering stone reverb. Weathered authoritative male baritone leading solemn processional chant and sung challenge answered by a roaring antiphonal deep male choir. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite temple music, 94 BPM, D Mixolydian, ceremonial shofar horn and marching tof frame drums lead, full plucked strings and ringing kinnor lyre open fifths, steep limestone temple gate acoustics with towering stone reverb. Weathered authoritative male baritone leading solemn processional chant and sung challenge answered by a roaring antiphonal deep male choir. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, lo-fi crackle, drum machine, crowd noise, clapping pop beat, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, lo-fi crackle, drum machine, crowd noise, clapping pop beat, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of David.
 - ASV Anchors: 10 verses; Jehovah count 6 (preserved faithfully); Selah at verses 6 and 10; core imagery preserved (earth is Jehovah's and its fullness, founded on seas/floods, who may ascend the hill, clean hands and pure heart, generation seeking Jacob's God, ancient doors/gates lifted up, King of glory, Jehovah mighty in battle, Jehovah of hosts).
 - Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 30%.
-- Vocal & Arrangement Arc: Opens with ceremonial shofar and marching frame drums, climbs through solemn processional chant and sung gatekeeping challenge, holds breath at Selah before exploding into roaring antiphonal choir exchanges at the temple doors, sealing with a second monumental Selah.
+- Vocal & Arrangement Arc: Opens with ceremonial shofar and marching frame drums, climbs through solemn processional chant and sung gatekeeping challenge, holds breath at instrumental pause before exploding into roaring antiphonal choir exchanges at the temple doors, sealing with a second monumental instrumental pause.
 
 LYRICS
 [Intro]
-[Long ceremonial shofar call echoes up steep marble temple steps, slow heavy marching frame drums locking in beneath ringing lyre chords]
+[Long ceremonial shofar call echoes up steep limestone temple steps, slow heavy marching frame drums locking in beneath ringing lyre open fifths]
 
-[Verse 1 - Sung chant, solemn weighty baritone unison, deep bowed strings and steady marching pulse]
+[Verse 1 - Sung chant, solemn weighty baritone unison, deep plucked strings and steady marching pulse]
 The earth belongs to Jehovah, and everything filling it
 The wide world and every living breath inside it
 He laid its pillars down upon the seas
@@ -40,9 +40,9 @@ And justice from the God who saves
 This is the generation that seeks him
 That searches for your face, O God of Jacob
 
-[Instrumental Interlude - Selah, shofar lingers thin against high stone walls while frame drums gather slow footsteps outside the bronze gates]
+[Instrumental Interlude - no vocals, shofar lingers thin against high stone walls while frame drums gather slow footsteps outside the bronze gates]
 
-[Chorus - Sung and roared antiphonally, baritone calling upward to towering deep male choir, full marching drums and strings]
+[Chorus - Sung and roared antiphonally, baritone calling upward to towering deep male choir, full marching drums and plucked strings]
 Lift up your heads, O you gates!
 Rise wide, you ancient everlasting doors
 And the King of glory will come in
@@ -52,13 +52,13 @@ Who is this King of glory?
 Jehovah strong and mighty!
 Jehovah mighty in battle!
 
-[Verse 3 - Sung chant, relentless rising footfalls, ringing lyre doubled by soaring low strings and brass swells]
+[Verse 3 - Sung chant, relentless rising footfalls, ringing lyre doubled by soaring low plucked strings and silver trumpet swells]
 Strike the bars, open the threshold wide
 Make room upon the hill of Zion
 The earth belongs to the one who built the sea
 Stand back, every gate of bronze and cedar
 
-[Chorus - Sung and roared antiphonally, maximum majestic fullness, shofar blazing through cathedral reverb]
+[Chorus - Sung and roared antiphonally, maximum majestic fullness, shofar blazing through stone-hall reverb]
 Lift up your heads, O you gates!
 Rise wide, you ancient everlasting doors
 And the King of glory will come in
@@ -69,6 +69,6 @@ Jehovah of hosts — he is the King of glory!
 He is the King of glory!
 
 [Outro]
-[Instrumental Interlude - Selah, shofar and ringing lyre hang wide in towering marble reverb, marching frame drums land one final echoing strike and dissolve into stillness]
+[Instrumental Interlude - no vocals, shofar and ringing lyre hang wide in towering limestone reverb, marching frame drums land one final echoing strike and dissolve into stillness]
 
 [End]

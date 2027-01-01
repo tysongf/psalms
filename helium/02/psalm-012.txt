@@ -5,13 +5,13 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Refined-Silver Warning Lament | 70 BPM | B Minor | Sparse plucked lute, dry bowed cello, metallic sistrum shimmer, slow frame drum in an echoing emptied cedar assembly hall | Sharp sung observation, low unison chant, glowing sung promise
+Refined-Silver Warning Lament | 70 BPM | B Aeolian | Sparse plucked lyre, dry low reed pipe, metallic sistrum shimmer, slow frame drum in an echoing emptied cedar assembly hall | Sharp sung observation, low unison chant, glowing sung promise
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 70 BPM, B minor, sparse plucked lute and dry bowed cello punctuated by subtle metallic sistrum shimmer and slow frame drum. Stark echoing cedar-hall acoustics, weathered male baritone moving from close crisp singing into solemn unison male chant and a warm glowing baritone pledge, taut dynamic restraint with crystalline silver-like upper harmonics. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 70 BPM, B Aeolian, sparse plucked kinnor lyre and dry low halil reed pipe punctuated by subtle metallic sistrum shimmer and slow tof frame drum. Stark echoing cedar-hall acoustics, weathered male baritone moving from close crisp singing into solemn unison male chant and a warm glowing baritone pledge, taut dynamic restraint with crystalline silver-like upper harmonics. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, distorted electric guitar, auto-tune, female lead vocal, bright pop synths, heavy brass bombast, upbeat dance percussion, crowd noise, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, distorted electric guitar, auto-tune, female lead vocal, bright pop synths, heavy brass bombast, upbeat dance percussion, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; set to the Sheminith. A Psalm of David.
@@ -21,9 +21,9 @@ OPTIONAL NOTES
 
 LYRICS
 [Intro]
-[Hollow cedar-hall silence, single dry cello bow stroke, sparse plucked lute motif, faint metallic sistrum shimmer]
+[Hollow cedar-hall silence, single dry low reed pipe breath, sparse plucked lyre motif, faint metallic sistrum shimmer]
 
-[Sung - Sharp weathered baritone, close-miked and weary, aching honesty]
+[Sung - Sharp weathered baritone, close and weary, aching honesty]
 Help, Jehovah.
 The faithful have vanished from among us.
 The honest grow rare beneath the sun.
@@ -37,7 +37,7 @@ They boast aloud:
 "By our own speech we win the day;
 Our lips belong to us—who rules over us?"
 
-[Chorus - Glowing steady baritone, deep cello warmth and shimmering sistrum, rising truth]
+[Chorus - Glowing steady baritone, deep reed pipe warmth and shimmering sistrum, rising truth]
 The words of Jehovah are pure silver,
 Fired in a furnace of earth,
 Refined seven times till the dross is gone.
@@ -63,7 +63,7 @@ Every promise keeps its gleam
 When every human vow turns dust.
 
 [Outro]
-[Sung - Quiet watchful baritone, lute drops to single lingering notes, cedar reverb]
+[Sung - Quiet watchful baritone, lyre drops to single lingering notes, cedar reverb]
 Still the wicked prowl on every side
 Whenever vileness wears a crown of honor.
 Yet the furnace burns clean.
@@ -72,6 +72,6 @@ Your word stands unbent.
 [Sung chant - Faint male unison hush echoing away]
 Seven times refined.
 
-[Final dry cello harmonic and metallic sistrum decay]
+[Final dry low reed pipe note and metallic sistrum decay]
 
 [End]

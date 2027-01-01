@@ -5,31 +5,31 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Shining-Face Round-Dance Blessing | 95 BPM | D Major | Lively melodic wooden flute, sparkling lyre, dancing syncopated daf, upbeat bowed viola; open harvest threshing floor at golden hour | Warm benedictory sung refrain, joyful spinning folk-chant verses
+Shining-Face Round-Dance Blessing | 95 BPM | D Ionian | Lively melodic lyre, sparkling harp, dancing syncopated frame drum; open harvest threshing floor at golden hour | Warm benedictory sung refrain, joyful spinning folk-chant verses
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk round-dance, 95 BPM, D Major, lively melodic wooden flute, sparkling plucked lyre, dancing syncopated daf frame drum, upbeat warm bowed viola, golden-hour open threshing-floor natural reverb. Warm weathered male baritone shifting between radiant benedictory sung refrains and joyful circular folk-chant verses with welcoming low male choir echoes, communal and sunlit. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm round-dance, 95 BPM, D Ionian, lively melodic kinnor lyre, sparkling nevel harp, dancing syncopated tof frame drum, golden-hour open threshing-floor natural reverb. Warm weathered male baritone shifting between radiant benedictory sung refrains and joyful circular folk-chant verses with welcoming low male choir echoes, communal and sunlit. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, dark horror drone, auto-tune, female lead vocal, sluggish funeral pace, heavy distortion, synth arpeggios, arena rock drums
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, dark horror drone, auto-tune, female lead vocal, sluggish funeral pace, heavy distortion, synth arpeggios, arena rock drums, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; on stringed instruments. A Psalm, a song.
 - ASV Anchors: 7 verses; Elohistic ASV psalm (0 occurrences of Jehovah — preserves "God" and "O God" faithfully); Selah at v. 1 and v. 4; imagery: priestly face-shining benediction, way known across earth, repeating call "Let the peoples praise you, O God", nations glad because of just judgment, harvest yielded, all ends of earth revering God.
 - Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 20%
-- Vocal & Arrangement Arc: Warm golden benediction pauses on two rhythmic Selah breaths, spinning into joyful circular folk-chant verses and antiphonal male-choir refrains across the harvest floor before settling in glowing peace.
+- Vocal & Arrangement Arc: Warm golden benediction pauses on two rhythmic instrumental breaths, spinning into joyful circular folk-chant verses and antiphonal male-choir refrains across the harvest floor before settling in glowing peace.
 
 LYRICS
 [Intro]
-[Sparkling lyre arpeggios dance in bright golden D Major, upbeat wooden flute spins a lilting circular motif as syncopated daf steps onto the threshing floor]
+[Sparkling lyre arpeggios dance in bright golden D Ionian, upbeat harp spins a lilting circular motif as syncopated frame drum steps onto the threshing floor]
 
-[Verse 1 - Sung warmly, benedictory weathered baritone, glowing open light over lyre and viola]
+[Verse 1 - Sung warmly, benedictory weathered baritone, glowing open light over lyre and harp]
 May God show us mercy and pour out his blessing;
 May he turn his bright face to shine down upon us—
 
-[Instrumental Interlude - Selah, dancing daf drops out for one golden beat, flute trill floats in evening sun]
+[Instrumental Interlude - no vocals, dancing frame drum drops out for one golden beat, harp trill floats in evening sun]
 
-[Verse 2 - Chanted lightly, joyful rhythmic baritone, daf and viola spinning back in]
+[Verse 2 - Chanted lightly, joyful rhythmic baritone, frame drum and lyre spinning back in]
 So your way is known clear across the whole earth,
 Your saving strength carried to every nation!
 Every valley, every harbor, every camp beneath the sun
@@ -42,28 +42,28 @@ Let all the peoples praise you!
 Every voice, every tongue—let them praise you!
 Let the nations break out laughing and sing!
 
-[Verse 3 - Chanted with spinning folk bounce, lively wooden flute weaving around warm viola]
+[Verse 3 - Chanted with spinning folk bounce, lively harp weaving around warm lyre]
 For you judge the peoples with straight, even scales,
 And guide every nation across the wide earth.
 No crooked crown stands where you lay down your line;
 The whole world breathes easy under righteous hands.
 
-[Instrumental Interlude - Selah, lyre rings bright in sunlit dust before the circle leaps back in]
+[Instrumental Interlude - no vocals, lyre rings bright in sunlit dust before the circle leaps back in]
 
-[Chorus - Sung, soaring radiant baritone and full low male choir, clapping daf pulse driving joy]
+[Chorus - Sung, soaring radiant baritone and full low male choir, clapping frame drum pulse driving joy]
 Let the peoples praise you, O God!
 Let all the peoples praise you!
 [Male Choir - Sung, Echo]
 Every voice, every tongue—let them praise you!
 Let the nations break out laughing and sing!
 
-[Bridge - Sung warmly, slowing half a shade into golden gratitude, viola holding lush fifths]
+[Bridge - Sung warmly, slowing half a shade into golden gratitude, lyre holding lush fifths]
 The earth has lifted up her full harvest!
 Golden grain piled high across the stone floor!
 God—our very own God—will bless us still.
 
 [Outro]
-[Sung softly, circular flute and sparkling lyre spiral together while male choir hums warm D Major drone]
+[Sung softly, circular harp and sparkling lyre spiral together while male choir hums warm D Ionian drone]
 God will bless us—
 And every distant corner of the earth
 Will stand in trembling awe of him.

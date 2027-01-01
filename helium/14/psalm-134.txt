@@ -5,30 +5,30 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Night-Shift Temple Benediction | 59 BPM | G Dorian | Flickering delicate lyre, deep nocturnal cello drone, soft muffled pulse, distant echoing bell in a torchlit midnight temple court | Hushed priestly sung call, slow antiphonal watch chant, warm closing blessing
+Night-Shift Temple Benediction | 59 BPM | G Dorian | Flickering delicate lyre, deep nocturnal low reed-pipe drone, soft muffled pulse, distant echoing small bronze cymbal in a torchlit midnight temple court | Hushed priestly sung call, slow antiphonal watch chant, warm closing blessing
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk nocturnal benediction, 59 BPM, G Dorian, flickering delicate lyre and deep nocturnal cello drone touched by a very soft muffled pulse and distant echoing stone bell. Weathered calm male baritone in antiphonal hush with low male night-watch choir, echoing gently inside a torchlit quiet temple court under midnight stars. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite temple music nocturnal benediction, 59 BPM, G Dorian, flickering delicate kinnor lyre and deep nocturnal low reed-pipe drone touched by a very soft muffled pulse and distant echoing small bronze cymbals. Weathered calm male baritone in antiphonal hush with low male night-watch choir, echoing gently inside a torchlit quiet temple court under midnight stars. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, heavy percussion, brass blasts, electric guitar, auto-tune, female lead vocal, bright synths, fast tempo, pop chorus, crowd noise, cheering, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, heavy percussion, brass blasts, electric guitar, auto-tune, female lead vocal, bright synths, fast tempo, pop chorus, crowd noise, cheering, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Song of Ascents.
 - ASV Anchors: 3 verses; Jehovah x5; Selah: none; preserves night-watch servants standing in the house of Jehovah, lifting hands toward the sanctuary, and the closing blessing out of Zion from the Maker of heaven and earth.
-- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 20% (maintain torchlit nocturnal stillness and echoing bell spacing).
-- Vocal & Arrangement Arc: Begins with a distant bell and flickering lyre over night drone, moves from a hushed priestly sung call into slow antiphonal male watchman chants, lifts gently into a sung sanctuary chorus, and returns a final warm priestly blessing from Zion.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 20% (maintain torchlit nocturnal stillness and echoing small bronze cymbals spacing).
+- Vocal & Arrangement Arc: Begins with a distant small bronze cymbal and flickering lyre over night drone, moves from a hushed priestly sung call into slow antiphonal male watchman chants, lifts gently into a sung sanctuary chorus, and returns a final warm priestly blessing from Zion.
 
 LYRICS
 [Intro]
-[A distant stone bell tolls once at midnight; delicate lyre flickers over nocturnal cello drone]
+[A distant small bronze cymbal tolls once at midnight; delicate lyre flickers over nocturnal low reed-pipe drone]
 
 [Sung - Hushed priestly baritone, calm night courtyard voice]
 Behold, bless Jehovah,
 all you servants of Jehovah,
 who stand by night inside the house of Jehovah.
 
-[Sung chant - Slow antiphonal male unison, muffled pulse and cello drone]
+[Sung chant - Slow antiphonal male unison, muffled pulse and low reed-pipe drone]
 Keep the altar ember breathing in the cold stone hours.
 [Male Choir - Sung, Echo]
 Bless Jehovah in the quiet watch.
@@ -39,7 +39,7 @@ open palms beneath the turning stars—
 no crowd left watching, only faithful hands—
 and bless Jehovah.
 
-[Chorus - Echoing baritone, soft low male choir, distant bell]
+[Chorus - Echoing baritone, soft low male choir, distant small bronze cymbal]
 Lift up your hands in the house of night,
 and bless Jehovah while the world lies still.
 May Jehovah bless you out of Zion,
@@ -60,6 +60,6 @@ Jehovah bless you out of Zion—
 Maker of heaven and earth.
 
 [Outro]
-[Flickering lyre and distant bell dissolve gently into midnight cello silence]
+[Flickering lyre and distant small bronze cymbal dissolve gently into midnight low reed pipe silence]
 
 [End]

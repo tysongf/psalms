@@ -5,23 +5,23 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Dust-and-Thousand-Years Mosaic | 58 BPM | E Aeolian | Deep cathedral contrabass drone, weathered solo cello, slow geological timpani roll & stark ancient lyre on a granite ridge | Solemn aged sung meditation, glacial monk-like chant, tender morning sung plea
+Dust-and-Thousand-Years Mosaic | 58 BPM | E Aeolian | Deep stone-hall low reed-pipe drone, weathered solo low reed pipe, slow geological deep frame-drum roll & stark ancient lyre on a granite ridge | Solemn aged sung meditation, glacial priestly chant, tender morning sung plea
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk meditation, 58 BPM, E Aeolian, deep cathedral contrabass drone, weathered expressive solo cello, slow geological muffled timpani roll, stark ancient plucked lyre, aged resonant male baritone with glacial low monk-like male choir, wind-carved granite mountain ridge older than memory. Elemental mortality unfolds solemnly from towering stone awe into tender morning prayer. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm meditation, 58 BPM, E Aeolian, deep stone-hall low reed-pipe drone, weathered expressive solo low halil reed pipe, slow geological muffled deep tof frame-drum roll, stark ancient plucked kinnor lyre, aged resonant male baritone with glacial low priestly male choir, wind-carved granite mountain ridge older than memory. Elemental mortality unfolds solemnly from towering stone awe into tender morning prayer. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, fade out, upbeat groove, pop percussion, brassy triumph, glossy production
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, fade out, upbeat groove, pop percussion, brassy triumph, glossy production, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Prayer of Moses the man of God.
 - ASV Anchors: 17 verses; Jehovah=1 (preserved faithfully in Bridge); Selah=0; core imagery: dwelling place across all generations, before mountains were born / everlasting to everlasting, turning mortals back to dust, thousand years like yesterday's night-watch, swept away like a flood / morning grass cut down by evening, consumed in anger / secret sins in light of your face, years ending like a sigh, seventy or eighty winters of labor and sorrow flying away, "teach us to number our days," "return, O Jehovah — how long?", morning mercy, matching afflicted days with gladness, "establish the work of our hands."
 - Suggested Settings: Variety 0 (Off), Style Influence 82%, Weirdness 28%
-- Vocal & Arrangement Arc: Solemn aged sung meditation of Moses' granite ridge settles into a glacial monk-like unison chant on fleeting mortality, pivots gently at the numbered-days chorus, rises through a fragile sung plea naming Jehovah, and seals with steady prayerful warmth.
+- Vocal & Arrangement Arc: Solemn aged sung meditation of Moses' granite ridge settles into a glacial priestly unison chant on fleeting mortality, pivots gently at the numbered-days chorus, rises through a fragile sung plea naming Jehovah, and seals with steady prayerful warmth.
 
 LYRICS
 [Intro]
-[High wind sweeps across a granite ridge older than human memory; a deep cathedral contrabass drone and slow geological timpani roll rise beneath a single stark ancient lyre note]
+[High wind sweeps across a granite ridge older than human memory; a deep stone-hall low reed-pipe drone and slow geological deep frame-drum roll rise beneath a single stark ancient lyre note]
 
 [Sung - Solemn aged baritone, Moses' weathered quiet voice across vast open stone]
 A prayer of Moses, the man of God
@@ -31,7 +31,7 @@ Before the mountains rose out of the deep
 Before you shaped the earth and the wide world
 From everlasting to everlasting, you are God
 
-[Verse 1 - Sung chant, glacial monk-like male unison over contrabass drone and spare lyre plucks]
+[Verse 1 - Sung chant, glacial priestly male unison over low reed-pipe drone and spare lyre plucks]
 You turn mortal flesh back down to dust
 Saying, Return, you children of humanity
 For a thousand years inside your sight
@@ -40,17 +40,17 @@ Like a single watch kept through the dark
 You sweep them off as with a sudden flood
 They are a passing sleep
 
-[Verse 2 - Sung darkly, weathered trembling cello cradling each brief image]
+[Verse 2 - Sung darkly, weathered trembling low reed pipe cradling each brief image]
 At morning they spring green like grass
 In dawn light lifting up their blades
-By evening they are scythed down flat
+By evening they are cut down flat
 Dry and withered on the stone
 We wear away inside your burning anger
 Our secret sins stand naked in your light
 All our days drop past beneath your frown
 We finish out our years just like a sigh
 
-[Verse 3 - Sung, stark quiet reckoning, slow timpani barely trembling beneath]
+[Verse 3 - Sung, stark quiet reckoning, slow deep frame drums barely trembling beneath]
 Our numbered years are seventy at most
 Or eighty when the bone holds strong
 Yet even all their pride is toil and grief
@@ -58,7 +58,7 @@ It breaks away swiftly, and we fly off
 Who grasps the full weight of your anger
 Or fears you as your fierce wrath calls for
 
-[Chorus - Sung, hushed reverent baritone joined by deep warm male choir, cello opening wide across E Aeolian sky]
+[Chorus - Sung, hushed reverent baritone joined by deep warm male choir, low reed pipe opening wide across E Aeolian sky]
 Teach us to number our fleeting days
 So we may gather a heart of wisdom
 Hold the dust steady beneath our breath
@@ -72,14 +72,14 @@ So we may sing and be glad all our days
 Give us joy in measure with the days you struck us
 And the long winters where we looked on grief
 
-[Chorus - Deeper luminous baritone and weathered male choir, gentle rising cello warmth]
+[Chorus - Deeper luminous baritone and weathered male choir, gentle rising low reed pipe warmth]
 Teach us to number our fleeting days
 So we may gather a heart of wisdom
 Let your deep work stand plain to your servants
 And your shining weight rest on their children
 
 [Outro]
-[Sung softly as a chant, turning to simple melody as wind calms over bare lyre and resting contrabass drone]
+[Sung softly as a chant, turning to simple melody as wind calms over bare lyre and resting low reed-pipe drone]
 Let the favor of the Lord our God rest upon us
 Establish the work of our hands
 Yes, establish the work of our hands

@@ -5,23 +5,23 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Four-Rescues Mariner-and-Desert Epic | 86 BPM | E Dorian | Shifting leads: dry oud, cave cello, gale strings & harbor harp with evolving desert-to-ocean frame drums & deep horns | Dramatic lyrical verses, iconic fourfold soaring refrain
+Four-Rescues Mariner-and-Desert Epic | 86 BPM | E Dorian | Shifting leads: dry lyre, cave low reed pipe, gale plucked strings & harbor harp with evolving desert-to-ocean frame drums & deep ram's horns | Dramatic lyrical verses, iconic fourfold soaring refrain
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk epic, 86 BPM, E Dorian, shifting leads moving from dry desert oud to cave cello, surging gale strings with deep horns, and serene glowing harbor harp, evolving frame drums across desert waste, stone prison, raging sea, and quiet bay, weathered male baritone with soaring male choir on recurring anthemic refrains, vast elemental contrast. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm epic, 86 BPM, E Dorian, shifting leads moving from dry desert kinnor lyre to cave low halil reed pipe, surging gale plucked strings with deep ram's horns, and serene glowing harbor nevel harp, evolving tof frame drums across desert waste, stone prison, raging sea, and quiet bay, weathered male baritone with soaring male choir on recurring anthemic refrains, vast elemental contrast. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, harsh metal shrieks, cheerful pop synths, cartoon pirate shanty, crowd noise, clapping beat, abrupt cut
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, harsh metal shrieks, cheerful pop synths, cartoon pirate shanty, crowd noise, clapping beat, abrupt cut, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None.
 - ASV Anchors: 43 verses (epic single-track distillation); Jehovah count: 12 (preserved faithfully); Selah: none; core imagery: gathered from east/west/north/south, four classic rescues (desert wanderers, iron prisoners behind bronze gates, afflicted fools healed by the sent Word, storm-tossed mariners reeling like drunks brought to their desired haven), rivers turned to salt desert and wasteland to springs, princes wandering trackless dust while the needy rise, iconic fourfold refrain kept verbatim in modern English.
 - Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 40% to let each of the four elemental rescues carry its own sonic color.
-- Vocal & Arrangement Arc: Launches with a joyful sung summons, alternates vivid elemental balladry (desert oud, prison cello, sickbed hush, ocean tempest) with four soaring male-choir refrains, and lands in serene wise reflection by the quiet harbor.
+- Vocal & Arrangement Arc: Launches with a joyful sung summons, alternates vivid elemental balladry (desert lyre, prison low reed pipe, sickbed hush, ocean tempest) with four soaring male-choir refrains, and lands in serene wise reflection by the quiet harbor.
 
 LYRICS
 [Intro]
-[Warm wide E Dorian drone rises like dawn over open water, faint distant horn echoes across dry wind, plucked oud sets a quiet beckoning pulse]
+[Warm wide E Dorian drone rises like dawn over open water, faint distant ram's horn echoes across dry wind, plucked lyre sets a quiet beckoning pulse]
 
 [Sung - Warm inviting baritone, singer lifting his cup to the gathered circle]
 Give thanks to Jehovah, for he is good;
@@ -29,20 +29,20 @@ his steadfast love lasts forever.
 Let the rescued tell the story —
 gathered from east, from west, from north, and from south.
 
-[Verse 1 - Sung over dry lonely desert oud and sandy sparse frame drum, parched wandering cadence]
+[Verse 1 - Sung over dry lonely desert lyre and sandy sparse frame drum, parched wandering cadence]
 They wandered the wilderness where no road held a name,
 searching for a walled town and finding only dust.
 Hungry and parched, their souls thinned out inside them —
 then they cried to Jehovah in their trouble,
 and he walked them straight to a city where life could stay.
 
-[Chorus 1 - Sung, rising soaring baritone joined by full warm male choir, bright horn lift]
+[Chorus 1 - Sung, rising soaring baritone joined by full warm male choir, bright ram's horn lift]
 Oh, that people would praise Jehovah for his steadfast love,
 and for his wondrous works to the children of men!
 He fills the longing soul to the brim,
 and feeds the hungry heart with what is good.
 
-[Verse 2 - Chanted low over resonant cave cello and metallic muted drum hits, stark stone dungeon reverb]
+[Verse 2 - Chanted low over resonant cave low reed pipe and metallic muted drum hits, stark stone dungeon reverb]
 Others sat tangled in shadow and death's cold smoke,
 wrists chained in misery and iron —
 because they scorned the counsel of the Most High.
@@ -56,7 +56,7 @@ and for his wondrous works to the children of men!
 He shattered the gates of bronze,
 and broke the iron bars clean apart!
 
-[Verse 3 - Sung dropping to hushed fragile sung plea, weary slow cello and faint heartbeat pulse]
+[Verse 3 - Sung dropping to hushed fragile sung plea, weary slow low reed pipe and faint heartbeat pulse]
 Fools bent double beneath the weight of their own wrong
 turned sick at the very sight of bread,
 drifting down to the hinges of death's door.
@@ -64,23 +64,23 @@ Then they cried to Jehovah in their trouble —
 he sent out his word and healed them whole,
 pulling their breath back from the edge of the pit.
 
-[Chorus 3 - Sung, warm healing swell, tender strings wrapping baritone and soft male choir]
+[Chorus 3 - Sung, warm healing swell, tender plucked strings wrapping baritone and soft male choir]
 Oh, that people would praise Jehovah for his steadfast love,
 and for his wondrous works to the children of men!
 Bring your sacrifice of thanks,
 and shout out his works in song!
 
-[Verse 4 - Sung urgent and wild, surging gale strings, pounding tempest drums, blasting deep horns]
+[Verse 4 - Sung urgent and wild, surging gale plucked strings, pounding tempest drums, blasting deep ram's horns]
 Some went down to the ocean in creaking wooden ships,
 trading across the deep waters —
 there they watched Jehovah command the howling gale!
 Waves threw them sky-high, then dropped them down to the abyss;
 their courage melted like wax inside their chest.
 They staggered across tilted decks like drunks,
-every chart useless, at their wits' end —
+every skill useless, at their wits' end —
 then they cried to Jehovah in their trouble!
 He whispered the storm into silence,
-the furious rollers laid flat like glass,
+the furious rollers laid flat like oil,
 and they wept with relief at the quiet —
 guided safe into their desired haven!
 
@@ -98,7 +98,7 @@ He pours contempt on arrogant princes, leaving them lost in dust,
 yet raises the needy high and makes their families multiply like flocks.
 
 [Outro]
-[Harbor harp shimmers gently in calm E Dorian stillness, low strings hold warm horizon chord]
+[Harbor harp shimmers gently in calm E Dorian stillness, low plucked strings hold warm horizon open fifth]
 [Sung - Quiet knowing weathered baritone, soft breath]
 Whoever is wise will watch these things closely —
 and ponder the steadfast love of Jehovah.

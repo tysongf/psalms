@@ -5,35 +5,35 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Mighty-Breakers Throne Anthem | 94 BPM | D Mixolydian | Crashing oceanic kettle drums, towering brass horns, surging bowed string ostinatos, ringing dulcimer on a sea-spray headland | Booming stately sung proclamation, thunderous rhythmic chant, soaring granite-firm refrain
+Mighty-Breakers Throne Anthem | 94 BPM | D Mixolydian | Crashing oceanic deep frame drums, towering silver trumpets, surging string ostinatos, ringing ten-string harp on a sea-spray headland | Booming stately sung proclamation, thunderous rhythmic chant, soaring granite-firm refrain
 
 STYLE PROMPT
-Raw ancient-cinematic orchestral folk anthem, 94 BPM, D Mixolydian, crashing oceanic kettle drums, towering low brass horns, surging bowed string ostinatos, bright ringing hammered dulcimer. Booming weathered male baritone with thunderous low male unison choir, vast sea-spray headland acoustics under storm clouds, granite-firm wild majesty and roaring coastal reverb. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Raw ancient Israelite sung psalm anthem, 94 BPM, D Mixolydian, crashing oceanic deep tof frame drums, towering silver trumpets, surging string ostinatos, bright ringing ten-string asor harp. Booming weathered male baritone with thunderous low male unison choir, vast sea-spray headland acoustics under storm clouds, granite-firm wild majesty and roaring coastal reverb. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, synth bass, auto-tune, female lead vocal, delicate lullaby, acoustic coffeehouse, bright pop horns, fade out, crowd cheering
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, synth bass, auto-tune, female lead vocal, delicate lullaby, acoustic coffeehouse, bright pop horns, fade out, crowd cheering, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 5 verses (expanded into lush elemental anthem); Jehovah count: 5 (ASV vv. 1 [x2], 3, 4, 5); Selah: None (0); core imagery: robed in majesty, girded with strength, unmoved world, throne established of old from everlasting, floods lifting up voice and waves, mighty breakers of the sea, Jehovah mighty on high, sure testimonies, holiness adorns your house forever
 - Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 38%
-- Vocal & Arrangement Arc: Stately horn-struck sung proclamation yields to booming sung verses, thunderous antiphonal wave-chanting, and an unshakeable Mixolydian chorus tapering into reverent sanctuary stillness.
+- Vocal & Arrangement Arc: Stately silver trumpet-struck sung proclamation yields to booming sung verses, thunderous antiphonal wave-chanting, and an unshakeable Mixolydian chorus tapering into reverent sanctuary stillness.
 
 LYRICS
 [Intro]
-[Instrumental - Kettle drums swell like surf on cliffs, D Mixolydian brass horns sound, dulcimer rings]
+[Instrumental - deep frame drums swell like surf on cliffs, D Mixolydian silver trumpets sound, ten-string harp rings]
 
 [Sung - Booming baritone, granite-firm over rolling drums]
 Jehovah reigns!
 Before the tides learned their edge, he stood above the storm.
 
-[Chorus - Soaring baritone and thunderous male choir, kettle drums and strings]
+[Chorus - Soaring baritone and thunderous male choir, deep frame drums and plucked strings]
 Jehovah reigns, robed in blinding majesty,
 girded with strength above the roaring sea!
 The world stands locked—it cannot shake or bend;
 your throne holds fast from ages without end.
 
-[Verse 1 - Stately baritone, Mixolydian brass and dulcimer pulses]
+[Verse 1 - Stately baritone, Mixolydian silver trumpets and ten-string harp pulses]
 Before the first stone settled on the deep,
 your throne was forged in everlasting height;
 you stand unchanged through every mortal night.
@@ -42,35 +42,35 @@ you stand unchanged through every mortal night.
 The floods have lifted up, O Jehovah!
 [Male Choir - Sung, Echo]
 The floods lift up!
-[Sung chant - Rising louder with surging strings]
+[Sung chant - Rising louder with surging plucked strings]
 The floods have lifted up their thundered voice!
 [Male Choir - Sung, Echo]
 Their voice rolls in!
 [Sung chant - Towering climax]
 The floods lift up their pounding, foaming waves!
 
-[Instrumental Interlude - Wild string ostinatos clash with oceanic kettle drums and brass horns]
+[Instrumental Interlude - Wild string ostinatos clash with oceanic deep frame drums and silver trumpets]
 
-[Verse 2 - Commanding baritone rising over receding surf and dulcimer]
+[Verse 2 - Commanding baritone rising over receding surf and ten-string harp]
 Loud are the voices of the many waters,
 fierce are the breakers grinding shelf and stone—
 yet higher still, above the salt-white thunder,
 Jehovah stands almighty on his throne!
 
-[Chorus - Monumental baritone and low male choir, full brass and drums]
+[Chorus - Monumental baritone and low male choir, full silver trumpets and drums]
 Jehovah reigns, robed in blinding majesty,
 girded with strength above the roaring sea!
 The world stands locked—it cannot shake or bend;
 your throne holds fast from ages without end.
 
-[Sung chant - Reverent bare male unison, low horn drone and slow dulcimer chimes]
+[Sung chant - Reverent bare male unison, low ram's-silver trumpet drone and slow ten-string harp small bronze cymbals]
 Your testimonies stand unshaken, sure;
 holiness adorns your house, O Jehovah—
 [Male Choir - Sung, Echo]
 Forevermore... forevermore.
 
 [Outro]
-[Sung - Deep calm baritone over sustained horn fifth and decaying surf drum]
+[Sung - Deep calm baritone over sustained silver trumpet fifth and decaying surf drum]
 Mighty on high... unmoved forevermore.
 
 [End]

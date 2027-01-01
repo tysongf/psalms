@@ -5,23 +5,23 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Clap-Hands Coronation March | 108 BPM | G Mixolydian | joyous layered hand-drums, bright daf/tambour, brass horns, plucked oud on a sun-blazed hilltop terrace | shouting rhythmic chant call, jubilant belted baritone chorus, roaring communal clap-pulse
+Clap-Hands Coronation March | 108 BPM | G Mixolydian | Joyous layered hand-drums, bright frame drum, silver trumpets, plucked lyre on a sun-blazed hilltop terrace | Shouting rhythmic chant call, jubilant belted baritone chorus, roaring communal clap-pulse
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 108 BPM, G Mixolydian, joyous layered hand-drums, crisp communal handclaps, bright daf and tambour, gleaming ancient brass horns, driving plucked oud, jubilant bowed strings, sun-blazed hilltop terrace reverb. Energetic weathered male baritone shifting between sung herald calls, rhythmic chant, and full-chested jubilant melody with roaring male crowd choir. Propulsive coronation celebration. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite temple music, 108 BPM, G Mixolydian, joyous layered hand-drums, crisp communal handclaps, bright tof frame drum, gleaming silver trumpets, driving plucked kinnor lyre, jubilant plucked strings, sun-blazed hilltop terrace reverb. Energetic weathered male baritone shifting between sung herald calls, rhythmic chant, and full-chested jubilant melody with roaring male crowd choir. Propulsive coronation celebration. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, pop falsetto, synth brass, funk bass, drum kit, dark drone, studio clap loops, abrupt cutoff
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, pop falsetto, synth brass, funk bass, drum kit, dark drone, studio clap loops, abrupt cutoff, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of the sons of Korah.
 - ASV Anchors: 9 verses; Jehovah count 2 (preserved 2 times—vv. 2, 5); Selah count 1 (after v. 4); key images preserved—clap hands all peoples, shout of triumph, Jehovah Most High awesome King over all earth, subdues nations, inheritance/glory of Jacob, God goes up with a shout and Jehovah with trumpet sound, repeated "sing praises", holy throne, princes gathered as people of the God of Abraham, shields of the earth belong to God.
 - Suggested Settings: Variety 0 (Off), Style Influence 82%, Weirdness 24%.
-- Vocal & Arrangement Arc: Explosive call-and-response clap chant over driving daf and oud locks into a roaring coronation chorus, pauses at Selah for a crisp sung herald cue and brass breath, then climbs with trumpet blasts into ecstatic hilltop unity.
+- Vocal & Arrangement Arc: Explosive call-and-response clap chant over driving frame drum and lyre locks into a roaring coronation chorus, pauses at instrumental pause for a crisp sung herald cue and silver trumpets breath, then climbs with trumpet blasts into ecstatic hilltop unity.
 
 LYRICS
 [Intro]
-[Sharp rhythmic handclaps ignite over joyous daf, bright tambour, and driving G Mixolydian oud; ancient brass horns flash sunlight across an open stone terrace]
+[Sharp rhythmic handclaps ignite over joyous frame drum, bright timbrel, and driving G Mixolydian lyre; silver trumpets flash sunlight across an open stone terrace]
 
 [Verse 1 - Chanted call, jubilant commanding baritone over thunderous handclaps and layered frame drums]
 Clap your hands together, every people on the earth!
@@ -34,7 +34,7 @@ the great King crowned above the whole wide world!
 He bends the proudest nations flat beneath our marching feet,
 he chooses out our portion, the pride of Jacob whom he loved!
 
-[Instrumental Interlude - Selah, clapping halts on one crisp ring; bright oud shimmer and distant brass hold wide across sunlit hilltop air]
+[Instrumental Interlude - no vocals, clapping halts on one crisp ring; bright lyre shimmer and distant silver trumpets hold wide across sunlit hilltop air]
 
 [Sung - Commanding herald baritone, ringing out clear across bare hilltop air before the trumpet strikes]
 Lift your eyes to the summit—the King ascends!
@@ -45,32 +45,32 @@ Jehovah climbs his throne to the roaring trumpet blast!
 Sing praises to our God—let the valley ring back!
 Sing praises to our King—lift the song with understanding!
 
-[Chorus - Sung full-chested baritone, roaring male crowd choir, hammering claps, daf, bright horns, jubilant strings]
+[Chorus - Sung full-chested baritone, roaring male crowd choir, hammering claps, frame drum, bright silver trumpets, jubilant plucked strings]
 Clap your hands, for God is King of all the earth!
 Reigning over nations on his throne of blinding white!
 Lift the trumpet high, let every voice ignite—
 God is greatly exalted in the blaze of morning light!
 
-[Bridge - Chanted building steadily over tighter accelerating hand-drums and plucked oud]
+[Bridge - Chanted building steadily over tighter accelerating hand-drums and plucked lyre]
 Sing praise! Sing praise! Every tribe beneath the sun!
 Sing praise! Sing praise! To the Holy, Sovereign One!
 From the western shore to the desert hills of sand,
 every crown is lying open in his hand.
 
-[Verse 3 - Sung stately and triumphant, horns broaden wide over steady jubilant march]
+[Verse 3 - Sung stately and triumphant, silver trumpets broaden wide over steady jubilant march]
 The princes of the peoples now gather as one host,
 joined to be the people of the God of Abraham;
 for every shield that guards the earth belongs to God alone—
 he stands supreme, exalted high above them all!
 
-[Chorus - Sung booming joyous baritone, massive male chorus and echoing brass]
+[Chorus - Sung booming joyous baritone, massive male chorus and echoing silver trumpets]
 Clap your hands, for God is King of all the earth!
 Reigning over nations on his throne of blinding white!
 Lift the trumpet high, let every voice ignite—
 God is greatly exalted in the blaze of morning light!
 
 [Outro]
-[Horn fanfare climbs a bright G Mixolydian cadence over accelerating claps and daf, ending together on one sharp ringing brass chord and joyful hand-drum hit]
+[Silver trumpet fanfare climbs a bright G Mixolydian cadence over accelerating claps and frame drum, ending together on one sharp ringing silver trumpet open fifth and joyful hand-drum hit]
 [Male Choir - Sung, Unified shout fading across the terrace]
 Greatly exalted!
 

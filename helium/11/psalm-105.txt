@@ -5,13 +5,13 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Wonders-of-Egypt Covenant Saga | 92 BPM | G Dorian | Traveling rhythmic oud, bright hammered dulcimer, layered strings, steady caravan frame drum & occasional horn blast along desert trail | Vivid bardic lyricism, crisp recurring praise-chant refrain
+Wonders-of-Egypt Covenant Saga | 92 BPM | G Dorian | Traveling rhythmic lyre, bright ten-string harp, layered plucked strings, steady caravan frame drum & occasional ram's horn blast along desert trail | Vivid bardic lyricism, crisp recurring praise-chant refrain
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk saga, 92 BPM, G Dorian, driving traveling oud, bright hammered dulcimer, layered sweeping strings, steady caravan frame drum, occasional bronze horn blast, sun-scorched desert trail acoustics from Nile reeds to Canaan rock, weathered male baritone bard with crisp rhythmic male choir chant refrains, propulsive adventurous lyrical momentum. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm saga, 92 BPM, G Dorian, driving traveling kinnor lyre, bright ten-string asor harp, layered sweeping plucked strings, steady caravan tof frame drum, occasional ram's horn blast, sun-scorched desert trail acoustics from Nile reeds to Canaan rock, weathered male baritone bard with crisp rhythmic male choir chant refrains, propulsive adventurous lyrical momentum. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, sluggish ballad tempo, harsh scream vocals, glossy modern synths, crowd noise, clapping beat, abrupt cut
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, sluggish ballad tempo, harsh scream vocals, glossy modern synths, crowd noise, clapping beat, abrupt cut, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None.
@@ -21,19 +21,19 @@ OPTIONAL NOTES
 
 LYRICS
 [Intro]
-[Rhythmic traveling oud strikes a brisk G Dorian groove, hammered dulcimer sparkles overhead, steady caravan frame drum kicks into a road-worn gallop, distant bronze horn swells once across desert air]
+[Rhythmic traveling lyre strikes a brisk G Dorian groove, ten-string harp sparkles overhead, steady caravan frame drum kicks into a road-worn gallop, distant ram's horn swells once across desert air]
 
-[Chorus - Chanted with bright rhythmic drive, weathered baritone leading crisp male unison over driving oud and frame drum]
+[Chorus - Chanted with bright rhythmic drive, weathered baritone leading crisp male unison over driving lyre and frame drum]
 Give thanks to Jehovah, call aloud his name!
 Tell every nation the wonders he has done!
 He kept his oath for a thousand generations —
 seek Jehovah and his strength forevermore!
 
-[Sung - Vivid ballad cadence, leaning forward by the campfire, oud ticking softly beneath]
+[Sung - Vivid ballad cadence, leaning forward by the campfire, lyre ticking softly beneath]
 Remember, children of Abraham, chosen seed of Jacob —
 he is Jehovah our God; his verdict reaches every border.
 
-[Verse 1 - Sung, warm bardic stride, dulcimer and layered strings traveling forward]
+[Verse 1 - Sung, warm bardic stride, ten-string harp and layered plucked strings traveling forward]
 He swore a covenant to Abraham, bound by oath to Isaac,
 carved it down to Jacob, to Israel forever:
 To you I give Canaan, your measured share of earth.
@@ -42,7 +42,7 @@ roaming from kingdom to kingdom, strangers without walls —
 yet he shielded them from every sword, rebuking kings:
 Never touch my anointed ones, do my prophets no harm!
 
-[Verse 2 - Sung dropping into darker dramatic tone, cello tightening under steady muffled drum]
+[Verse 2 - Sung dropping into darker dramatic tone, low reed pipe tightening under steady muffled drum]
 Then he summoned famine and snapped the staff of bread.
 Ahead of them he sent a man — Joseph, sold as a slave.
 Iron bit his ankles, cold chains gripped his neck
@@ -52,13 +52,13 @@ to bind stubborn princes and school the elders in wisdom.
 So Israel crossed into Egypt, Jacob camped in the land of Ham;
 their numbers roared like river reeds until Egypt learned to hate them.
 
-[Chorus - Sung chant, sharp energetic male choir answering baritone over surging oud and bronze horn accent]
+[Chorus - Sung chant, sharp energetic male choir answering baritone over surging lyre and ram's horn accent]
 Give thanks to Jehovah, call aloud his name!
 Tell every nation the wonders he has done!
 He kept his oath for a thousand generations —
 seek Jehovah and his strength forevermore!
 
-[Verse 3 - Chanted fast and vivid, percussive plague cadence, pounding frame drum and slashing strings]
+[Verse 3 - Chanted fast and vivid, percussive plague cadence, pounding frame drum and slashing plucked strings]
 He sent Moses his servant, and Aaron whom he chose.
 They planted signs inside the land of Ham:
 thick darkness poured across noon — none defied his word!
@@ -70,14 +70,14 @@ splitting fig-trees and vineyards to blackened sticks;
 locusts rolled without number, stripping every green leaf bare —
 then midnight struck the firstborn, the pride of Egypt's strength!
 
-[Bridge - Sung lifting suddenly into bright golden dawn, dulcimer ringing wide, strings sweeping skyward]
+[Bridge - Sung lifting suddenly into bright golden dawn, ten-string harp ringing wide, plucked strings sweeping skyward]
 Out walked Israel loaded down with silver and gold,
 not one weak knee stumbling across all the tribes!
 Egypt watched them go with relief — terror sat heavy on their roof.
 He spread a cloud wide overhead for shade by day,
-and lifted a pillar of fire to lantern the desert night.
+and lifted a pillar of fire to light the desert night.
 
-[Verse 4 - Sung, soaring bardic joy, full caravan groove with bright horn accents and warm male choir swell]
+[Verse 4 - Sung, soaring bardic joy, full caravan groove with bright ram's horn accents and warm male choir swell]
 They asked for food — he blew in quails from the dusk,
 and rained heaven's bread until their hunger went quiet.
 He cracked the desert rock open, and water burst free,
@@ -89,11 +89,11 @@ his chosen ones lifting a blazing song —
 and handed them nations and orchards to keep his laws!
 
 [Outro]
-[Chorus - Full radiant baritone and triumphant male choir over galloping oud, shimmering dulcimer, and ringing bronze horn]
+[Chorus - Full radiant baritone and triumphant male choir over galloping lyre, shimmering ten-string harp, and ringing ram's horn]
 Give thanks to Jehovah, call aloud his name!
 Tell every nation the wonders he has done!
 He kept his oath for a thousand generations —
-[Sung - Smiling breathless bardic finish as drum and oud ring out once]
+[Sung - Smiling breathless bardic finish as drum and lyre ring out once]
 Praise Jehovah!
 
 [End]

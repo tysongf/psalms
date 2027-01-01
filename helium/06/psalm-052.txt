@@ -5,30 +5,30 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Green-Olive-Tree Indictment | 77 BPM | C Phrygian | Razor-sharp dry oud, tense bowed viola, snapping rim-drum pulse shifting to warm harp bed, dark cedar hall opening into sunlit olive orchard | Venomous sung rebuke, cold chant, serene flourishing sung closing
+Green-Olive-Tree Indictment | 77 BPM | C Phrygian | Razor-sharp dry lyre, tense reed pipe, snapping rim-drum pulse shifting to warm harp bed, dark cedar hall opening into sunlit olive orchard | Venomous sung rebuke, cold chant, serene flourishing sung closing
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 77 BPM, C Phrygian, razor-sharp dry plucked oud, tense bowed solo viola, crisp snapping rim-drum pulse opening into warm sunlit Celtic harp bed, weathered male baritone with tight low male unison chant responses, dark cedar hall acoustics expanding into open olive orchard air. Incisive rhythmic tension melting gradually into spacious rooted warmth and golden acoustic resonance. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 77 BPM, C Phrygian, razor-sharp dry plucked kinnor lyre, tense solo halil reed pipe, crisp snapping rim-drum pulse opening into warm sunlit nevel harp bed, weathered male baritone with tight low male unison chant responses, dark cedar hall acoustics expanding into open olive orchard air. Incisive rhythmic tension melting gradually into spacious rooted warmth and golden acoustic resonance. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, glossy ballad piano, frantic rock drums, crowd noise, clapping beat, stadium reverb wash, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, glossy ballad piano, frantic rock drums, crowd noise, clapping beat, stadium reverb wash, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. Maschil of David; when Doeg the Edomite came and told Saul, and said unto him, David is come to the house of Abimelech.
 - ASV Anchors: 9 verses; Jehovah count 0 (Elohistic psalm — faithfully uses God and retains the ASV's God-centered language); Selah count 2 (placed after v.3 and v.5); preserves Doeg's betrayal at the house of Abimelech, sharp razor tongue, devouring words, uprooted from the tent/land of the living, righteous laughing at wealth-as-fortress, green olive tree in the house of God, and waiting in hope before the saints.
 - Suggested Settings: Variety 0 (Off), Style Influence 74%, Weirdness 34%.
-- Vocal & Arrangement Arc: Opens with venomous, close-sung courtroom scorn over biting dry oud and rim snaps, turns icy in chanted judgment across two Selah rests, then blossoms into serene sung baritone warmth surrounded by harp in the final refrain.
+- Vocal & Arrangement Arc: Opens with venomous, close-sung courtroom scorn over biting dry lyre and rim snaps, turns icy in chanted judgment across two instrumental rests, then blossoms into serene sung baritone warmth surrounded by harp in the final refrain.
 
 LYRICS
 [Intro]
-[Sharp dry oud strike on C Phrygian tone, taut bowed viola drone, single crisp rim-drum tap in a dark cedar hall]
+[Sharp dry lyre strike on C Phrygian tone, taut low reed-pipe drone, single crisp rim-drum tap in a dark cedar hall]
 
-[Sung - Venomous quiet scorn, close-miked baritone cutting straight through silence]
+[Sung - Venomous quiet scorn, close baritone cutting straight through silence]
 So you ran to the king with a secret from the priest's own house,
 Doeg — blade tucked under your tongue.
 Look at you, swelling your chest over ruin.
 
-[Verse 1 - Sung into biting melodic cadence, dry oud slashing like steel, rim drum ticking]
+[Verse 1 - Sung into biting melodic cadence, dry lyre slashing like bronze, rim drum ticking]
 Why do you boast in your mischief,
 O mighty man?
 The steadfast kindness of God
@@ -40,7 +40,7 @@ working deceit with a steady grin.
 You love evil more than good,
 and a lie more than an honest word.
 
-[Instrumental Interlude - Selah, oud note cuts dead like a blade sheathed, bowed viola holds a cold C Phrygian edge, deep breath in cedar silence]
+[Instrumental Interlude - no vocals, lyre note cuts dead like a blade sheathed, reed pipe holds a cold C Phrygian edge, deep breath in cedar silence]
 
 [Verse 2 - Sung chant, cold accusing baritone over tight low male unison drone, tense rim snaps]
 You love every word that swallows a house,
@@ -52,9 +52,9 @@ drag you howling from your tent,
 rip you by the roots
 out of the land of the living.
 
-[Instrumental Interlude - Selah, low drum strike snaps and rolls off into stillness, tense viola drops away as distant air warms]
+[Instrumental Interlude - no vocals, low drum strike snaps and rolls off into stillness, tense reed pipe drops away as distant air warms]
 
-[Verse 3 - Sung, grim steady baritone, dry irony hardening into cool resolve, low oud steady underneath]
+[Verse 3 - Sung, grim steady baritone, dry irony hardening into cool resolve, low lyre steady underneath]
 The righteous will watch the dust settle,
 tremble first, then laugh over the wreck:
 Look at the mighty man —
@@ -64,7 +64,7 @@ and grew strong on the harm he fed.
 
 [Bridge - Arrangement shifts dramatically, warm resonant harp ripples enter, sunlight pouring through cedar beams]
 
-[Chorus - Sung, serene flourishing baritone, warm open timbre, rich harp and softened viola glowing]
+[Chorus - Sung, serene flourishing baritone, warm open timbre, rich harp and softened reed pipe glowing]
 I stand like a green olive tree
 planted deep inside the house of God;
 I trust his steadfast kindness
@@ -80,7 +80,7 @@ for your name is good —
 standing unshaken
 among your faithful ones.
 
-[Chorus - Sung, fuller luminous baritone joined by warm low male harmonies, soaring yet rooted]
+[Chorus - Sung, fuller luminous baritone joined by warm low male voices in unison, soaring yet rooted]
 I stand like a green olive tree
 planted deep inside the house of God;
 I trust his steadfast kindness

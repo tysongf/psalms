@@ -5,31 +5,31 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Sea-and-Peaks Warning Call | 90 BPM | A Mixolydian | Bright calling horn, driving joyful daf, lively lyre and strings dropping to bare drone on a sun-struck desert ridge | Rousing communal sung invitation, crisp chant, sudden chilling sung desert warning
+Sea-and-Peaks Warning Call | 90 BPM | A Mixolydian | Bright calling silver trumpet, driving joyful frame drum, lively lyre and plucked strings dropping to bare drone on a sun-struck desert ridge | Rousing communal sung invitation, crisp chant, sudden chilling sung desert warning
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 90 BPM, A Mixolydian, bright calling brass horn, driving joyful daf frame drum, lively plucked lyre and sweeping strings abruptly collapsing into a stark bare cello drone. Weathered male baritone with rousing communal male choir, high sun-struck desert ridge acoustics, exuberant outdoor ascent abruptly chilled by solemn dry-valley echo. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite temple music, 90 BPM, A Mixolydian, bright calling silver trumpets, driving joyful tof frame drum, lively plucked kinnor lyre and sweeping plucked strings abruptly collapsing into a stark bare low reed-pipe drone. Weathered male baritone with rousing communal male choir, high sun-struck desert ridge acoustics, exuberant outdoor ascent abruptly chilled by solemn dry-valley echo. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, synth arpeggios, auto-tune, female lead vocal, smooth jazz, steady unchanged club groove, bright pop snare, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, synth arpeggios, auto-tune, female lead vocal, smooth jazz, steady unchanged club groove, bright pop snare, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 11 verses; Jehovah count: 3 (ASV vv. 1, 3, 6); Selah: None (0); core imagery: sing joyfully to rock of salvation, great King above all gods, deep places of earth and mountain heights, sea and dry land formed by hands, worship/bow/kneel, people of his pasture/sheep of his hand, "Today, oh that you would hear his voice!", Meribah and Massah, forty years grieved, sworn not to enter rest
 - Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 38%
-- Vocal & Arrangement Arc: Bright horn-called ascent and joyous communal choruses drop abruptly at the midpoint into a dry-valley drone, crisp chant, and stark sung wilderness warning straight from God's voice.
+- Vocal & Arrangement Arc: Bright silver trumpet-called ascent and joyous communal choruses drop abruptly at the midpoint into a dry-valley drone, crisp chant, and stark sung wilderness warning straight from God's voice.
 
 LYRICS
 [Intro]
-[Instrumental - Bright solo calling horn echoes across a sun-struck desert ridge in A Mixolydian, lively plucked lyre and driving joyful daf break open beneath soaring strings]
+[Instrumental - Bright solo calling silver trumpet echoes across a sun-struck desert ridge in A Mixolydian, lively plucked lyre and driving joyful frame drum break open beneath soaring plucked strings]
 
-[Chorus - Rousing exuberant baritone joined by wide communal male choir, driving daf and bright strings]
+[Chorus - Rousing exuberant baritone joined by wide communal male choir, driving frame drum and bright plucked strings]
 Come, let us sing to Jehovah together,
 raise a fierce shout to the Rock of our saving!
 Walk to his presence with songs of thanksgiving,
 thunder him praise on the crest of the morning!
 
-[Verse 1 - Bright soaring baritone, buoyant ridge-top energy, lively lyre weaving through horns]
+[Verse 1 - Bright soaring baritone, buoyant ridge-top energy, lively lyre weaving through silver trumpets]
 Jehovah is a mighty God beyond all claim,
 a King exalted over every rival name.
 Down in his hand lie the deep vaults of earth;
@@ -41,13 +41,13 @@ His hands shaped dry land where our sandals tread!
 Come, bow low—kneel before Jehovah our Maker,
 shepherd of souls, our faithful caretaker!
 
-[Verse 2 - Warm reverent baritone, strings broadening wide, daf softening to a dignified heartbeat]
+[Verse 2 - Warm reverent baritone, plucked strings broadening wide, frame drum softening to a dignified heartbeat]
 For he is our God, and we belong to him:
 the people of his pasture, valley-lit or dim.
 Flock of his hand—yet stop beneath the sky!
 A quiet wind just cut across our cry...
 
-[Instrumental Interlude - Sudden dramatic drop: daf, lyre, and bright horn cut out cleanly; only a single cold bare cello drone hums over vast dry desert silence]
+[Instrumental Interlude - Sudden dramatic drop: frame drum, lyre, and bright silver trumpet cut out cleanly; only a single cold bare low reed-pipe drone hums over vast dry desert silence]
 
 [Sung - Sudden chilling close baritone, stark warning carried across dry stone, near silence]
 Today... if only you would hear his voice!
@@ -67,7 +67,7 @@ So I swore in my wrath upon that ridge:
 they will not enter into my rest.
 
 [Outro]
-[Sung - Lone weathered baritone a cappella over one fading cello tone, urgent pleading gentleness]
+[Sung - Lone weathered baritone a cappella over one fading low reed pipe tone, urgent pleading gentleness]
 Today... hear the Rock before the stone goes cold.
 Kneel while the pasture gate still stands ajar.
 

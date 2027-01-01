@@ -5,13 +5,13 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Garment-of-Light Creation Saga | 88 BPM | A Lydian | Sweeping cinematic strings, swirling ney, playful santur, shifting world frame drums & harp across mountains, forests, and sea | Breathtaking sung tapestry, lively chanted creatures stanza, serene close
+Garment-of-Light Creation Saga | 88 BPM | A Lydian | Sweeping plucked strings, swirling reed flute, playful ten-string harp, shifting frame drums & harp across mountains, forests, and sea | Breathtaking sung tapestry, lively chanted creatures stanza, serene close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk creation epic, 88 BPM, A Lydian, sweeping luminous strings, swirling breathy ney flute, sparkling santur, shifting organic frame drums and glowing harp, panoramic outdoor acoustics from mountain springs through cedar forests to open sea, weathered male baritone with vibrant male choir accents, teeming wondrous cosmic dance. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm creation epic, 88 BPM, A Lydian, sweeping luminous plucked strings, swirling breathy reed flute, sparkling ten-string asor harp, shifting organic tof frame drums and glowing nevel harp, panoramic outdoor acoustics from mountain springs through cedar forests to open sea, weathered male baritone with vibrant male choir accents, teeming wondrous cosmic dance. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, industrial noise, metal drums, dark horror drones, plastic synths, crowd noise, clapping, abrupt cut
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, industrial noise, metal drums, dark horror drones, plastic synths, crowd noise, clapping, abrupt cut, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None.
@@ -21,14 +21,14 @@ OPTIONAL NOTES
 
 LYRICS
 [Intro]
-[Sparkling santur cascades open A Lydian light across wide open mountain air, a breathy swirling ney flute rises above glowing harp and sweeping shimmering strings]
+[Sparkling ten-string harp cascades open A Lydian light across wide open mountain air, a breathy swirling reed flute rises above glowing harp and sweeping shimmering plucked strings]
 
-[Sung - Hushed awe, weathered baritone gazing upward, ney echoing softly]
+[Sung - Hushed awe, weathered baritone gazing upward, reed flute echoing softly]
 Bless Jehovah, O my soul.
 Jehovah my God — how vast you are,
 dressed in honor, wrapped in the bright morning.
 
-[Verse 1 - Sung, sweeping wonder, full soaring strings and rolling frame drum lifting into open sky]
+[Verse 1 - Sung, sweeping wonder, full soaring plucked strings and rolling frame drum lifting into open sky]
 You pull on daylight like a linen coat,
 you stretch the heavens out like a woven tent.
 You lay the beams of your house above the waters,
@@ -40,13 +40,13 @@ wrapped once in the flood while waves crowned the peaks —
 at your thunder's shout the waters ran,
 mountains climbed, valleys hollowed, and you locked the shore.
 
-[Chorus - Sung, radiant joyous baritone with wide bright male choir harmonies, santur and strings dancing in A Lydian]
+[Chorus - Sung, radiant joyous baritone with wide bright male voices in unison, ten-string harp and plucked strings dancing in A Lydian]
 How manifold are your works, Jehovah!
 In wisdom you shaped every valley, wing, and wave.
 The earth spills over with the riches of your hand,
 open your palms and all that lives is fed.
 
-[Verse 2 - Chanted with playful rhythmic pulse, lively world-percussion bendir, nimble santur, bright ney trills]
+[Verse 2 - Chanted with playful rhythmic pulse, lively world-percussion frame drum, nimble ten-string harp, bright reed flute trills]
 You break open springs across the canyon floor;
 wild donkeys drink and birds claim the green limbs,
 singing down the corridors of leaf and bark.
@@ -59,7 +59,7 @@ the stork builds high inside the fir-tree boughs;
 wild goats hold the dizzy crags of stone,
 and shy rock badgers find refuge in the cliff.
 
-[Verse 3 - Sung dropping to hushed nocturnal tension, deep contrabass drone, slow pulse, ney turning shadowy]
+[Verse 3 - Sung dropping to hushed nocturnal tension, deep reed-pipe drone, slow pulse, reed flute turning shadowy]
 You set the moon to carve the seasons;
 the sun remembers the hour to go down.
 You spread the dark and night comes alive —
@@ -74,7 +74,7 @@ In wisdom you shaped every valley, wing, and wave.
 The earth spills over with the riches of your hand,
 open your palms and all that lives is fed.
 
-[Bridge - Chanted rising to dramatic sung awe, swirling ocean strings, deep kettle-frame drum rolling like surf]
+[Bridge - Chanted rising to dramatic sung awe, swirling ocean plucked strings, deep frame-drum-frame drum rolling like surf]
 Look out across the great wide sea,
 teeming with shadows small and huge.
 Tall ships slice the salt-white swells —
@@ -84,7 +84,7 @@ hide your face and breath fails back to dust;
 breathe out your Spirit and new life wakes,
 renewing the skin of the whole ground!
 
-[Verse 4 - Sung, noble bright majesty, warm brass hush beneath strings, steady uplifting rhythm]
+[Verse 4 - Sung, noble bright majesty, warm ram's horns hush beneath plucked strings, steady uplifting rhythm]
 Let the glory of Jehovah endure forever;
 let Jehovah take delight in what he made.
 One glance and the earth begins to tremble;
@@ -95,7 +95,7 @@ Let the wicked fade out from the garden of the earth —
 every spoiler gone from under the bright sky.
 
 [Outro]
-[Instruments thin gradually back to playful sparkling santur and lone airy ney flute drifting over quiet water-like harp]
+[Instruments thin gradually back to playful sparkling ten-string harp and lone airy reed flute drifting over quiet water-like harp]
 [Sung - Serene, smiling, reverent weathered baritone]
 May my quiet thought be sweet to him —
 I will rejoice in Jehovah.

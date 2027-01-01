@@ -5,23 +5,23 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Lions'-Den Dawn Awakening | 76 BPM | D Dorian | Low cello cave-drone blooming into soaring lyre and harp, soft muffled pulse exploding into bright morning frame drums, deep echoing limestone cave mouth at dawn | Hushed sheltered prayer, swelling awake-the-dawn sung chorus
+Lions'-Den Dawn Awakening | 76 BPM | D Dorian | Low reed pipe cave-drone blooming into soaring lyre and harp, soft muffled pulse exploding into bright morning frame drums, deep echoing limestone cave mouth at dawn | Hushed sheltered prayer, swelling awake-the-dawn sung chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 76 BPM, D Dorian, deep low cello cave-drone blooming into radiant plucked lyre and sweeping harp arpeggios, soft muffled frame drum bursting into crisp bright morning daf percussion, weathered male baritone backed by swelling warm male choir harmonies, deep echoing limestone cave mouth opening straight into clear dawn sky. Dramatic shadow-to-sunrise crescendo built on warm acoustic shimmer. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 76 BPM, D Dorian, deep halil reed pipe cave-drone blooming into radiant plucked kinnor lyre and sweeping nevel harp arpeggios, soft muffled tof frame drum bursting into crisp bright morning frame drum percussion, weathered male baritone backed by swelling warm male voices in unison, deep echoing limestone cave mouth opening straight into clear dawn sky. Dramatic shadow-to-sunrise crescendo built on warm acoustic shimmer. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, pop brass stabs, electronic risers, crowd noise, clapping beat, compressed loudness war, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, pop brass stabs, electronic risers, crowd noise, clapping beat, compressed loudness war, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; set to Al-tash-heth. A Psalm of David. Michtam; when he fled from Saul, in the cave.
 - ASV Anchors: 11 verses; Jehovah count 0 (Elohistic psalm — faithfully uses O God, God Most High, and Lord); Selah count 2 (placed after v.3 and v.6); preserves hiding in the cave from Saul, shadow of your wings until calamities pass, lions with teeth like spears/arrows and sharp sword tongues, net and pit trapping the hunters themselves, steadfast heart ("my heart is fixed"), waking psaltery and harp at dawn, and exalted above the heavens.
 - Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 32%.
-- Vocal & Arrangement Arc: Begins trapped inside a hushed limestone cave with hushed plea over dark cello drone, pauses dramatically through two Selah breaths, then erupts at v.7–8 as lyre, harp, bright morning frame drums, and male choir summon the sunrise.
+- Vocal & Arrangement Arc: Begins trapped inside a hushed limestone cave with hushed plea over dark low reed-pipe drone, pauses dramatically through two instrumental breaths, then erupts at v.7–8 as lyre, harp, bright morning frame drums, and male choir summon the sunrise.
 
 LYRICS
 [Intro]
-[Deep echoing limestone cave drone on low D cello, faint water drip, muted muffled frame drum pulsing like a hidden heartbeat in darkness]
+[Deep echoing limestone cave drone on low D reed pipe, faint water drip, muted muffled frame drum pulsing like a hidden heartbeat in darkness]
 
 [Sung - Hushed sheltered plea, tight close baritone inside cold cave stone]
 Footsteps outside the cave mouth.
@@ -38,7 +38,7 @@ to the God who finishes everything for me.
 He will reach down out of heaven and pull me free
 while the man who hungers for my life shouts curses.
 
-[Instrumental Interlude - Selah, cave wind sighs low, cello holds unbroken D note, distant lyre plucks one faint gleam of light]
+[Instrumental Interlude - no vocals, cave wind sighs low, low reed pipe holds unbroken D note, distant lyre plucks one faint gleam of light]
 
 [Verse 2 - Chanted low and taut, menacing edge as shadows flicker across stone walls]
 God sends forth his steadfast kindness and his truth.
@@ -51,7 +51,7 @@ my soul bowed heavy to the dirt.
 They dug a deep pit straight ahead of me —
 and plunged into the pit themselves.
 
-[Instrumental Interlude - Selah, muffled drum falls silent, then first golden harp ripple breaks across the cave mouth like sunrise touching rock]
+[Instrumental Interlude - no vocals, muffled drum falls silent, then first golden harp ripple breaks across the cave mouth like sunrise touching rock]
 
 [Chorus - Sung, soaring radiant baritone joined by swelling warm male choir, bright morning frame drums and sweeping lyre exploding open]
 Be exalted, O God, above the heavens;
@@ -59,7 +59,7 @@ let your glory flood over all the earth!
 My heart is fixed, O God, my heart is fixed —
 I will sing, yes, I will lift my praise!
 
-[Verse 3 - Sung exultantly, bright open D Dorian timbre, harp and lyre leaping upward over buoyant daf rhythms]
+[Verse 3 - Sung exultantly, bright open D Dorian timbre, harp and lyre leaping upward over buoyant frame drum rhythms]
 Awake, my soul! Awake, my glory!
 Awake, harp and lyre —
 I will wake the morning dawn myself!
@@ -68,16 +68,16 @@ I will sing your name among the nations.
 For your steadfast kindness reaches past the heavens,
 your faithfulness climbs higher than the clouds.
 
-[Chorus - Sung, full roaring joyful baritone with wide resonant male choir harmonies, blazing sunlit cave-mouth reverb]
+[Chorus - Sung, full roaring joyful baritone with wide resonant male voices in unison, blazing sunlit cave-mouth reverb]
 Be exalted, O God, above the heavens;
 let your glory flood over all the earth!
 My heart is fixed, O God, my heart is fixed —
 I will sing, yes, I will lift my praise!
 
 [Outro]
-[Chanted joyously into quiet soaring sustain - Morning frame drums fade back to shimmering harp and open lyre chord]
+[Chanted joyously into quiet soaring sustain - Morning frame drums fade back to shimmering harp and open lyre open fifth]
 Higher than the clouds...
 above all the earth.
-[Clear sunrise lyre chord rings freely into open sky]
+[Clear sunrise lyre open fifth rings freely into open sky]
 
 [End]

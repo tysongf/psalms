@@ -5,31 +5,31 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-One-Thing Sanctuary Beacon | 78 BPM | G Lydian | Soaring cello lead, sparkling harp arpeggios, rolling war-to-peace frame drums, full strings, lit sanctuary above storm clouds | Bold sung declaration, defiant full-voiced defiance, hushed yearning bridge
+One-Thing Sanctuary Beacon | 78 BPM | G Lydian | Soaring low reed pipe lead, sparkling harp arpeggios, rolling war-to-peace frame drums, full plucked strings, lit sanctuary above storm clouds | Bold sung declaration, defiant full-voiced defiance, hushed yearning bridge
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 78 BPM, G Lydian, soaring cello lead and sparkling harp arpeggios, rolling frame drums shifting from martial tension to open peace, warm full bowed strings, high lit sanctuary chamber above distant storm clouds. Weathered fearless male baritone shifting from bold sung declaration and defiant sung lines into a hushed yearning bridge and glowing choral close. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 78 BPM, G Lydian, soaring low halil reed pipe lead and sparkling nevel harp arpeggios, rolling tof frame drums shifting from martial tension to open peace, warm full plucked strings, high lit sanctuary chamber above distant storm clouds. Weathered fearless male baritone shifting from bold sung declaration and defiant sung lines into a hushed yearning bridge and glowing sung close. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, lo-fi distortion, drum machine, crowd noise, clapping pop beat, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, lo-fi distortion, drum machine, crowd noise, clapping pop beat, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of David.
 - ASV Anchors: 14 verses; Jehovah count 13 (preserved faithfully); Selah count 0; core imagery preserved (light and salvation, whom shall I fear, enemies stumbling, encamped army, one thing asked/dwelling to behold beauty, pavilion/rock high ground, sacrifices of joy, hear when I cry, seek your face, father and mother forsaking, false witnesses breathing cruelty, goodness of Jehovah in the land of the living, wait for Jehovah and take courage).
 - Suggested Settings: Variety 0 (Off), Style Influence 77%, Weirdness 27%.
-- Vocal & Arrangement Arc: Launches boldly with sparkling harp and soaring cello over fearless sung proclamation, locks into defiant sung grit against war drums, softens to a trembling yearning plea, then resolves through chanted steadfast courage into radiant G Lydian choir.
+- Vocal & Arrangement Arc: Launches boldly with sparkling harp and soaring low reed pipe over fearless sung proclamation, locks into defiant sung grit against war drums, softens to a trembling yearning plea, then resolves through chanted steadfast courage into radiant G Lydian choir.
 
 LYRICS
 [Intro]
-[Sparkling harp arpeggios shimmer bright in G Lydian above a warm soaring cello, distant storm-toned frame drums rolling faintly far below the sanctuary ridge]
+[Sparkling harp arpeggios shimmer bright in G Lydian above a warm soaring low reed pipe, distant storm-toned frame drums rolling faintly far below the sanctuary ridge]
 
-[Chorus - Sung, bold luminous male baritone, fearless rising melody over full strings and bright harp]
+[Chorus - Sung, bold luminous male baritone, fearless rising melody over full plucked strings and bright harp]
 Jehovah is my light and my salvation — whom should I fear?
 Jehovah is the stronghold of my life — of whom should I be afraid?
 Wait for Jehovah, let your heart take courage
 Wait for Jehovah in the dark
 
-[Verse 1 - Sung, defiant steady grit, rolling low frame drums beneath taut plucked cello]
+[Verse 1 - Sung, defiant steady grit, rolling low frame drums beneath a taut plucked lyre]
 When ruthless men stormed in to tear my flesh apart
 My enemies and rivals tripped over their own feet and fell
 Even if an entire army pitches camp around my walls
@@ -48,7 +48,7 @@ And sets my feet high on a solid rock
 Now my head rises high above the siege around me
 And I will offer shouts of joy inside his house — singing praise to Jehovah
 
-[Bridge - Sung drop into vulnerable yearning hush, drums vanished, bare trembling cello holding close]
+[Bridge - Sung drop into vulnerable yearning hush, drums vanished, bare trembling low reed pipe holding close]
 Hear me, Jehovah, when I lift my voice and cry
 Have mercy on me now and answer me
 You said, Seek my face — and my heart answered back
@@ -59,16 +59,16 @@ Jehovah himself will gather me up
 Teach me your road, Jehovah — lead me on a level path
 For false witnesses rise up breathing cruelty against me
 
-[Instrumental Swell - Strings climb out of breathless quiet toward golden sanctuary light, harp running bright like wind clearing clouds]
+[Instrumental Swell - Plucked strings climb out of breathless quiet toward golden sanctuary light, harp running bright like wind clearing clouds]
 
-[Chorus - Sung, roaring full-voiced baritone joined by wide radiant male choir, sweeping orchestra and steady pulse]
+[Chorus - Sung, roaring full-voiced baritone joined by wide radiant male choir, sweeping full ensemble and steady pulse]
 Jehovah is my light and my salvation — whom should I fear?
 Jehovah is the stronghold of my life — of whom should I be afraid?
 Wait for Jehovah, let your heart take courage
 Wait for Jehovah in the dark
 
 [Outro]
-[Sung softly as a chant, opening into warm confident sung promise, harp settling gently over wide strings]
+[Sung softly as a chant, opening into warm confident sung promise, harp settling gently over wide plucked strings]
 I would have collapsed and fainted in the street
 If I had not believed I would still see the goodness of Jehovah
 Right here in the land of the living

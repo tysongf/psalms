@@ -5,41 +5,41 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Sabbath-Ten-String Palm Hymn | 83 BPM | G Major | Rich plucked ten-string lyre, warm lute, lush cellos, gentle swinging daf, airy flute in a palm-framed sunlit courtyard | Grateful morning-to-evening sung verses, buoyant rhythmic Sabbath chorus
+Sabbath-Ten-String Palm Hymn | 83 BPM | G Ionian | Rich plucked ten-string harp, warm lyre, lush low reed pipes, gentle swinging frame drum, airy reed flute in a palm-framed sunlit courtyard | Grateful morning-to-evening sung verses, buoyant rhythmic Sabbath chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 83 BPM, G Major, rich plucked ten-string lyre, warm acoustic lute, lush bowed cellos, gentle swinging daf frame drum, airy wooden flute. Weathered warm male baritone with soft male chorus harmonies, shaded sunlit courtyard framed by tall palms, woody unhurried reverb, buoyant Sabbath gratitude growing deep and evergreen. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 83 BPM, G Ionian, rich plucked ten-string asor harp, warm kinnor lyre, lush low halil reed pipes, gentle swinging tof frame drum, airy reed flute. Weathered warm male baritone with soft male voices in unison, shaded sunlit courtyard framed by tall palms, woody unhurried reverb, buoyant Sabbath gratitude growing deep and evergreen. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, synth pads, auto-tune, female lead vocal, heavy metal drums, frantic tempo, dark horror drone, fade out, crowd applause
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, synth pads, auto-tune, female lead vocal, heavy metal drums, frantic tempo, dark horror drone, fade out, crowd applause, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm, a Song for the sabbath day.
 - ASV Anchors: 15 verses; Jehovah count: 7 (ASV vv. 1, 4, 5, 8, 9, 13, 15); Selah: None (0); core imagery: morning lovingkindness and nightly faithfulness, ten-string instrument/psaltery/solemn harp, deep thoughts, wicked like grass, exalted wild-ox horn, fresh oil, palm tree and cedar of Lebanon, planted in Jehovah's courts, green fruit in old age, upright rock
 - Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 20%
-- Vocal & Arrangement Arc: Gentle sung Sabbath cue opens into woody sung gratitude, a buoyant choral refrain, a grounded chanted contrast on fleeting wickedness, and lush evergreen final praise.
+- Vocal & Arrangement Arc: Gentle sung Sabbath cue opens into woody sung gratitude, a buoyant sung refrain, a grounded chanted contrast on fleeting wickedness, and lush evergreen final praise.
 
 LYRICS
 [Intro]
-[Instrumental - Sunlit ten-string lyre motif in G Major, warm lute chords, airy flute breath, gentle swinging daf entering in a stone courtyard]
+[Instrumental - Sunlit ten-string harp motif in G Ionian, warm lyre open fifths, airy reed flute breath, gentle swinging frame drum entering in a stone courtyard]
 
 [Sung - Warm unhurried baritone, soft grateful smile in the voice over plucked lyre]
 A song for the Sabbath day.
 Rest your hands from labor, and listen to the wood and strings.
 
-[Chorus - Buoyant warm baritone joined by gentle low male choir, lush cellos and steady swinging daf]
+[Chorus - Buoyant warm baritone joined by gentle low male choir, lush low reed pipes and steady swinging frame drum]
 It is good to give thanks to Jehovah on high,
 to sing out your name as the morning rolls by,
 to tell of your mercy when daybreak turns gold,
 and sing of your faithfulness once night grows cold.
 
-[Verse 1 - Tender melodic baritone, expressive and woody, ten-string lyre and solemn deep harp]
+[Verse 1 - Tender melodic baritone, expressive and woody, ten-string harp and solemn deep harp]
 Wake the ten-string lyre and the resonant frame,
 let the solemn harp murmur the weight of your name.
 Your handiwork fills me with gladness today;
 I shout at the wonders your fingers display.
 
-[Sung chant - Reflective rhythmic baritone, calm ancient cadence over warm cello drone]
+[Sung chant - Reflective rhythmic baritone, calm ancient cadence over warm low reed-pipe drone]
 How vast are your works, O Jehovah, how wide—
 your thoughts are a deep sea no folly can stride.
 The dull-hearted miss it; the fool cannot see:
@@ -47,7 +47,7 @@ when the wicked sprout fast like wild grass on the lea,
 they blossom a morning, then vanish for good—
 while you sit enthroned past the storm and the flood.
 
-[Verse 2 - Sung baritone growing strong and triumphant, daf pulse brightening with lute]
+[Verse 2 - Sung baritone growing strong and triumphant, frame drum pulse brightening with lyre]
 Watch, O Jehovah, your enemies fall,
 the makers of evil are scattered past call.
 Yet you lift up my horn like the wild ox at dawn,
@@ -55,28 +55,28 @@ and pour out fresh oil till my weariness is gone.
 My eyes have seen justice repay every boast,
 my ears heard the hush of the arrogant host.
 
-[Chorus - Full-hearted baritone with wider warm male choir, airy flute weaving above lush strings]
+[Chorus - Full-hearted baritone with wider warm male choir, airy reed flute weaving above lush plucked strings]
 It is good to give thanks to Jehovah on high,
 to sing out your name as the morning rolls by,
 to tell of your mercy when daybreak turns gold,
 and sing of your faithfulness once night grows cold.
 
-[Instrumental Interlude - Playful duet of plucked ten-string lyre and airy flute over gentle swinging daf, dappled sunlight mood]
+[Instrumental Interlude - Playful duet of plucked ten-string harp and airy reed flute over gentle swinging frame drum, dappled sunlight mood]
 
-[Verse 3 - Deeply warm sung baritone, evergreen and unhurried, rich cellos swelling tenderly]
+[Verse 3 - Deeply warm sung baritone, evergreen and unhurried, rich low reed pipes swelling tenderly]
 The righteous shall flourish like palms in the sun,
 and climb like the cedars that Lebanon won.
 Deep-rooted and planted inside Jehovah's courts,
 they thrive where the house of our God holds its forts.
 
-[Sung chant - Steady reverent male unison, glowing and rooted over bowed strings]
+[Sung chant - Steady reverent male unison, glowing and rooted over plucked strings]
 Even bent with the years they will still carry fruit,
 fresh sap in the branches, green fire at the root.
 They rise to declare that Jehovah is true,
 my Rock with no shadow of wrong in his view.
 
 [Outro]
-[Sung - Soft reflective baritone, flute and ten-string lyre slowing into quiet courtyard twilight]
+[Sung - Soft reflective baritone, reed flute and ten-string harp slowing into quiet courtyard twilight]
 Upright Jehovah, my Rock and my shade—
 morning and evening, your praise will not fade.
 

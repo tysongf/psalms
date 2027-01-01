@@ -5,13 +5,13 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Miry-Pit New-Song Testimony | 79 BPM | F Major | Muddy low drone clearing into bright lyre and strings, slow deep drum rising to brisk steady bendir in a damp stone pit opening onto broad plaza | Heavy sung recall, triumphant sung chorus, urgent final sung plea
+Miry-Pit New-Song Testimony | 79 BPM | F Ionian | Muddy low drone clearing into bright lyre and plucked strings, slow deep drum rising to brisk steady frame drum in a damp stone pit opening onto broad plaza | Heavy sung recall, triumphant sung chorus, urgent final sung plea
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 79 BPM, F Major, muddy low cello drone clearing into bright golden lyre and soaring strings, slow heavy drum building to brisk steady bendir, damp stone pit opening onto a sunlit broad plaza. Weathered male baritone shifting from heavy sung recall into a triumphant sung chorus and urgent final plea. Redemption momentum, stone-to-sunlight warmth. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 79 BPM, F Ionian, muddy low reed-pipe drone clearing into bright golden kinnor lyre and soaring plucked strings, slow heavy drum building to brisk steady tof frame drum, damp stone pit opening onto a sunlit broad plaza. Weathered male baritone shifting from heavy sung recall into a triumphant sung chorus and urgent final plea. Redemption momentum, stone-to-sunlight warmth. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, shiny synths, disco percussion, crowd noise, clapping pop beat, abrupt cut, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, shiny synths, disco percussion, crowd noise, clapping pop beat, abrupt cut, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of David.
@@ -21,7 +21,7 @@ OPTIONAL NOTES
 
 LYRICS
 [Intro]
-[Muddy cello drone in a damp stone pit, slow drum clearing toward F-major lyre]
+[Muddy low reed-pipe drone in a damp stone pit, slow drum clearing toward F Ionian lyre]
 
 [Verse 1 - Sung, heavy recall opening into stunned gratitude]
 I waited patiently for Jehovah—
@@ -31,20 +31,20 @@ Freed my feet from sucking miry clay,
 Set me solid on a shelf of stone,
 And steadied every step I took from there.
 
-[Chorus - Sung, triumphant baritone and male choir, bright lyre and brisk bendir]
+[Chorus - Sung, triumphant baritone and male choir, bright lyre and brisk frame drum]
 He set a brand-new song inside my mouth,
 A hymn of praise to ring out to our God!
 Many see the mark he left, stand still in awe,
 And put their whole weight down on Jehovah.
 
-[Verse 2 - Sung, bright plaza joy, sweeping strings and frame drum]
+[Verse 2 - Sung, bright plaza joy, sweeping plucked strings and frame drum]
 Blessed is the soul anchored in Jehovah,
 Ignoring proud talk and crooked lies.
 Countless are the wonders you have done,
 Your plans toward us outnumber every light—
 More than any tongue could lay in order.
 
-[Verse 3 - Sung chant, solemn reverence, soft bendir and crisp lyre]
+[Verse 3 - Sung chant, solemn reverence, soft frame drum and crisp lyre]
 Sacrifice and offering never won your heart;
 Instead you dug my ears wide open.
 Here I come—written in the scroll of the book;
@@ -57,20 +57,20 @@ Jehovah, you know I never locked my lips.
 I hid neither your mercy nor your truth—
 I spoke your rescue where the whole town heard.
 
-[Chorus - Sung, radiant baritone, wide plaza choir and soaring strings]
+[Chorus - Sung, radiant baritone, wide plaza choir and soaring plucked strings]
 He set a brand-new song inside my mouth,
 A hymn of praise to ring out to our God!
 Many see the mark he left, stand still in awe,
 And put their whole weight down on Jehovah.
 
-[Verse 5 - Sung, darkening turn back to tense low cello pulse]
+[Verse 5 - Sung, darkening turn back to tense low reed pipe pulse]
 Yet withhold not your mercy from me, Jehovah;
 Let your faithful love keep guarding me.
 Troubles past counting lock around me;
 My sins outnumber the hairs upon my head,
 And my courage fails flat inside my ribs.
 
-[Bridge - Chanted and sung, urgent plea, heavy drum and fierce strings]
+[Bridge - Chanted and sung, urgent plea, heavy drum and fierce plucked strings]
 Please deliver me, Jehovah—hurry to my help!
 Shame those grinning foes who bark, Aha, aha!
 Let every soul who seeks you shout:
@@ -80,6 +80,6 @@ Jehovah be magnified!
 [Sung, humble resolve fading into golden lyre]
 Poor and needy—yet the Lord thinks of me.
 My help, my deliverer: do not delay, my God.
-[F-major lyre chord resolves cleanly across sunlit plaza air]
+[F Ionian lyre open fifth resolves cleanly across sunlit plaza air]
 
 [End]

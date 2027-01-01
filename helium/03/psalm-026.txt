@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Basin-and-Altar Integrity Walk | 73 BPM | E Dorian | Clear plucked lyre, resonant wood flute, soft bodhran pulse, warm cello drone, stone temple courtyard with water basin | Steady sung oath, clean rhythmic chant, circling sung sanctuary refrain
+Basin-and-Altar Integrity Walk | 73 BPM | E Dorian | Clear plucked lyre, resonant reed flute, soft frame drum pulse, warm low reed-pipe drone, stone temple courtyard with water basin | Steady sung oath, clean rhythmic chant, circling sung sanctuary refrain
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 73 BPM, E Dorian, clear plucked lyre and resonant wood flute lead, soft bodhran pulse, warm bowed cello drone, echoing stone temple courtyard acoustics beside a still water basin. Weathered composed male baritone balancing steady sung oath, lucid rhythmic chant, and circling sung sanctuary refrain with sparse low male drone. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 73 BPM, E Dorian, clear plucked kinnor lyre and resonant reed flute lead, soft tof frame drum pulse, warm low reed-pipe drone, echoing stone temple courtyard acoustics beside a still water basin. Weathered composed male baritone balancing steady sung oath, lucid rhythmic chant, and circling sung sanctuary refrain with sparse low male drone. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, heavy war brass, bright synths, drum machine, crowd noise, clapping pop beat, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, heavy war brass, bright synths, drum machine, crowd noise, clapping pop beat, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of David.
 - ASV Anchors: 12 verses; Jehovah count 6 (preserved faithfully); Selah count 0; core imagery preserved (judge me/walked in integrity, examine/prove heart and mind, lovingkindness before my eyes, shunning deceitful men and wicked assemblies, washing hands in innocence, circling the altar, thanksgiving, loving the house where glory dwells, men of blood and bribes, standing on an even place, blessing Jehovah in the congregations).
 - Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 24%.
-- Vocal & Arrangement Arc: Enters beside quiet courtyard water with clear lyre and wood flute, opens in a composed sung oath, moves into clean rhythmic chant around the altar, and settles into a calm circling sung refrain joined by low male drone.
+- Vocal & Arrangement Arc: Enters beside quiet courtyard water with clear lyre and reed flute, opens in a composed sung oath, moves into clean rhythmic chant around the altar, and settles into a calm circling sung refrain joined by low male drone.
 
 LYRICS
 [Intro]
-[Clear plucked lyre circles softly above a warm cello drone, faint resonant wood flute echoing inside a stone courtyard beside still basin water]
+[Clear plucked lyre circles softly above a warm low reed-pipe drone, faint resonant reed flute echoing inside a stone courtyard beside still basin water]
 
-[Verse 1 - Sung, calm steady oath, unhurried dry clarity over sparse lyre and soft bodhran]
+[Verse 1 - Sung, calm steady oath, unhurried dry clarity over sparse lyre and soft frame drum]
 Judge me, O Jehovah — I have walked with undivided steps
 I have trusted in Jehovah without swaying back and forth
 Test me, Jehovah, run fire through my thoughts
@@ -31,7 +31,7 @@ Weigh my heart and examine my mind
 Your loyal love has stayed right before my eyes
 And I have kept my feet upon the road of truth
 
-[Chorus - Sung, lucid circling baritone, resonant wood flute weaving smoothly above soft bodhran]
+[Chorus - Sung, lucid circling baritone, resonant reed flute weaving smoothly above soft frame drum]
 I wash my hands in innocence and circle round your altar
 O Jehovah, hear the voice of thanksgiving rise
 I love the quiet dwelling of your house
@@ -47,20 +47,20 @@ Nor sweep my life away with men of blood
 Whose palms are dark with crooked schemes
 Whose right hands drip with heavy bribes
 
-[Chorus - Sung, fuller steady baritone with gentle low male unison echo, warm strings joining the lyre]
+[Chorus - Sung, fuller steady baritone with gentle low male unison echo, warm plucked strings joining the lyre]
 I wash my hands in innocence and circle round your altar
 O Jehovah, hear the voice of thanksgiving rise
 I love the quiet dwelling of your house
 The sunlit stone where all your glory lives
 
-[Verse 3 - Sung low, turning into open sung resolve, bodhran steadying into confident unhurried stride]
+[Verse 3 - Sung low, turning into open sung resolve, frame drum steadying into confident unhurried stride]
 Let me tell aloud every wonder you have done
 Bring every shadowed corner to the clear light of day
 As for me, I keep walking in my integrity
 Redeem me, Jehovah — be merciful to me
 
 [Outro]
-[Sung fading into peaceful measured chant, lyre and wood flute echoing over open stone stillness]
+[Sung fading into peaceful measured chant, lyre and reed flute echoing over open stone stillness]
 My foot stands firm upon an even place
 No crooked slope, no slipping stair beneath me
 [Male Choir - Sung, Low Resonant Unison]

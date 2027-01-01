@@ -5,13 +5,13 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Cornerstone Gate Processional | 100 BPM | G Major | Bold brass horns, joyful oud, triumphant bowed orchestra, propulsive festival frame drums, bright cymbals at massive sunlit eastern city gates | Antiphonal call-and-response chant, bold defiant sung bridge, ringing Cornerstone chorus
+Cornerstone Gate Processional | 100 BPM | G Ionian | Bold silver trumpets, joyful lyre, triumphant temple ensemble, propulsive festival frame drums, bright cymbals at massive sunlit eastern city gates | Antiphonal call-and-response chant, bold defiant sung bridge, ringing Cornerstone chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk festival anthem, 100 BPM, G Major, bold brass horns and joyful rhythmic oud lead, triumphant bowed string orchestra, propulsive festival frame drums and bright bronze cymbals, massive sunlit eastern city gate reverb, single weathered expressive male baritone leading antiphonal low male chant choir, joyous defiant climax. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite temple music festival anthem, 100 BPM, G Ionian, bold silver trumpets and joyful rhythmic kinnor lyre lead, triumphant plucked strings, propulsive festival tof frame drums and bright bronze cymbals, massive sunlit eastern city gate reverb, single weathered expressive male baritone leading antiphonal low male chant choir, joyous defiant climax. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, sleepy ambient pad, murky mix, modern drum kit
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, sleepy ambient pad, murky mix, modern drum kit, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None
@@ -21,7 +21,7 @@ OPTIONAL NOTES
 
 LYRICS
 [Intro]
-[Instrumental - Bold ancient brass horns herald dawn at massive eastern city gates; propulsive festival frame drums, bright cymbals, and joyful oud snap into a triumphant G Major march]
+[Instrumental - Bold silver trumpets herald dawn at massive eastern city gates; propulsive festival frame drums, bright cymbals, and joyful lyre snap into a triumphant G Ionian march]
 
 [Chant - Antiphonal call-and-response, weathered baritone answered by booming male choir]
 Oh give thanks to Jehovah, for he is good!
@@ -34,7 +34,7 @@ All who fear Jehovah, shout it through the gate!
 [Male Choir - Sung, Thunderous response]
 His steadfast love endures forever!
 
-[Verse 1 - Striding joyous baritone, dancing oud and steady festival drums]
+[Verse 1 - Striding joyous baritone, dancing lyre and steady festival drums]
 From the tight dark wall I cried out to Jehovah;
 he answered and set me in wide open ground.
 Jehovah stands on my side — why should I fear?
@@ -42,27 +42,27 @@ What hand of mortal flesh can tear me down?
 Better to hide in Jehovah than lean upon kings,
 better his refuge than trusting a prince's vow!
 
-[Bridge - Bold defiant sung baritone, fierce low strings and driving drum thunder]
+[Bridge - Bold defiant sung baritone, fierce low plucked strings and driving drum thunder]
 All the nations swarmed me tight — like bees around the brush!
 They flared like burning thorns, then vanished into smoke!
 In the name of Jehovah I cut them down!
 They shoved hard to bring me crashing to the dust,
 but Jehovah caught my shoulders — he is my strength and song!
-[Sung - Fierce triumphant baritone, horns roaring behind]
+[Sung - Fierce triumphant baritone, silver trumpets roaring behind]
 I will not die! I will live,
 and tell every living soul the works of Jehovah!
 He disciplined me hard, yet never handed me to death!
 
-[Instrumental Interlude - Brass horns blaze a triumphant gate fanfare over surging bowed orchestra and bright festival cymbals]
+[Instrumental Interlude - silver trumpets blaze a triumphant gate fanfare over surging temple ensemble and bright festival cymbals]
 
-[Chorus - Ringing full-voiced baritone and roaring male choir, sunlit G Major peak]
+[Chorus - Ringing full-voiced baritone and roaring male choir, sunlit G Ionian peak]
 The stone the builders threw away
 has become the cornerstone!
 This is Jehovah's doing, marvelous in our eyes!
 This is the day Jehovah has made —
 rejoice and be glad in it!
 
-[Verse 2 - Processional sung baritone, lifting brass, jubilant oud and marching pulse]
+[Verse 2 - Processional sung baritone, lifting silver trumpets, jubilant lyre and marching pulse]
 Swing wide the gates of righteousness — I walk straight inside!
 This is the gate of Jehovah where the faithful cross!
 Save now, O Jehovah! Prosper our way!
@@ -78,7 +78,7 @@ This is the day Jehovah has made —
 rejoice and be glad in it!
 
 [Outro]
-[Sung chant - Full joyful choir slowing into triumphant golden brass sustain and crisp final cymbal ring]
+[Sung chant - Full joyful choir slowing into triumphant golden silver trumpet sustain and crisp final cymbal ring]
 Oh give thanks to Jehovah, for he is good!
 His steadfast love endures forever!
 Forever!

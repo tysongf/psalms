@@ -5,13 +5,13 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Eyes-to-the-Hills Night Watch | 66 BPM | D Major | Warm plucked ancient harp, steady comforting cello, soft frame drum, airy flute, moonlit mountain pass | Lifted questioning sung verses, steadying sung assurance, luminous guardian refrain
+Eyes-to-the-Hills Night Watch | 66 BPM | D Ionian | Warm plucked ancient harp, steady comforting low reed pipe, soft frame drum, airy reed flute, moonlit mountain pass | Lifted questioning sung verses, steadying sung assurance, luminous guardian refrain
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 66 BPM, D Major, warm plucked ancient harp, steady comforting cello drone, soft unceasing frame-drum walking pulse, airy wooden flute, cathedral stone reverb, weathered male baritone with hushed male unison choir harmonies. Alert yet serene pilgrim road atmosphere, crisp pale moonlight drifting across a quiet mountain pass, gentle dynamic swell into warm protective radiance. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 66 BPM, D Ionian, warm plucked ancient nevel harp, steady comforting low reed-pipe drone, soft unceasing tof frame-drum walking pulse, airy reed flute, stone-court reverb, weathered male baritone with hushed male unison choir. Alert yet serene pilgrim road atmosphere, crisp pale moonlight drifting across a quiet mountain pass, gentle dynamic swell into warm protective radiance. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808 bass, electric guitar, auto-tune, bright synths, female lead vocal, pop falsetto, drum kit, glossy compression, harsh cymbals, crowd noise, abrupt cutoff
+spoken word, narration, modern pop, EDM, trap beats, 808 bass, electric guitar, auto-tune, bright synths, female lead vocal, pop falsetto, drum kit, glossy compression, harsh cymbals, crowd noise, abrupt cutoff, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Song of Ascents.
@@ -21,15 +21,15 @@ OPTIONAL NOTES
 
 LYRICS
 [Intro]
-[Slow plucked ancient harp, lonely airy flute drifting over a cold mountain pass, distant soft frame-drum footstep pulse]
+[Slow plucked ancient harp, lonely airy reed flute drifting over a cold mountain pass, distant soft frame-drum footstep pulse]
 
-[Verse 1 - Sung, lifted questioning weathered baritone, hushed wonder over sparse harp and pale cello]
+[Verse 1 - Sung, lifted questioning weathered baritone, hushed wonder over sparse harp and pale low reed pipe]
 Dust on my sandals, steep limestone ahead,
 Night wind cooling the ridge of the pass.
 I lift my eyes to the high dark hills—
 Where will my help come from now?
 
-[Verse 2 - Sung, steady rising warmth, cello deepens beneath gentle walking frame drum]
+[Verse 2 - Sung, steady rising warmth, low reed pipe deepens beneath gentle walking frame drum]
 My help comes down from Jehovah,
 Who shaped the stone ridges, the sky, and the earth.
 Before the first campfire burned on this road,
@@ -41,15 +41,15 @@ The One who watches over you stays wide awake.
 Look to the ridge—
 The Keeper of Israel neither slumbers nor sleeps.
 
-[Chorus - Sung, luminous full-voiced baritone joined by warm low male choir harmonies, steady protective pulse]
+[Chorus - Sung, luminous full-voiced baritone joined by warm low male voices in unison, steady protective pulse]
 Jehovah is your keeper along the climb,
 Shade on your right hand when the noon flares white.
 The sun will never strike you down by day,
 Nor the pale moon harm you through the night.
 
-[Instrumental Interlude - Airy wooden flute weaving a pilgrim lullaby over soft cello chords and unceasing frame-drum pace]
+[Instrumental Interlude - Airy reed flute weaving a pilgrim lullaby over soft low reed pipe open fifths and unceasing frame-drum pace]
 
-[Verse 3 - Sung chant, rhythmic low male unison over resonant cello drone and quiet harp ostinato]
+[Verse 3 - Sung chant, rhythmic low male unison over resonant low reed-pipe drone and quiet harp ostinato]
 Step after step on the winding ascent,
 Under cold stars and the shadow of cliffs,
 Jehovah stands closer than cloak to your back,
@@ -61,7 +61,7 @@ Every shadow crouched beside the bend.
 He guards the quiet door of your soul,
 Even when your eyelids finally fall.
 
-[Chorus - Sung, soaring tender baritone with swelling bowed strings and glowing male choir response]
+[Chorus - Sung, soaring tender baritone with swelling plucked strings and glowing male choir response]
 Jehovah is your keeper along the climb,
 Shade on your right hand when the noon flares white.
 The sun will never strike you down by day,
@@ -71,12 +71,12 @@ Nor the pale moon harm you through the night.
 From this time forth and forevermore.
 
 [Outro]
-[Sung - Soft fading baritone settling into moonlit calm, harp notes slowing, airy flute hovering overhead]
+[Sung - Soft fading baritone settling into moonlit calm, harp notes slowing, airy reed flute hovering overhead]
 Jehovah will keep your going out,
 And keep your coming home,
 Along the mountain road, across the years—
 From this time forth and forevermore.
 
-[Instrumental decay - Warm cello bow fading into crisp mountain night air, one final soft harp chord]
+[Instrumental decay - Warm low reed pipe fading into crisp mountain night air, one final soft harp open fifth]
 
 [End]

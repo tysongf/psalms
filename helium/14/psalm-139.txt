@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Every-Hem-of-Darkness Wonder | 67 BPM | B Minor | Close-miked breathy harp, warm solo viola swelling into shimmering cosmos, subtle heartbeat drum across starfield and silent room | Awed hushed closeness, sweeping flight verses, humble final search plea
+Every-Hem-of-Darkness Wonder | 67 BPM | B Aeolian | Close breathy harp, warm solo reed pipe swelling into shimmering cosmos, subtle heartbeat drum across starfield and silent room | Awed hushed closeness, sweeping flight verses, humble final search plea
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk odyssey, 67 BPM, B Minor, close-miked breathy harp and intimate solo viola expanding slowly into a shimmering wide string orchestra over a subtle heartbeat frame drum. Weathered awed male baritone shifting from fragile close-mic hush to sweeping cosmic wonder inside an infinite starfield folding back into one quiet silent room. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm odyssey, 67 BPM, B Aeolian, close breathy nevel harp and intimate solo halil reed pipe expanding slowly into wide shimmering plucked strings over a subtle heartbeat tof frame drum. Weathered awed male baritone shifting from fragile close hush to sweeping cosmic wonder inside an infinite starfield folding back into one quiet silent room. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, sci-fi lasers, heavy rock drums, brass bombast, crowd noise, cheering, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, sci-fi lasers, heavy rock drums, brass bombast, crowd noise, cheering, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of David.
 - ASV Anchors: 24 verses; Jehovah x3; Selah: none; preserves searched/known in sitting and rising, word before tongue, hemmed behind and before, heaven/Sheol, wings of morning to uttermost sea, darkness shining like day, knit in mother's womb, fearfully and wonderfully made, unformed frame and days written in book, thoughts more than sand, raw loyalty against bloodthirsty haters of Jehovah, humble closing plea to be searched and led everlasting.
-- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 38% (let close-mic intimacy swell seamlessly into cosmic string breadth then fold back small).
-- Vocal & Arrangement Arc: Starts as a hushed confession inside a silent dark room, climbs on solo viola into vast sky-and-sea sung flight, turns tender and microscopic inside the womb, flashes fierce and righteous against bloodthirsty mockers, and folds back into a bare humble closing prayer.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 38% (let close intimacy swell seamlessly into cosmic string breadth then fold back small).
+- Vocal & Arrangement Arc: Starts as a hushed confession inside a silent dark room, climbs on solo reed pipe into vast sky-and-sea sung flight, turns tender and microscopic inside the womb, flashes fierce and righteous against bloodthirsty mockers, and folds back into a bare humble closing prayer.
 
 LYRICS
 [Intro]
-[Close-miked breathy harp notes drop into a dark silent room while a single warm solo viola draws one slow intimate breath over a faint heartbeat drum]
+[Close breathy harp notes drop into a dark silent room while a single warm solo reed pipe draws one slow intimate breath over a faint heartbeat drum]
 
-[Sung - Awed close-mic hushed baritone, vulnerable wonder, near-silence between thoughts]
+[Sung - Awed close hushed baritone, vulnerable wonder, near-silence between thoughts]
 O Jehovah, You have searched me through and known me.
 You know when I sit heavy on the bench, and when I stand up.
 You read my thoughts while they are still far down the road.
@@ -34,9 +34,9 @@ Jehovah, You already know the entire sentence.
 You hem me in behind and before,
 and lay Your steady hand across my shoulder.
 
-[Instrumental Interlude - Viola widens smoothly, harp ripples faster like light waking along a horizon]
+[Instrumental Interlude - Reed pipe widens smoothly, harp ripples faster like light waking along a horizon]
 
-[Sung - Sweeping wondering baritone, rising softly as orchestral strings unfold like an infinite night sky]
+[Sung - Sweeping wondering baritone, rising softly as plucked strings unfold like an infinite night sky]
 Such knowledge climbs too high for me to scale—
 I cannot reach its rim.
 Where could I run to slip free of Your Spirit?
@@ -48,13 +48,13 @@ and pitch my tent at the farthest rim of the sea,
 even there Your hand will lead me,
 Your right hand will hold me fast.
 
-[Chorus - Luminous wide baritone backed gently by warm low male choir, heartbeat drum echoing cosmic beneath shimmering strings]
+[Chorus - Luminous wide baritone backed gently by warm low male choir, heartbeat drum echoing cosmic beneath shimmering plucked strings]
 Even the darkness hides nothing from Your eyes—
 the midnight shines like midday sun!
 Darkness and light are both alike to You;
 Your hand still holds me where I run.
 
-[Sung - Intimate hushed baritone dropping microscopic and tender, solo viola returning beside delicate breathy harp]
+[Sung - Intimate hushed baritone dropping microscopic and tender, solo reed pipe returning beside delicate breathy harp]
 You forged every quiet chamber inside my ribs;
 You wove me shut inside my mother's womb.
 I thank You, for I am fearfully and wonderfully made—
@@ -72,7 +72,7 @@ Count them, and they outnumber every grain of sand.
 When I wake from sleep,
 I am still right here with You.
 
-[Instrumental Interlude - Shimmering strings snap tense and dark in B Minor, low cello digging hard]
+[Instrumental Interlude - Shimmering plucked strings snap tense and dark in B Aeolian, low reed pipe digging hard]
 
 [Sung - Sharp grave moral heat, weathered baritone hardening without shrinking, dry low pulse]
 Surely You will strike down the wicked, O God—
@@ -82,19 +82,19 @@ Do I not hate those who hate You, O Jehovah?
 Does my chest not ache against all who rise to fight You?
 I stand completely against them—they are my enemies too.
 
-[Chorus - Full soaring baritone retreating into awe, low male choir warm and wide beneath starfield strings]
+[Chorus - Full soaring baritone retreating into awe, low male choir warm and wide beneath starfield plucked strings]
 Even the darkness hides nothing from Your eyes—
 the midnight shines like midday sun!
 Darkness and light are both alike to You;
 Your hand still holds me where I run.
 
-[Sung - Bare vulnerable baritone folding all the way back to one solo viola and quiet breathing harp]
+[Sung - Bare vulnerable baritone folding all the way back to one solo reed pipe and quiet breathing harp]
 Search me, O God, and know my heart.
 Test me now, and sift my tangled thoughts.
 Look close to see if any crooked road hides in me—
 and lead me on the everlasting way.
 
 [Outro]
-[The wide starfield orchestra folds gently back into one quiet dark room, ending on two close-miked breathy harp notes and silence]
+[The wide starfield full ensemble folds gently back into one quiet dark room, ending on two close breathy harp notes and silence]
 
 [End]

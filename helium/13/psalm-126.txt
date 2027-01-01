@@ -5,13 +5,13 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Dreamers'-Mouths Harvest Tears | 80 BPM | F Lydian | Shimmering harp water-turns, glowing emotional strings, light swaying frame drum, sweet melodic ney, blooming dry riverbed | Stunned dreamy sung opening, laughing-wept sung turn, overflowing sheaf-bearing chorus
+Dreamers'-Mouths Harvest Tears | 80 BPM | F Lydian | Shimmering harp water-turns, glowing emotional plucked strings, light swaying frame drum, sweet melodic reed flute, blooming dry riverbed | Stunned dreamy sung opening, laughing-wept sung turn, overflowing sheaf-bearing chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 80 BPM, F Lydian, shimmering harp arpeggios like sudden desert water-turns, glowing emotional bowed strings, light swaying frame drum, sweet melodic ney flute, sunlit dry riverbed acoustic warmth, weathered male baritone with radiant male choir harmonies. Bittersweet euphoria, laughing-through-tears wonder blossoming after long drought, golden radiant reverb, hopeful soaring swells. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 80 BPM, F Lydian, shimmering nevel harp arpeggios like sudden desert water-turns, glowing emotional plucked strings, light swaying tof frame drum, sweet melodic reed flute, sunlit dry riverbed acoustic warmth, weathered male baritone with radiant male voices in unison. Bittersweet euphoria, laughing-through-tears wonder blossoming after long drought, golden radiant reverb, hopeful soaring swells. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, dark industrial noise, heavy drums, bright club synths, harsh cymbals, crowd noise, abrupt fade
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, dark industrial noise, heavy drums, bright club synths, harsh cymbals, crowd noise, abrupt fade, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Song of Ascents.
@@ -21,7 +21,7 @@ OPTIONAL NOTES
 
 LYRICS
 [Intro]
-[Shimmering harp cascades like water breaking into cracked earth, glowing warm strings rising softly, sweet ney hovering in sunlight]
+[Shimmering harp cascades like water breaking into cracked earth, glowing warm plucked strings rising softly, sweet reed flute hovering in sunlight]
 
 [Verse 1 - Sung, stunned dreamy weathered baritone, breathless awe glistening over rippling harp]
 When Jehovah led our captives home to Zion,
@@ -38,7 +38,7 @@ Jehovah has done great things for them.
 Jehovah has done great things for us,
 And oh, our hearts are glad.
 
-[Instrumental Interlude - Shimmering harp water-turns swelling alongside soaring strings and sweet ney melody]
+[Instrumental Interlude - Shimmering harp water-turns swelling alongside soaring plucked strings and sweet reed flute melody]
 
 [Verse 2 - Sung, cracking tender voice, laughing through salt tears as memory meets dry soil]
 Wait—look out across the cracked southern valley.
@@ -47,7 +47,7 @@ Turn again our captivity, O Jehovah—
 Come roaring back like flash-flood streams in the South,
 Filling the dry stone beds until wild green erupts overnight.
 
-[Chorus - Sung, overflowing radiant baritone joined by full warm male choir and glowing Lydian strings]
+[Chorus - Sung, overflowing radiant baritone joined by full warm male choir and glowing Lydian plucked strings]
 Those who sow in tears will reap in joy!
 Walk out weeping with your heavy sack of seed,
 Come striding home with laughter on your tongue,
@@ -66,12 +66,12 @@ Come striding home with laughter on your tongue,
 Arms stacked high with golden harvest sheaves.
 
 [Outro]
-[Sung - Gentle fading joyful baritone smiling into warm twilight strings and soft ney hush]
+[Sung - Gentle fading joyful baritone smiling into warm twilight plucked strings and soft reed flute hush]
 Great things for us...
 Like dreamers waking to the morning rain.
 Weeping at the furrow,
 Singing with the sheaves.
 
-[Instrumental decay - Rippling harp droplets slowing across glowing F Lydian strings into golden sunlit silence]
+[Instrumental decay - Rippling harp droplets slowing across glowing F Lydian plucked strings into golden sunlit silence]
 
 [End]

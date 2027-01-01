@@ -5,45 +5,45 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Golden-Crown Royal Anthem | 90 BPM | G Major | Regal horn swells, hammered dulcimer, driving daf, vaulted cedar throne hall | Grand sung declaration, fiery sung warning, towering choral finale
+Golden-Crown Royal Anthem | 90 BPM | G Ionian | Regal silver trumpet swells, ten-string harp, driving frame drum, high cedar throne hall | Grand sung declaration, fiery sung warning, towering sung finale
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 90 BPM, G Major, regal horn swells and bright hammered dulcimer lead, driving daf frame drum, lush bowed strings, vaulted cedar throne hall reverb. Weathered expressive male baritone rising from stately song into fiery sung proclamation, crowned by wide low male choir harmonies and golden acoustic warmth. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 90 BPM, G Ionian, regal silver trumpet swells and bright ten-string asor harp lead, driving tof frame drum, lush plucked strings, high cedar throne hall reverb. Weathered expressive male baritone rising from stately song into fiery sung proclamation, crowned by wide low male voices in unison and golden acoustic warmth. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, lo-fi hiss, drum machine, crowd noise, clapping pop beat, abrupt cut, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, lo-fi hiss, drum machine, crowd noise, clapping pop beat, abrupt cut, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of David.
 - ASV Anchors: 13 verses; Jehovah count 4 (preserved faithfully); Selah at verse 2; core imagery preserved (king's joy in strength, heart's desire granted, crown of fine gold, length of days forever, Most High's lovingkindness, fiery furnace, bowstrings aimed at enemies' faces, exalted in strength).
 - Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 28%.
-- Vocal & Arrangement Arc: Opens with bright hammered dulcimer and horns into grand sung royal praise, pauses on a resonant Selah breath, hardens to fiery sung judgment over driving daf, and culminates in a soaring full-choir anthem.
+- Vocal & Arrangement Arc: Opens with bright ten-string harp and silver trumpets into grand sung royal praise, pauses on a resonant instrumental breath, hardens to fiery sung judgment over driving frame drum, and culminates in a soaring full-choir anthem.
 
 LYRICS
 [Intro]
-[Bright hammered dulcimer rolls beneath slow regal horn swells, deep daf pulse entering inside a vaulted cedar throne hall]
+[Bright ten-string harp rolls beneath slow regal silver trumpet swells, deep frame drum pulse entering inside a high cedar throne hall]
 
-[Verse 1 - Sung, stately warm baritone, steady pride and wonder, dulcimer and bowed strings]
+[Verse 1 - Sung, stately warm baritone, steady pride and wonder, ten-string harp and plucked strings]
 The king takes joy in your strength, O Jehovah
 And in your rescue how fiercely his heart leaps high
 You gave him the hidden wish of his spirit
 You never held back the prayer shaped upon his lips
 
-[Instrumental Interlude - Selah, hammered dulcimer rings bright then decays over a long low horn pedal, deep frame drum breath in stone-and-cedar reverb]
+[Instrumental Interlude - no vocals, ten-string harp rings bright then decays over a long low silver trumpet pedal, deep frame drum breath in stone-and-cedar reverb]
 
-[Chorus - Sung, resonant full-voiced baritone joined by warm low male choir, luminous G Major lift]
+[Chorus - Sung, resonant full-voiced baritone joined by warm low male choir, luminous G Ionian lift]
 You set a crown of fine gold on his head
 Life he asked for, and length of days you gave
 Honor and majesty laid upon his shoulders
 Blessed beyond measure in the light of your face
 
-[Verse 2 - Sung chant, measured noble cadence, steady daf and low cello drone beneath]
+[Verse 2 - Sung chant, measured noble cadence, steady frame drum and low reed-pipe drone beneath]
 Goodness walked out to meet him on the road
 A throne secured for age on endless age
 For the king puts all his trust in Jehovah
 And through the love of the Most High, he will not be moved
 
-[Bridge - Sung, dropping low and fierce, flint-eyed warning over tight daf hits and taut low strings]
+[Bridge - Sung, dropping low and fierce, flint-eyed warning over tight frame drum hits and taut low plucked strings]
 Your hand will find out every enemy waiting in the dark
 Your right hand will search out every heart that hates you
 In the hour of your anger you will make them a blazing furnace
@@ -53,14 +53,14 @@ They plotted evil and stretched out a scheme they could never finish
 So you turn their backs in flight
 And draw your bowstrings straight against their faces
 
-[Chorus - Sung, triumphant baritone and swelling male choir, full orchestral strings and bright brass]
+[Chorus - Sung, triumphant baritone and swelling male choir, plucked strings and bright silver trumpets]
 You set a crown of fine gold on his head
 Life he asked for, and length of days you gave
 Honor and majesty laid upon his shoulders
 Blessed beyond measure in the light of your face
 
 [Outro]
-[Sung soaring into ancient choral chant, horns blazing wide then settling onto a ringing final chord]
+[Sung soaring into ancient sung chant, silver trumpets blazing wide then settling onto a ringing final open fifth]
 Rise up, O Jehovah, exalted in your strength
 Rise up above every scheme and shadowed spear
 [Male Choir - Sung, Antiphonal Echo]

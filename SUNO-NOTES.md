@@ -1,5 +1,18 @@
 # Suno test notes
 
+## Historical revision, 2026-12-31
+
+This replaces some of the choices recorded further down. None of these revised prompts has been run in Suno yet.
+
+- **Selah is no longer sung.** The word is gone from every lyrics box, including the bracket directions, where Suno can pick it up. The pause stays as an instrumental interlude marked "no vocals". "Higgaion", "Shiggaion", "maskil" and "For the Chief Musician" were also being sung and are gone. The Selah verse numbers remain in Optional Notes for reference.
+- **Stacked harmonies removed.** 120 psalms use a single, undoubled lead with any answering voices in unison. 30 communal psalms keep a men's choir in unison, octaves and open fifths: 24, 29, 33, 46, 47, 48, 66, 68, 81, 87, 95 to 100, 113, 115, 117, 118, 122, 132, 134, 135, 136, 145, 147 to 150.
+- **Instruments replaced with ones known from ancient Israel:** kinnor (lyre), nevel (harp or large lyre), asor (ten-string), halil (reed pipe), reed flute, tof (frame drum), shofar and ram's horns, silver trumpets, bronze cymbals, rattles. Bowed strings, oud, santur, hurdy-gurdy, timpani, low brass and glass harp are out.
+- **Superscriptions followed.** Psalms 4, 6, 54, 55, 61, 67 and 76 are headed for stringed instruments, so they have no pipes. Psalm 5 keeps its flute (Nehiloth, usually read as wind instruments). In Psalm 137 the lyres stay silent on the willows.
+- **Modes:** major, minor, harmonic minor and Phrygian dominant became plain seven-note modes. Tempos are unchanged.
+- **Sung words:** modern objects replaced (gavel, boomerang, coins, silk, steel, lantern, glass and similar). Psalm 22:8 was wrong ("pull him down") and now reads "pull him free". Psalm 149 is retitled "Timbrel and Two-Edged Sword".
+
+What is still a guess: no melodies survive from this period, and scholars disagree on the exact form of the nevel and halil and on what Selah means. Tempo, mode and arrangement are modern choices made with period instruments. The lyrics are paraphrases of the ASV, not the text itself.
+
 Test date: 2026-12-28. Three contrasting psalms, each tried as two songs and two spoken word tracks.
 
 ## Result
@@ -26,7 +39,7 @@ Song A and Song B came from the same request with the same prompt. Suno expands 
 
 Doubled or stacked vocals on the chorus hooks appear in every Song A and in no Song B. That is a pattern from three pairs, not proof: some of the difference is chance.
 
-## What changed in the prompts
+## What changed in the prompts (2026-12-28, partly superseded above)
 
 Applied to all 150 files:
 
@@ -42,7 +55,7 @@ Titles, models, and every sung word are unchanged. Psalms 23, 88, and 150 use th
 
 - Songs only, no spoken word.
 - Variety 0 across the board.
-- Keep the stacked hooks line, adopted without a separate A/B test.
+- ~~Keep the stacked hooks line, adopted without a separate A/B test.~~ Reversed 2026-12-31.
 - Keep "Sung chant" directions and the long psalms as they are. No further tests planned.
 
 ## Watch out for

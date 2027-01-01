@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Sun-Runner Sky & Torah Hymn | 86 BPM | D Major | Cascading hammered dulcimer, soaring orchestral strings, crisp frame drum gallop, warm harp on a wide sun-drenched eastern horizon | Luminous wordless chant intro, bright sung verses, crystalline hushed-then-soaring close
+Sun-Runner Sky & Torah Hymn | 86 BPM | D Ionian | Cascading ten-string harp, soaring plucked strings, crisp frame drum gallop, warm harp on a wide sun-drenched eastern horizon | Luminous wordless chant intro, bright sung verses, crystalline hushed-then-soaring close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 86 BPM, D major, cascading hammered dulcimer and soaring orchestral strings propelled by a crisp frame drum gallop and warm shimmering harp. Wide sun-drenched eastern horizon acoustics, weathered radiant male baritone opening with luminous wordless male chant, sweeping into bright expansive melody, and closing in crystalline intimate warmth. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 86 BPM, D Ionian, cascading ten-string asor harp and soaring plucked strings propelled by a crisp tof frame drum gallop and warm shimmering nevel harp. Wide sun-drenched eastern horizon acoustics, weathered radiant male baritone opening with luminous wordless male chant, sweeping into bright expansive melody, and closing in crystalline intimate warmth. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, dark brooding metal, harsh dissonance, retro synths, crowd noise, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, dark brooding metal, harsh dissonance, retro synths, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of David.
 - ASV Anchors: 14 verses; Jehovah count: 7 in ASV (preserved faithfully); Selah: none; core imagery: heavens declaring God's glory, wordless speech day to day and night to night, the sun stepping out like a bridegroom and strong runner, six-fold law/testimony/precepts/command/fear/ordinances of Jehovah, finer than gold and sweeter than honeycomb, warning against hidden faults and willful sin, closing prayer to Jehovah my rock and my redeemer.
 - Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 22%
-- Vocal & Arrangement Arc: Breaks open at sunrise with wordless male chant and sparkling hammered dulcimer, gallops brightly through the sun's circuit, turns crisp and golden in antiphonal Torah praise, then hushes into an intimate sung confession crowned by a crystalline sung benediction.
+- Vocal & Arrangement Arc: Breaks open at sunrise with wordless male chant and sparkling ten-string harp, gallops brightly through the sun's circuit, turns crisp and golden in antiphonal Torah praise, then hushes into an intimate sung confession crowned by a crystalline sung benediction.
 
 LYRICS
 [Intro]
-[Golden sunrise hush, cascading hammered dulcimer ripples outward, warm harp opens bright D major chords]
+[Golden sunrise hush, cascading ten-string harp ripples outward, warm harp opens bright D Ionian open fifths]
 
-[Male Choir - Sung, Luminous wordless rising chant, soaring strings swell like dawn over hills]
+[Male Choir - Sung, Luminous wordless rising chant, soaring plucked strings swell like dawn over hills]
 Ah-oh-ah, ah-oh-ah...
 
 [Sung - Bright radiant baritone, crisp frame drum gallop begins beneath]
@@ -34,14 +34,14 @@ Night breathes knowledge down to night.
 No tongue is spoken, no syllable heard—
 Yet their line rings out to the rim of the world!
 
-[Verse 2 - Joyous sweeping baritone, soaring violins race forward like light]
+[Verse 2 - Joyous sweeping baritone, soaring reed pipes race forward like light]
 Out in the sky he pitched a tent for the sun,
 Who steps out fresh like a bridegroom from his chamber,
 Glad as a strong runner eager for the course—
 Leaping from edge to edge of heaven,
 Nothing on earth escaping its blaze.
 
-[Chorus - Radiant full-voiced baritone, joined by resonant warm male choir, sparkling dulcimer]
+[Chorus - Radiant full-voiced baritone, joined by resonant warm male choir, sparkling ten-string harp]
 The law of Jehovah is flawless, restoring the soul!
 The witness of Jehovah is sure, making the simple wise.
 Sweeter than dripping honey straight from the comb,
@@ -61,13 +61,13 @@ The judgments of Jehovah are true—
 [Male Choir - Sung, Echo]
 Righteous altogether!
 
-[Chorus - Expansive luminous baritone and choir, strings wide across the bright horizon]
+[Chorus - Expansive luminous baritone and choir, plucked strings wide across the bright horizon]
 The law of Jehovah is flawless, restoring the soul!
 The witness of Jehovah is sure, making the simple wise.
 Sweeter than dripping honey straight from the comb,
 More precious than heaps of finest gold!
 
-[Bridge - Sudden hush, drum drops away, crystalline harp and lone warm viola]
+[Bridge - Sudden hush, drum drops away, crystalline harp and lone warm reed pipe]
 [Sung - Humble intimate baritone, unguarded honesty under open sky]
 By these your servant is warned;
 In keeping them lies great reward.
@@ -78,12 +78,12 @@ Do not let arrogance rule my steps—
 Then I shall stand whole, clear of great rebellion.
 
 [Outro]
-[Sung - Crystalline tender baritone, harp and high golden strings shimmer]
+[Sung - Crystalline tender baritone, harp and high golden plucked strings shimmer]
 Let the words of my mouth,
 And the quiet meditation of my heart,
 Be welcome and pleasing in your sight—
 O Jehovah, my rock, and my redeemer.
 
-[Final bright hammered dulcimer cascade settles into warm silence]
+[Final bright ten-string harp cascade settles into warm silence]
 
 [End]

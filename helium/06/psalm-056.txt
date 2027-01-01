@@ -5,30 +5,30 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Tears-in-a-Bottle Marching Trust | 78 BPM | E Aeolian | Warm driving oud ostinato, resolute cello, steady walking bendir, soft ringing harp, misty border road beneath iron skies | Low anxious sung verses, firm repeated sung chorus, grateful closing vow
+Tears-in-a-Bottle Marching Trust | 78 BPM | E Aeolian | Warm driving lyre ostinato, resolute low reed pipe, steady walking frame drum, soft ringing harp, misty border road beneath iron skies | Low anxious sung verses, firm repeated sung chorus, grateful closing vow
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 78 BPM, E Aeolian, warm driving plucked oud ostinato, resolute bowed cello melody, steady walking bendir drum pulse, soft ringing harp arpeggios, weathered male baritone with understated low male harmony, misty border-road open stone acoustics beneath low iron skies. Hunted forward momentum turning stubbornly steady, resolute, and quietly luminous toward the close. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 78 BPM, E Aeolian, warm driving plucked kinnor lyre ostinato, resolute low halil reed pipe melody, steady walking tof frame drum pulse, soft ringing nevel harp arpeggios, weathered male baritone with understated low male voices in unison, misty border-road open stone acoustics beneath low iron skies. Hunted forward momentum turning stubbornly steady, resolute, and quietly luminous toward the close. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, arena rock drums, bright brass fanfare, crowd noise, clapping beat, glossy pop mix, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, arena rock drums, bright brass fanfare, crowd noise, clapping beat, glossy pop mix, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; set to Jonath elem rehokim. A Psalm of David. Michtam: when the Philistines took him in Gath.
 - ASV Anchors: 13 verses; Jehovah count 1 (preserved faithfully in the second refrain echoing v.10); Selah count 0; preserves Philistine capture in Gath (Jonath elem rehokim — silent dove of far-off places), enemies trampling all day, twisting words, tracking every step, numbering wanderings, tears in your bottle and written in your book, "What can flesh/man do to me?", thank-offerings, and walking in the light of the living.
 - Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 29%.
-- Vocal & Arrangement Arc: Opens in low hunted sung tension along a wet border road, locks straight into a stubborn marching chorus over driving oud and bendir, melts tenderly at the bottle-of-tears verse, and marches onward praising both God and Jehovah into living light.
+- Vocal & Arrangement Arc: Opens in low hunted sung tension along a wet border road, locks straight into a stubborn marching chorus over driving lyre and frame drum, melts tenderly at the bottle-of-tears verse, and marches onward praising both God and Jehovah into living light.
 
 LYRICS
 [Intro]
-[Steady walking bendir pulse emerging through misty wind, warm driving oud ostinato locked in E Aeolian, low cello bowing an unhurried minor fifth]
+[Steady walking frame drum pulse emerging through misty wind, warm driving lyre ostinato locked in E Aeolian, low reed pipe holding an unhurried fifth]
 
 [Sung - Low anxious baritone, glancing over a shoulder at Gath's iron gate]
 Captured inside the enemies' city.
 A silent dove pinned far from home —
 footsteps behind me in every lane.
 
-[Verse 1 - Sung tightly over restless oud ostinato, resolute low cello shadowing each phrase]
+[Verse 1 - Sung tightly over restless lyre ostinato, resolute low reed pipe shadowing each phrase]
 Be merciful to me, O God,
 for men wait open-mouthed to swallow me whole;
 all day long the press bears down,
@@ -38,7 +38,7 @@ every thought behind their eyes bent on harm;
 they gather tight, slip into shadows,
 counting my steps to ambush my soul.
 
-[Chorus - Sung, firm stubbornly defiant baritone, steady walking bendir driving forward, soft male harmony reinforcing]
+[Chorus - Sung, firm stubbornly defiant baritone, steady walking frame drum driving forward, soft male voices in unison reinforcing]
 When I am afraid, I put my trust in you.
 In God — whose word I praise —
 I will not be afraid;
@@ -47,26 +47,26 @@ what can mere flesh do to me?
 [Verse 2 - Chanted low and gritty, rising indignation before cracking tender under ringing harp]
 Shall they slip clean out of guilt by crooked craft?
 In anger bring the proud peoples low, O God.
-[Softly sung - Tender trembling intimacy, bendir receding to soft fingertip brush, harp shimmering]
-Yet you have counted every mile of my wandering;
+[Softly sung - Tender trembling intimacy, frame drum receding to soft fingertip brush, harp shimmering]
+Yet you have counted every step of my wandering;
 gather my tears into your own skin bottle —
 are they not written down, drop by drop,
 inside your book?
 
-[Verse 3 - Sung with growing stride, oud ostinato locking back in, cello brightening above E minor]
+[Verse 3 - Sung with growing stride, lyre ostinato locking back in, low reed pipe brightening above E Aeolian]
 Then my enemies will turn on their heels
 the very day I lift my voice to call;
-this one stone stays under my boots —
+this one stone stays beneath my feet —
 I know that God is on my side.
 
-[Chorus - Sung, bold marching baritone, deeper low male choir unison joining the vow, preserving Jehovah]
+[Chorus - Sung, bold marching baritone, deeper low male choir in unison joining the vow, preserving Jehovah]
 When I am afraid, I put my trust in you.
 In God — whose word I praise —
 in Jehovah — whose word I praise —
 I will not be afraid;
 what can mere man do to me?
 
-[Verse 4 - Sung warmly, misty iron sky lifting slightly, grateful open phrasing over harp and oud]
+[Verse 4 - Sung warmly, misty iron sky lifting slightly, grateful open phrasing over harp and lyre]
 Your vows rest heavy and good upon me, O God;
 I will bring thank-offerings to your gate.
 For you tore my soul straight back from death,
@@ -75,9 +75,9 @@ so I may keep walking in front of God
 inside the light of the living.
 
 [Outro]
-[Sung softly, opening into melody - Calm resolute baritone over steady walking bendir fading into distance]
+[Sung softly, opening into melody - Calm resolute baritone over steady walking frame drum fading into distance]
 My tears are in your book.
 My feet stand in the light of the living.
-[Driving oud repeats twice softly, resolving on an open E ringing string]
+[Driving lyre repeats twice softly, resolving on an open E ringing string]
 
 [End]

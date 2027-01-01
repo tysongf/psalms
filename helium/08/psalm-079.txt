@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Vultures-and-Walls Mourning Cry | 59 BPM | F# Minor | Keening solo Armenian duduk, bleak contrabass, slow funeral processional frame drum, sparse lyre amidst fallen stone walls in pale cold rain | Cracked anguished sung elegy, rhythmic grieving chant, stubborn vow of praise
+Vultures-and-Walls Mourning Cry | 59 BPM | F# Aeolian | Keening solo double reed pipe, bleak low harp, slow funeral processional frame drum, sparse lyre amidst fallen stone walls in pale cold rain | Cracked anguished sung elegy, rhythmic grieving chant, stubborn vow of praise
 
 STYLE PROMPT
-Ancient-cinematic orchestral lament folk, 59 BPM, F# Minor, keening solo Armenian duduk, bleak sustained contrabass drone, slow funeral processional frame drum, sparse dry lyre plucks, cold rain-soaked fallen stone wall reverb. Single weathered male baritone moving from cracked anguished sung elegy through raw rhythmic grieving male chant into a stubborn, unyielding vow of praise; sparse, devastating, honest sorrow. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 59 BPM, F# Aeolian, keening solo halil double reed pipe, bleak sustained low reed-pipe drone, slow funeral processional tof frame drum, sparse dry kinnor lyre plucks, cold rain-soaked fallen stone wall reverb. Single weathered male baritone moving from cracked anguished sung elegy through raw rhythmic grieving male chant into a stubborn, unyielding vow of praise; sparse, devastating, honest sorrow. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat major chords, glossy synths, brisk dance tempo, crowd cheering, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat major chords, glossy synths, brisk dance tempo, crowd cheering, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of Asaph.
 - ASV Anchors: 13 verses; Jehovah count: 1 (v. 5); Selah: 0; preserves invading nations defiling temple and laying Jerusalem in heaps (1), dead left for birds and beasts, blood poured like water with no burial (2–3), neighbors' scoffing (4), "How long, O Jehovah?" (5), wrath poured on nations ignoring his name (6–7), plea not to recall ancestors' sins and swift mercy (8–9), nations sneering "Where is their God?" (10), prisoner's sigh and those appointed to die (11), sevenfold reproach returned (12), closing vow of sheep thanking him forever (13).
 - Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 35%
-- Vocal & Arrangement Arc: Opens in pale rain with a keening solo duduk and cracked sung witness to unburied slaughter, drags forward with a heavy funeral drum behind raw accusing lament, settles into hushed plea for prisoners, and holds a stubborn quiet vow on sparse lyre.
+- Vocal & Arrangement Arc: Opens in pale rain with a keening solo double reed pipe and cracked sung witness to unburied slaughter, drags forward with a heavy funeral drum behind raw accusing lament, settles into hushed plea for prisoners, and holds a stubborn quiet vow on sparse lyre.
 
 LYRICS
 [Intro]
-[Pale cold rain murmurs on broken stone, keening solo Armenian duduk cries slowly over a bleak F# Minor contrabass drone, one distant funeral drum beat]
+[Pale cold rain murmurs on broken stone, keening solo double reed pipe cries slowly over a bleak F# Aeolian low reed-pipe drone, one distant funeral drum beat]
 
-[Verse 1 - Sung, cracked anguished baritone, breathless shock, sparse duduk and rain]
+[Verse 1 - Sung, cracked anguished baritone, breathless shock, sparse double reed pipe and rain]
 O God, the nations poured inside your inheritance,
 They trampled your holy temple, piled Jerusalem into heaps.
 They threw the bodies of your servants out to circling birds,
@@ -37,13 +37,13 @@ A spit of scorn to kingdoms circling our ashes.
 How long, O Jehovah—will this anger never cool?
 Will your fierce jealousy keep burning like dry brush?
 
-[Chorus - Chanted to Sung, raw grieving baritone with low weary male unison, duduk weeping behind]
+[Chorus - Chanted to Sung, raw grieving baritone with low weary male unison, double reed pipe weeping behind]
 How long, O Jehovah, will your anger burn like fire?
 Pour out your wrath on lands that refuse to know your name!
 They chewed through Jacob's fields and wrecked his roof,
 While all the mocking nations sneer, "Where is their God?"
 
-[Verse 3 - Sung, trembling humbled confession, contrabass warming faintly beneath dry lyre]
+[Verse 3 - Sung, trembling humbled confession, low harp warming faintly beneath dry lyre]
 Do not hold the sins of our ancestors across our necks—
 Let your swift compassion run to meet us in the mud,
 For we have been beaten low, past speaking.
@@ -57,14 +57,14 @@ By your immense strength, pull back the ones marked out to die—
 And pour our neighbors' mockery sevenfold back into their laps,
 Every bitter laugh they aimed straight at your face!
 
-[Chorus - Sung, defiant tear-stained baritone joined by somber low male choir, duduk soaring sharp]
+[Chorus - Sung, defiant tear-stained baritone joined by somber low male choir, double reed pipe soaring sharp]
 How long, O Jehovah, will your anger burn like fire?
 Pour out your wrath on lands that refuse to know your name!
 They chewed through Jacob's fields and wrecked his roof,
 While all the mocking nations sneer, "Where is their God?"
 
 [Outro]
-[Duduk fades softly into pale cold rain; only dry ancient lyre remains under one gentle drum pulse]
+[Double reed pipe fades softly into pale cold rain; only dry ancient lyre remains under one gentle drum pulse]
 [Sung - Quiet stubborn vow rising faintly out of ruin]
 So we, your people—the sheep still left inside your pasture—
 Will give you thanks across the smoke, forever.

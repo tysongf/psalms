@@ -5,29 +5,29 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Two-Verse Cosmic Call (Expanded) | 68 BPM | D Major | Radiant sustained string choir, shimmering hammered dulcimer, single majestic frame drum heartbeat, distant horns in a vast domed cathedral opening to endless sky | Meditative low drone intro, circling hushed-to-full-voiced global chant, lush Hallelujah swell
+Two-Verse Cosmic Call (Expanded) | 68 BPM | D Ionian | Radiant sustained plucked strings, shimmering ten-string harp, single majestic frame drum heartbeat, distant silver trumpets in a vast stone court opening to endless sky | Meditative low drone intro, circling hushed-to-full-voiced global chant, lush Hallelujah swell
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk meditative hymn, 68 BPM, D Major, radiant sustained bowed string choir and shimmering hammered dulcimer lead, single majestic slow frame drum heartbeat, warm distant ancient horns, colossal domed cathedral reverb opening into endless sky, single weathered expressive male baritone joined by sweeping low male chant choir, crystalline endlessly echoing awe. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite temple music meditative hymn, 68 BPM, D Ionian, radiant sustained plucked strings and shimmering ten-string asor harp lead, single majestic slow tof frame drum heartbeat, warm distant silver trumpets, vast stone court reverb opening into endless sky, single weathered expressive male baritone joined by sweeping low male chant choir, crystalline endlessly echoing awe. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, fast frantic drums, abrupt chop, cluttered busy arrangement
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, fast frantic drums, abrupt chop, cluttered busy arrangement, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 2 verses (shortest psalm in the Psalter); Jehovah=3; Selah=0; expanded meditatively as circling echoes of every single clause — all nations praising, all peoples extolling, steadfast love mighty over us, truth of Jehovah enduring forever, Praise Jehovah.
-- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 25%. Give the cathedral reverb and string sustains generous air so two luminous verses fill the horizon like sunrise over stone.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 25%. Give the stone-hall reverb and string sustains generous air so two luminous verses fill the horizon like sunrise over stone.
 - Vocal & Arrangement Arc: Meditative low drone opening and hushed sung invitation expanding in concentric circling chants from solo baritone to lush full male choir Hallelujah swell, receding gently under endless sky.
 
 LYRICS
 [Intro]
-[Instrumental - Low D Major strings bloom in a vast stone dome; shimmering dulcimer ripples over one slow frame drum beat]
+[Instrumental - Low D Ionian plucked strings bloom in a vast stone dome; shimmering ten-string harp ripples over one slow frame drum beat]
 
-[Sung - Hushed awe-struck baritone, slow cathedral decay]
+[Sung - Hushed awe-struck baritone, slow stone-hall decay]
 Listen across every border, every shore.
 Two lines alone — wide enough to hold the earth.
 
-[Chant - Meditative low male unison over warm string drone]
+[Chant - Meditative low male unison over warm low reed-pipe drone]
 O praise Jehovah, all nations.
 Extol him, all peoples.
 
@@ -41,7 +41,7 @@ and the truth of Jehovah endures forever!
 Every island. Every desert road. Every harbor wall.
 Mighty is his love. Unbroken is his truth.
 
-[Instrumental Interlude - Distant warm horns answer across the dome beside shimmering dulcimer]
+[Instrumental Interlude - Distant warm silver trumpets answer across the dome beside shimmering ten-string harp]
 
 [Chant - Expanding rhythmic male choir over slow majestic heartbeat drum]
 Praise Jehovah, all nations!
@@ -49,14 +49,14 @@ Laud him, all peoples!
 His lovingkindness towers above us;
 his truth endures forever!
 
-[Chorus - Radiant full baritone soaring with vast male choir and golden distant horns]
+[Chorus - Radiant full baritone soaring with vast male choir and golden distant silver trumpets]
 O praise Jehovah, all nations of earth!
 Lift him high, every tribe and tongue!
 For his steadfast love stands mighty above us,
 and the truth of Jehovah endures forever!
 
 [Outro]
-[Chanted to Hushed Sung - Horns and drum recede into shimmering dulcimer and open sky chord]
+[Chanted to Hushed Sung - silver trumpets and drum recede into shimmering ten-string harp and open sky open fifth]
 Endures forever.
 Every nation. Every breath.
 Praise Jehovah.

@@ -5,13 +5,13 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Watching-Eyes Mercy Humility | 56 BPM | G Aeolian | Delicate high bowed harmonics, warm solitary lyre, brushed frame drum, deep sustaining cello, sunlit stone doorstep | Hushed patient sung gaze, quiet repeating mercy chant, tender fading sung plea
+Watching-Eyes Mercy Humility | 56 BPM | G Aeolian | Delicate high harp harmonics, warm solitary lyre, brushed frame drum, deep sustaining low reed pipe, sunlit stone doorstep | Hushed patient sung gaze, quiet repeating mercy chant, tender fading sung plea
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 56 BPM, G Aeolian, delicate high bowed string harmonics, warm solitary ancient lyre, almost-silent brushed frame drum, deep sustaining cello drone, wide natural stone reverb, weathered male baritone with faint hushed male chant harmonies. Intimate quiet tension on a sunlit doorstep as proud footsteps echo past, restrained austere poise, patient ache unfolding into tender stillness. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 56 BPM, G Aeolian, delicate high nevel harp harmonics, warm solitary ancient kinnor lyre, almost-silent brushed tof frame drum, deep sustaining low reed-pipe drone, wide natural stone reverb, weathered male baritone with faint hushed male voices in unison. Intimate quiet tension on a sunlit doorstep as proud footsteps echo past, restrained austere poise, patient ache unfolding into tender stillness. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, lush orchestral bombast, loud brass, fast drums, bright synths, radio polish, crowd noise, clapping beat
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, lush orchestral bombast, loud brass, fast drums, bright synths, radio polish, crowd noise, clapping beat, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Song of Ascents.
@@ -21,7 +21,7 @@ OPTIONAL NOTES
 
 LYRICS
 [Intro]
-[High shimmering bowed string harmonics suspended over a low cello drone, solitary ancient lyre notes falling slow like dust motes]
+[High shimmering harp harmonics suspended over a low reed-pipe drone, solitary ancient lyre notes falling slow like dust motes]
 
 [Verse 1 - Sung, hushed patient weathered baritone, steady humble gaze above near silence]
 Let them walk past on the high paved road,
@@ -30,7 +30,7 @@ I stay right here on the worn stone step,
 And lift my eyes above their noise—
 To you, who sit enthroned in the heavens.
 
-[Verse 2 - Sung, tender vulnerable baritone, quiet restraint carried by solitary lyre and sustaining cello]
+[Verse 2 - Sung, tender vulnerable baritone, quiet restraint carried by solitary lyre and sustaining low reed pipe]
 Like servants watching their master's hand,
 Waiting for the smallest nod, the quiet sign;
 Like a maid whose eyes stay fixed on her mistress's sleeve,
@@ -38,16 +38,16 @@ Never drifting off to the chatter in the hall—
 So our eyes stay fixed on Jehovah our God,
 Waiting until he bends with mercy.
 
-[Instrumental Interlude - Almost-silent brushed frame drum brushing time, high bowed harmonics trembling like heat above limestone]
+[Instrumental Interlude - Almost-silent brushed frame drum brushing time, high harp harmonics trembling like heat above limestone]
 
-[Chorus - Sung chant, quiet low male unison litany, fragile and stubborn, soft cello swelling beneath]
+[Chorus - Sung chant, quiet low male unison litany, fragile and stubborn, soft low reed pipe swelling beneath]
 Have mercy on us, O Jehovah,
 Have mercy on us, we wait on you.
 Have mercy on us, O Jehovah,
 Till your hand moves down in grace.
 
 [Verse 3 - Sung, low bruised honesty, voice steady and unashamed in the quiet]
-Our pockets are light, our cheeks are stung.
+Our purses are light, our cheeks are stung.
 We have swallowed more than our share of contempt.
 Our soul is brimmed right up to the rim—
 With the lazy laughter of those at ease,
@@ -63,19 +63,19 @@ Have mercy on us, O Jehovah,
 Till your hand moves down in grace.
 
 [Bridge - Sung, barely above a hush, slow solitary lyre holding each syllable in open air]
-Let the proud keep their marble laughs,
-Let the easy ones trade their careless jokes.
+Let the proud keep their careless laughs,
+Let the easy ones trade their idle jokes.
 Still on this doorstep our gaze climbs high,
 Waiting through noon, waiting through dusk,
 On the quiet mercy of Jehovah our God.
 
 [Outro]
-[Sung - Tender fading baritone dissolving into cello drone and thin glassy harmonics]
+[Sung - Tender fading baritone dissolving into low reed-pipe drone and thin glassy harmonics]
 Have mercy on us, O Jehovah.
 Eyes lifted. Hands open.
 Waiting...
 Only waiting for your hand.
 
-[Instrumental decay - Solitary lyre plucks three receding notes, high string harmonics fading into stone silence]
+[Instrumental decay - Solitary lyre plucks three receding notes, high harp harmonics fading into stone silence]
 
 [End]

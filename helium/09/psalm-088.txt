@@ -5,25 +5,25 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Darkness-My-Only-Friend Abyss | 52 BPM | C# Phrygian | Cavernous sub-bass bowed drone, broken solo duduk, glacial muffled pulse & ghostly harmonics in a lightless stone pit | Hollow dead-voiced sung despair, bleak low chant, ending unresolved on darkness
+Darkness-My-Only-Friend Abyss | 52 BPM | C# Phrygian | Cavernous low reed-pipe drone, broken solo double reed pipe, glacial muffled pulse & ghostly harmonics in a lightless stone pit | Hollow dead-voiced sung despair, bleak low chant, ending unresolved on darkness
 
 STYLE PROMPT
-Ancient-cinematic dark orchestral folk lament, 52 BPM, C# Phrygian, cavernous sub-bass bowed contrabass drone, broken weeping solo duduk, glacial dragging muffled frame drum pulse, ghostly high string harmonics, hollow weathered male baritone with bleak distant male drone choir, lightless subterranean stone pit reverb. Unsparing suffocating weight drifts ever deeper into cold unresolved stillness. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite dark sung psalm lament, 52 BPM, C# Phrygian, cavernous low reed-pipe drone, broken weeping solo halil double reed pipe, glacial dragging muffled tof frame drum pulse, ghostly high nevel harp harmonics, hollow weathered male baritone with bleak distant male drone choir, lightless subterranean stone pit reverb. Unsparing suffocating weight drifts ever deeper into cold unresolved stillness. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright major chords, hopeful swell, uplifting choir, fade out, happy percussion, brass fanfare
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright major chords, hopeful swell, uplifting choir, fade out, happy percussion, brass fanfare, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Song, a Psalm of the sons of Korah; for the Chief Musician; set to Mahalath Leannoth. Maschil of Heman the Ezrahite.
 - ASV Anchors: 18 verses; Jehovah=4 (preserved throughout); Selah=2 (v7 drowning wave-weight, v10 unanswering grave); core imagery: day and night cry, soul full of troubles near Sheol, counted among the pit, cast off among the dead, lowest pit and dark deeps, waves of wrath, friends recoiling / shut in, wasting eyes and outstretched hands, rhetorical questions about wonders in the dark and land of forgetfulness, morning prayer ignored, affliction from youth, terrors surrounding like floodwater, lover and friend pushed away, ending starkly on "darkness."
 - Suggested Settings: Variety 0 (Off), Style Influence 76%, Weirdness 52%
-- Vocal & Arrangement Arc: Hollow sung breath from the pit gives way to a bleak dragging chant of drowning waves, sinks at both Selahs into dead unanswered silence, rises briefly in trembling raw sung anguish toward a hidden face, and collapses unresolved into hushed darkness.
+- Vocal & Arrangement Arc: Hollow sung breath from the pit gives way to a bleak dragging chant of drowning waves, sinks at both instrumental pauses into dead unanswered silence, rises briefly in trembling raw sung anguish toward a hidden face, and collapses unresolved into hushed darkness.
 
 LYRICS
 [Intro]
-[Cavernous sub-bass bowed drone, one broken solo duduk breathes a cracked C# Phrygian sigh]
+[Cavernous low reed-pipe drone, one broken solo double reed pipe breathes a cracked C# Phrygian sigh]
 
-[Verse 1 - Sung, hollow low baritone, parched quiet desperation over sub-bass drone]
+[Verse 1 - Sung, hollow low baritone, parched quiet desperation over sub-low reed-pipe drone]
 O Jehovah, God of my salvation
 I have cried out day and night before you
 Let my prayer pass through the stone
@@ -41,13 +41,13 @@ Cut clean away from your hand
 You laid me in the bottommost trench
 In dark places, inside the deep
 
-[Chorus - Sung raw and straining, bruised baritone sinking under ghostly string harmonics and heavy muffled thuds]
+[Chorus - Sung raw and straining, bruised baritone sinking under ghostly harp harmonics and heavy muffled thuds]
 Your wrath presses hard upon my chest
 Every wave of yours rolls over my head
 I am walled inside and cannot walk out
 My own eyes waste away with grief
 
-[Instrumental Interlude - Heavy submerged thud fades into silence, broken duduk trembles once and falls flat]
+[Instrumental Interlude - Heavy submerged thud fades into silence, broken double reed pipe trembles once and falls flat]
 
 [Verse 3 - Sung, cracked quiet bitterness, near total silence]
 You drove my companions far from my door
@@ -59,7 +59,7 @@ I spread both hands out toward the ceiling of rock
 Will you show wonders to the dead
 Will the shadows rise up and sing your praise
 
-[Instrumental Interlude - Lowest contrabass scratching in the dark]
+[Instrumental Interlude - lowest harp strings scratching in the dark]
 
 [Bridge - Sung trembling and spent, desolate wounded melody barely rising before breaking down]
 Is your mercy told inside the grave
@@ -71,7 +71,7 @@ And at morning my prayer climbs toward you
 Jehovah, why do you throw away my soul
 Why do you turn your face out of sight
 
-[Verse 4 - Sung, cold and numb, dragging sub-bass rising like black water]
+[Verse 4 - Sung, cold and numb, dragging low harp rising like black water]
 I have worn affliction since I was young
 Your terrors tear my mind apart
 Your fierce wrath has passed clean over me
@@ -79,7 +79,7 @@ Your dread cuts me loose from the shore
 They close around me like water all day long
 They ring me in together on every side
 
-[Outro - Sung, flat and utterly unresolved, duduk breaks off mid-note, drone drains into silence]
+[Outro - Sung, flat and utterly unresolved, double reed pipe breaks off mid-note, drone drains into silence]
 Lover and friend you have put far from me
 And darkness
 Darkness is my only friend

@@ -5,38 +5,38 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Wine-Cup-of-Justice Proclamation | 78 BPM | G Harmonic Minor | Resonant low brass drones, sharp plucked oud, grave ceremonial timpani strikes, tense viola inside a dim pillared judgment hall at midnight | Calm sung proclamation, booming low-voice oracle chant, proud solemn chorus
+Wine-Cup-of-Justice Proclamation | 78 BPM | G Phrygian | Resonant low ram's-horn drone, sharp plucked lyre, grave ceremonial deep frame-drum strikes, tense reed pipe inside a dim pillared judgment hall at midnight | Calm sung proclamation, booming low-voice oracle chant, proud solemn chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 78 BPM, G Harmonic Minor, resonant low brass horn drones, sharp plucked Middle Eastern oud, tense low viola ostinato, grave ceremonial timpani strikes, cavernous pillared midnight judgment hall reverb. Single weathered male baritone shifting from calm sung proclamation to booming low-voice oracle chant and proud solemn chorus joined by deep male unison choir; measured, ominous, poised sovereignty. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 78 BPM, G Phrygian, resonant low ram's-horn drone, sharp plucked kinnor lyre, tense low halil reed pipe ostinato, grave ceremonial deep tof frame-drum strikes, cavernous pillared midnight judgment hall reverb. Single weathered male baritone shifting from calm sung proclamation to booming low-voice oracle chant and proud solemn chorus joined by deep male unison choir; measured, ominous, poised sovereignty. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat synths, cheerful brass fanfare, rapid double-kick metal, crowd noise, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat synths, cheerful brass fanfare, rapid double-kick metal, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; set to Al-tash-heth. A Psalm of Asaph; a song.
 - ASV Anchors: 10 verses; Jehovah count: 1 (v. 8); Selah: 1 (v. 3); preserves thanksgiving for God's near name (1), the appointed hour of upright judgment (2), melting earth steadied on its pillars (3, Selah), warning the arrogant not to lift the horn or stiffen the neck (4–5), exaltation not from east, west, or desert south (6–7), foaming spiced cup in Jehovah's hand poured to the dregs (8), praising the God of Jacob and cutting off wicked horns while lifting the righteous (9–10).
 - Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 30%
-- Vocal & Arrangement Arc: Opens with measured ceremonial thanksgiving over sharp oud and low brass, drops into a booming sovereign oracle cut short by a dramatic Selah drum decay, tightens into a crisp warning chant, and crowns the track with the solemn foaming-cup chorus and proud closing proclamation.
+- Vocal & Arrangement Arc: Opens with measured ceremonial thanksgiving over sharp lyre and ram's horns, drops into a booming sovereign oracle cut short by a dramatic instrumental drum decay, tightens into a crisp warning chant, and crowns the track with the solemn foaming-cup chorus and proud closing proclamation.
 
 LYRICS
 [Intro]
-[Low brass horn drone settles between dark stone pillars, sharp oud plucks a haunting G Harmonic Minor phrase, single grave timpani strike rings through midnight air]
+[Low ram's-horn drone settles between dark stone pillars, sharp lyre plucks a haunting G Phrygian phrase, single grave deep frame-drum strike rings through midnight air]
 
-[Verse 1 - Sung, calm measured baritone, proud steady oud and warm viola]
+[Verse 1 - Sung, calm measured baritone, proud steady lyre and warm reed pipe]
 We give you thanks, O God, we give you thanks,
 For your name stands close within the shadows of this hall.
 Your people tell the story of your wonders,
 Waiting for the watchman to call the hour.
 
-[Oracle Interjection - Sung, booming low-voice sovereign proclamation, timpani rolls beneath]
+[Oracle Interjection - Sung, booming low-voice sovereign proclamation, deep frame-drum rolls beneath]
 "When I choose the appointed hour, I judge straight and true.
 Though the earth and all who crowd it melt like wax,
 I am the hand that braced its pillars firm."
 
-[Instrumental Interlude - Selah, sharp oud phrase snaps into stillness, deep timpani resonance breathes out through dark stone pillars, whispered breath of Selah]
+[Instrumental Interlude - no vocals, sharp lyre phrase snaps into stillness, deep frame-drum resonance breathes out through dark stone pillars]
 
-[Verse 2 - Sung chant, stern unblinking male unison over tense plucked oud and low brass pulse]
+[Verse 2 - Sung chant, stern unblinking male unison over tense plucked lyre and ram's horns pulse]
 So I spoke to the boastful: quit your proud display!
 And to the wicked: drop that lifted horn.
 Stop thrusting your forehead upward at the stars,
@@ -44,20 +44,20 @@ Stop hardening your stiff neck against the sky.
 Lifting never comes from the sunrise in the east,
 Not from the western sea, not from the desert south.
 
-[Chorus - Sung, proud solemn baritone joined by deep male choir, low brass widening ominously]
+[Chorus - Sung, proud solemn baritone joined by deep male choir, ram's horns widening ominously]
 Lift not your horn against the midnight judge—
 He sets one down and raises up another.
 A foaming cup waits in the hand of Jehovah,
 Full of sharp spice, poured out upon the stone,
 And every wicked soul drinks down the bitter dregs!
 
-[Verse 3 - Sung, poised resolute baritone, sharp oud weaving tight around viola]
+[Verse 3 - Sung, poised resolute baritone, sharp lyre weaving tight around reed pipe]
 Watch the dark wine catch the torchlight on the rim,
 Measured drop by drop until the vessel empties.
 No crown outruns the weighing of the scales,
 No swagger buys a morning from the night.
 
-[Chorus - Sung, monumental solemn baritone and deep male choir, heavy ceremonial timpani accents]
+[Chorus - Sung, monumental solemn baritone and deep male choir, heavy ceremonial deep frame-drum accents]
 Lift not your horn against the midnight judge—
 He sets one down and raises up another.
 A foaming cup waits in the hand of Jehovah,
@@ -65,11 +65,11 @@ Full of sharp spice, poured out upon the stone,
 And every wicked soul drinks down the bitter dregs!
 
 [Outro]
-[Brass drops to a calm noble horn drone, crisp oud plays ascending final cadence]
+[Ram's horns drop to a calm noble low ram's-horn drone, crisp lyre plays ascending final cadence]
 [Sung - Proud quiet defiance softening to steady praise]
 As for me, I will declare it without end,
 I will sing songs to the God of Jacob.
-[Sung - Grave ringing authority as final timpani strike settles]
+[Sung - Grave ringing authority as final deep frame-drum strike settles]
 Every horn of the wicked shall be cut straight down—
 While the horns of the righteous rise into the dawn.
 

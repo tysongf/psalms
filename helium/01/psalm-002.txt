@@ -5,13 +5,13 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Iron Scepter Coronation War-Chant | 92 BPM | D Phrygian | deep war frame drums and bronze horn swells in an echoing mountain amphitheater | commanding full-voiced defiance, rhythmic male war-chant, thunderous sung climax
+Iron Scepter Coronation War-Chant | 92 BPM | D Phrygian | Deep war frame drums and silver trumpet swells in an echoing mountain valley | Commanding full-voiced defiance, rhythmic male war-chant, thunderous sung climax
 
 STYLE PROMPT
-ancient-cinematic orchestral folk war-chant, 92 BPM, D Phrygian, pounding deep frame drums, ominous bronze horn swells, jagged tremolo low strings, bowed contrabass drone, weathered fierce male baritone, raw unison male warrior choir, vast echoing mountain amphitheater acoustics, dramatic rising brass and percussive momentum, gritty ancient coronation power. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm war-chant, 92 BPM, D Phrygian, pounding deep tof frame drums, ominous silver trumpet swells, jagged tremolo low plucked strings, low reed-pipe drone, weathered fierce male baritone, raw unison male warrior choir, vast echoing mountain valley acoustics, dramatic rising silver trumpets and percussive momentum, gritty ancient coronation power. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, dubstep bass, electric guitar, auto-tune, female lead vocal, bright synths, playful percussion, acoustic lullaby, fade out, crowd cheering
+spoken word, narration, modern pop, EDM, trap beats, 808s, dubstep bass, electric guitar, auto-tune, female lead vocal, bright synths, playful percussion, acoustic lullaby, fade out, crowd cheering, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None
@@ -21,7 +21,7 @@ OPTIONAL NOTES
 
 LYRICS
 [Intro]
-[Instrumental - Distant war frame drums pound a slow heavy march across a stone amphitheater, bowed contrabass rumbles, low bronze horn opens dark and wide]
+[Instrumental - Distant war frame drums pound a slow heavy march across a stone valley, low harp rumbles, low silver trumpet opens dark and wide]
 
 [Verse 1 - Sung chant, gravelly male baritone joined by low unison warrior voices, driving drum pulse]
 Why do the nations boil with rage?
@@ -31,26 +31,26 @@ Rulers lean close around one bitter table,
 Setting their spears against Jehovah,
 Against the anointed one he chose.
 
-[Pre-Chorus - Sung chant, fierce and spitting, stomping frame drum rhythm and tremolo strings]
+[Pre-Chorus - Sung chant, fierce and spitting, stomping frame drum rhythm and tremolo plucked strings]
 Tear off their bonds, they roar in the valley.
 Snap every cord and cast them down.
 Let us be masters of our own iron.
 
-[Verse 2 - Sung, commanding towering baritone, drums drop to a single cold horn drone]
+[Verse 2 - Sung, commanding towering baritone, drums drop to a single cold low ram's-silver trumpet drone]
 He who sits enthroned above the clouds laughs.
 The Lord holds all their threats in scorn.
 Then through the stillness, wrath speaks once,
 Shaking the bronze shields in their hands:
 I have set my King on Zion, my holy hill.
 
-[Chorus - Sung, thunderous full-voiced baritone and booming male choir, blazing bronze horns and war drums]
+[Chorus - Sung, thunderous full-voiced baritone and booming male choir, blazing silver trumpets and war drums]
 My King is crowned on Zion's stone,
 Let every kingdom hear the decree.
 Ask of me, and the nations are yours,
 The farthest shores your boundary line.
 None can unmake the throne I raised.
 
-[Verse 3 - Sung chant, stark relentless cadence over sparse heavy tom strikes]
+[Verse 3 - Sung chant, stark relentless cadence over sparse low frame drum strikes]
 Hear what Jehovah swore to me:
 You are my son; today I have begotten you.
 Claim the earth to its uttermost edge.
@@ -58,14 +58,14 @@ With a rod of iron you will break their ranks,
 Dashing their pride like a potter's clay vessel,
 Shards on the limestone, silent in the sun.
 
-[Chorus - Sung, roaring full male choir behind soaring weathered baritone, sweeping strings and brass]
+[Chorus - Sung, roaring full male choir behind soaring weathered baritone, sweeping plucked strings and silver trumpets]
 My King is crowned on Zion's stone,
 Let every kingdom hear the decree.
 Ask of me, and the nations are yours,
 The farthest shores your boundary line.
 None can unmake the throne I raised.
 
-[Bridge - Sung, hushed urgent warning, tremolo cellos receding beneath cold mountain air]
+[Bridge - Sung, hushed urgent warning, tremolo low reed pipes receding beneath cold mountain air]
 So now be wise, you kings of the earth.
 Take warning, you judges who wear heavy gold.
 Serve Jehovah with fear,
@@ -74,7 +74,7 @@ Kiss the son before his anger flares like dry brush
 And swallows you whole on the road.
 
 [Outro]
-[Sung - Low solemn male baritone with soft fading choir fifth, lone horn decaying into canyon echo]
+[Sung - Low solemn male baritone with soft fading choir fifth, lone silver trumpet decaying into canyon echo]
 His fire kindles swiftly in the wind—
 Yet blessed are all who take refuge in him.
 Blessed are all who bow beneath his shield.

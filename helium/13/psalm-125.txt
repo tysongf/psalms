@@ -5,13 +5,13 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Ring-of-Mountains Unmoved Peace | 65 BPM | C Mixolydian | Deep sustaining bowed basses, warm hammered dulcimer, grounded slow ceremonial drum, calm flute, misty limestone plateau | Unhurried steadfast sung core, crisp chanted warning, peaceful benediction close
+Ring-of-Mountains Unmoved Peace | 65 BPM | C Mixolydian | Deep sustaining low harps, warm ten-string harp, grounded slow ceremonial drum, calm reed flute, misty limestone plateau | Unhurried steadfast sung core, crisp chanted warning, peaceful benediction close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 65 BPM, C Mixolydian, deep sustaining bowed double basses, shimmering warm hammered dulcimer, grounded slow ceremonial frame drum, calm wooden flute, vast misty limestone plateau reverb, weathered male baritone with grounded low male choir harmonies. Granite steadfast poise, noble balanced stillness, warm ancient resonance rolling from peak to peak in calm unhurried cadence. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 65 BPM, C Mixolydian, deep sustaining low nevel harps, shimmering warm ten-string asor harp, grounded slow ceremonial tof frame drum, calm reed flute, vast misty limestone plateau reverb, weathered male baritone with grounded low male voices in unison. Granite steadfast poise, noble balanced stillness, warm ancient resonance rolling from peak to peak in calm unhurried cadence. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, frantic percussion, glossy radio mix, brass fanfare, crowd cheering, sudden stop
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, frantic percussion, glossy radio mix, brass fanfare, crowd cheering, sudden stop, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Song of Ascents.
@@ -21,9 +21,9 @@ OPTIONAL NOTES
 
 LYRICS
 [Intro]
-[Deep sustaining bowed basses grounding the floor, slow ceremonial drum throb, warm hammered dulcimer rippling like mist over high stone]
+[Deep sustaining low harps grounding the floor, slow ceremonial drum throb, warm ten-string harp rippling like mist over high stone]
 
-[Verse 1 - Sung, unhurried steadfast weathered baritone, calm granite assurance over low basses and dulcimer]
+[Verse 1 - Sung, unhurried steadfast weathered baritone, calm granite assurance over low basses and ten-string harp]
 High on the plateau, winter comes and goes,
 Fierce winds test every crack in the ridge.
 Yet those who put their trust in Jehovah
@@ -36,9 +36,9 @@ So Jehovah rings his people close.
 Stone behind us, granite before us,
 From this time forth and forevermore.
 
-[Instrumental Interlude - Calm wooden flute tracing the skyline above steady dulcimer chords and deep slow drum]
+[Instrumental Interlude - Calm reed flute tracing the skyline above steady ten-string harp open fifths and deep slow drum]
 
-[Verse 2 - Sung chant, crisp measured male unison, sober and unwavering over taut low strings]
+[Verse 2 - Sung chant, crisp measured male unison, sober and unwavering over taut low plucked strings]
 The heavy iron scepter of wicked men
 Will not stay lodged on the righteous field,
 So upright hands stay clean of the bribe,
@@ -49,7 +49,7 @@ Do good, O Jehovah, to the ones who do good—
 To quiet, honest, upright hearts
 Who walk straight when nobody watches.
 
-[Verse 3 - Sung chant, firmer rhythmic warning over solemn frame-drum cadence and deep bowed bass]
+[Verse 3 - Sung chant, firmer rhythmic warning over solemn frame-drum cadence and deep harp]
 But those who bend off down crooked paths,
 Trading the trail for shadow and deceit,
 Jehovah will lead them out with the wicked—
@@ -58,19 +58,19 @@ Away from the ring, away from the stone.
 [Male Choir - Sung, Chanted echo, calm and final]
 Stand straight on the ridge. Trust in the rock.
 
-[Chorus - Sung, expansive peaceful baritone rising over lush bowed basses, dulcimer shimmer, and male choir]
+[Chorus - Sung, expansive peaceful baritone rising over lush low harps, ten-string harp shimmer, and male choir]
 As the mountains ring Jerusalem round,
 So Jehovah rings his people close.
 Stone behind us, granite before us,
 From this time forth and forevermore.
 
 [Outro]
-[Sung - Quiet unhurried baritone softening into misty calm, calm flute and hammered dulcimer breathing out]
+[Sung - Quiet unhurried baritone softening into misty calm, calm reed flute and ten-string harp breathing out]
 No storm unseats the mountain.
 No tyrant owns the dawn.
 Rest easy in the circle of his keeping—
 Peace be upon Israel.
 
-[Instrumental decay - Deep bowed bass holding one warm C chord until mist swallows the ringing dulcimer]
+[Instrumental decay - deep harp holding one warm C open fifth until mist swallows the ringing ten-string harp]
 
 [End]

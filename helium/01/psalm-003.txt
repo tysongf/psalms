@@ -5,34 +5,34 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Dawn Fugitive Shield-Prayer | 68 BPM | A Aeolian | plucked ancient lyre and mournful viola in a windswept desert ravine at dawn | hushed intro, sung lament, steadying sung chorus
+Dawn Fugitive Shield-Prayer | 68 BPM | A Aeolian | Plucked ancient lyre and mournful reed pipe in a windswept desert ravine at dawn | Hushed intro, sung lament, steadying sung chorus
 
 STYLE PROMPT
-ancient-cinematic orchestral folk, 68 BPM, A Aeolian, plucked ancient lyre, mournful solo viola, sparse bendir frame drum taps, deep sustained low string drone, weathered expressive male baritone, hushed intimate male hum harmonies, windswept desert ravine acoustics at first light, anxious fragile hush shifting into steady quiet courage. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 68 BPM, A Aeolian, plucked ancient kinnor lyre, mournful solo halil reed pipe, sparse tof frame drum taps, deep sustained low reed-pipe drone, weathered expressive male baritone, hushed intimate male voices in unison, windswept desert ravine acoustics at first light, anxious fragile hush shifting into steady quiet courage. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fast rock drums, stadium brass, fade out, crowd noise
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fast rock drums, stadium brass, fade out, crowd noise, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of David, when he fled from Absalom his son.
 - ASV Anchors: 8 verses; Jehovah count 6 (ASV=6); Selah count 3 at verses 2, 4, 8; preserves whispered superscription context, multiplied adversaries, taunts of no help, shield and lifter of my head, cry answered from holy hill, sleeping and waking sustained, fearless of ten thousand, cheek and broken teeth battle plea, salvation and blessing on the people.
 - Suggested Settings: Variety 0 (Off), Style Influence 78%, Weirdness 24% (Suno v6.1, dry wind and delicate lyre space)
-- Vocal & Arrangement Arc: Hushed fugitive opening into raw sung lament, punctuated by three Selah instrumental rests as fear steadies into a warm sung chorus, sharp chanted battle plea, and peaceful blessing.
+- Vocal & Arrangement Arc: Hushed fugitive opening into raw sung lament, punctuated by three instrumental rests as fear steadies into a warm sung chorus, sharp chanted battle plea, and peaceful blessing.
 
 LYRICS
 [Intro]
 [Sung - Barely audible gravelly voice over cold ravine wind and a single plucked lyre string]
 David, fleeing Absalom his son... before the light breaks.
 
-[Verse 1 - Sung, weary hushed baritone, sparse bendir tap and trembling viola]
+[Verse 1 - Sung, weary hushed baritone, sparse frame drum tap and trembling reed pipe]
 Jehovah, how my enemies have multiplied.
 Every canyon ridge wakes crowded with spears.
 So many whisper over my soul in the dark:
 There is no rescue for him in God.
 
-[Instrumental Interlude - Selah, plucked lyre notes scatter and decay into windswept ravine stone, slow mournful viola sigh]
+[Instrumental Interlude - no vocals, plucked lyre notes scatter and decay into windswept ravine stone, slow mournful reed pipe sigh]
 
-[Chorus - Sung, steadying warm male baritone with low faint male drone harmony, gentle frame drum pulse]
+[Chorus - Sung, steadying warm male baritone with low faint male voices in unison, gentle frame drum pulse]
 You are a shield all around me, Jehovah,
 My glory, the lifter of my head.
 When shadows press close from every ridge,
@@ -43,17 +43,16 @@ I lift my voice aloud to Jehovah,
 Not swallowed by fear, not buried in dust,
 And out of his holy hill he answers me.
 
-[Instrumental Interlude - Selah, whispered breath cue over ringing lyre fifths and deep bendir heartbeat]
-Selah.
+[Instrumental Interlude - no vocals over ringing lyre fifths and deep frame drum heartbeat]
 
-[Verse 3 - Sung, calm wondering baritone, warm viola and soft expanding string bed]
+[Verse 3 - Sung, calm wondering baritone, warm reed pipe and soft expanding plucked-string bed]
 I lay down on bare stone and slept,
 And I woke breathing, because Jehovah holds me fast.
 Ten thousand riders can circle this pass,
 Ring every rock in iron and dust—
 I will not be afraid of their number.
 
-[Bridge - Sung chant, fierce sharp urgency, taut bendir strikes and low biting viola]
+[Bridge - Sung chant, fierce sharp urgency, taut frame drum strikes and low biting reed pipe]
 Arise, Jehovah. Save me, my God.
 You struck the jaw of every foe who chased me.
 You shattered the teeth of the wicked in the dark.
@@ -66,7 +65,6 @@ Salvation belongs to Jehovah alone—
 Let your blessing rest upon your people.
 
 [Outro]
-[Instrumental Interlude - Selah, lyre softens over steady wind and a dying low string drone, whispered final breath]
-Selah.
+[Instrumental Interlude - no vocals, lyre softens over steady wind and a dying low reed-pipe drone, whispered final breath]
 
 [End]

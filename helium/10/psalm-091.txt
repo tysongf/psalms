@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Shadow-of-Wings Night Fortress | 66 BPM | D Dorian | Warm low cello, soft sweeping harp, heartbeat frame drum, subtle horn pad in a quiet walled shelter | Intimate sung promises, steady warm sung refuge refrain, deep divine-voice close
+Shadow-of-Wings Night Fortress | 66 BPM | D Dorian | Warm low reed pipe, soft sweeping harp, heartbeat frame drum, subtle low male drone in a quiet walled shelter | Intimate sung promises, steady warm sung refuge refrain, deep divine-voice close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 66 BPM, D Dorian, warm resonant low cello, soft sweeping harp, steady calm heartbeat frame drum, subtle distant horn pad. Weathered male baritone with hushed low male unison drone, stone-walled night shelter acoustics, wide gentle reverb, unhurried protective warmth, rising from intimate stillness to steady fearless conviction. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 66 BPM, D Dorian, warm resonant low halil reed pipe, soft sweeping nevel harp, steady calm heartbeat tof frame drum, subtle distant low male drone. Weathered male baritone with hushed low male unison drone, stone-walled night shelter acoustics, wide gentle reverb, unhurried protective warmth, rising from intimate stillness to steady fearless conviction. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, distorted bass, auto-tune, female lead vocal, pop falsetto, bright synths, fast tempo, snare rolls, fade out, crowd noise, clapping beat
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, distorted bass, auto-tune, female lead vocal, pop falsetto, bright synths, fast tempo, snare rolls, fade out, crowd noise, clapping beat, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 16 verses; Jehovah count: 2 (ASV vv. 2, 9); Selah: None (0); core imagery: secret place of the Most High, shadow of the Almighty, fowler's snare, pinions and wings, shield and buckler, terror by night, arrow by day, noon destruction, thousand/ten thousand, angel hands and stone, lion and adder, divine first-person promise of long life and salvation
 - Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 28%
-- Vocal & Arrangement Arc: Hushed sung invitation gives way to a calm chanted watch-litany, warm sung refuge choruses, and a deep close-mic divine baritone blessing over fading harp and cello.
+- Vocal & Arrangement Arc: Hushed sung invitation gives way to a calm chanted watch-litany, warm sung refuge choruses, and a deep close divine baritone blessing over fading harp and low reed pipe.
 
 LYRICS
 [Intro]
-[Instrumental - Low D Dorian cello drone, sweeping harp, calm heartbeat frame drum in a stone shelter]
+[Instrumental - Low D Dorian low reed-pipe drone, sweeping harp, calm heartbeat frame drum in a stone shelter]
 
-[Sung - Close gravelly baritone, hushed and fearless over bare cello]
+[Sung - Close gravelly baritone, hushed and fearless over bare low reed pipe]
 Whoever dwells in the secret place of the Most High
 rests under the shadow of the Almighty.
 Of Jehovah I will say:
@@ -34,7 +34,7 @@ my God in whom I trust while shadows creep.
 Under your wings I stay without dread;
 your faithfulness is shield above my head.
 
-[Verse 1 - Tender sung baritone, soft harp and cello]
+[Verse 1 - Tender sung baritone, soft harp and low reed pipe]
 He pulls you free from the fowler's snare,
 from the deadly fever creeping through the air.
 He spreads his pinions wide across your nights;
@@ -46,7 +46,7 @@ nor the swift-winged arrow that flies in light.
 Do not fear the plague that prowls the dark,
 nor the blinding ruin when noon leaves its mark.
 
-[Verse 2 - Sung baritone building steady resolve, deep strings swelling]
+[Verse 2 - Sung baritone building steady resolve, deep plucked strings swelling]
 A thousand fall beside you in the dust,
 ten thousand drop at your right hand—yet trust:
 it will not cross the threshold where you stand;
@@ -64,7 +64,7 @@ and made the Most High shelter where you roam,
 no evil reaches past your canvas door,
 no plague comes near your tent forevermore.
 
-[Sung chant - Solemn baritone over rising horn pad and sparse drum]
+[Sung chant - Solemn baritone over rising low male drone and sparse drum]
 He gives his angels charge upon your road,
 to keep your steps wherever you must go.
 Their hands will lift you high above the loam,
@@ -72,7 +72,7 @@ before your foot can strike against a stone.
 You tread on lion and venomous snake,
 trample young lion and serpent awake.
 
-[Instrumental Interlude - Cello holds one calm note while harp ripples across stone walls]
+[Instrumental Interlude - Low reed pipe holds one calm note while harp ripples across stone walls]
 
 [Verse 3 - Deep intimate baritone, voicing God's promise close and grave]
 Because he set his love on me, I pull him free;
@@ -85,7 +85,7 @@ With long life I will fill him to the end,
 and show him my salvation, broad and bright.
 
 [Outro]
-[Sung - Bare hush over decaying cello and single harp chord]
+[Sung - Bare hush over decaying low reed pipe and single harp open fifth]
 Under his wings... steady till dawn.
 
 [End]

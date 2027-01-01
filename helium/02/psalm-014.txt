@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Shattered-Tower Fool's Elegy | 74 BPM | D Minor | Stark bowed hurdy-gurdy drone, oud, deep hollow bendir, low viola on a ruined stone parapet overlooking dusk | Stern singing, shadowed male chant, yearning sung ending
+Shattered-Tower Fool's Elegy | 74 BPM | D Aeolian | Stark low reed-pipe drone, lyre, deep hollow frame drum, low reed pipe on a ruined stone parapet overlooking dusk | Stern singing, shadowed male chant, yearning sung ending
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 74 BPM, D minor, stark bowed hurdy-gurdy drone and resonant oud anchored by deep hollow bendir drum and somber low viola. Cold dusk stone-parapet acoustics, weathered gravelly male baritone delivering stern prophetic singing and shadowed low male unison chant that melts into an aching, yearning sung finale. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 74 BPM, D Aeolian, stark low reed-pipe drone and resonant kinnor lyre anchored by deep hollow tof frame drum and somber low halil reed pipe. Cold dusk stone-parapet acoustics, weathered gravelly male baritone delivering stern prophetic singing and shadowed low male unison chant that melts into an aching, yearning sung finale. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, cheerful folk jig, brass fanfare, crowd cheering, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, cheerful folk jig, brass fanfare, crowd cheering, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of David.
 - ASV Anchors: 7 verses; Jehovah count: 4 in ASV (preserved faithfully); Selah: none; core imagery: the fool claiming "There is no God", Jehovah leaning down from heaven seeking understanding, "none does good, not even one", evildoers devouring people like bread, sudden dread where God stands with the righteous, shaming the poor whose refuge is Jehovah, yearning for salvation out of Zion and restored captives.
 - Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 30%
-- Vocal & Arrangement Arc: Opens over a grim dusk hurdy-gurdy drone with stern sung indictment, builds through shadowed unison male chant, trembles in prophetic warning, and lifts into a poignant sung longing for deliverance from Zion.
+- Vocal & Arrangement Arc: Opens over a grim dusk low reed-pipe drone with stern sung indictment, builds through shadowed unison male chant, trembles in prophetic warning, and lifts into a poignant sung longing for deliverance from Zion.
 
 LYRICS
 [Intro]
-[Cold wind over stone ruins, low bowed hurdy-gurdy drone awakens, two hollow bendir beats echo across the valley]
+[Cold wind over stone ruins, low reed-pipe drone awakens, two hollow frame drum beats echo across the valley]
 
-[Sung - Stern weathered baritone, grave and unhurried, oud picks sparse dark intervals]
+[Sung - Stern weathered baritone, grave and unhurried, lyre picks sparse dark intervals]
 The fool has said inside his heart:
 "There is no God."
 Corrupt are their deeds, rotten to the marrow.
@@ -38,7 +38,7 @@ Every foot has drifted from the path.
 Together they have spoiled into ruin.
 None does good—no, not one.
 
-[Verse 2 - Rising bitter baritone, low viola scrapes sharp accents beside heavy bendir]
+[Verse 2 - Rising bitter baritone, low reed pipe rasps sharp accents beside heavy frame drum]
 Have they learned nothing, those dealers in cruelty?
 They swallow my people as if tearing bread,
 And never once call on Jehovah.
@@ -50,13 +50,13 @@ You mocked the counsel of the poor,
 You laid their hope to shame—
 Because Jehovah is their refuge.
 
-[Chorus - Yearning full-voiced baritone, wide dusk strings lift above the hollow drum, male choir echoes]
+[Chorus - Yearning full-voiced baritone, wide dusk plucked strings lift above the hollow drum, male choir echoes]
 Oh, that rescue for Israel would rise out of Zion!
 Break the chains along the darkened road.
 When Jehovah brings his scattered people home,
 Jacob will rejoice and Israel will be glad.
 
-[Instrumental Interlude - Hurdy-gurdy drone softens into mourning viola melody and slow resonant oud]
+[Instrumental Interlude - low reed-pipe drone softens into mourning reed pipe melody and slow resonant lyre]
 
 [Outro]
 [Chorus - Tender echoing baritone, joined by low distant male choir, dusk warming toward silver light]
@@ -65,6 +65,6 @@ Break the chains along the darkened road.
 When Jehovah brings his scattered people home,
 Jacob will rejoice—and Israel will be glad.
 
-[Single hollow bendir strike and trailing oud note into wind silence]
+[Single hollow frame drum strike and trailing lyre note into wind silence]
 
 [End]

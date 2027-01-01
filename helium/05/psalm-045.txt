@@ -5,13 +5,13 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Ivory-Palace Royal Wedding Ode | 89 BPM | A Lydian | shimmering hammered dulcimer, warm harp, silky strings in an incense-filled cedar and ivory hall | lyrical courtly sung prologue, lush sung wedding anthem, regal choral refrain
+Ivory-Palace Royal Wedding Ode | 89 BPM | A Lydian | Shimmering ten-string harp, warm harp, silky plucked strings in an incense-filled cedar and ivory hall | Lyrical courtly sung prologue, lush sung wedding anthem, regal sung refrain
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 89 BPM, A Lydian, shimmering hammered dulcimer, warm golden harp, silky bowed strings, graceful frame drum dance pulse, airy wooden flute, lush cedar-and-ivory palace hall acoustics. Warm dignified male baritone blending lyrical courtly sung prologue with opulent melodic singing and regal low male choir harmonies. Fragrant radiant elegance, crisp plucked shimmer, flowing processional sway. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 89 BPM, A Lydian, shimmering ten-string asor harp, warm golden nevel harp, silky plucked strings, graceful tof frame drum dance pulse, airy reed flute, lush cedar-and-ivory palace hall acoustics. Warm dignified male baritone blending lyrical courtly sung prologue with opulent melodic singing and regal low male voices in unison. Fragrant radiant elegance, crisp plucked shimmer, flowing processional sway. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, pop falsetto, cheap synth brass, wedding march organ, drum kit, dark horror drone, heavy distortion, crowd chatter
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, pop falsetto, cheap synth brass, wedding march organ, drum kit, dark horror drone, heavy distortion, crowd chatter, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; set to Shoshannim. A Psalm of the sons of Korah. Maschil. A Song of loves. ("Shoshannim" evokes lilies—echoed subtly in fragrant palace textures.)
@@ -21,7 +21,7 @@ OPTIONAL NOTES
 
 LYRICS
 [Intro]
-[Shimmering hammered dulcimer cascades in bright A Lydian over warm harp ripples and silky high viola; airy wooden flute floats like cedar incense]
+[Shimmering ten-string harp cascades in bright A Lydian over warm harp ripples and silky high reed pipe; airy reed flute floats like cedar incense]
 
 [Prologue - Sung, lyrical courtly baritone, warm smiling cadence, delicate harp underneath]
 My heart overflows with a noble theme;
@@ -29,7 +29,7 @@ I speak these crafted lines before the King.
 My tongue runs quick as a ready writer's pen—
 listen, while the lily-strings awake.
 
-[Verse 1 - Sung, graceful resonant baritone, silky strings and light swaying frame drum]
+[Verse 1 - Sung, graceful resonant baritone, silky plucked strings and light swaying frame drum]
 You stand more fair than any child of earth,
 grace poured like honey on your royal lips;
 so buckle on your sword, you mighty one—
@@ -37,32 +37,32 @@ your glory and your majesty at war!
 Ride forth for truth, for meekness, and for right,
 your arrows sharp inside the hearts of foes.
 
-[Chorus - Sung, lush regal baritone joined by warm low male choir, hammered dulcimer and full strings glow]
+[Chorus - Sung, lush regal baritone joined by warm low male choir, ten-string harp and full plucked strings glow]
 Your throne, O God, endures forever and forever,
 a scepter straight and fair commands your reign;
 you love the right and turn from every evil,
 so God has poured the oil of gladness on your name!
 
-[Verse 2 - Sung, opulent flowing baritone, dancing frame drum and airy flute]
+[Verse 2 - Sung, opulent flowing baritone, dancing frame drum and airy reed flute]
 Myrrh, aloes, cassia breathe from every robe;
 from ivory palaces the singing strings bring joy.
 Kings' daughters grace the court in shining lines;
 in gold of Ophir stands the queen beside your hand.
 
-[Bridge - Sung low, turning tender sung counsel, bare harp and soft wooden flute]
+[Bridge - Sung low, turning tender sung counsel, bare harp and soft reed flute]
 Hear me, O daughter, lean your ear and weigh this word:
 forget your ancient house, your father's gates behind you—
 the King delights in all your quiet beauty;
 he is your lord, bow low in glad devotion.
 Even the wealth of Tyre brings tributes to your door.
 
-[Verse 3 - Sung, celebratory sweeping baritone, swirling hammered dulcimer and joyous frame drum]
+[Verse 3 - Sung, celebratory sweeping baritone, swirling ten-string harp and joyous frame drum]
 Inside the hall the bride gleams rich with woven gold,
 led in embroidered robes with friends behind her feet;
 with laughter and rejoicing they cross the cedar floor,
 entering the palace where the royal banners meet.
 
-[Chorus - Sung, soaring radiant baritone, full warm male choir harmonies, bright Lydian string swell]
+[Chorus - Sung, soaring radiant baritone, full warm male voices in unison, bright Lydian string swell]
 Your throne, O God, endures forever and forever,
 a scepter straight and fair commands your reign;
 you love the right and turn from every evil,
@@ -75,6 +75,6 @@ I bind your name to every coming generation,
 so nations lift their thanks for ages without end.
 
 [Outro]
-[Hammered dulcimer and harp weave a trailing golden cadence; silky strings sustain high A Lydian light while wooden flute sighs softly into incense stillness]
+[Ten-string harp and harp weave a trailing golden cadence; silky plucked strings sustain high A Lydian light while reed flute sighs softly into incense stillness]
 
 [End]

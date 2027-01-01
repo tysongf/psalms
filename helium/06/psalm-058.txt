@@ -5,23 +5,23 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Coiled-Serpent Storm Curse | 95 BPM | E Phrygian | Snarling low bowed contrabass, sharp hammered dulcimer, whipping dry percussion, jagged horn stabs, scorched stone judgment court under bruised sky | Spitting furious sung indictment, brutal rhythmic chant, fierce unrelenting storm close
+Coiled-Serpent Storm Curse | 95 BPM | E Phrygian | Snarling low harp, sharp ten-string harp, whipping dry percussion, jagged ram's horn stabs, scorched stone judgment court under bruised sky | Spitting furious sung indictment, brutal rhythmic chant, fierce unrelenting storm close
 
 STYLE PROMPT
-Raw ancient-cinematic orchestral folk, 95 BPM, E Phrygian, snarling close-miked bowed contrabass, sharp percussive hammered dulcimer, whipping dry frame drums and wood percussion, jagged low ancient brass horn stabs, gritty weathered male baritone joined by fierce barking low male unison chant, scorched open stone court under bruised storm sky. Relentless coiled anger, stark brutal rhythm, jagged unpolished wild acoustic intensity. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Raw ancient Israelite sung psalm, 95 BPM, E Phrygian, snarling close low nevel harp, sharp percussive ten-string asor harp, whipping dry tof frame drums and wood percussion, jagged ram's horn stabs, gritty weathered male baritone joined by fierce barking low male unison chant, scorched open stone court under bruised storm sky. Relentless coiled anger, stark brutal rhythm, jagged unpolished wild acoustic intensity. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, cheerful choir, smooth lounge strings, polite soft ballad, crowd noise, clapping beat, glossy radio master, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, cheerful choir, smooth lounge strings, polite soft ballad, crowd noise, clapping beat, glossy radio master, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; set to Al-tashheth. A Psalm of David Michtam.
 - ASV Anchors: 11 verses; Jehovah count 1 (preserved verbatim in the ferocious v.6 curse: "Break out the fangs of the young lions, O Jehovah"); Selah count 0; un-sanitized raw imprecation preserving silent crooked judges, estranged from the womb, deaf adder ignoring charmers, broken teeth/lion fangs, melting rushing water, snapped arrows, melting snail, untimely birth unseen by the sun, thorn-fires swept away green and burning, righteous washing feet in the blood of the wicked, and the verdict that God judges the earth.
 - Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 46%.
-- Vocal & Arrangement Arc: Unleashes spitting furious sung scorn over snarling contrabass, escalates into a brutal rhythmic male-unison curse naming Jehovah directly, drives faster through images of venom and whirlwind collapse, and ends stark and unrepentant in stone judgment silence.
+- Vocal & Arrangement Arc: Unleashes spitting furious sung scorn over snarling low harp, escalates into a brutal rhythmic male-unison curse naming Jehovah directly, drives faster through images of venom and whirlwind collapse, and ends stark and unrepentant in stone judgment silence.
 
 LYRICS
 [Intro]
-[Sharp whipping dry frame drum crack, snarling bowed contrabass sawing a harsh E Phrygian tritone, hammered dulcimer striking cold jagged sparks beneath bruised thunder]
+[Sharp whipping dry frame drum crack, snarling low harp driving a harsh E Phrygian tritone, ten-string harp striking cold jagged sparks beneath bruised thunder]
 
 [Sung - Spitting furious baritone, teeth clenched, accusing silent robed judges across a scorched stone court]
 Do you really deal justice in that smug silence?
@@ -29,7 +29,7 @@ Do you weigh out straight verdicts, you sons of men?
 No! Inside your chests you forge wickedness,
 and your hands measure violence out across the earth.
 
-[Verse 1 - Chanted viciously, tight biting baritone over driving hammered dulcimer and whipping dry percussion]
+[Verse 1 - Chanted viciously, tight biting baritone over driving ten-string harp and whipping dry percussion]
 The wicked split off crooked from the womb;
 they step out of the cradle already spitting lies.
 Their venom burns hot like a coiled serpent's bite,
@@ -37,26 +37,26 @@ like a deaf adder jamming dust into her ear —
 refusing the voice of the charmer,
 no matter how skillfully he sings.
 
-[Chorus - Brutal rhythmic male baritone and fierce low male unison chant, jagged horn stabs crashing across stomping drums]
+[Chorus - Brutal rhythmic male baritone and fierce low male unison chant, jagged ram's horn stabs crashing across stomping drums]
 Break their teeth inside their mouth, O God!
 Tear out the fangs of the young lions, O Jehovah!
 Let them melt away like floodwater racing downhill;
 when they draw the bow, snap their arrows blunt at the tip!
 
-[Verse 2 - Sung snarling into savage rhythm, contrabass sawing harder, relentless storm pressure]
+[Verse 2 - Sung snarling into savage rhythm, low harp driving harder, relentless storm pressure]
 Let them dissolve like a snail trailing out to nothing,
 like a child born dead before it ever sees the sun.
 Before your iron pots can even feel the lit thorns,
 let his whirlwind rip the whole fire away —
 the green wood and the blazing wood alike!
 
-[Chorus - Brutal rhythmic male baritone and fierce low male unison chant, louder jagged horns, hammering dulcimer fury]
+[Chorus - Brutal rhythmic male baritone and fierce low male unison chant, louder jagged ram's horns, hammering ten-string harp fury]
 Break their teeth inside their mouth, O God!
 Tear out the fangs of the young lions, O Jehovah!
 Let them melt away like floodwater racing downhill;
 when they draw the bow, snap their arrows blunt at the tip!
 
-[Bridge - Sudden stark drum drop to snarling bass pulse, raw un-sanitized defiance]
+[Bridge - Sudden stark drum drop to snarling low harp pulse, raw un-sanitized defiance]
 The righteous will laugh straight into the teeth of vengeance;
 he will wash his feet dark in the blood of the wicked.
 
@@ -67,9 +67,9 @@ Surely there is a God
 who judges on the earth!
 
 [Outro]
-[Sung - Dead-level gravelly verdict, one final jagged horn stab and dry drum crack cutting into bruised wind]
+[Sung - Dead-level gravelly verdict, one final jagged ram's horn stab and dry drum crack cutting into bruised wind]
 Break their teeth, O God.
 A God who judges on the earth.
-[Sharp contrabass scrape rings out dry and stops cold]
+[Sharp low harp scrape rings out dry and stops cold]
 
 [End]

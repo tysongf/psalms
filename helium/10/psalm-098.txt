@@ -5,13 +5,13 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Clapping-Rivers Victory Fanfare | 106 BPM | D Major | Cascading harp river-runs, shofar brass, bright strings, joyful galloping bendir, sparkling finger cymbals in a sunlit river valley | Exuberant sung proclamation, joyous clapping-cadence chant, vast triumphant chorus
+Clapping-Rivers Victory Fanfare | 106 BPM | D Ionian | Cascading harp river-runs, shofar, bright plucked strings, joyful galloping frame drum, sparkling small bronze cymbals in a sunlit river valley | Exuberant sung proclamation, joyous clapping-cadence chant, vast triumphant chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk fanfare, 106 BPM, D Major, cascading harp river-runs, ringing ancient shofar brass, bright sweeping orchestral strings, joyful galloping bendir drum, sparkling finger cymbals. Exuberant weathered male baritone with vast triumphant male choir, sunlit stone valley where rushing rivers roar to the sea, sparkling celebratory clarity and oceanic exultation. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite temple music fanfare, 106 BPM, D Ionian, cascading nevel harp river-runs, ringing ancient shofar, bright sweeping plucked strings, joyful galloping tof frame drum, sparkling small bronze cymbals. Exuberant weathered male baritone with vast triumphant male choir, sunlit stone valley where rushing rivers roar to the sea, sparkling celebratory clarity and oceanic exultation. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, synth drop, auto-tune, female lead vocal, dark minor dirge, muffled lo-fi, slow ballad, fade out, crowd cheering
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, synth drop, auto-tune, female lead vocal, dark minor dirge, muffled lo-fi, slow ballad, fade out, crowd cheering, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm.
@@ -21,28 +21,28 @@ OPTIONAL NOTES
 
 LYRICS
 [Intro]
-[Instrumental - Lone ancient shofar brass rings wide across a sunlit river valley, cascading D Major harp river-runs tumble beneath bright soaring strings, galloping bendir drum and sparkling finger cymbals spring alive]
+[Instrumental - Lone ancient shofar rings wide across a sunlit river valley, cascading D Ionian harp river-runs tumble beneath bright soaring plucked strings, galloping frame drum and sparkling small bronze cymbals spring alive]
 
 [Sung - Exuberant bright baritone laughing with wonder over rushing harp arpeggios]
 A psalm!
 Strike the strings before the waters reach the coast—
 the King has bared his holy arm!
 
-[Chorus - Joyful soaring baritone joined by vast triumphant male choir, shofar brass and galloping bendir]
+[Chorus - Joyful soaring baritone joined by vast triumphant male choir, shofar and galloping frame drum]
 Sing to Jehovah a brand-new song,
 marvels blaze where his footsteps belong!
 His right hand won rescue, clean and bright;
 his holy arm raised victory in sight.
 
-[Verse 1 - Sparkling melodic baritone, energetic flowing cadence over cascading harp and warm bright strings]
+[Verse 1 - Sparkling melodic baritone, energetic flowing cadence over cascading harp and warm bright plucked strings]
 Jehovah unveiled his saving right before the nations,
 no longer veiled in whisper or in shadow-room.
 He remembered mercy sworn to Israel's house;
 he kept his faithful covenant across the gloom.
-Every distant shore and corner of the map
+Every distant shore and corner of the land
 has watched the rescue of our God unfurl.
 
-[Verse 2 - Full joyous baritone climbing with brass flourishes and sparkling finger cymbals]
+[Verse 2 - Full joyous baritone climbing with silver trumpet flourishes and sparkling small bronze cymbals]
 Shout out loud to Jehovah, every living land!
 Break clean open into singing, strike the joyful band!
 Bring the harp and lift the melody in tune;
@@ -50,7 +50,7 @@ sound the trumpet and the shofar horn at noon!
 Lift a deafening joy before the King, Jehovah—
 watch the valley echo back his name!
 
-[Instrumental Interlude - Rushing exultant river passage: cascading harp sweeps collide with bright bouncing strings, galloping bendir, finger cymbals, and twin ringing shofar calls]
+[Instrumental Interlude - Rushing exultant river passage: cascading harp sweeps collide with bright bouncing plucked strings, galloping frame drum, small bronze cymbals, and twin ringing shofar calls]
 
 [Sung chant - Joyous clapping-cadence male unison chant, ecstatic rhythmic pulse driving forward]
 Let the roaring sea thunder out its fullness!
@@ -60,11 +60,11 @@ Thunder out!
 Let the whole world shout and all who live inside it!
 [Male Choir - Sung, Echo]
 Every soul awake!
-[Sung chant - Sparkling joyful peak over full brass and harp]
+[Sung chant - Sparkling joyful peak over full silver trumpets and harp]
 Let the rushing floods clap their foaming hands!
 Let the green hills sing together where he stands!
 
-[Chorus - Vast panoramic baritone and full triumphant male choir, peak shofar brass, river-harp sweeps, and shimmering cymbals]
+[Chorus - Vast panoramic baritone and full triumphant male choir, peak shofar, river-harp sweeps, and shimmering cymbals]
 Sing to Jehovah a brand-new song,
 marvels blaze where his footsteps belong!
 For he comes to judge the earth with upright light,

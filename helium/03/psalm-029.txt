@@ -5,23 +5,23 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Seven-Thunder Cedars Hymn | 102 BPM | E Phrygian Dominant | Rolling timpani-like frame drums, blasting low horns, whipping string ostinato, crackling hammered dulcimer, cedar forest battered by open-sea storm | Booming rhythmic voice-of-Jehovah chant, furious percussion breaks, hushed temple peace close
+Seven-Thunder Cedars Hymn | 102 BPM | E Phrygian | Rolling frame drums, blasting silver trumpets, whipping string ostinato, crackling ten-string harp, cedar forest battered by open-sea storm | Booming rhythmic voice-of-Jehovah chant, furious percussion breaks, hushed temple peace close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 102 BPM, E Phrygian Dominant, rolling timpani-like frame drums and blasting low horns lead, whipping bowed string ostinato and crackling hammered dulcimer, wind-lashed cedar forest battered by an open-sea storm dropping into hush-filled stone temple acoustics. Weathered booming male baritone hammering fierce rhythmic chants backed by roaring male choir, ending in hushed peace. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite temple music, 102 BPM, E Phrygian, rolling tof frame drums and blasting silver trumpets lead, whipping string ostinato and crackling ten-string asor harp, wind-lashed cedar forest battered by an open-sea storm dropping into hush-filled stone temple acoustics. Weathered booming male baritone hammering fierce rhythmic chants backed by roaring male choir, ending in hushed peace. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, cheerful acoustic strum, glossy synths, drum machine, crowd noise, clapping pop, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, cheerful acoustic strum, glossy synths, drum machine, crowd noise, clapping pop, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of David.
 - ASV Anchors: 11 verses; Jehovah count 18 (preserved with full rhythmic force); Selah count 0; core imagery preserved (sons of the mighty, holy array, all seven "voice of Jehovah" thunders — waters, powerful/majestic, breaking cedars of Lebanon, Lebanon and Sirion skipping like young wild oxen, cleaving flames of fire, shaking wilderness of Kadesh, deer calving/stripping forests bare, "Glory!" in the temple, King at the Flood, strength and peace).
 - Suggested Settings: Variety 0 (Off), Style Influence 82%, Weirdness 46% (v6.1-wild elemental energy).
-- Vocal & Arrangement Arc: Unleashes blasting horns and rolling storm percussion driving a booming chant over all seven thunders of Jehovah's voice, breaks abruptly into ecstatic temple silence crying "Glory!", then settles completely into hushed peace over a single dying drum and low drone.
+- Vocal & Arrangement Arc: Unleashes blasting silver trumpets and rolling storm percussion driving a booming chant over all seven thunders of Jehovah's voice, breaks abruptly into ecstatic temple silence crying "Glory!", then settles completely into hushed peace over a single dying drum and low drone.
 
 LYRICS
 [Intro]
-[Open-sea thunder rolls through massive timpani-like frame drums, blasting low horns ripping across E Phrygian Dominant drone while whipping strings and crackling hammered dulcimer gather storm force]
+[Open-sea thunder rolls through massive frame drums, blasting silver trumpets ripping across E Phrygian drone while whipping plucked strings and crackling ten-string harp gather storm force]
 
 [Verse 1 - Sung chant, booming authoritative baritone with fierce male unison, furious rolling drums]
 Give to Jehovah, you sons of the mighty
@@ -29,7 +29,7 @@ Give to Jehovah glory and strength!
 Give to Jehovah the honor due his name
 Bow low before Jehovah in holy splendor
 
-[Chorus - Chanted and roared, hammering rhythmic hook, blasting low brass and crackling dulcimer]
+[Chorus - Chanted and roared, hammering rhythmic hook, blasting silver trumpets and crackling ten-string harp]
 The voice of Jehovah shakes the sea — glory!
 The voice of Jehovah breaks the cedars!
 The voice of Jehovah splits the fire!
@@ -41,7 +41,7 @@ The God of glory thunders — Jehovah above many waters!
 Two — the voice of Jehovah strikes with raw power
 Three — the voice of Jehovah is blazing with majesty!
 
-[Instrumental Break - Furious storm percussion crash, blasting low horns splintering cedar air, hammering dulcimer sparks like lightning]
+[Instrumental Break - Furious storm percussion crash, blasting silver trumpets splintering cedar air, hammering ten-string harp sparks like lightning]
 
 [Verse 3 - Sung shouting into fierce soaring chant, pounding drums erupting like mountain rock]
 Four — the voice of Jehovah snaps the cedars in half
@@ -59,7 +59,7 @@ Strips every oak canopy clean down to the sky!
 The voice of Jehovah shakes the sea — glory!
 The voice of Jehovah breaks the cedars!
 The voice of Jehovah splits the fire!
-[Male Choir - Sung, Sudden Unaccompanied Cathedral Ring]
+[Male Choir - Sung, Sudden Unaccompanied Stone-hall Ring]
 And in his temple, everything cries — Glory!
 
 [Bridge - Sung drop to stark monumental awe, storm subsiding into deep steady sea swell]
@@ -67,7 +67,7 @@ Jehovah sat enthroned above the great Flood
 Jehovah sits as King forever and ever
 
 [Outro]
-[Sung hushed gentle benediction, storm fully vanished, one dying hammered dulcimer chord and bare stone room peace]
+[Sung hushed gentle benediction, storm fully vanished, one dying ten-string harp open fifth and bare stone room peace]
 Jehovah will give strength to his people
 [Male Choir - Sung, Quiet Warm Unison Hush]
 Jehovah will bless his people with peace

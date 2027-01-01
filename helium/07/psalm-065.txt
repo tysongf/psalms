@@ -5,13 +5,13 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Silence-and-Harvest Valley Hymn | 79 BPM | G Major | Flowing harp rain-patterns, rich warm orchestral strings, rolling celebratory bendir, lively acoustic lute; wet emerald terraced hills in spring | Hushed awe-filled intro, lush golden sung verses, joyful leaping harvest chorus
+Silence-and-Harvest Valley Hymn | 79 BPM | G Ionian | Flowing harp rain-patterns, rich warm plucked strings, rolling celebratory frame drum, lively lyre; wet emerald terraced hills in spring | Hushed awe-filled intro, lush golden sung verses, joyful leaping harvest chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk hymn, 79 BPM, G Major, flowing arpeggiated harp rain-patterns, rich warm sweeping orchestral strings, lively plucked acoustic lute, rolling celebratory bendir frame drum, expansive open terraced-valley reverb after spring rain. Warm weathered male baritone moving from hushed reverent intro to golden sung verses and joyful full-voiced harvest chorus with warm low male harmonies. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm hymn, 79 BPM, G Ionian, flowing arpeggiated nevel harp rain-patterns, rich warm sweeping plucked strings, lively plucked kinnor lyre, rolling celebratory tof frame drum, expansive open terraced-valley reverb after spring rain. Warm weathered male baritone moving from hushed reverent intro to golden sung verses and joyful full-voiced harvest chorus with warm low male voices in unison. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, dark dissonant horror drone, auto-tune, female lead vocal, harsh distortion, synth pop brass, sluggish funeral dirge
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, dark dissonant horror drone, auto-tune, female lead vocal, harsh distortion, synth pop brass, sluggish funeral dirge, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm. A song of David.
@@ -21,13 +21,13 @@ OPTIONAL NOTES
 
 LYRICS
 [Intro]
-[Delicate harp ripples downward like warm spring rain on leaves, soft bowed string warmth swells beneath distant valley birdsong breeze]
+[Delicate harp ripples downward like warm spring rain on leaves, soft string warmth swells beneath distant valley birdsong breeze]
 
-[Sung Intro - Hushed reverent baritone, awe-filled stillness over single lute harmonics]
+[Sung Intro - Hushed reverent baritone, awe-filled stillness over single lyre harmonics]
 Praise waits for you, O God, in Zion—
 Where quiet vows are kept, and all flesh comes to the One who hears prayer.
 
-[Verse 1 - Sung warmly, tender grateful baritone, flowing harp and lush low strings]
+[Verse 1 - Sung warmly, tender grateful baritone, flowing harp and lush low plucked strings]
 When our sins pile high and press us flat,
 You step forward and wipe the debt away.
 Blessed are the ones you draw right into your courts,
@@ -36,7 +36,7 @@ With awesome deeds of justice you answer us, O God—
 The hope of the farthest corners of the earth,
 And the anchor of ships out beyond the sea.
 
-[Verse 2 - Chanted into Sung, noble rising baritone, rolling bendir building like distant surf]
+[Verse 2 - Chanted into Sung, noble rising baritone, rolling frame drum building like distant surf]
 You strap strength round the shoulders of the mountains
 And pin their roots deep in the stone.
 You hush the roar of the booming ocean,
@@ -45,14 +45,14 @@ Far off at the rim of the world, they tremble at your signs—
 You make the dawn gate and the sunset gate
 Burst right out in song!
 
-[Chorus - Sung, joyful leaping baritone joined by warm golden male choir, full orchestral bloom]
+[Chorus - Sung, joyful leaping baritone joined by warm golden male choir, full ensemble bloom]
 You crown the year with your goodness!
 Your footsteps drip with rain and abundance!
 The hills are belted round with joy,
 The valleys robed in waves of grain—
 They shout for joy, yes, they sing!
 
-[Verse 3 - Sung lyrically, dancing lute and harp rain-patterns over steady joyful bendir]
+[Verse 3 - Sung lyrically, dancing lyre and harp rain-patterns over steady joyful frame drum]
 You visit the soil and soak it through;
 The river of God runs full to the brim.
 You drench every furrow, level every ridge,
@@ -69,7 +69,7 @@ The valleys robed in waves of grain—
 They shout for joy, yes, they sing!
 
 [Outro]
-[Sung softly, rolling bendir slows while harp rain sparkles and rich strings resolve on a glowing G major chord]
+[Sung softly, rolling frame drum slows while harp rain sparkles and rich plucked strings resolve on a glowing G Ionian open fifth]
 Morning sings.
 Evening sings.
 Every valley shouts and sings.

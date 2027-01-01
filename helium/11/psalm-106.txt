@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Rebellion-and-Mercy Long Confession | 75 BPM | C Dorian | Grave low cello, mournful oud, warm brass responses & heavy slow caravan drum softening to humble pulse in a wide dusty basin under overcast sky | Honest sung confession, heavy lament chant, enduring sung close
+Rebellion-and-Mercy Long Confession | 75 BPM | C Dorian | Grave low reed pipe, mournful lyre, warm ram's horn responses & heavy slow caravan drum softening to humble pulse in a wide dusty basin under overcast sky | Honest sung confession, heavy lament chant, enduring sung close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk confession, 75 BPM, C Dorian, grave low bowed cello lead, mournful expressive oud, warm solemn low brass responses, heavy slow caravan frame drum softening later into a humble steady pulse, wide dusty basin acoustic space beneath overcast sky, weathered repentant male baritone backed by somber low male choir chant, weary shame lifting gradually into relentless enduring grace and resonant choral amen. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm confession, 75 BPM, C Dorian, grave low halil reed pipe lead, mournful expressive kinnor lyre, warm solemn ram's horn responses, heavy slow caravan tof frame drum softening later into a humble steady pulse, wide dusty basin acoustic space beneath overcast sky, weathered repentant male baritone backed by somber low male choir chant, weary shame lifting gradually into relentless enduring grace and resonant sung amen. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat synths, cheerful brass pop, metal guitar, crowd noise, clapping beat, abrupt cut
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat synths, cheerful brass pop, metal guitar, crowd noise, clapping beat, abrupt cut, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None.
 - ASV Anchors: 48 verses (epic single-track distillation); Jehovah count: 11 (preserved faithfully); Selah: none; core imagery: "We have sinned with our fathers," Red Sea rebellion and rescue, craving with leanness sent to soul, Dathan/Abiram swallowed by earth, golden calf at Horeb (ox eating grass), Moses standing in the breach, Baal-peor and Phinehas halting the plague, Meribah, idols becoming a snare and shedding innocent children's blood, captivity turning to pity, gathering from the nations, closing Amen and Praise Jehovah.
-- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 35% to preserve grave penitent weight and warm brass redemption.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 35% to preserve grave penitent weight and warm ram's horns redemption.
 - Vocal & Arrangement Arc: Opens with an ancient weary sung hallelujah that falls into stark sung national confession, trudges through heavy chanted cycles of rebellion and plague, pauses warmly on Moses in the breach, and lifts into a humble hopeful choir benediction.
 
 LYRICS
 [Intro]
-[Grave low cello bows a heavy C Dorian drone across wide dusty overcast stillness, mournful oud enters alone, one slow deep caravan drum beat rolls away into distance]
+[Grave low reed pipe holds a heavy C Dorian drone across wide dusty overcast stillness, mournful lyre enters alone, one slow deep caravan drum beat rolls away into distance]
 
-[Verse 1 - Sung, humble weary baritone, low cello and oud sparse and solemn]
+[Verse 1 - Sung, humble weary baritone, low reed pipe and lyre sparse and solemn]
 Praise Jehovah, give thanks to him, for he is good;
 his steadfast love outlasts every ruin we build.
 Who can count the mighty deeds of Jehovah,
@@ -31,17 +31,17 @@ or sing the full measure of his praise?
 Remember me, Jehovah, when you favor your people;
 step close with your rescue when the night runs thick.
 
-[Sung - Raw sober confession, close-miked weathered baritone, drum stops briefly]
+[Sung - Raw sober confession, close weathered baritone, drum stops briefly]
 We have sinned alongside our fathers.
 We turned crooked, we carried guilt, we broke what was clean.
 
-[Chorus - Chanted shifting into warm sung plea, deep male unison beneath baritone, warm solemn low brass answering]
+[Chorus - Chanted shifting into warm sung plea, deep male unison beneath baritone, warm solemn ram's horns answering]
 Nevertheless he saved them for the sake of his own name —
 Jehovah, remember your covenant with broken dust!
 We forgot your wonders almost before the dust settled,
 yet your mercy still answers when we cry.
 
-[Verse 2 - Sung chant, heavy dragging caravan drum, mournful oud plucking sharp warnings]
+[Verse 2 - Sung chant, heavy dragging caravan drum, mournful lyre plucking sharp warnings]
 At the edge of the Red Sea they refused to understand,
 blind to the ocean of your kindness behind them.
 Still you rebuked the tide and walked them dry across the deep,
@@ -51,7 +51,7 @@ and then forgot. Craving flared in the desert heat;
 you handed them the meat they begged for,
 and sent a hollow leanness straight into their soul.
 
-[Verse 3 - Sung, grim brooding intensity, low cello trembling, jagged drum accents]
+[Verse 3 - Sung, grim brooding intensity, low reed pipe trembling, jagged drum accents]
 Envy poisoned the camp against Moses and Aaron;
 the earth cracked open and swallowed Dathan whole,
 burying Abiram while fire ate the rebel line.
@@ -72,13 +72,13 @@ spilling innocent blood — sons and daughters sacrificed to demons —
 soaking the soil in guilt until Jehovah burned with wrath,
 and handed his own bruised people over to foreign chains.
 
-[Chorus - Sung, softened repentant vulnerability, brass turns warm and golden over humble gentle drum]
+[Chorus - Sung, softened repentant vulnerability, ram's horns turn warm and golden over humble gentle drum]
 Nevertheless he saved them for the sake of his own name —
 Jehovah, remember your covenant with broken dust!
 Many times we fell back into our own snare,
 yet your mercy still answers when we cry.
 
-[Verse 4 - Sung, aching relief swelling slowly into wide overcast grace, warm strings and low brass opening]
+[Verse 4 - Sung, aching relief swelling slowly into wide overcast grace, warm plucked strings and ram's horns opening]
 Whenever they sank beneath oppression's weight,
 he heard their ragged groan and softened his heart.
 He remembered the promise written deep in his covenant,
@@ -87,7 +87,7 @@ He even bent the hearts of those who marched them into exile,
 waking quiet pity in the eyes of their captors.
 
 [Outro]
-[Instruments hold a deep warm resolved C Dorian chord turning bright, male choir swells softly around baritone]
+[Instruments hold a deep warm resolved C Dorian open fifth turning bright, male choir swells softly around baritone]
 [Sung - Quiet longing rising to steady grateful anthem]
 Save us, Jehovah our God, gather us from the nations,
 to give thanks to your holy name and triumph in your praise!

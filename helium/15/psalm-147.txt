@@ -5,13 +5,13 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Broken-Hearts-and-Stars Snow Hymn | 77 BPM | G Lydian | Sparkling wintry harp harmonics, warm cello, airy flute, soft falling-snow percussion, velvet strings | Gentle tender sung healing, crisp icy sung wonder, glowing grateful chorus
+Broken-Hearts-and-Stars Snow Hymn | 77 BPM | G Lydian | Sparkling wintry harp harmonics, warm low reed pipe, airy reed flute, soft falling-snow percussion, velvet plucked strings | Gentle tender sung healing, crisp icy sung wonder, glowing grateful chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 77 BPM, G Lydian, sparkling crystalline harp harmonics lead, warm expressive solo cello, airy silver wooden flute, soft crisp falling-snow shaker and brushed frame drum, velvet high bowed strings, frost-rimmed stone city wall acoustics beneath clear winter stars, tender weathered male baritone with soft glowing male choir harmonies, luminous compassionate wintry wonder, radiant cathedral shimmer. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite temple music, 77 BPM, G Lydian, sparkling crystalline nevel harp harmonics lead, warm expressive solo low halil reed pipe, airy silver reed flute, soft crisp falling-snow clay rattle and brushed tof frame drum, velvet high plucked strings, frost-rimmed stone city wall acoustics beneath clear winter stars, tender weathered male baritone with soft glowing male choir in octaves, luminous compassionate wintry wonder, radiant stone-hall shimmer. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, sleigh bells jingle pop, aggressive metal drums, crowd noise, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, sleigh bells jingle pop, aggressive metal drums, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None.
@@ -21,9 +21,9 @@ OPTIONAL NOTES
 
 LYRICS
 [Intro]
-[Sparkling wintry harp harmonics shimmer in G Lydian beneath clear night air, airy silver flute drifts softly over velvet cello drone, delicate brushed snow-like percussion enters at 77 BPM]
+[Sparkling wintry harp harmonics shimmer in G Lydian beneath clear night air, airy silver reed flute drifts softly over velvet low reed-pipe drone, delicate brushed snow-like percussion enters at 77 BPM]
 
-[Verse 1 - Sung, gentle tender baritone, close compassionate warmth, harp harmonics and cello]
+[Verse 1 - Sung, gentle tender baritone, close compassionate warmth, harp harmonics and low reed pipe]
 Praise Jehovah—how good it is to sing to our God,
 How sweet the melody rises, how fitting the praise.
 Jehovah raises Jerusalem stone by stone once more,
@@ -31,7 +31,7 @@ He gathers home the scattered exiles of Israel.
 He kneels beside the shattered, the broken in heart,
 And wraps quiet linen tight around every wound.
 
-[Chorus - Sung, glowing wide baritone joined by soft radiant male choir, velvet strings blooming]
+[Chorus - Sung, glowing wide baritone joined by soft radiant male choir, velvet plucked strings blooming]
 He counts the shining number of the stars overhead,
 He calls out every single one by name!
 Great is our Lord, boundless in reach and might—
@@ -45,13 +45,13 @@ He drapes the hills in heavy clouds and sends soft rain,
 He carpets high ridges with new mountain grass,
 And feeds the wild beast and the crying young ravens.
 
-[Verse 3 - Sung, crisp clear wonder, airy flute hovering over delicate sparse harp]
+[Verse 3 - Sung, crisp clear wonder, airy reed flute hovering over delicate sparse harp]
 He takes no delight in the knotted muscle of a warhorse,
 No pleasure in the swift legs of a boasting runner.
 Jehovah smiles on those who hold him in awe,
 Who keep their hope lit warm inside his steadfast love.
 
-[Instrumental Interlude - Crystalline harp cascades like falling snow over hushed velvet strings, wood flute glitters high above a quiet winter-wall echo]
+[Instrumental Interlude - Crystalline harp cascades like falling snow over hushed velvet plucked strings, reed flute glitters high above a quiet winter-wall echo]
 
 [Verse 4 - Sung chant, brisk sparkling awe shifting into flowing warmth as the ice thaws]
 Praise Jehovah, Jerusalem; praise your God, O Zion—
@@ -65,14 +65,14 @@ Hurls bitter ice like broken bread—who can endure his freeze?
 Then he speaks one word, and the ice gives way,
 His warm wind blows, and the locked streams rush free!
 
-[Chorus - Sung, soaring grateful baritone and glowing male choir, harp, flute, and strings radiant]
+[Chorus - Sung, soaring grateful baritone and glowing male choir, harp, reed flute, and plucked strings radiant]
 He counts the shining number of the stars overhead,
 He calls out every single one by name!
 Great is our Lord, boundless in reach and might—
 His wisdom stretches farther than the dark night sky!
 
 [Outro]
-[Sparkling wintry harp warms into broad sunlit G-Lydian strings, soft cello resolves low and steady like spring water under melting frost]
+[Sparkling wintry harp warms into broad sunlit G-Lydian plucked strings, soft low reed pipe resolves low and steady like spring water under melting frost]
 [Sung - Quiet luminous baritone with gentle male choir hum]
 He laid his living word in Jacob, his laws inside Israel—
 Praise Jehovah!

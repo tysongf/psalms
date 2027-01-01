@@ -5,39 +5,39 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Grave-Equalizer Riddle Song | 71 BPM | F Dorian | deep hypnotic hurdy-gurdy drone, stark oud, hollow rim taps, bowed bass inside an echoing stone amphitheater | incisive sung riddle, haunting chanted refrain, solemn sung wisdom close
+Grave-Equalizer Riddle Song | 71 BPM | F Dorian | Deep hypnotic low reed-pipe drone, stark lyre, hollow rim taps, low harp inside an echoing stone valley | Incisive sung riddle, haunting chanted refrain, solemn sung wisdom close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 71 BPM, F Dorian, deep hypnotic hurdy-gurdy drone, stark dry plucked oud, hollow wooden rim taps, heavy bowed contrabass, cavernous stone amphitheater acoustics. Incisive weathered male baritone sage shifting between razor-clear sung riddle, haunting monotonous male chant refrain, and solemn melodic redemption line. Ancient austere wisdom, stark rhythmic ticking of mortality, resonant drone stillness. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 71 BPM, F Dorian, deep hypnotic low reed-pipe drone, stark dry plucked kinnor lyre, hollow wooden rim taps, heavy low nevel harp, cavernous stone valley acoustics. Incisive weathered male baritone sage shifting between razor-clear sung riddle, haunting monotonous male chant refrain, and solemn melodic redemption line. Ancient austere wisdom, stark rhythmic ticking of mortality, resonant drone stillness. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, pop falsetto, cheerful brass, glossy orchestral sheen, fast dance beat, upbeat synths, crowd noise
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, pop falsetto, cheerful brass, glossy orchestral sheen, fast dance beat, upbeat synths, crowd noise, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of the sons of Korah.
 - ASV Anchors: 20 verses; Elohistic ASV psalm (no Jehovah in ASV; faithfully uses God); Selah count 2 (after vv. 13, 15); key images preserved—hear all peoples rich and poor, parable/riddle on the harp, wealth cannot ransom a brother from death, wise and fool alike perish leaving wealth behind, lands named after themselves, recurring beast-perishing refrain, flock for Sheol with Death as shepherd, stark pivot "But God will redeem my soul from Sheol", carrying nothing to the grave.
 - Suggested Settings: Variety 0 (Off), Style Influence 84%, Weirdness 38%.
-- Vocal & Arrangement Arc: Incisive sung sage summons opens over relentless hurdy-gurdy drone and hollow rim taps, hardens into stark chanted mortality warnings, pauses at first Selah for Sheol darkness, blooms tenderly on the sole sung God-redemption turn before second Selah, and seals with the biting riddle refrain.
+- Vocal & Arrangement Arc: Incisive sung sage summons opens over relentless low reed-pipe drone and hollow rim taps, hardens into stark chanted mortality warnings, pauses at first instrumental pause for Sheol darkness, blooms tenderly on the sole sung God-redemption turn before second instrumental pause, and seals with the biting riddle refrain.
 
 LYRICS
 [Intro]
-[A deep hypnotic hurdy-gurdy drone ignites in F Dorian; hollow wooden rim taps tick like an hourglass beside stark dry oud plucks in a stone amphitheater]
+[A deep hypnotic low reed-pipe drone ignites in F Dorian; hollow wooden rim taps tick like slow footsteps beside stark dry lyre plucks in a stone valley]
 
-[Verse 1 - Sung, incisive sage baritone, crisp echoing acoustics, oud and drone]
+[Verse 1 - Sung, incisive sage baritone, crisp echoing acoustics, lyre and drone]
 Listen to this, all peoples of the earth;
 bend your ears, everyone living beneath the sun—
 low and high together, rich man beside the poor.
 My mouth will speak plain wisdom; my chest holds clear understanding.
 I tilt my ear to a parable—I unlock a dark riddle on the harp.
 
-[Verse 2 - Sung low, turning rhythmic half-chant, steady rim taps, bowed contrabass drags low]
+[Verse 2 - Sung low, turning rhythmic half-chant, steady rim taps, low harp drags low]
 Why should I shake in evil days, when crooked heels close in?
 Look at the ones who lean on gold, who boast of bursting vaults:
 not one can buy his brother back, not one can bribe the grave!
-No coin can ransom human breath to pay the price to God—
+No silver can ransom human breath to pay the price to God—
 the cost of a soul is far too steep; forever it falls short.
 
-[Chorus - Sung chant, haunting monotone male unison over thick hurdy-gurdy drone and dull rim pulse]
+[Chorus - Sung chant, haunting monotone male unison over thick low reed-pipe drone and dull rim pulse]
 A man dressed high in honor will never long endure—
 he fades just like the beasts that perish in the dust.
 They carve their names across their fields, they boast their halls will stand;
@@ -45,25 +45,25 @@ yet wise and foolish tumble down, and hand their gold to strangers.
 
 [Verse 3 - Sung, dry ironic baritone, stark pause between lines]
 Such folly is the path they chose—
-yet men still clap and quote their slogans after they are gone.
+yet men still clap and quote their sayings after they are gone.
 
-[Instrumental Interlude - Selah, rim taps stop dead; only bowed bass and cold hurdy-gurdy wind circle the stone tiers]
+[Instrumental Interlude - no vocals, rim taps stop dead; only low harp and cold low reed pipe wind circle the stone tiers]
 
-[Bridge - Chanted grimly shifting to aching low melody, sparse low oud]
+[Bridge - Chanted grimly shifting to aching low melody, sparse low lyre]
 Like sheep packed tight, they march down into Sheol;
 Death himself stands shepherd over all their herds.
 The upright hold the morning when the night breaks pale;
 their painted beauty melts inside the mouth of Sheol.
 
-[Turn - Sung, suddenly warm luminous baritone, oud softens to gentle rising harp-like arpeggio]
+[Turn - Sung, suddenly warm luminous baritone, lyre softens to gentle rising harp-like arpeggio]
 But God will redeem my soul from the grip of Sheol—
 for he himself will receive me, he will lift me home!
 
-[Instrumental Interlude - Selah, a single clear warm string fifth glows over fading drone, holding quiet assurance]
+[Instrumental Interlude - no vocals, a single clear warm string fifth glows over fading drone, holding quiet assurance]
 
 [Verse 4 - Sung low, returning crisp and sober, steady rim taps resume]
 So never tremble when another climbs in glittering wealth,
-or when the marble of his house grows taller down the street.
+or when the glory of his house grows taller down the street.
 The hour he stops breathing, he carries nothing down;
 his glory will not follow him beneath the quiet soil.
 He joins his fathers' shadows—they never see the light.
@@ -75,6 +75,6 @@ A man dressed high in honor who cannot understand—
 he falls just like the beasts that perish in the dust.
 
 [Outro]
-[Hollow wooden rim taps slow to a stop; the hurdy-gurdy drone winds down to silence while one stark oud string rings empty into amphitheater stone]
+[Hollow wooden rim taps slow to a stop; the low reed-pipe drone winds down to silence while one stark lyre string rings empty into valley stone]
 
 [End]

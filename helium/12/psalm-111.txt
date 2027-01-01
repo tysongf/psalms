@@ -5,13 +5,13 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Works-of-Wonder Precision Hymn | 78 BPM | G Mixolydian | Bright articulate hammered dulcimer, clear cello, light measured bendir, pure flute in a sunlit quiet library-court of carved stone | Clean rhythmic sung praise, poised sung wisdom, stately choral refrain
+Works-of-Wonder Precision Hymn | 78 BPM | G Mixolydian | Bright articulate ten-string harp, clear low reed pipe, light measured frame drum, pure reed flute in a sunlit quiet scribes' courtyard of carved stone | Clean rhythmic sung praise, poised sung wisdom, stately sung refrain
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk precision hymn, 78 BPM, G Mixolydian, bright articulate hammered dulcimer and clear bowed cello lead, light measured bendir frame drum, pure wooden flute counterline, sunlit carved-stone library courtyard reverb, crisp luminous acoustic texture, single weathered expressive male baritone with stately low male choir harmonies, scholarly reverence building to radiant resolve. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm precision hymn, 78 BPM, G Mixolydian, bright articulate ten-string asor harp and clear low halil reed pipe lead, light measured tof frame drum, pure reed flute counterline, sunlit carved-stone scribes' courtyard reverb, crisp luminous acoustic texture, single weathered expressive male baritone with stately low male voices in unison, scholarly reverence building to radiant resolve. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, sloppy percussion, harsh shouting, heavy brass fanfare
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, sloppy percussion, harsh shouting, heavy brass fanfare, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None
@@ -21,14 +21,14 @@ OPTIONAL NOTES
 
 LYRICS
 [Intro]
-[Instrumental - Bright articulate hammered dulcimer arpeggio echoes across a sunlit carved-stone courtyard, joined by a clear sustained cello fifth and light measured bendir pulse]
+[Instrumental - Bright articulate ten-string harp arpeggio echoes across a sunlit carved-stone courtyard, joined by a clear sustained low reed pipe fifth and light measured frame drum pulse]
 
 [Sung - Poised weathered baritone, calm scholarly wonder, quiet stone reverb]
 Praise Jehovah.
 In the council of the upright, and where the faithful gather,
 I will give thanks with every chamber of my heart.
 
-[Verse 1 - Clean rhythmic sung baritone, luminous steady phrasing, dulcimer and bendir]
+[Verse 1 - Clean rhythmic sung baritone, luminous steady phrasing, ten-string harp and frame drum]
 Great are the works of Jehovah,
 traced and studied by all who delight in them.
 Honor and majesty crown every deed he forms,
@@ -42,7 +42,7 @@ his covenant ordered from age to age.
 His justice holds firm like granite set in light,
 and his praise endures forever.
 
-[Verse 2 - Measured sung baritone, pure wooden flute weaving above clear cello]
+[Verse 2 - Measured sung baritone, pure reed flute weaving above clear low reed pipe]
 He feeds the hungry who walk in awe of him,
 never forgetting the promise he swore of old.
 He showed his people the strength of his mighty hand,
@@ -50,27 +50,27 @@ handing them the wide inheritance of nations.
 Every work of his fingers is truth and fair decree;
 every counsel he speaks is sure beneath the feet.
 
-[Bridge - Chanted low male unison over single drone cello and soft bendir heartbeat]
+[Bridge - Chanted low male unison over single drone low reed pipe and soft frame drum heartbeat]
 Established forever and ever.
 Done in truth. Done in uprightness.
 He sent redemption down to his people.
 He sealed his covenant forever.
 Holy is his name. Awe-filled is his name.
 
-[Instrumental Interlude - Pure flute climbs gently over sparkling hammered dulcimer and bow-lit cello]
+[Instrumental Interlude - Pure reed flute climbs gently over sparkling ten-string harp and glowing low reed pipe]
 
-[Chorus - Soaring warm baritone with wider male choir harmonies, luminous and disciplined]
+[Chorus - Soaring warm baritone with wider male voices in unison, luminous and disciplined]
 Holy and revered is the name of Jehovah,
 his covenant ordered from age to age.
 His justice holds firm like granite set in light,
 and his praise endures forever.
 
-[Sung - Hushed resonant baritone, intimate wisdom close, music thins to lone dulcimer]
+[Sung - Hushed resonant baritone, intimate wisdom close, music thins to lone ten-string harp]
 The fear of Jehovah is where wisdom begins.
 Clear understanding belongs to the ones who walk his ways.
 
 [Outro]
-[Sung - Unhurried reverent baritone fading into pure male choir hum, single clear cello harmonic ringing through sunlit stone]
+[Sung - Unhurried reverent baritone fading into pure male choir hum, single clear low reed pipe note ringing through sunlit stone]
 From the first mark on the scroll to the final breath,
 his praise endures forever.
 Praise Jehovah.

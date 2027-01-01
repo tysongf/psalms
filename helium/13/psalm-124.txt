@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Broken-Snare Flood Escape | 96 BPM | E Dorian | Driving plucked oud, jubilant agile bowed viola, snappy bendir, swirling tambour, high sunny bank above rocky gorge | Dramatic sung what-if, brisk breathless chant, soaring escaped-bird chorus
+Broken-Snare Flood Escape | 96 BPM | E Dorian | Driving plucked lyre, jubilant agile reed pipe, snappy frame drum, swirling timbrel, high sunny bank above rocky gorge | Dramatic sung what-if, brisk breathless chant, soaring escaped-bird chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 96 BPM, E Dorian, driving plucked oud, jubilant agile bowed viola, snappy bouncing bendir drum, swirling bronze tambour, sunlit mountain-gorge acoustic space, weathered male baritone with tight spirited male choir. Rush of grateful exhilaration above foaming rocky rapids, taut suspense erupting into buoyant airborne release, bright crisp acoustic strings, warm reverberant depth. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 96 BPM, E Dorian, driving plucked kinnor lyre, jubilant agile halil reed pipe, snappy bouncing tof frame drum, swirling bronze timbrel, sunlit mountain-gorge acoustic space, weathered male baritone with tight spirited male choir. Rush of grateful exhilaration above foaming rocky rapids, taut suspense erupting into buoyant airborne release, bright crisp plucked strings, warm reverberant depth. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, distorted electric guitar, auto-tune, female lead vocal, heavy metal drums, bright synths, polished pop vocals, crowd roar, whistle sounds, abrupt cutoff
+spoken word, narration, modern pop, EDM, trap beats, 808s, distorted electric guitar, auto-tune, female lead vocal, heavy metal drums, bright synths, polished pop vocals, crowd roar, whistle sounds, abrupt cutoff, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Song of Ascents; of David.
 - ASV Anchors: 8 verses; Jehovah=4 (preserved faithfully); Selah=0; if Jehovah had not been on our side, let Israel now say, swallowed alive, raging proud waters sweeping over the soul, not given as prey to teeth, escaped bird, broken snare, help in the name of Jehovah who made heaven and earth.
 - Suggested Settings: Variety 0 (Off), Style Influence 70%, Weirdness 30%.
-- Vocal & Arrangement Arc: Launches with dramatic breathless sung what-ifs over trembling oud, drives into a brisk water-surge chant, breaks wide into a soaring escaped-bird chorus, and lands panting and grinning on the sunny bank.
+- Vocal & Arrangement Arc: Launches with dramatic breathless sung what-ifs over trembling lyre, drives into a brisk water-surge chant, breaks wide into a soaring escaped-bird chorus, and lands panting and grinning on the sunny bank.
 
 LYRICS
 [Intro]
-[Taut dry oud riff building speed, crisp bendir rim-clicks like pebbles slipping above a roaring gorge, viola trembling low]
+[Taut dry lyre riff building speed, crisp frame drum rim-clicks like pebbles slipping above a roaring gorge, reed pipe trembling low]
 
-[Verse 1 - Sung, dramatic urgent weathered baritone leaning close over tense plucked oud]
+[Verse 1 - Sung, dramatic urgent weathered baritone leaning close over tense plucked lyre]
 Look down at the canyon roaring white below.
 Now ask yourself one honest question—
 If it had not been Jehovah standing on our side,
@@ -31,14 +31,14 @@ Let Israel say it right now out loud—
 If it had not been Jehovah on our side
 When angry men rose up against us...
 
-[Pre-Chorus - Sung chant, brisk breathless low male unison rushing faster beneath driving bendir and swirling tambour]
+[Pre-Chorus - Sung chant, brisk breathless low male unison rushing faster beneath driving frame drum and swirling timbrel]
 They would have swallowed us down alive
 While their fury flared like dry thorn-fire.
 The flood would have buried our heads in foam,
 The torrent tearing straight over our soul—
 Those proud black waters rolling over our soul.
 
-[Instrumental Break - Short sharp drum cut, one breath of wind, then agile viola leaps skyward like wings snapping free]
+[Instrumental Break - Short sharp drum cut, one breath of wind, then agile reed pipe leaps skyward like wings snapping free]
 
 [Chorus - Sung, soaring exhilarated baritone exploding into grateful laughter with buoyant male choir]
 The snare is broken, and we are free!
@@ -46,14 +46,14 @@ Like a wild bird slipped from the fowler's net,
 Blessed be Jehovah, who snapped the cord,
 And snatched us back from the waiting teeth.
 
-[Verse 2 - Sung, lively swinging cadence, nimble oud and sparkling tambour dancing across E Dorian]
+[Verse 2 - Sung, lively swinging cadence, nimble lyre and sparkling timbrel dancing across E Dorian]
 Look back at the jaw that snapped on air,
 Look back at the reed-trap split in two.
 We were feathery small, no shield, no spear,
 Caught tight in the dark before dawn broke—
 And somehow the iron string let go.
 
-[Chorus - Sung, wide-chested joyous baritone lifting higher, viola and full male choir roaring in grateful unity]
+[Chorus - Sung, wide-chested joyous baritone lifting higher, reed pipe and full male choir roaring in grateful unity]
 The snare is broken, and we are free!
 Like a wild bird slipped from the fowler's net,
 Blessed be Jehovah, who snapped the cord,
@@ -69,13 +69,13 @@ Who split the flood and bent the trap,
 And brought our panting breath home safe.
 
 [Outro]
-[Sung - Breathless grinning weathered baritone settling down to warm acoustic oud and soft viola sigh]
+[Sung - Breathless grinning weathered baritone settling down to warm lyre and soft reed pipe sigh]
 Shaking wings in the morning sun,
 Dry ground firm beneath our sandals.
 The snare is broken. We escaped.
 Our help stays rooted in Jehovah,
 Maker of heaven and earth.
 
-[Instrumental decay - Jubilant viola harmonic soaring into canyon breeze, crisp bendir tap and warm oud ring]
+[Instrumental decay - Jubilant reed pipe note soaring into canyon breeze, crisp frame drum tap and warm lyre ring]
 
 [End]

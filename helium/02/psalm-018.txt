@@ -5,23 +5,23 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Storm-Chariot Theophany Epic | 104 BPM | D Harmonic Minor | Thunderous kettle drums, shofar brass, sweeping strings, galloping bendir, blazing oud tremolos in a lightning-split canyon and mountain peak | Hushed devotion exploding into tempestuous chant and roaring epic chorus
+Storm-Chariot Theophany Epic | 104 BPM | D Phrygian | Thunderous deep frame drums, shofar, sweeping plucked strings, galloping frame drum, blazing lyre tremolos in a lightning-split canyon and mountain peak | Hushed devotion exploding into tempestuous chant and roaring epic chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 104 BPM, D harmonic minor, thunderous war kettle drums, raw resonant shofar brass, sweeping low strings, galloping bendir, and blazing oud tremolos. Colossal lightning-split canyon acoustics, weathered gravelly male baritone rising from raw hushed devotion into tempestuous unison male chant and a roaring, fearless epic chorus surging with storm-borne acoustic power. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 104 BPM, D Phrygian, thunderous deep war tof frame drums, raw resonant shofar, sweeping low plucked strings, galloping frame drum, and blazing kinnor lyre tremolos. Colossal lightning-split canyon acoustics, weathered gravelly male baritone rising from raw hushed devotion into tempestuous unison male chant and a roaring, fearless epic chorus surging with storm-borne acoustic power. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright cheerful synths, jazz swing, comedy, muffled mix, crowd cheering, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright cheerful synths, jazz swing, comedy, muffled mix, crowd cheering, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of David the servant of Jehovah, who spake unto Jehovah the words of this song in the day that Jehovah delivered him from the hand of all his enemies, and from the hand of Saul: and he said,
 - ASV Anchors: 50 verses distilled into one epic single-track arc; Jehovah count: 16 in ASV (preserved prominently throughout); Selah: none; core imagery: love and rock/fortress, cords of death and Sheol, temple cry, shaking mountains, smoke and devouring fire, cherub-borne descent in thick darkness, thunder/hailstones/coals/lightning arrows, bared sea channels, drawn from many waters, lamp in darkness, bow of brass and deer's feet, beaten dust, living Rock praised among nations.
 - Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 45%
-- Vocal & Arrangement Arc: Opens in raw breathless devotion echoing David's deliverance from Saul, plunges into suffocating Sheol dread, detonates into a tempestuous chanted storm theophany with kettle drums and shofar blasts, breathes gently when drawn from the waters, then charges home in blazing brass-bound victory and roaring choir.
+- Vocal & Arrangement Arc: Opens in raw breathless devotion echoing David's deliverance from Saul, plunges into suffocating Sheol dread, detonates into a tempestuous chanted storm theophany with deep frame drums and shofar blasts, breathes gently when drawn from the waters, then charges home in blazing ram's horns-bound victory and roaring choir.
 
 LYRICS
 [Intro]
-[Distant canyon thunder rumbles, low shofar drone shivers through wet stone, lone tremolo oud trembles in the dark]
+[Distant canyon thunder rumbles, low shofar drone shivers through wet stone, lone tremolo lyre trembles in the dark]
 
 [Sung - Raw hushed baritone, battered breath, scarred gratitude after Saul's chase]
 In the day Jehovah tore him free from every foe—
@@ -29,13 +29,13 @@ And from the hand of Saul—
 David lifted up this song:
 I love you, O Jehovah, my strength.
 
-[Chorus - Roaring epic baritone joined by thunderous male choir, kettle drums and sweeping strings erupt]
+[Chorus - Roaring epic baritone joined by thunderous male choir, deep frame drums and sweeping plucked strings erupt]
 Jehovah is my rock, my fortress, my deliverer!
 My shield, my horn of rescue, my high stone tower.
 I cry out to Jehovah, worthy of all praise,
 And I am torn alive out of my enemies' reach.
 
-[Verse 1 - Dark panting baritone, tight galloping bendir, low sawing cellos]
+[Verse 1 - Dark panting baritone, tight galloping frame drum, low driving reed pipes]
 The cords of death wound hard around my throat;
 Torrents of ruin broke across my fear.
 The ropes of Sheol coiled tight around my chest;
@@ -43,9 +43,9 @@ The snare of the grave slammed shut beneath my feet.
 In that tight dark I shouted to Jehovah,
 And from his distant temple, he heard my cry.
 
-[Instrumental Drop - Sudden breath of silence, one massive kettle drum strike splits the canyon, shofar horn blasts]
+[Instrumental Drop - Sudden breath of silence, one massive deep frame-drum strike splits the canyon, shofar horn blasts]
 
-[Sung chant - Tempestuous male unison over roaring war drums and blazing oud tremolos]
+[Sung chant - Tempestuous male unison over roaring war drums and blazing lyre tremolos]
 Then the earth shook—the mountain roots cracked wide!
 Smoke coiled dark from his nostrils,
 Devouring fire poured blazing from his mouth,
@@ -55,7 +55,7 @@ Thick black thunder rolling under his feet!
 He mounted a cherub and tore across the sky,
 Soaring on the fierce wings of the wind!
 
-[Verse 2 - Ferocious rising baritone, rapid strings slash like lightning, brass swells]
+[Verse 2 - Ferocious rising baritone, rapid plucked strings slash like lightning, ram's horn swells]
 He hung dark water-clouds as his tent around him,
 Then radiance split the storm!
 Hailstones and burning coals!
@@ -66,36 +66,36 @@ He loosed his lightning arrows and scattered them wild;
 The sea-bed cracked bare, the bones of the world lay naked
 At your rebuke, O Jehovah, at the blast of your fiery breath!
 
-[Bridge - Storm drops suddenly to wide trembling strings and warm gentle oud]
+[Bridge - Storm drops suddenly to wide trembling plucked strings and warm gentle lyre]
 He reached down from the heights and gripped my wrist.
 He hauled me gasping out of drowning waters,
 Too strong for me—he tore me from their grip,
 And set me breathing in a wide and open place,
 Because he took delight in me.
 
-[Verse 3 - Rising fierce resolve, galloping bendir rebuilds, brass glows gold]
+[Verse 3 - Rising fierce resolve, galloping frame drum rebuilds, ram's horns glow gold]
 You keep faith with the faithful; you bring proud eyes low.
 You light my lamp, O Jehovah—you burn back my night!
 By you I charge straight through a troop of blades;
 By my God I vault the city wall.
 He sets my feet like deer's feet on the jagged heights,
-And trains my hands to war till my arms bend a bow of brass.
+And trains my hands to war till my arms bend a bow of bronze.
 Your shield covers me—and your gentleness has made me great!
 
-[Sung chant - Relentless battle cadence, kettle drums hammer, male choir echoes]
+[Sung chant - Relentless battle cadence, deep frame drums hammer, male choir echoes]
 I hunted down my foes and broke their line;
 I ground them thin as dry dust whipped before the wind!
 Who is God, except Jehovah?
 Who is a rock, beside our God?
 
-[Chorus - Colossal triumphant climax, shofar brass blazing, full male choir and soaring strings]
+[Chorus - Colossal triumphant climax, shofar blazing, full male choir and soaring plucked strings]
 Jehovah lives—and blessed be my rock!
 Exalted be the God of my salvation!
 My fortress, my shield, my horn of rescue,
 My high stone tower above the flood!
 
 [Outro]
-[Sung - Wide breathless majesty fading across echoing canyon peaks, final slow kettle drum cadence]
+[Sung - Wide breathless majesty fading across echoing canyon peaks, final slow deep frame-drum cadence]
 Therefore I praise you, O Jehovah, among the nations,
 Singing aloud to your unshaken name.
 Great victory he grants to his anointed king—

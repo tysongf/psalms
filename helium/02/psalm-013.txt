@@ -5,30 +5,30 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Four-Times How Long Lament | 58 BPM | F Minor | Haunting solo cello, hesitant lyre, breathy ney swells, sparse hand drum in a still olive grove at midnight | Aching sung cries, broken slow chant, radiant major-turn sung outro
+Four-Times How Long Lament | 58 BPM | F Aeolian | Haunting solo low reed pipe, hesitant lyre, breathy reed flute swells, sparse hand drum in a still olive grove at midnight | Aching sung cries, broken slow chant, radiant brightening sung outro
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 58 BPM, F minor blooming into warm relative major resolve, haunting close-miked solo cello and hesitant plucked lyre with long breathy ney flute swells and sparse soft hand drum. Intimate midnight olive-grove reverb, raw weathered male baritone gliding from fragile hushed singing and slow aching chant into luminous, full-hearted warmth. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 58 BPM, F Aeolian brightening into warm resolve, haunting close solo low halil reed pipe and hesitant plucked kinnor lyre with long breathy reed flute swells and sparse soft hand drum. Intimate midnight olive-grove reverb, raw weathered male baritone gliding from fragile hushed singing and slow aching chant into luminous, full-hearted warmth. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, pop falsetto belts, bright synths, brisk tempo, orchestral bombast, crowd noise, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, pop falsetto belts, bright synths, brisk tempo, orchestral bombast, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of David.
 - ASV Anchors: 6 verses; Jehovah count: 3 in ASV (preserved faithfully); Selah: none; core imagery: four-fold "How long" cries, hidden face, wrestling sorrow all day, lighting the eyes lest I sleep in death, foe boasting, turning to trust in steadfast love and singing to Jehovah.
 - Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 22%
-- Vocal & Arrangement Arc: Opens with raw exhausted sung cries in near-silence, deepens into a broken four-beat chant over weeping cello, begs for light in breathless sung plea, then pivots into a radiant warm major-key song of trust and gratitude.
+- Vocal & Arrangement Arc: Opens with raw exhausted sung cries in near-silence, deepens into a broken slow chant over weeping low reed pipe, begs for light in breathless sung plea, then pivots into a radiant, brighter song of trust and gratitude.
 
 LYRICS
 [Intro]
-[Still midnight olive-grove air, hesitant single lyre notes, one long breathy ney sigh fading into low solo cello]
+[Still midnight olive-grove air, hesitant single lyre notes, one long breathy reed flute sigh fading into low solo reed pipe]
 
 [Sung - Fragile gravelly baritone, raw and near-hushed, pauses heavy with grief]
 How long, O Jehovah?
 Will you forget me forever?
 How long will you hide your face from me?
 
-[Sung chant - Broken slow baritone over low weeping cello drone, barely rhythmic]
+[Sung chant - Broken slow baritone over low weeping reed-pipe drone, barely rhythmic]
 How long must I wrestle inside my own soul,
 Carrying sorrow all through the day?
 How long will my enemy tower above me,
@@ -41,22 +41,22 @@ Before I close them and sleep the sleep of death.
 Do not let my foe say, "I have beaten him,"
 Or my rivals laugh the moment my knees give way.
 
-[Instrumental Interlude - Hesitant lyre pauses, deep cello holds a stark trembling note, ney inhales softly toward dawn]
+[Instrumental Interlude - Hesitant lyre pauses, deep reed pipe holds a stark trembling note, reed flute inhales softly toward dawn]
 
-[Chorus - Sudden radiant turn, warmer major harmony swells, tender unshaken baritone with soft male humming]
+[Chorus - Sudden radiant turn, brighter mode swells, tender unshaken baritone with soft male humming]
 Yet I have trusted in your unfailing love,
 And my heart will leap again in your rescue.
 Even here beneath the midnight trees,
 My weary throat remembers how to praise.
 
-[Sung - Expanding golden baritone, strings widen gently, hand drum steadies like calm breath]
+[Sung - Expanding golden baritone, plucked strings widen gently, hand drum steadies like calm breath]
 I will sing to Jehovah!
 Because he has met me in the shadow.
 I will sing to Jehovah!
 Because he has dealt generously with me.
 
 [Outro]
-[Chorus - Quiet luminous baritone joined by warm low male choir in open harmony, ney glowing like first light]
+[Chorus - Quiet luminous baritone joined by warm low male choir in unison, reed flute glowing like first light]
 Yet I have trusted in your unfailing love,
 And my heart will leap again in your rescue.
 I will sing to Jehovah—

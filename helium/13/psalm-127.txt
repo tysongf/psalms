@@ -5,13 +5,13 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Vain-Watchman Quiet-House Lullaby | 64 BPM | G Major | Warm acoustic lute, mellow low cello, gentle rocking soft drum, subtle flute breath, sunset family courtyard | Humble sung wisdom, tender lullaby sung verses, proud quiver-full warm close
+Vain-Watchman Quiet-House Lullaby | 64 BPM | G Ionian | Warm lyre, mellow low reed pipe, gentle rocking soft drum, subtle reed flute breath, sunset family courtyard | Humble sung wisdom, tender lullaby sung verses, proud quiver-full warm close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 64 BPM, G Major, warm fingerpicked acoustic lute, mellow low bowed cello, gentle rocking soft frame drum, subtle airy wooden flute breath, timber-and-stone family courtyard at sunset, weathered male baritone with soft humming male choir harmonies. Grounded unbothered twilight peace, affectionate campfire lullaby tenderness, warm analog wood resonance, gentle natural hall depth. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 64 BPM, G Ionian, warm fingerpicked kinnor lyre, mellow low halil reed pipe, gentle rocking soft tof frame drum, subtle airy reed flute breath, timber-and-stone family courtyard at sunset, weathered male baritone with soft humming male voices in unison. Grounded unbothered twilight peace, affectionate campfire lullaby tenderness, warm wood resonance, gentle natural hall depth. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, aggressive percussion, dramatic trailer blasts, crowd chatter, polished radio pop, sharp cutoff
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, aggressive percussion, dramatic trailer blasts, crowd chatter, polished radio pop, sharp cutoff, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Song of Ascents; of Solomon.
@@ -21,7 +21,7 @@ OPTIONAL NOTES
 
 LYRICS
 [Intro]
-[Warm fingerpicked lute rocking gently like a lantern in evening breeze, mellow low cello breathing in G Major, subtle flute sigh]
+[Warm fingerpicked lyre rocking gently like a lamp in evening breeze, mellow low reed pipe breathing in G Ionian, subtle reed flute sigh]
 
 [Verse 1 - Sung, humble weathered baritone, wry quiet wisdom beside cooling timber walls]
 Set down the plumb line for an hour, brother.
@@ -30,7 +30,7 @@ Every beam we sweat to lift is stacked in vain.
 Unless Jehovah watches on the wall,
 The night guard wears his eyes out for nothing at all.
 
-[Chorus - Sung, tender rocking lullaby baritone cradled by mellow cello and soft humming male choir]
+[Chorus - Sung, tender rocking lullaby baritone cradled by mellow low reed pipe and soft humming male choir]
 It is vain to rise before the cold gray dawn,
 Vain to sit up late eating bread of anxious toil.
 Lay your tired hands down inside the evening light—
@@ -42,7 +42,7 @@ Let the bolted cedar gate rest in his care.
 No nervous gripping ever held tomorrow steady;
 No sleepless counting turned the stone to gold.
 
-[Instrumental Interlude - Gentle rocking soft drum cradling warm lute melody and tender airy flute breath]
+[Instrumental Interlude - Gentle rocking soft drum cradling warm lyre melody and tender airy reed flute breath]
 
 [Verse 3 - Sung, proud smiling tenderness, voice warming as twilight deepens into stars]
 Look up from the ledger—look across the yard.
@@ -54,19 +54,19 @@ Are the sons and daughters born in your youth.
 [Male Choir - Sung, Chanted echo, warm steady benediction]
 Blessed is the hearth. Full is the quiver.
 
-[Chorus - Sung, glowing affectionate baritone lifting smoothly with fuller cello and gentle choir warmth]
+[Chorus - Sung, glowing affectionate baritone lifting smoothly with fuller low reed pipe and gentle choir warmth]
 It is vain to rise before the cold gray dawn,
 Vain to sit up late eating bread of anxious toil.
 Lay your tired hands down inside the evening light—
 He gives quiet sleep to the ones he loves.
 
 [Outro]
-[Sung - Low proud contented weathered baritone softening to a hush over slow lute chords]
+[Sung - Low proud contented weathered baritone softening to a hush over slow lyre open fifths]
 Happy is the one whose quiver is full of them—
 Never put to shame, never forced to shrink
 When speaking with enemies right at the gate.
 Sleep easy tonight. Jehovah keeps the house.
 
-[Instrumental decay - Warm lute rocking slower until one gentle wooden flute breath rests inside sunset stillness]
+[Instrumental decay - Warm lyre rocking slower until one gentle reed flute breath rests inside sunset stillness]
 
 [End]

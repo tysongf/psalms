@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Sparrow-at-the-Altar Pilgrim Song | 82 BPM | D Major | Warm flowing ancient harp, sweet melodic cello, gentle traveling daf & light wooden flute on a rain-blessed stone road | Tender yearning sung verses, lively highway chant, radiant joyful refrain
+Sparrow-at-the-Altar Pilgrim Song | 82 BPM | D Ionian | Warm flowing ancient harp, sweet melodic low reed pipe, gentle traveling frame drum & light reed flute on a rain-blessed stone road | Tender yearning sung verses, lively highway chant, radiant joyful refrain
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk pilgrim song, 82 BPM, D Major, warm flowing ancient harp arpeggios, sweet melodic solo cello, gentle traveling daf frame drum, airy wooden flute, warm weathered male baritone with glowing male choir harmonies, rain-blessed stone valley opening into sunlit courtyard resonance. Homesick tenderness blooms into joyful forward motion and golden radiant praise. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm pilgrim song, 82 BPM, D Ionian, warm flowing ancient nevel harp arpeggios, sweet melodic solo low halil reed pipe, gentle traveling tof frame drum, airy reed flute, warm weathered male baritone with glowing male voices in unison, rain-blessed stone valley opening into sunlit courtyard resonance. Homesick tenderness blooms into joyful forward motion and golden radiant praise. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, fade out, heavy rock drums, sarcastic tone, dissonant harsh noise
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, fade out, heavy rock drums, sarcastic tone, dissonant harsh noise, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; set to the Gittith. A Psalm of the sons of Korah.
 - ASV Anchors: 12 verses; Jehovah=7 (preserved throughout); Selah=2 (v4 altar stillness, v8 prayer breath before the shield); core imagery: lovely dwelling places, heart and flesh crying out, sparrow and swallow nesting by the altar, highways to Zion, Valley of Weeping turned to springs by early rain, strength to strength, doorkeeper vs tents of wickedness, Jehovah as sun and shield giving grace and glory.
 - Suggested Settings: Variety 0 (Off), Style Influence 78%, Weirdness 25%
-- Vocal & Arrangement Arc: Tender homesick sung verses rise to a warm joyful refrain, rest at the first Selah beside the altar, march through a lively rhythmic pilgrim chant, pause at the second Selah for a quiet sung prayer, and soar home in luminous harmony.
+- Vocal & Arrangement Arc: Tender homesick sung verses rise to a warm joyful refrain, rest at the first instrumental pause beside the altar, march through a lively rhythmic pilgrim chant, pause at the second instrumental pause for a quiet sung prayer, and soar home in luminous unison.
 
 LYRICS
 [Intro]
-[Gentle flowing harp ripples like spring rain on limestone, a light wooden flute calls across the valley as a soft traveling daf settles into a walking stride]
+[Gentle flowing harp ripples like spring rain on limestone, a light reed flute calls across the valley as a soft traveling frame drum settles into a walking stride]
 
-[Verse 1 - Sung, tender yearning baritone, sweet melodic cello cradling every phrase]
+[Verse 1 - Sung, tender yearning baritone, sweet melodic low reed pipe cradling every phrase]
 How lovely are your dwelling places
 O Jehovah of hosts
 My soul aches, nearly fainting
@@ -31,7 +31,7 @@ For the stone courts of Jehovah
 My heart and my very flesh cry out
 For the living God
 
-[Verse 2 - Sung gently, warm smiling intimacy, wooden flute fluttering lightly like wings]
+[Verse 2 - Sung gently, warm smiling intimacy, reed flute fluttering lightly like wings]
 Even the sparrow finds herself a home
 And the swallow weaves a nest
 To lay her young beneath your altars
@@ -40,9 +40,9 @@ My King and my God
 Blessed are the ones who live inside your house
 Still singing your praise when evening falls
 
-[Instrumental Interlude - Selah, daf rests softly, harp and cello hold one luminous open chord like morning light on an altar]
+[Instrumental Interlude - no vocals, frame drum rests softly, harp and low reed pipe hold one luminous open fifth like morning light on an altar]
 
-[Sung chant - Lively rhythmic pilgrim walking chant, warm male unison over steady traveling daf]
+[Sung chant - Lively rhythmic pilgrim walking chant, warm male unison over steady traveling frame drum]
 Blessed is the traveler whose strength is in you
 Whose heart keeps the high roads to Zion
 Crossing the Valley of Weeping
@@ -51,20 +51,20 @@ The early rain wraps it in blessing
 From strength to strength they climb
 Till every face stands before God in Zion
 
-[Chorus - Radiant soaring baritone joined by warm male choir, wide golden strings and flowing harp]
+[Chorus - Radiant soaring baritone joined by warm male choir, wide golden plucked strings and flowing harp]
 One day inside your courts
 Outshines a thousand anywhere else
 I would rather keep the threshold gate
 At the house of my God
 Than feast in the tents of the proud
 
-[Sung - Hushed reverent prayer over delicate cello sustain and bare breath of flute]
+[Sung - Hushed reverent prayer over delicate low reed pipe sustain and bare breath of reed flute]
 O Jehovah, God of hosts, hear my prayer
 Turn your ear toward me, God of Jacob
 
-[Instrumental Interlude - Selah, warm silence scented with rain, a single sweet harp harmonic blooms]
+[Instrumental Interlude - no vocals, warm silence scented with rain, a single sweet harp harmonic blooms]
 
-[Bridge - Sung with quiet shining conviction, cello lifting toward bright D-major sky]
+[Bridge - Sung with quiet shining conviction, low reed pipe lifting toward bright D Ionian sky]
 Look down, O God, our shield
 Turn your eyes on the face of your anointed
 For Jehovah God is a sun and a shield
@@ -72,7 +72,7 @@ Jehovah pours out grace and glory
 No good thing will he keep back
 From those who walk uprightly
 
-[Chorus - Full radiant joyful baritone and glowing male choir, daf buoyant and wooden flute dancing high]
+[Chorus - Full radiant joyful baritone and glowing male choir, frame drum buoyant and reed flute dancing high]
 One day inside your courts
 Outshines a thousand anywhere else
 I would rather keep the threshold gate
@@ -80,7 +80,7 @@ At the house of my God
 Than feast in the tents of the proud
 
 [Outro]
-[Sung softly over settling harp and single flute breath, sunlit stone reverb lingering warm]
+[Sung softly over settling harp and single reed flute breath, sunlit stone reverb lingering warm]
 O Jehovah of hosts
 Blessed is the one who trusts in you
 

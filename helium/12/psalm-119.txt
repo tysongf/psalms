@@ -5,30 +5,30 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Lamp-to-My-Feet Torah Suite | 69 BPM | A Dorian | Evolving solo cello, ancient harp, warm lute, soft ney, steady unhurried pilgrim frame drum, breathing strings in a long candlelit stone corridor leading to morning garden | Distilled poetic sung stanzas, recurring glowing Word chant, tender lost-sheep closing
+Lamp-to-My-Feet Torah Suite | 69 BPM | A Dorian | Evolving solo low reed pipe, ancient harp, warm lyre, soft reed flute, steady unhurried pilgrim frame drum, breathing plucked strings in a long lamplit stone corridor leading to morning garden | Distilled poetic sung stanzas, recurring glowing Word chant, tender lost-sheep closing
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk meditative suite, 69 BPM, A Dorian, evolving solo cello and warm ancient harp lead, fingerpicked lute, breathy soft ney flute, steady unhurried pilgrim frame drum, gently breathing string ensemble, acoustic arc from long candlelit stone corridor into bright morning garden, single weathered expressive male baritone with soft low male chant harmonies, deep glowing architectural peace. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm meditative suite, 69 BPM, A Dorian, evolving solo low halil reed pipe and warm ancient nevel harp lead, fingerpicked kinnor lyre, breathy soft reed flute, steady unhurried pilgrim tof frame drum, gently breathing plucked strings, acoustic arc from long lamplit stone corridor into bright morning garden, single weathered expressive male baritone with soft low male voices in unison, deep glowing architectural peace. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, rushed tempo, aggressive shouting, abrupt harsh cuts
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, rushed tempo, aggressive shouting, abrupt harsh cuts, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 176 verses (22 Hebrew-letter stanzas distilled into a sweeping single-track suite); Jehovah=24; Selah=0; preserves word hidden in the heart (v11), open eyes/sojourner (v18–19), soul clinging to dust/enlarge my heart (v25/32), turn eyes from vanity (v37), speak before kings (v46), songs in house of pilgrimage (v54), midnight praise (v62), afflicted so I learned/better than gold (v67/71/72), wineskin in the smoke (v83), word settled forever in heaven (v89), sweeter than honey (v103), lamp to my feet (v105), hiding place/light unfolding (v114/130), streams of tears (v136), great spoil/seven times a day/great peace (v162/164/165), lost sheep closing (v176).
-- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 25%. Allow the candlelit tempo to stay steady and patient so all four movements unfold naturally as one unbroken pilgrim walk.
+- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 25%. Allow the lamplit tempo to stay steady and patient so all four movements unfold naturally as one unbroken pilgrim walk.
 - Vocal & Arrangement Arc: Poised sung corridor entry into distilled sung stanzas, a glowing recurring Word chant, raw weathered mid-suite anguish softening into sunrise gratitude, and a tender hushed lost-sheep closing.
 
 LYRICS
 [Intro]
-[Instrumental - Solo cello sighs warm A Dorian tones down a long candlelit stone corridor; ancient harp drops softly beside a breathy ney and steady unhurried pilgrim drum]
+[Instrumental - Low reed pipe sighs warm A Dorian tones down a long lamplit stone corridor; ancient harp drops softly beside a breathy reed flute and steady unhurried pilgrim drum]
 
-[Sung - Poised weathered baritone, hushed dawn devotion, candlelit stone warmth]
+[Sung - Poised weathered baritone, hushed dawn devotion, lamplit stone warmth]
 Blessed are the ones who walk straight in the law of Jehovah,
 who search for him with every corner of the heart.
 Open my eyes, so I may see the wonders written in your truth.
 
-[Movement 1 - Sung gentle baritone, warm lute and harp weaving like lamplight]
+[Movement 1 - Sung gentle baritone, warm lyre and harp weaving like lamplight]
 How does a young soul keep its footpath clean?
 By keeping close watch by the light of your word.
 Your word I have hidden deep inside my heart,
@@ -46,7 +46,7 @@ a steady light across my path!
 Sweeter than wild honey on my tongue,
 settled forever high in heaven, O Jehovah!
 
-[Movement 2 - Raw bruised sung baritone, solo cello plunging low, sparse shadowed frame drum]
+[Movement 2 - Raw bruised sung baritone, solo low reed pipe plunging low, sparse shadowed frame drum]
 My soul clings heavy to the gray dust floor —
 revive me, Jehovah, by the promise you spoke.
 I shrank like a wineskin hung up in the smoke,
@@ -58,9 +58,9 @@ now I guard your counsel with careful steps.
 It was good for me that sorrow bent my pride,
 so I could learn your statutes from the bone!
 Better the law that leaves your mouth
-than thousands of silver coins and refined gold.
+than thousands in silver and refined gold.
 
-[Chant - Steady meditative male unison over pilgrim drum and breathing strings]
+[Chant - Steady meditative male unison over pilgrim drum and breathing plucked strings]
 At midnight I rise to give you thanks.
 Forever, O Jehovah, your word stands firm in heaven.
 The earth stays upright because you spoke it true.
@@ -68,9 +68,9 @@ You are my hiding place, my bronze shield, my hope.
 I have seen an end to every human boast,
 yet your command stretches broad without a border.
 
-[Instrumental Interlude - Soft ney flute steps gently out of dim corridor into bright morning garden light; harp and cello weave warm lifting harmonies]
+[Instrumental Interlude - Soft reed flute steps gently out of dim corridor into bright morning garden light; harp and low reed pipe weave warm lifting unison]
 
-[Movement 3 - Lifted warm sung baritone, strings opening wider toward garden sunrise]
+[Movement 3 - Lifted warm sung baritone, plucked strings opening wider toward garden sunrise]
 How I love your law — my study through the day,
 making me wiser than the enemies who wait.
 The unfolding of your words pours light across the floor,
@@ -90,7 +90,7 @@ a steady light across my path!
 Sweeter than wild honey on my tongue,
 settled forever high in heaven, O Jehovah!
 
-[Sung - Intimate fragile baritone, all drums gone, single warm cello and harp breath]
+[Sung - Intimate fragile baritone, all drums gone, single warm low reed pipe and harp breath]
 Let my cry come close before your face, O Jehovah.
 Let my tongue sing straight of every righteous word.
 Still, when the long road turns and evening falls...

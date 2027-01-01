@@ -5,30 +5,30 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Cracked-Earth Rallying Banner | 81 BPM | A Phrygian | Low booming war drums, bruised brass drone, stark plucked oud, tense bowed cellos, split windswept valley of torn tents | Stunned sung grief, gripping marching chant, stoic resolute sung finish
+Cracked-Earth Rallying Banner | 81 BPM | A Phrygian | Low booming war drums, bruised low ram's-horn drone, stark plucked lyre, tense low reed pipes, split windswept valley of torn tents | Stunned sung grief, gripping marching chant, stoic resolute sung finish
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 81 BPM, A Phrygian, low booming war drums, bruised warm low brass drone, stark dry plucked oud, tense rhythmic bowed cellos, gritty weathered male baritone backed by stoic low male marching choir, vast split windswept valley acoustics. Reeling battle-shock grief tightening steadily into grim iron discipline and unflinching resolute forward march. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 81 BPM, A Phrygian, low booming war drums, bruised warm low ram's-horn drone, stark dry plucked kinnor lyre, tense rhythmic low halil reed pipes, gritty weathered male baritone backed by stoic low male marching choir, vast split windswept valley acoustics. Reeling battle-shock grief tightening steadily into grim iron discipline and unflinching resolute forward march. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, triumphant bright Hollywood fanfare, glossy pop drums, crowd noise, clapping beat, auto-tuned choir, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, triumphant bright Hollywood fanfare, glossy pop drums, crowd noise, clapping beat, auto-tuned choir, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; set to Shushan Eduth. Michtam of David, to teach; and when he strove with Aram-naharaim and with Aram-zobah, and Joab returned, and smote of Edom in the Valley of Salt twelve thousand.
 - ASV Anchors: 12 verses; Jehovah count 0 (Elohistic psalm — faithfully uses O God and God throughout); Selah count 1 (placed after v.4); preserves shattered cracked earth, wine of staggering, rallying banner lifted for truth, God's holiness oracle naming Shechem, Succoth, Gilead, Manasseh, Ephraim, Judah, Moab washpot, Edom shoe, Philistia shout, "vain is the help of man", and doing valiantly through God.
 - Suggested Settings: Variety 0 (Off), Style Influence 77%, Weirdness 33%.
-- Vocal & Arrangement Arc: Opens stunned and dust-choked after defeat over torn-tent wind and bruised brass, snaps upward across the Selah rest as the rallying banner lifts, marches through God's fierce boundary oracle, and locks into stoic iron-grit unison at the close.
+- Vocal & Arrangement Arc: Opens stunned and dust-choked after defeat over torn-tent wind and bruised ram's horns, snaps upward across the instrumental rest as the rallying banner lifts, marches through God's fierce boundary oracle, and locks into stoic iron-grit unison at the close.
 
 LYRICS
 [Intro]
-[Windswept open valley dust, low bruised brass drone sighing flat in A Phrygian, single slow booming war drum echoing across cracked ground and flapping torn canvas]
+[Windswept open valley dust, low bruised ram's-horn drone sighing flat in A Phrygian, single slow booming war drum echoing across cracked ground and flapping torn canvas]
 
 [Sung - Stunned dusty baritone, reeling after a broken battle line, exhausted disbelief]
 Twelve thousand fallen in the salt flats.
 Aram behind us, Edom ahead —
-and the ground split right under our boots.
+and the ground split right beneath our feet.
 
-[Verse 1 - Sung heavily, bruised slow baritone, stark plucked oud and tense bowed cellos trembling]
+[Verse 1 - Sung heavily, bruised slow baritone, stark plucked lyre and tense low reed pipes trembling]
 O God, you threw us off, you broke our ranks;
 you burned with anger — turn back and rebuild us.
 You shook the ground till the desert tore open;
@@ -42,7 +42,7 @@ lift it high in the wind because of the truth!
 Stretch your right hand out and answer us, O God;
 save the people you still call beloved.
 
-[Instrumental Interlude - Selah, banner fabric snaps once across open wind, brass drone steadies sharp as cello bows dig in hard]
+[Instrumental Interlude - no vocals, banner fabric snaps once across open wind, low ram's-horn drone steadies sharp as low reed pipes dig in hard]
 
 [Verse 2 - Sung into commanding oracle chant, stern resonant baritone carrying God's claim across the valley]
 God spoke from his holy place:
@@ -55,7 +55,7 @@ Moab is my washbasin at the tent door;
 straight across Edom I hurl my sandal.
 Shout out, Philistia — shout because of me!
 
-[Verse 3 - Sung tightly, grit hardening under driving stark oud and steady cello pulse]
+[Verse 3 - Sung tightly, grit hardening under driving stark lyre and steady low reed pipe pulse]
 Who will lead me up to the fortress city?
 Who marches me right into Edom's gate?
 Was it not you, O God, who cast us off —
@@ -63,7 +63,7 @@ who stopped walking out with our armies?
 Give us help against the line in front of us,
 for the help of man is thin smoke and ash.
 
-[Chorus - Full stoic resolute baritone joined by deep iron male marching choir, booming war drums and bruised brass cresting strong]
+[Chorus - Full stoic resolute baritone joined by deep iron male marching choir, booming war drums and bruised ram's horns cresting strong]
 Through God we will act with iron courage —
 he is the one who tramples our foes!
 Raise the banner high because of the truth;

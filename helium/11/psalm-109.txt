@@ -5,23 +5,23 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Silent-No-More Imprecatory Fury | 89 BPM | F Phrygian | Searing bowed contrabass, jagged oud, dissonant low horns & merciless frame drum collapsing into fragile hush in an ash-wind canyon | Raw unforgiving sung fury, brutal accelerating chant, aching depleted sung plea
+Silent-No-More Imprecatory Fury | 89 BPM | F Phrygian | Searing low harp, jagged lyre, dissonant ram's horns & merciless frame drum collapsing into fragile hush in an ash-wind canyon | Raw unforgiving sung fury, brutal accelerating chant, aching depleted sung plea
 
 STYLE PROMPT
-Ancient-cinematic dark orchestral folk lament, 89 BPM, F Phrygian, searing bowed contrabass, jagged percussive oud, dissonant low bronze horns, merciless pounding frame drum collapsing into fragile silence, ash-wind canyon acoustics under crimson sky, raw gravelly male baritone shifting from biting fury and blistering low male chant to broken depleted plea, scorched bitter intensity. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite dark sung psalm lament, 89 BPM, F Phrygian, searing low nevel harp, jagged percussive kinnor lyre, dissonant ram's horns, merciless pounding tof frame drum collapsing into fragile silence, ash-wind canyon acoustics under crimson sky, raw gravelly male baritone shifting from biting fury and blistering low male chant to broken depleted plea, scorched bitter intensity. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, radio sheen, cheerful major chords, glossy synths, playful drums, crowd noise, clapping, abrupt cut
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, radio sheen, cheerful major chords, glossy synths, playful drums, crowd noise, clapping, abrupt cut, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of David.
 - ASV Anchors: 31 verses; Jehovah count: 7 (preserved faithfully); Selah: none; raw un-sanitized imprecatory core kept honest: lying tongues, evil repaid for good, wicked accuser at his right hand, prayer turned into sin, short days, office taken, fatherless children begging in ruins, extortioners looting his labor, family sin remembered before Jehovah, curse worn like clothing, soaked in like water and oil in bones — then the sudden devastated collapse into fasting weakness, locust-tossed frailty, wagging heads, and final plea to Jehovah standing at the right hand of the needy.
 - Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 55% on v6.1-wild to preserve jagged Phrygian teeth and raw human break.
-- Vocal & Arrangement Arc: Snaps open with blistering sung fury over jagged oud, surges into a brutal accelerating imprecatory chant on pounding drums and dissonant horns, suddenly shatters into fragile hushed fasting lament, and rebuilds into scarred fierce hope in Jehovah.
+- Vocal & Arrangement Arc: Snaps open with blistering sung fury over jagged lyre, surges into a brutal accelerating imprecatory chant on pounding drums and dissonant ram's horns, suddenly shatters into fragile hushed fasting lament, and rebuilds into scarred fierce hope in Jehovah.
 
 LYRICS
 [Intro]
-[Bruised ash-wind sweeps canyon stone, searing bowed contrabass saws a grinding F Phrygian drone, jagged dry oud slashes off-beat while dissonant low horn moans softly]
+[Bruised ash-wind sweeps canyon stone, searing low harp saws a grinding F Phrygian drone, jagged dry lyre slashes off-beat while dissonant low ram's horn moans softly]
 
 [Sung - Raw gravelly baritone, teeth clenched, blistering stillness before the storm]
 Do not stay silent, God of my praise!
@@ -30,7 +30,7 @@ circled me with poisoned breath, fought me for nothing.
 I handed them love — they handed me knives.
 I gave myself to prayer while they sharpened my grave.
 
-[Verse 1 - Chanted low and lethal, merciless pounding frame drum locks in beneath jagged oud]
+[Verse 1 - Chanted low and lethal, merciless pounding frame drum locks in beneath jagged lyre]
 So set a ruthless accuser over him;
 let a hostile shadow camp at his right hand.
 Drag him into judgment — let him walk out guilty,
@@ -39,14 +39,14 @@ Cut his days down short; hand his seat to another.
 Leave his children fatherless, his wife a widow,
 driven wandering from ruin to ruin, begging crusts from ashes!
 
-[Chorus - Chanted accelerating into raw fierce baritone roar, dissonant low brass slashing beneath pounding drum]
+[Chorus - Chanted accelerating into raw fierce baritone roar, dissonant ram's horns slashing beneath pounding drum]
 He loved the curse — let the curse come home to him!
 Wrap him in it like a robe stitched to his skin!
 Let it flood his belly like bitter water,
 and soak straight into his bones like burning oil!
 
-[Verse 2 - Chanted unrelenting, low male unison doubling bitter dark cadence, contrabass grinding]
-Let moneylenders seize every coin he hoarded,
+[Verse 2 - Chanted unrelenting, low male unison doubling bitter dark cadence, low harp grinding]
+Let moneylenders seize all the silver he hoarded,
 let strangers carry off the harvest of his sweat.
 Let no hand bend down to show him mercy,
 no pity linger near his fatherless house.
@@ -55,7 +55,7 @@ Let his father's guilt hang unwashed before Jehovah,
 and never erase his mother's stain —
 wipe the memory of them off the face of the earth!
 
-[Bridge - Sung cold and razor-sharp, drum drops to taut heartbeat thud, jagged oud echoes]
+[Bridge - Sung cold and razor-sharp, drum drops to taut heartbeat thud, jagged lyre echoes]
 Because he forgot what kindness looked like.
 He hunted down the poor man, the empty-handed,
 the broken-hearted — just to finish the kill.
@@ -63,15 +63,15 @@ He spit out blessing and hugged the venom close;
 so cinch it round his waist like a leather belt forever.
 This is the wage Jehovah pays the men who sell lies against my soul!
 
-[Chorus - Sung shifting to strained bitter weight, horns roaring dark crimson over relentless pulse]
+[Chorus - Sung shifting to strained bitter weight, ram's horns roaring dark crimson over relentless pulse]
 He loved the curse — let the curse come home to him!
 Wrap him in it like a robe stitched to his skin!
 Let it flood his belly like bitter water,
 and soak straight into his bones like burning oil!
 
-[Instrumental Collapse - Frame drum snaps silent mid-echo, dissonant horns fall away, leaving only one hollow frail contrabass note humming inside dry wind]
+[Instrumental Collapse - Frame drum snaps silent mid-echo, dissonant ram's horns fall away, leaving only one hollow frail low harp note humming inside dry wind]
 
-[Verse 3 - Sung, fragile trembling exhausted baritone, voice cracked thin, sparse lonely oud]
+[Verse 3 - Sung, fragile trembling exhausted baritone, voice cracked thin, sparse lonely lyre]
 Now look at me, Jehovah the Lord — rescue me for your name's sake.
 I am poor and hollow; my heart bleeds inside my ribs.
 I am sliding out like an evening shadow,
@@ -80,16 +80,16 @@ My knees buckle from days of fasting;
 my body wastes down dry against the bone.
 When they pass me in the lane, they stare and shake their heads.
 
-[Verse 4 - Sung slowly rebuilding from ash into scarred quiet fire, warm low strings creep underneath]
+[Verse 4 - Sung slowly rebuilding from ash into scarred quiet fire, warm low plucked strings creep underneath]
 Help me, Jehovah my God; pull me up by your steadfast love —
-so they see your fingerprint, know you alone, Jehovah, did this.
+so they see your hand in it, know you alone, Jehovah, did this.
 Let them curse while you speak blessing;
 when they rise up, let shame bury their pride.
 Clothe my accusers in their own dishonor;
 drape them in humiliation like a heavy cloak.
 
 [Outro]
-[Searing contrabass steadies into a resolute F Phrygian fifth, faint steady drum pulse returns softly under calm weathered baritone]
+[Searing low harp steadies into a resolute F Phrygian fifth, faint steady drum pulse returns softly under calm weathered baritone]
 [Sung - Quiet fierce gratitude rising among the crowd]
 I will thank Jehovah aloud with my mouth;
 in the thick of the crowd I will praise his name!

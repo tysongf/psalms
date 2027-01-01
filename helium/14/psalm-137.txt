@@ -5,23 +5,23 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Babylon-Willows Broken-Harp Elegy | 58 BPM | D Phrygian | Lonely weeping lyre, keening duduk, heavy slow river-tomb drum turning jagged on a muddy riverbank beneath willows | Broken sung memory, silenced harp chant, raw shattering curse
+Babylon-Willows Broken-Harp Elegy | 58 BPM | D Phrygian | Keening double reed pipe, lyres hung silent, heavy slow river-tomb drum turning jagged on a muddy riverbank beneath willows | Broken sung memory, silenced harp chant, raw shattering curse
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk elegy turning stark and fierce, 58 BPM, D Phrygian, lonely raw weeping lyre and keening Armenian duduk over a heavy slow river-tomb frame drum that fractures jagged at the climax. Broken weathered male baritone moving from hollow hushed grief to guttural furious defiance beside muddy foreign riverbanks and drooping willows. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm elegy turning stark and fierce, 58 BPM, D Phrygian, keening halil double reed pipe alone, lyres silent, over a heavy slow river-tomb tof frame drum that fractures jagged at the climax. Broken weathered male baritone moving from hollow hushed grief to guttural furious defiance beside muddy foreign riverbanks and drooping willows. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar metal, auto-tune, female lead vocal, bright synths, happy uplifting chorus, glossy production, cheerful strings, crowd applause, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar metal, auto-tune, female lead vocal, bright synths, happy uplifting chorus, glossy production, cheerful strings, crowd applause, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 9 verses; Jehovah x2; Selah: none; un-sanitized faithfulness from weeping beside Babylon's rivers and hanging harps on willows, mocked for a song of Zion, right hand and tongue oath, Edom crying "Raze it!", and the brutal closing curse on Babylon's daughter and little ones dashed against the rock.
 - Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 38% (harness v6.1-wild for fragile weeping timber fracturing into raw violent fury).
-- Vocal & Arrangement Arc: Opens in broken sung sobs over lonely duduk and slack lyre, settles into a bitter silenced-harp chant, turns sharply into a blazing covenant curse chorus, and shatters raw on the final un-sanitized cry against Edom and Babylon.
+- Vocal & Arrangement Arc: Opens in broken sung sobs over lonely double reed pipe, settles into a bitter silenced-harp chant, turns sharply into a blazing covenant curse chorus, and shatters raw on the final un-sanitized cry against Edom and Babylon.
 
 LYRICS
 [Intro]
-[A keening wooden duduk cries over muddy water sound while an unpolished lyre plucks slow fragile D Phrygian tones beneath drooping willows]
+[A keening double reed pipe cries over muddy water sound in slow fragile D Phrygian tones, lyres hanging silent in the drooping willows]
 
 [Sung - Broken hushed weathered baritone, drained grief heavy in the throat, long trembling breaths]
 By the rivers of Babylon...
@@ -38,20 +38,20 @@ The men who burned our walls demanded laughter:
 Sing us one of the songs of Zion!
 Play the bright temple hymns for our feast!
 
-[Sung - Hollow aching baritone, wavering wounded melody, keening duduk answering like a mourner]
+[Sung - Hollow aching baritone, wavering wounded melody, keening double reed pipe answering like a mourner]
 How can we sing Jehovah's song
 in a strange and bloody land?
 The strings are damp with exile ash;
 the wood hangs dead above the silt.
 
-[Chorus - Raw defiant baritone rising through stark low strings, frame drum cracking hard beneath the oath]
+[Chorus - Raw defiant baritone rising through stark low plucked strings, frame drum cracking hard beneath the oath]
 If I forget you, O Jerusalem,
 let my right hand forget its skill!
 Let my tongue stick dry to the roof of my mouth,
 if I fail to remember you,
 if I ever lift a single joy above Jerusalem!
 
-[Instrumental Interlude - Weeping lyre snaps silent; a deep jagged drum pulse creeps closer, bowed bass scraping dark Phrygian grit]
+[Instrumental Interlude - Reed pipe snaps silent; a deep jagged drum pulse creeps closer, low reed pipe rasping dark Phrygian grit]
 
 [Sung - Cold shaking fury, weathered voice dropping low and razor-edged, sparse ominous low drone]
 Remember, O Jehovah, the day of Jerusalem.
@@ -60,7 +60,7 @@ cheering while the cedar roofs fell in,
 screaming:
 Raze it! Raze it down to the bare foundation stones!
 
-[Sung - Shattering furious baritone, cracked raw chest voice pouring un-sanitized grief and vengeance over jagged crashing drums and screaming strings]
+[Sung - Shattering furious baritone, cracked raw chest voice pouring un-sanitized grief and vengeance over jagged crashing drums and screaming plucked strings]
 O daughter of Babylon, marked for destruction—
 blessed be the man who pays you back
 every blow you dealt to us!
@@ -74,6 +74,6 @@ Remember Babylon.
 Remember the ash.
 
 [Outro]
-[A single violent drum strike splinters into raw duduk wail, then drops straight to slack unplucked lyre string silence by the dark river]
+[A single violent drum strike splinters into raw double reed pipe wail, then drops straight to silence by the dark river]
 
 [End]

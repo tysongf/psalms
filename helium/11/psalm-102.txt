@@ -5,32 +5,32 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Pelican-in-the-Ruin Fragile Lament | 57 BPM | F# Minor | Dry desolate duduk, skeletal bowed cello, sparse wood-taps yielding to grand warm strings in a crumbled desert tower | Trembling sung grief, fragile chant, majestic sung reversal
+Pelican-in-the-Ruin Fragile Lament | 57 BPM | F# Aeolian | Dry desolate double reed pipe, skeletal low reed pipe, sparse wood-taps yielding to grand warm plucked strings in a crumbled desert tower | Trembling sung grief, fragile chant, majestic sung reversal
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk lament, 57 BPM, F# Minor, dry desolate duduk solo, skeletal bowed cello harmonics, sparse cracking wood-taps, vast acoustic space like a crumbled sunlit tower over open desert, evolving into grand sweeping warm strings and deep subtle frame drum swell, weathered trembling male baritone shifting into soaring resolute baritone with distant low male choir drone, raw fragile grief turning timeless and majestic. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm lament, 57 BPM, F# Aeolian, dry desolate halil double reed pipe solo, skeletal low halil reed pipe notes, sparse cracking wood-taps, vast acoustic space like a crumbled sunlit tower over open desert, evolving into grand sweeping warm plucked strings and deep subtle tof frame drum swell, weathered trembling male baritone shifting into soaring resolute baritone with distant low male choir drone, raw fragile grief turning timeless and majestic. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat percussion, glossy synths, cheerful brass, heavy metal, crowd noise, clapping, abrupt cut
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat percussion, glossy synths, cheerful brass, heavy metal, crowd noise, clapping, abrupt cut, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Prayer of the afflicted, when he is overwhelmed, and poureth out his complaint before Jehovah.
 - ASV Anchors: 28 verses; Jehovah count: 8 (preserved faithfully); Selah: none; core imagery: days vanishing like smoke, bones burning like a firebrand, withered grass, pelican of the wilderness, owl of the waste places, lonely sparrow on the housetop, ashes for bread and tears in drink, reversal to Jehovah enduring forever, mercy on Zion's stones and dust, prisoner's sigh, earth and heavens worn out like a garment while Jehovah's years never end.
-- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 40% so the fragile desert opening genuinely flowers into vast strings.
-- Vocal & Arrangement Arc: Begins with a broken hushed prayer over lonely duduk and wood-taps, moves through a stark low lament chant of wilderness birds and ashes, then expands dramatically into a grand sung anthem of eternal horizon and Zion's restoration.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 40% so the fragile desert opening genuinely flowers into vast plucked strings.
+- Vocal & Arrangement Arc: Begins with a broken hushed prayer over lonely double reed pipe and wood-taps, moves through a stark low lament chant of wilderness birds and ashes, then expands dramatically into a grand sung anthem of eternal horizon and Zion's restoration.
 
 LYRICS
 [Intro]
-[Lonely dry duduk drifts slowly across cracked sunlit stone reverb, skeletal bowed cello scrapes a single hollow F# minor harmonic, sparse quiet wood-taps echo like falling dust]
+[Lonely dry double reed pipe drifts slowly across cracked sunlit stone reverb, skeletal low reed pipe rasps a single hollow F# Aeolian note, sparse quiet wood-taps echo like falling dust]
 
-[Sung - Fragile hushed baritone, parched breath, overwhelmed confession over faint duduk]
+[Sung - Fragile hushed baritone, parched breath, overwhelmed confession over faint double reed pipe]
 A prayer of the afflicted —
 overwhelmed, pouring out what is left before Jehovah.
 Hear my prayer, Jehovah; let my cry reach where you dwell.
 Do not hide your face on the day I am breaking.
 Lean your ear low — answer me quickly when I call.
 
-[Verse 1 - Sung, raw trembling baritone, close and skeletal, cello alone beneath]
+[Verse 1 - Sung, raw trembling baritone, close and skeletal, low reed pipe alone beneath]
 My days unravel like woodsmoke in the wind;
 my bones burn dry like a brand in the fire.
 My heart is cut down like grass left in noon heat;
@@ -38,7 +38,7 @@ I forget the taste of bread at my own lips.
 From the ache of my groaning,
 my skin clings tight to my ribs.
 
-[Verse 2 - Sung chant, hollow fragile monotone, sparse wood-taps and mournful duduk reply]
+[Verse 2 - Sung chant, hollow fragile monotone, sparse wood-taps and mournful double reed pipe reply]
 I am a pelican out in the waterless waste,
 an owl keeping watch in the fallen stone.
 I stay awake all night like a solitary sparrow,
@@ -47,15 +47,15 @@ My enemies spit my name for a curse;
 I eat cold ashes as though they were bread,
 and mingle my cup with the salt of weeping.
 
-[Chorus 1 - Sung, aching low baritone rising slightly over dusk cello drone]
+[Chorus 1 - Sung, aching low baritone rising slightly over dusk low reed-pipe drone]
 My days tilt down like an evening shadow,
 withered and dry like the summer grass.
 You lifted me high only to cast me down,
 yet Jehovah, your name does not turn to ash.
 
-[Instrumental Transition - Duduk falls silent, a low warm string pad begins to breathe from deep beneath the stone, horizon opening slowly]
+[Instrumental Transition - Double reed pipe falls silent, a warm low male drone begins to breathe from deep beneath the stone, horizon opening slowly]
 
-[Verse 3 - Sung, steadier fuller baritone, grand warm strings unfolding wider, gentle low frame drum pulse]
+[Verse 3 - Sung, steadier fuller baritone, grand warm plucked strings unfolding wider, gentle low frame drum pulse]
 But you, Jehovah, sit enthroned forever,
 your remembered name echoing age after age.
 You will rise and hold pity on Zion;
@@ -65,7 +65,7 @@ and grieve tenderly over her scattered dust.
 Nations will tremble before the name of Jehovah,
 and kings will bow to the weight of your glory.
 
-[Chorus 2 - Sung, soaring resolute baritone joined by wide low male choir harmonics, sweeping warm orchestra]
+[Chorus 2 - Sung, soaring resolute baritone joined by wide low male choir harmonics, sweeping warm full ensemble]
 Jehovah endures when the skies grow old,
 from generation to generation your mercy stands!
 You heard the sigh of the chained in darkness,
@@ -73,13 +73,13 @@ you loosed the ones appointed to die.
 Write this down for the children unborn,
 so a new people wakes to praise Jehovah!
 
-[Bridge - Sung chant, solemn ancient male unison swelling gently over deep strings and slow pulse]
+[Bridge - Sung chant, solemn ancient male unison swelling gently over deep plucked strings and slow pulse]
 From the height of your sanctuary you looked down,
 from heaven Jehovah watched the bruised earth —
 to gather the peoples in Zion,
 to turn ruin back into song.
 
-[Verse 4 - Sung low, turning into hushed singing, stripped back to lone warm cello and distant shimmering strings]
+[Verse 4 - Sung low, turning into hushed singing, stripped back to lone warm low reed pipe and distant shimmering plucked strings]
 My strength thinned out halfway along the road;
 I cried, my God, do not pull me down at mid-noon —
 long ago you laid the earth's foundation,
@@ -87,14 +87,14 @@ and the heavens are the labor of your hands.
 They will perish, wearing thin like an old cloak;
 you will fold them away like a coat and change them.
 
-[Chorus 3 - Sung, quiet awe expanding into luminous fullness, male choir low drone, strings high and open]
+[Chorus 3 - Sung, quiet awe expanding into luminous fullness, male choir low drone, plucked strings high and open]
 Jehovah endures when the skies grow old,
 you remain the same, your years have no end!
 The children of your servants will still abide here,
 their seed standing firm before your face.
 
 [Outro]
-[Sung - Gentle steadied baritone, quiet ashes swept away in open wind, lone duduk returns softly over a resolved warm string chord]
+[Sung - Gentle steadied baritone, quiet ashes swept away in open wind, lone double reed pipe returns softly over a resolved warm string open fifth]
 The sparrow still watches the roof —
 but the horizon belongs to Jehovah.
 Your years have no end.

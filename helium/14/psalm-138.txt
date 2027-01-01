@@ -5,38 +5,38 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Before-the-Gods Bold Gratitude | 86 BPM | E Major | Confident acoustic oud, soaring warm horns, lush orchestral strings, proud marching frame drum and clear lyre in a grand court | Fearless sung stance, soaring chorus, tender humble close
+Before-the-Gods Bold Gratitude | 86 BPM | E Ionian | Confident harp, soaring warm silver trumpets, lush plucked strings, proud marching frame drum and clear lyre in a grand court | Fearless sung stance, soaring chorus, tender humble close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk anthem, 86 BPM, E Major, confident acoustic oud, soaring warm brass horns, sweeping orchestral strings, clear lyre, and a steady proud marching frame drum. Fearless weathered male baritone backed by noble low male harmonies inside a grand echoing stone court of distant kings with bright open acoustic warmth. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm anthem, 86 BPM, E Ionian, confident nevel harp, soaring warm silver trumpets, sweeping plucked strings, clear kinnor lyre, and a steady proud marching tof frame drum. Fearless weathered male baritone backed by noble low male voices in unison inside a grand echoing stone court of distant kings with bright open acoustic warmth. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, drum kit, ironic tone, dark dissonant horror, arena rock, clapping crowd, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, drum kit, ironic tone, dark dissonant horror, arena rock, clapping crowd, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of David.
 - ASV Anchors: 8 verses; Jehovah x6; Selah: none; preserves whole-heart thanks before the gods, bowing toward the holy temple, word magnified above all name, strength given on the day I called, kings of the earth singing Jehovah's ways, high God regarding the lowly, saving right hand in trouble, Jehovah finishing what concerns me, lovingkindness forever.
-- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 28% (keep clear E Major radiance, bold oud phrasing, and steady noble gait).
-- Vocal & Arrangement Arc: Opens in a fearless sung stance in a hall of rival kings, rises through confident rhythmic chanting about answered prayer, bursts into a soaring horn-and-string sung chorus, and settles softly on an intimate plea not to forsake His own handiwork.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 28% (keep clear E Ionian radiance, bold lyre phrasing, and steady noble gait).
+- Vocal & Arrangement Arc: Opens in a fearless sung stance in a hall of rival kings, rises through confident rhythmic chanting about answered prayer, bursts into a soaring silver trumpet-and-string sung chorus, and settles softly on an intimate plea not to forsake His own handiwork.
 
 LYRICS
 [Intro]
-[Confident acoustic oud strikes an open E Major motif over clear lyre ripples, a proud steady frame drum entering as warm horns swell distant]
+[Confident harp strikes an open E Ionian motif over clear lyre ripples, a proud steady frame drum entering as warm silver trumpet swell distant]
 
 [Sung - Fearless weathered baritone, calm unblinking authority standing straight in a hall of rival thrones]
 I will thank You with my whole chest, every breath intact.
-Right in front of the gods they built from marble and pride,
+Right in front of the gods they built from silver and pride,
 I will raise my voice and sing Your praise.
 
-[Sung - Broad radiant baritone, resonant proud melody climbing over warm oud and luminous strings]
+[Sung - Broad radiant baritone, resonant proud melody climbing over warm lyre and luminous plucked strings]
 I bow down toward Your holy temple,
 giving thanks to Your name for mercy and unbending truth—
 for You have lifted Your spoken word
 higher even than all Your fame.
 The very day I cried aloud, You answered me,
-pouring fresh steel and courage straight into my soul.
+pouring fresh iron and courage straight into my soul.
 
-[Chorus - Soaring full-voiced baritone joined by noble low male choir, warm horns blazing above marching frame drum]
+[Chorus - Soaring full-voiced baritone joined by noble low male choir, warm silver trumpets blazing above marching frame drum]
 All the kings of the earth will thank You, O Jehovah,
 when the words of Your mouth ring through their halls!
 They will sing aloud of the ways of Jehovah,
@@ -48,27 +48,27 @@ He bends His eyes down toward the lowly man in dust.
 Yet the swollen, haughty heart?
 He recognizes it from far across the horizon.
 
-[Sung - Urgent trusting baritone growing fierce with resolve, orchestral strings weaving wide underneath]
+[Sung - Urgent trusting baritone growing fierce with resolve, plucked strings weaving wide underneath]
 Even when I walk right through the teeth of trouble,
 You breathe life back into my ribs.
 You throw Your arm straight across my enemies' rage,
 and Your right hand reaches down and pulls me free.
 
-[Chorus - Sweeping full baritone and booming male choir, proud oud strumming hard with gleaming brass horns]
+[Chorus - Sweeping full baritone and booming male choir, proud lyre strumming hard with gleaming silver trumpets]
 All the kings of the earth will thank You, O Jehovah,
 when the words of Your mouth ring through their halls!
 They will sing aloud of the ways of Jehovah,
 for towering and bright is the glory of Jehovah!
 
-[Sung - Tender humble baritone dropping low over stripped-back oud and warm sustained strings]
+[Sung - Tender humble baritone dropping low over stripped-back lyre and warm sustained plucked strings]
 Jehovah will finish every work He began in me.
 Your lovingkindness, O Jehovah, endures forever—
 do not abandon what Your own hands shaped.
 
-[Sung - Quiet grateful certainty, single clear lyre chord decaying into grand stone light]
+[Sung - Quiet grateful certainty, single clear lyre open fifth decaying into grand stone light]
 Forsake not the work of Your own hands.
 
 [Outro]
-[Warm horns hold one golden E Major chord as confident oud and soft marching frame drum settle peacefully across the grand court]
+[Warm silver trumpets hold one golden E Ionian open fifth as confident lyre and soft marching frame drum settle peacefully across the grand court]
 
 [End]

@@ -5,31 +5,31 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Ten-Stringed Creation Jubilate | 96 BPM | A Mixolydian | Bright ten-string lyre and virtuosic santur, crisp multi-layered frame drums and lively strings in a high sun-filled festival courtyard | Exuberant sung call, crisp rhythmic unison chant, soaring celebratory chorus
+Ten-Stringed Creation Jubilate | 96 BPM | A Mixolydian | Bright lyre and virtuosic ten-string harp, crisp multi-layered frame drums and lively plucked strings in a high sun-filled festival courtyard | Exuberant sung call, crisp rhythmic unison chant, soaring celebratory chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 96 BPM, A Mixolydian mode, bright ten-string lyre and sparkling virtuosic santur hammered dulcimer, crisp multi-layered frame drums, lively rhythmic bowed strings, sun-filled high stone festival courtyard acoustics. Exuberant weathered male baritone leading crisp rhythmic male unison chants and soaring celebratory harmonies. Architectural golden clarity, vibrant acoustic energy, buoyant natural reverberation. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite temple music, 96 BPM, A Mixolydian, bright kinnor lyre, sparkling ten-string asor harp, deep nevel harp, crisp layered tof frame drums, sun-filled high stone festival courtyard acoustics. Exuberant weathered male baritone leading crisp rhythmic male unison chants and soaring celebratory refrains. Golden clarity, vibrant acoustic energy, buoyant natural reverberation. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, disco beat, bright synth brass, rock drums, crowd screaming, clapping pop track, dark horror drone, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, disco beat, bright synth brass, rock drums, crowd screaming, clapping pop track, dark horror drone, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 22 verses; 13 Jehovah references; 0 Selah; harp & ten-stringed psaltery, new song played skillfully, heavens made by his word and breath, sea gathered as a heap/deeps in storehouses, nations' counsel undone vs Jehovah's eternal plans, watching every heart, no king saved by army or horse, eye of Jehovah shielding from famine and death.
-- Suggested Settings: Variety 0 (Off), Style Influence 76%, Weirdness 22%. Crisp tight transients keep the santur and frame drums glittering instead of muddy.
+- Suggested Settings: Variety 0 (Off), Style Influence 76%, Weirdness 22%. Crisp tight transients keep the ten-string harp and frame drums glittering instead of muddy.
 - Vocal & Arrangement Arc: Opens with an exuberant sung festival call, drives through sparkling rhythmic unison chants recounting creation and history, and crowns the track with a wide soaring courtyard chorus.
 
 LYRICS
 [Intro]
-[Bright santur arpeggios and ten-string lyre answer in A Mixolydian, crisp frame drums stepping in]
+[Bright ten-string harp and lyre answer each other in A Mixolydian, crisp frame drums stepping in]
 
-[Verse 1 - Sung, exuberant baritone over sparkling lyre and strings]
+[Verse 1 - Sung, exuberant baritone over sparkling lyre and plucked strings]
 Rejoice in Jehovah, upright hearts—
 Praise fits cleanly on an honest tongue.
 Give thanks on harp and ten-string lyre;
 Strike a new song, play with loud joy!
 
-[Verse 2 - Sung chant, crisp male unison over frame drums and santur]
+[Verse 2 - Sung chant, crisp male unison over frame drums and ten-string harp]
 The word of Jehovah runs straight and true,
 Every work stands faithful and firm.
 He loves what is right and sets justice deep;
@@ -41,7 +41,7 @@ He breathed and the stars stood in their rows!
 By Jehovah's word the worlds hold fast—
 Our soul waits on our help and shield.
 
-[Verse 3 - Sung, sweeping grandeur, rising strings over santur]
+[Verse 3 - Sung, sweeping grandeur, rising plucked strings over ten-string harp]
 He gathers the seas like a heaped-up wave,
 Locks ancient deeps inside his vaults.
 Let all the earth stand still in awe:
@@ -55,7 +55,7 @@ His heart's design spans every age.
 Blessed the nation calling him their God,
 The people chosen for his house.
 
-[Instrumental Interlude - Santur and lyre trade sunlit runs over layered drums]
+[Instrumental Interlude - Ten-string harp and lyre trade sunlit runs over layered drums]
 
 [Verse 5 - Sung, awe-struck clarity over shimmering high lyre]
 From heaven Jehovah looks down on us all,
@@ -81,8 +81,8 @@ Our hearts rejoice—we trust his holy name.
 [Chanted then sung, warm communal prayer lifting skyward]
 Let your lovingkindness rest on us, Jehovah,
 Just as deeply as we hope in you.
-[Male Choir - Sung, Bright sustained chord]
+[Male Choir - Sung, Bright sustained open fifth]
 Our help and our shield!
-[Sparkling santur flourish and frame drum ring into sunlit air]
+[Sparkling ten-string harp flourish and frame drum ring into sunlit air]
 
 [End]

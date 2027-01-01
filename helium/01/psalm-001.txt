@@ -5,13 +5,13 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Waterside Wisdom Meditation | 64 BPM | D Dorian | warm oud and solo cello in a sunlit stone courtyard beside water | hushed sung verses with chanted contrast and warm sung refrain
+Waterside Wisdom Meditation | 64 BPM | D Dorian | Warm lyre and solo low reed pipe in a sunlit stone courtyard beside water | Hushed sung verses with chanted contrast and warm sung refrain
 
 STYLE PROMPT
-ancient-cinematic orchestral folk, 64 BPM, D Dorian, warm solo oud, resonant cello melody, delicate ancient harp arpeggios, soft unhurried frame drum pulse, weathered male baritone, subtle low male unison chant harmonies, warm acoustic wood resonance, sunlit stone courtyard reverb beside moving water, grounded contemplative timbre, organic live chamber dynamics. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 64 BPM, D Dorian, warm solo kinnor lyre, resonant low halil reed pipe melody, delicate ancient nevel harp arpeggios, soft unhurried tof frame drum pulse, weathered male baritone, subtle low male unison chant, warm acoustic wood resonance, sunlit stone courtyard reverb beside moving water, grounded contemplative timbre, organic live chamber dynamics. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, drum kit, glossy compression, crowd noise, fade out, pop falsetto
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, drum kit, glossy compression, crowd noise, fade out, pop falsetto, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None
@@ -21,38 +21,38 @@ OPTIONAL NOTES
 
 LYRICS
 [Intro]
-[Instrumental - Sparse warm oud plucks echo across a sunlit stone courtyard, quiet trickle of water under a sustained low cello note, one distant frame drum tap]
+[Instrumental - Sparse warm lyre plucks echo across a sunlit stone courtyard, quiet trickle of water under a sustained low reed pipe note, one distant frame drum tap]
 
-[Verse 1 - Sung, weathered low baritone, unhurried and intimate, solo oud underneath]
+[Verse 1 - Sung, weathered low baritone, unhurried and intimate, solo lyre underneath]
 Blessed is the one who will not walk
 Where reckless counselors murmur in the dark,
 Who refuses to linger on the road of ruin
-Or pull up a chair among the scoffers.
+Or take a seat among the scoffers.
 
-[Verse 2 - Sung low, turning into soft sung phrase, warming cello swell, gentle harp arpeggios]
+[Verse 2 - Sung low, turning into soft sung phrase, warming low reed pipe swell, gentle harp arpeggios]
 Their delight lives in the law of Jehovah,
 A quiet lamp across the waking hours.
 They turn its words over when the sun climbs high,
 And murmur it again when the courtyard cools at night.
 
-[Chorus - Sung, warm grounded male baritone with subtle low male harmony, steady soft frame drum]
+[Chorus - Sung, warm grounded male baritone with subtle low male voices in unison, steady soft frame drum]
 Plant your roots where the living water runs,
 Deep by the channels that never go dry.
 In every season the branch yields its fruit,
 Green through the heat, every leaf holding bright,
 And the work of your hands takes hold and thrives.
 
-[Instrumental Interlude - Harp arpeggios ripple like courtyard streams, solo cello traces a lingering Dorian phrase]
+[Instrumental Interlude - Harp arpeggios ripple like courtyard streams, solo low reed pipe traces a lingering Dorian phrase]
 
-[Verse 3 - Sung chant, stark ancient male unison over low cello drone, crisp rhythmic frame drum]
+[Verse 3 - Sung chant, stark ancient male unison over low reed-pipe drone, crisp rhythmic frame drum]
 Not so the wicked.
 They hold no root beneath the dust.
 They are hollow chaff on a threshing floor,
 Lifted and scattered by a careless wind.
 
-[Verse 4 - Sung chant, quieter and stern, sparse oud octaves]
-When the courtroom opens, they cannot stand.
-When the righteous gather, no chair holds their name.
+[Verse 4 - Sung chant, quieter and stern, sparse lyre octaves]
+When the judgment opens, they cannot stand.
+When the righteous gather, no seat holds their name.
 Their footprints thin in the dry afternoon,
 Blown past the wall like straw.
 
@@ -64,12 +64,12 @@ Green through the heat, every leaf holding bright,
 And the work of your hands takes hold and thrives.
 
 [Outro]
-[Sung - Hushed resolute baritone, oud and cello fading together into open air]
+[Sung - Hushed resolute baritone, lyre and low reed pipe fading together into open air]
 For Jehovah knows the road of the righteous,
 Every stone, every bend, every quiet turn.
 Wait for the wind—
 The road of the wicked will vanish into dust.
 
-[Instrumental Fade - Single warm harp harmonic and dying cello note ringing across still water]
+[Instrumental Fade - Single warm harp harmonic and dying low reed pipe note ringing across still water]
 
 [End]

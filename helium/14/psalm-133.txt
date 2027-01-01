@@ -5,60 +5,60 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Hermon-Dew Unity Meditation | 60 BPM | C Lydian | Gliding bowed string pads, liquid harp droplets, soft frame pulse, airy woodwind in a cool cedar grove | Tender sung marvel, flowing unison chant, lingering benediction
+Hermon-Dew Unity Meditation | 60 BPM | C Lydian | Gliding low male drone, liquid harp droplets, soft frame pulse, airy reed flute in a cool cedar grove | Tender sung marvel, flowing unison chant, lingering benediction
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk meditation, 60 BPM, C Lydian, gliding bowed string pads and liquid harp droplets drifting alongside a soft slow frame pulse and warm airy woodwind. Weathered gentle male baritone joined by smooth low male unison harmonies, luminous and fragrant with dew inside a cool cedar grove washed in open cathedral mist. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm meditation, 60 BPM, C Lydian, gliding low male drone and liquid nevel harp droplets drifting alongside a soft slow frame pulse and warm airy reed flute. Weathered gentle male baritone joined by smooth low male voices in unison, luminous and fragrant with dew inside a cool cedar grove washed in open mist. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, aggressive drums, distorted bass, auto-tune, female lead vocal, harsh brass, fast tempo, bright synths, crowd noise, clapping, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, aggressive drums, distorted bass, auto-tune, female lead vocal, harsh brass, fast tempo, bright synths, crowd noise, clapping, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Song of Ascents; of David.
 - ASV Anchors: 3 verses; Jehovah x1; Selah: none; preserves brothers dwelling in unity, precious oil running down Aaron's beard to the skirt of his garments, dew of Hermon falling upon the mountains of Zion, Jehovah commanding the blessing of life forevermore.
 - Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 20% (accentuate luminous C Lydian sheen and liquid harp decay).
-- Vocal & Arrangement Arc: Enters on glistening harp droplets and airy woodwind, opens with tender sung marvel, unfolds into a warm flowing unison male chant, blossoms into a radiant sung chorus, and settles into a lingering dew-soft benediction.
+- Vocal & Arrangement Arc: Enters on glistening harp droplets and airy reed flute, opens with tender sung marvel, unfolds into a warm flowing unison male chant, blossoms into a radiant sung chorus, and settles into a lingering dew-soft benediction.
 
 LYRICS
 [Intro]
-[Liquid harp droplets shimmer in cedar mist; gliding C Lydian strings and airy woodwind wake dawn]
+[Liquid harp droplets shimmer in cedar mist; gliding C Lydian plucked strings and airy reed flute wake dawn]
 
 [Sung - Tender hushed baritone, quiet marvel]
 Behold... how good it is,
 and how sweet to the bones—
 when brothers dwell together in unity.
 
-[Sung - Warm flowing baritone, gliding strings and soft harp]
+[Sung - Warm flowing baritone, gliding plucked strings and soft harp]
 It falls like precious oil poured upon the head,
 running down upon the beard, even Aaron's beard,
 spilling softly down the collar of his robe,
 steeping every woven seam in grace.
 
-[Chorus - Luminous baritone and gentle low male harmonies, soft frame pulse]
+[Chorus - Luminous baritone and gentle low male voices in unison, soft frame pulse]
 How good, how sweet when brothers dwell as one,
 like fragrant oil, like dawn on quiet stone.
 Like the dew of Hermon falling on Zion's hills,
 for there Jehovah commanded the blessing—
 life forevermore.
 
-[Sung chant - Smooth low male unison over string pads and harp ripple]
+[Sung chant - Smooth low male unison over low male drone and harp ripple]
 From snowy Hermon down to Zion's ridge,
 cold morning silver drinking every stone.
 Where brothers drop their fists and share one table,
 the mountain itself begins to breathe.
 
-[Chorus - Warm radiant baritone and low male choir, woodwind floating]
+[Chorus - Warm radiant baritone and low male choir, reed flute floating]
 How good, how sweet when brothers dwell as one,
 like fragrant oil, like dawn on quiet stone.
 Like the dew of Hermon falling on Zion's hills,
 for there Jehovah commanded the blessing—
 life forevermore.
 
-[Sung - Hushed serene benediction, airy woodwind fading]
+[Sung - Hushed serene benediction, airy reed flute fading]
 There Jehovah commanded the blessing...
 even life forevermore.
 
 [Outro]
-[Harp droplets fall like dew off cedar needles as gliding strings dissolve into stillness]
+[Harp droplets fall like dew off cedar needles as gliding plucked strings dissolve into stillness]
 
 [End]

@@ -5,39 +5,39 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Slipping-Feet Sanctuary Turn | 65 BPM | D Aeolian | Gritty low bowed bass shifting to transcendent warm strings, hesitant uneven drum resolving into open floating harp, hushed temple doorway after stormy dusk | Honest bitter sung confession, pivoting stunned silence, glowing sung revelation
+Slipping-Feet Sanctuary Turn | 65 BPM | D Aeolian | Gritty low harp shifting to transcendent warm plucked strings, hesitant uneven drum resolving into open floating harp, hushed temple doorway after stormy dusk | Honest bitter sung confession, pivoting stunned silence, glowing sung revelation
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 65 BPM, D Aeolian, gritty low bowed contrabass, hesitant uneven frame drum, fragile muted oud shifting seamlessly into transcendent warm orchestral strings and open floating harp, hushed post-storm temple doorway reverb. Single weathered male baritone shifting from raw bitter sung confession through stunned silence into glowing, tender sung awe with subtle warm male choir drone on the closing revelation. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 65 BPM, D Aeolian, gritty low nevel harp, hesitant uneven tof frame drum, fragile muted kinnor lyre shifting seamlessly into transcendent warm plucked strings and open floating harp, hushed post-storm temple doorway reverb. Single weathered male baritone shifting from raw bitter sung confession through stunned silence into glowing, tender sung awe with subtle warm male choir drone on the closing revelation. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat synths, cheerful country groove, aggressive metal screaming, crowd noise, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat synths, cheerful country groove, aggressive metal screaming, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of Asaph.
 - ASV Anchors: 28 verses; Jehovah count: 1 (v. 28); Selah: 0; preserves slipping feet and envy of the arrogant (2–3), pride as chain/violence as garment (6), mocking "How does God know?" (11), washed hands in vain (13), pivot entering God's sanctuary (17), slippery ground and waking-dream ruin (18–20), brutish like a beast yet held by the right hand (22–23), heaven/earth desire and portion forever (25–26), closing refuge in Lord Jehovah (28).
 - Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 35%
-- Vocal & Arrangement Arc: Starts with raw, bruised sung envy over gritty bowed bass and uneven hesitant drum, halts dead inside a hushed temple threshold, then opens into luminous harp and sweeping strings as sung wonder carries the climax to a peaceful confession naming Lord Jehovah.
+- Vocal & Arrangement Arc: Starts with raw, bruised sung envy over gritty low harp and uneven hesitant drum, halts dead inside a hushed temple threshold, then opens into luminous harp and sweeping plucked strings as sung wonder carries the climax to a peaceful confession naming Lord Jehovah.
 
 LYRICS
 [Intro]
-[Gritty bowed contrabass drags over stone, hesitant drum ticks like slipping feet]
+[Gritty low harp drags over stone, hesitant drum ticks like slipping feet]
 
-[Verse 1 - Sung, low bruised baritone, sparse bass drone]
+[Verse 1 - Sung, low bruised baritone, sparse low reed-pipe drone]
 Surely God is good to Israel, good to pure hearts—
 Yet my own feet nearly slipped away.
 Envy chewed inside me watching arrogant men climb,
 Seeing wicked fortune prosper unscathed.
 
-[Verse 2 - Sung, cynical grit, bowed bass and uneven drum]
+[Verse 2 - Sung, cynical grit, low harp and uneven drum]
 No torment twists their death; their strength holds firm,
 They dodge the plagues meant for common men.
 Pride hangs like a gold chain on their necks,
-Cruelty wraps them close like silk.
+Cruelty wraps them like a robe.
 Their eyes bulge fat with everything they craved,
 Sneering mouths set straight against the sky.
 
-[Verse 3 - Sung chant, bitter murmur over dull drum and muted oud]
+[Verse 3 - Sung chant, bitter murmur over dull drum and muted lyre]
 They scoff, "How could God even know?
 What knowledge lives inside the Most High?"
 At ease they stack wealth higher every day—
@@ -53,7 +53,7 @@ I broke my mind trying to weigh it—
 Until I entered the sanctuary of God,
 And saw their final road.
 
-[Verse 5 - Sung, somber awe warming into steady strings]
+[Verse 5 - Sung, somber awe warming into steady plucked strings]
 You set them on slick and crumbling ground;
 One breath, and they vanish into terror—
 Gone like a dream when morning wakes,
@@ -61,19 +61,19 @@ Faded ghosts beneath your gaze.
 How bitter I had grown, how dull—
 Like an ignorant beast before you.
 
-[Chorus - Sung, glowing baritone, open harp, warm strings, choir hum]
+[Chorus - Sung, glowing baritone, open harp, warm plucked strings, choir hum]
 Whom do I have in heaven besides you?
 Nothing on earth can pull my heart away.
 My flesh and strength may wither into silence,
 Yet you are the rock and portion of my days.
 
-[Verse 6 - Sung, tender gratitude, harp and cello cradling voice]
+[Verse 6 - Sung, tender gratitude, harp and low reed pipe cradling voice]
 Still I stay with you—you hold my right hand,
 Leading me by counsel toward glory.
 Those far from you collapse in shadows,
 Lost to the hollow gods they chased.
 
-[Chorus - Sung, luminous baritone and reverent male choir, wide strings]
+[Chorus - Sung, luminous baritone and reverent male choir, wide plucked strings]
 Whom do I have in heaven besides you?
 Nothing on earth can pull my heart away.
 My flesh and strength may wither into silence,

@@ -5,13 +5,13 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Wing-Shadow Night Plea | 63 BPM | A Phrygian | Close-miked bowed viola, delicate oud, muted heartbeat frame drum, warm bass pad in a quiet stone watchtower at night | Urgent hushed sung prayer, low rhythmic chant, hopeful waking chorus
+Wing-Shadow Night Plea | 63 BPM | A Phrygian | Close reed pipe, delicate lyre, muted heartbeat frame drum, warm low male drone in a quiet stone watchtower at night | Urgent hushed sung prayer, low rhythmic chant, hopeful waking chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 63 BPM, A Phrygian, close-miked bowed viola and delicate plucked oud over a muted heartbeat frame drum and warm low bass pad. Quiet stone watchtower acoustics at midnight, weathered intimate male baritone weaving urgent hushed sung prayer with low rhythmic male chant and a tender, hopeful waking chorus steeped in shadowy tension. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 63 BPM, A Phrygian, close halil reed pipe and delicate plucked kinnor lyre over a muted heartbeat tof frame drum and warm low male drone. Quiet stone watchtower acoustics at midnight, weathered intimate male baritone weaving urgent hushed sung prayer with low rhythmic male chant and a tender, hopeful waking chorus steeped in shadowy tension. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat synths, triumphant brass fanfare, heavy rock drums, crowd noise, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright upbeat synths, triumphant brass fanfare, heavy rock drums, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Prayer of David.
@@ -21,9 +21,9 @@ OPTIONAL NOTES
 
 LYRICS
 [Intro]
-[Still watchtower air, warm low bass pad breathes beneath a muted heartbeat frame drum, delicate oud picks a Phrygian figure]
+[Still watchtower air, warm low male drone breathes beneath a muted heartbeat frame drum, delicate lyre picks a Phrygian figure]
 
-[Sung - Urgent hushed baritone, close-miked honesty, bare trembling viola]
+[Sung - Urgent hushed baritone, close honesty, bare trembling reed pipe]
 Hear what is right, O Jehovah; bend close to my cry.
 Listen to a prayer that carries no deceit on its lips.
 Let my verdict come straight from your presence—
@@ -37,20 +37,20 @@ By the word of your lips I walked wide of the violent,
 My steps held fast inside your tracks;
 My feet have never slipped.
 
-[Chorus - Tender pleading baritone, warm low male choir breathes wide protective harmony]
+[Chorus - Tender pleading baritone, warm low male choir breathes wide protective unison]
 Guard me like the apple of your eye;
 Hide me deep beneath the shadow of your wings.
 From the deadly foes who close the ring around me,
 Save me by your faithful right hand.
 
-[Sung chant - Alert shadowed male unison, viola turns taut and stalking]
+[Sung chant - Alert shadowed male unison, reed pipe turns taut and stalking]
 They wrap themselves in comfort and bloated pride;
 Their mouths roar boasts into the dark.
 They track our footsteps, eyes fixed low to drag us down—
 Like a hungry lion tense above its prey,
 A young lion crouching low in secret stone.
 
-[Sung - Sharp urgent plea, rising intensity over swelling low strings]
+[Sung - Sharp urgent plea, rising intensity over swelling low plucked strings]
 Arise, O Jehovah! Confront him, cast him down!
 Tear my soul clear by your drawn sword—
 From mortals by your hand, O Jehovah,
@@ -58,19 +58,19 @@ Whose whole reward lives only in this hour,
 Bellies filled with fleeting gold,
 Passing their leftover treasure to their heirs.
 
-[Chorus - Fuller baritone lifting out of shadow, viola warms toward dawn]
+[Chorus - Fuller baritone lifting out of shadow, reed pipe warms toward dawn]
 Guard me like the apple of your eye;
 Hide me deep beneath the shadow of your wings.
 From the deadly foes who close the ring around me,
 Save me by your faithful right hand.
 
 [Outro]
-[Sung - Quiet luminous baritone, Phrygian edge softens, single oud notes glimmer like starlight fading]
+[Sung - Quiet luminous baritone, Phrygian edge softens, single lyre notes glimmer like starlight fading]
 As for me, I will behold your face in righteousness.
 When morning breaks and I awake from the dark,
 I will be satisfied—
 Just to look upon your likeness.
 
-[Gentle bass pad and viola harmonic dissolve into night air]
+[Gentle low male drone and reed pipe note dissolve into night air]
 
 [End]

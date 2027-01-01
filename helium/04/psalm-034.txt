@@ -5,28 +5,28 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Cave-of-Adullam Taste-and-See | 80 BPM | E Major | Warm plucked oud and gentle bowed viola, marching campfire frame drum and soft flute at a firelit limestone cavern mouth | Inviting sung counsel, warm lyrical sung verses, communal chant refrain
+Cave-of-Adullam Taste-and-See | 80 BPM | E Ionian | Warm plucked lyre and gentle reed pipe, marching campfire frame drum and soft reed flute at a firelit limestone cavern mouth | Inviting sung counsel, warm lyrical sung verses, communal chant refrain
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 80 BPM, E Major, warm plucked oud melody and gentle bowed viola, soft wooden bamboo flute counterlines, steady marching campfire frame drum, firelit limestone cavern mouth acoustics. Warm weathered male baritone moving from inviting fireside sung counsel into generous sung verses and communal low male chant refrains. Humble brotherhood, glowing ember warmth, steady acoustic hope. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 80 BPM, E Ionian, warm plucked kinnor lyre melody and gentle halil reed pipe, soft reed flute counterlines, steady marching campfire tof frame drum, firelit limestone cavern mouth acoustics. Warm weathered male baritone moving from inviting fireside sung counsel into generous sung verses and communal low male chant refrains. Humble brotherhood, glowing ember warmth, steady acoustic hope. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, orchestral bombast, harsh metal drums, crowd noise, clapping pop beat, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, orchestral bombast, harsh metal drums, crowd noise, clapping pop beat, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of David; when he changed his behavior before Abimelech, who drove him away, and he departed.
 - ASV Anchors: 22 verses; 16 Jehovah references; 0 Selah; fleeing Abimelech into freedom, bless at all times, radiant faces, this poor man cried, angel of Jehovah encamping, taste and see, young lions hungry, gather children/guard tongue/pursue peace, near to brokenhearted, bones kept unbroken, redeems his servants.
-- Suggested Settings: Variety 0 (Off), Style Influence 74%, Weirdness 20%. Keep the limestone cavern warmth cozy and crackle-clean so the flute and oud sit right beside the baritone.
+- Suggested Settings: Variety 0 (Off), Style Influence 74%, Weirdness 20%. Keep the limestone cavern warmth cozy and crackle-clean so the reed flute and lyre sit right beside the baritone.
 - Vocal & Arrangement Arc: Brief softly sung intro honoring the superscription, breaking into warm lyrical sung verses, a communal campfire chant chorus, inviting elder sung counsel, and a steady redeemed close.
 
 LYRICS
 [Intro]
-[Soft bamboo flute and plucked oud echo gently in firelit limestone]
+[Soft reed flute and plucked lyre echo gently in firelit limestone]
 [Sung - Low hush, exhausted relief]
 Driven from Abimelech's gate, feigning madness to survive—
 Beyond the walls, inside this cave, we breathe free.
 
-[Verse 1 - Sung, warm grateful baritone over oud and campfire drum]
+[Verse 1 - Sung, warm grateful baritone over lyre and campfire drum]
 I will bless Jehovah in every season,
 His praise stays steady on my mouth.
 My soul boasts only in Jehovah;
@@ -34,7 +34,7 @@ The meek hear it and lift their heads.
 Come magnify Jehovah here beside me,
 Let all our voices raise his name as one.
 
-[Verse 2 - Sung, intimate campfire lyricism with gentle viola]
+[Verse 2 - Sung, intimate campfire lyricism with gentle reed pipe]
 I sought Jehovah and he answered quickly,
 Stripping the terror from my chest.
 They looked to him and grew radiant;
@@ -48,13 +48,13 @@ Blessed is the one who hides inside his walls!
 The angel of Jehovah camps around us,
 No enemy outlasts the guard he sets.
 
-[Verse 3 - Sung, earthy warmth, soft flute above walking bendir]
+[Verse 3 - Sung, earthy warmth, soft reed flute above walking frame drum]
 Revere Jehovah, all his gathered faithful—
 Who fears him never lacks for bread.
 The young lions roam and ache with hunger;
-Who seek Jehovah want no good.
+Who seek Jehovah lack no good.
 
-[Verse 4 - Sung, inviting elder counsel over bare oud]
+[Verse 4 - Sung, inviting elder counsel over bare lyre]
 Come close, my children, while the embers glow—
 Learn what it means to walk in awe.
 Want long bright days to taste what is good?
@@ -62,20 +62,20 @@ Guard your tongue from malice and deceit;
 Turn away from harm and practice mercy;
 Hunt down peace, and chase it hard.
 
-[Chorus - Chanted and sung, fuller brotherhood harmonies and viola]
+[Chorus - Chanted and sung, fuller brotherhood unison and reed pipe]
 Oh taste and see that Jehovah is good,
 Blessed is the one who hides inside his walls!
 The angel of Jehovah camps around us,
 No enemy outlasts the guard he sets.
 
-[Verse 5 - Sung, tender hushed reverence, drum softens under viola]
+[Verse 5 - Sung, tender hushed reverence, drum softens under reed pipe]
 Jehovah's eyes rest on the righteous,
 His ears bend open to their cry;
 His face sets hard against the wicked.
 He pulls in close beside the broken heart,
 And saves the spirit crushed to dust.
 
-[Instrumental Interlude - Flute and oud trade a hopeful firelit refrain]
+[Instrumental Interlude - Reed flute and lyre trade a hopeful firelit refrain]
 
 [Verse 6 - Sung, steady rising triumph in cavern warmth]
 Thick are the troubles on the faithful,
@@ -94,6 +94,6 @@ No enemy outlasts the guard he sets.
 [Sung softly, steady baritone closing the circle]
 Jehovah redeems his servants' breath;
 None who hide in him will stand condemned.
-[Flute holds E major as oud and drum fade into embers]
+[Reed flute holds E Ionian as lyre and drum fade into embers]
 
 [End]

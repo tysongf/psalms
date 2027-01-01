@@ -5,30 +5,30 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Stranger-Arrows Quiet Plea | 74 BPM | B Dorian | Taut solo viola, agile plucked oud, light stealthy bendir, low string sustain, dry Judean wilderness rocks at dusk | Urgent hushed plea, crisp sung vow, warm grateful closing cadence
+Stranger-Arrows Quiet Plea | 74 BPM | B Dorian | Taut solo harp, agile plucked lyre, light stealthy frame drum, low string sustain, dry Judean wilderness rocks at dusk | Urgent hushed plea, crisp sung vow, warm grateful closing cadence
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 74 BPM, B Dorian, taut solo bowed viola, agile plucked oud motif, light stealthy bendir pulse, warm low cello sustain, weathered male baritone with subtle low male backing harmony, dry Judean wilderness stone acoustics at dusk with open canyon tail. Tight cornered urgency opening steadily into grounded relief and a warm grateful acoustic close. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 74 BPM, B Dorian, taut solo nevel harp, agile plucked kinnor lyre motif, light stealthy tof frame drum pulse, warm low harp sustain, weathered male baritone with subtle low male voices in unison, dry Judean wilderness stone acoustics at dusk with open canyon tail. Tight cornered urgency opening steadily into grounded relief and a warm grateful acoustic close. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, heavy epic brass, bombastic rock drums, crowd noise, clapping beat, artificial shimmer reverb, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, heavy epic brass, bombastic rock drums, crowd noise, clapping beat, artificial shimmer reverb, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; on stringed instruments. Maschil of David; when the Ziphites came and said to Saul, Doth not David hide himself with us?
 - ASV Anchors: 7 verses; Jehovah count 1 (preserved verbatim in the v.6 vow: "I will give thanks to your name, O Jehovah, for it is good"); Selah count 1 (placed after v.3); preserves Ziphite betrayal, strangers and violent men ignoring God, God as helper and Lord upholding life, requiting evil in truth, freewill offering, and deliverance from trouble.
 - Suggested Settings: Variety 0 (Off), Style Influence 73%, Weirdness 30%.
-- Vocal & Arrangement Arc: Starts as a breathless dusk hush among rocks as footsteps close in, pauses sharply through the Selah silence, locks into a steady chanted affirmation, and opens into a crisp, grateful sung vow honoring Jehovah.
+- Vocal & Arrangement Arc: Starts as a breathless dusk hush among rocks as footsteps close in, pauses sharply through the instrumental silence, locks into a steady chanted affirmation, and opens into a crisp, grateful sung vow honoring Jehovah.
 
 LYRICS
 [Intro]
-[Open dusk wind across dry scrubland, agile muted oud notes ticking like pebbles downhill, low sustained viola note holding steady tension]
+[Open dusk wind across dry scrubland, agile muted lyre notes ticking like pebbles downhill, low sustained harp note holding steady tension]
 
 [Sung - Urgent breathless hush, cornered baritone crouching behind limestone]
 They sold the trail to Saul before nightfall.
 My own ridge, my own kin — pointing spears at the cave.
 Hear me before the dust reaches the ridge.
 
-[Verse 1 - Sung tightly, urgent trembling baritone, agile oud and stealthy bendir softly pulsing]
+[Verse 1 - Sung tightly, urgent trembling baritone, agile lyre and stealthy frame drum softly pulsing]
 Save me, O God, by the weight of your name;
 clear my case in the grip of your strength.
 Bend down to my prayer, O God;
@@ -38,37 +38,37 @@ hard violent men hunting down my life —
 men who never once set God
 in front of their eyes.
 
-[Instrumental Interlude - Selah, oud cuts short into canyon dusk, single bendir rim fades while low viola holds an unbroken breathless note]
+[Instrumental Interlude - no vocals, lyre cuts short into canyon dusk, single frame drum rim fades while low harp holds an unbroken breathless note]
 
-[Verse 2 - Chanted firmly, shoulders dropping into resolve, warm cello swell entering beneath steady baritone]
+[Verse 2 - Chanted firmly, shoulders dropping into resolve, warm low harp swell entering beneath steady baritone]
 Behold: God is my helper.
 The Lord stands shoulder to shoulder
 with the ones who keep my soul alive.
 Turn back the evil on those who stalk me;
 by your own faithfulness, silence their hunt.
 
-[Chorus - Sung, crisp determined baritone rising into B Dorian warmth, light male harmony on the final line]
+[Chorus - Sung, crisp determined baritone rising into B Dorian warmth, light male voices in unison on the final line]
 I will give thanks to your name, O Jehovah,
 for your name is good in the fire.
 With a willing hand I will lay my offering down —
 freely, with nothing left to hide.
 
-[Verse 3 - Sung with quiet relief, taut viola loosening into lyrical phrasing, steady walking bendir]
+[Verse 3 - Sung with quiet relief, taut lyre loosening into lyrical phrasing, steady walking frame drum]
 For you pulled me clean out of every trap,
 dragged me breathing past the edge of trouble;
 and my own eyes looked out across the ridge
 and watched the hunters scatter in the dark.
 
-[Chorus - Sung, fuller grounded baritone joined by warm low male unison harmony, sunlit dusk canyon reverb]
+[Chorus - Sung, fuller grounded baritone joined by warm low male voices in unison, sunlit dusk canyon reverb]
 I will give thanks to your name, O Jehovah,
 for your name is good in the fire.
 With a willing hand I will lay my offering down —
 freely, with nothing left to hide.
 
 [Outro]
-[Sung low, opening into full voice - Calmed grateful baritone, lone plucked oud slowing over fading cello warmth]
+[Sung low, opening into full voice - Calmed grateful baritone, lone plucked lyre slowing over fading low harp warmth]
 Save me by your name, O God...
 you kept my soul alive.
-[Two quiet oud harmonics decay into open dusk air]
+[Two quiet lyre harmonics decay into open dusk air]
 
 [End]

@@ -5,59 +5,59 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Midnight-House King's Vow | 72 BPM | E Aeolian | Crisp solo lute, focused bowed viola, tight rim-drum & low cello drone in a quiet lamp-lit royal study | Sung oath, disciplined chant, steady sung refrain
+Midnight-House King's Vow | 72 BPM | E Aeolian | Crisp solo lyre, focused reed pipe, tight rim-drum & low reed-pipe drone in a quiet lamp-lit royal study | Sung oath, disciplined chant, steady sung refrain
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 72 BPM, E Aeolian, crisp solo lute ostinato, focused bowed viola melody, tight measured rim-drum pulse, low warm cello drone, subtle quiet room resonance in a lamp-lit stone study, weathered intimate male baritone with disciplined low male unison backing, austere sharp-eyed atmosphere, noble restraint, steady dignified dynamics fading softly into ember stillness. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 72 BPM, E Aeolian, crisp solo kinnor lyre ostinato, focused halil reed pipe melody, tight measured rim-drum pulse, warm low reed-pipe drone, subtle quiet room resonance in a lamp-lit stone study, weathered intimate male baritone with disciplined low male unison backing, austere sharp-eyed atmosphere, noble restraint, steady dignified dynamics fading softly into ember stillness. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, stadium drums, heavy brass fanfare, crowd noise, clapping beat, abrupt cut
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, stadium drums, heavy brass fanfare, crowd noise, clapping beat, abrupt cut, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of David.
 - ASV Anchors: 8 verses; Jehovah count: 2 (preserved faithfully, plus echoes of "city of Jehovah"); Selah: none; core imagery: mercy and justice, walking upright inside one's own house, rejecting base things and hidden slanderers, eyes fixed on the faithful, morning-by-morning cleansing of the city.
 - Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 30% to preserve crisp intimate restraint.
-- Vocal & Arrangement Arc: Opens with a quiet sung midnight vow over solo lute, tightens into disciplined chanted household decrees on rim-drum, rises into a poised sung baritone refrain with subtle male unison, and settles back into sung morning watchfulness.
+- Vocal & Arrangement Arc: Opens with a quiet sung midnight vow over solo lyre, tightens into disciplined chanted household decrees on rim-drum, rises into a poised sung baritone refrain with subtle male unison, and settles back into sung morning watchfulness.
 
 LYRICS
 [Intro]
-[Solo crisp lute plucks a spare E Aeolian pattern beside a low sustained cello drone, quiet lamp-lit stone room reverb, faint wooden rim-tap setting a slow pulse]
+[Solo crisp lyre plucks a spare E Aeolian pattern beside a low sustained reed-pipe drone, quiet lamp-lit stone room reverb, faint wooden rim-tap setting a slow pulse]
 
-[Sung - Low gravelly baritone, close-miked, quiet lamp-lit resolve, lute alone]
+[Sung - Low gravelly baritone, close, quiet lamp-lit resolve, lyre alone]
 A psalm of David —
 spoken while the house is dark,
 before the first gate opens,
 before a crown meets the morning dust.
 
-[Verse 1 - Sung, measured steady baritone, warm noble restraint, bowed viola enters softly]
+[Verse 1 - Sung, measured steady baritone, warm noble restraint, reed pipe enters softly]
 I will sing of steady love and clean justice;
 to you, Jehovah, I lift this quiet song.
 I will study the straight road with a wakeful mind —
 oh, how long until you cross my threshold?
 Inside my own walls I will walk with an undivided heart,
-where only lantern light sees who I am.
+where only lamplight sees who I am.
 
-[Chorus - Sung, clean poised baritone with faint low male unison, lute and viola locked in dignified grace]
+[Chorus - Sung, clean poised baritone with faint low male unison, lyre and reed pipe locked in dignified grace]
 I set no worthless thing before my eyes,
 I keep my house clean for the dawn.
 The crooked path will never cling to my hands,
 Jehovah, hold my gate when night is long.
 
-[Verse 2 - Sung chant, stern rhythmic male baritone over tight rim-drum pulse and low cello drone]
+[Verse 2 - Sung chant, stern rhythmic male baritone over tight rim-drum pulse and low reed-pipe drone]
 A twisted heart must step back from my doorway;
-I will not learn the grammar of deceit.
+I will not learn the language of deceit.
 The whisperer who poisons his neighbor in the dark —
 I silence that tongue before it roots in stone.
 The man with lofty eyes and a swollen chest,
-I will not leave a chair for him at my table.
+I will not leave a place for him at my table.
 
-[Chorus - Sung, deeper resolve, viola swelling slightly beneath crisp lute and steady rim-drum]
+[Chorus - Sung, deeper resolve, reed pipe swelling slightly beneath crisp lyre and steady rim-drum]
 I set no worthless thing before my eyes,
 I keep my house clean for the dawn.
 The crooked path will never cling to my hands,
 Jehovah, hold my gate when night is long.
 
-[Verse 3 - Sung into half-chant, calm authoritative tone, cello warms, rim-drum steady]
+[Verse 3 - Sung into half-chant, calm authoritative tone, low reed pipe warms, rim-drum steady]
 My eyes will search the land for faithful shoulders,
 that honest hands may dwell inside my walls.
 Whoever walks the unbent road will serve beside me;
@@ -70,10 +70,10 @@ Morning by morning, I sweep the threshold.
 No hidden blade in the bread of the faithful,
 no gilded lie in the city of Jehovah.
 
-[Instrumental Interlude - Solo viola weaves a spare solemn melody over lute arpeggios, dying down to a single cello note]
+[Instrumental Interlude - Reed pipe weaves a spare solemn melody over lyre arpeggios, dying down to a single low reed pipe note]
 
 [Outro]
-[Sung - Hushed, firm, weathered baritone, close breath, lute gently decaying]
+[Sung - Hushed, firm, weathered baritone, close breath, lyre gently decaying]
 Morning by morning, I will cut away the wicked of the land,
 clear every crooked trade from the city of Jehovah.
 I will sing of steady love and clean justice —

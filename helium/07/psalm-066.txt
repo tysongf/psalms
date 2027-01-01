@@ -5,23 +5,23 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-River-Crossing Crucible Shout | 91 BPM | C Mixolydian | Bold brass horn calls, ringing hammered dulcimer, driving ceremonial drums, layered strings; broad river ford and blazing stone altar | Commanding shouted chant, soaring sung testimony, noble solemn closing vow
+River-Crossing Crucible Shout | 91 BPM | C Mixolydian | Bold silver trumpet calls, ringing ten-string harp, driving ceremonial drums, layered plucked strings; broad river ford and blazing stone altar | Commanding shouted chant, soaring sung testimony, noble solemn closing vow
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk anthem, 91 BPM, C Mixolydian, bold ancient brass horn calls, sparkling hammered dulcimer, driving ceremonial frame drums and low kettles, sweeping layered strings, stone altar and broad river-ford reverb. Weathered commanding male baritone swinging from shouted rallying chant into soaring sung testimony and noble solemn vow with deep male choir backing. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite temple music anthem, 91 BPM, C Mixolydian, bold silver trumpet calls, sparkling ten-string asor harp, driving ceremonial tof frame drums and low deep frame drums, sweeping layered plucked strings, stone altar and broad river-ford reverb. Weathered commanding male baritone swinging from shouted rallying chant into soaring sung testimony and noble solemn vow with deep male choir backing. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, synth brass, auto-tune, female lead vocal, sleepy whisper tempo, lo-fi hiss, comedic polka, fade-out outro
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, synth brass, auto-tune, female lead vocal, sleepy whisper tempo, lo-fi hiss, comedic polka, fade-out outro, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A song, a Psalm.
 - ASV Anchors: 20 verses; Elohistic ASV psalm (0 occurrences of Jehovah — preserves "God", "O God", "the Lord" faithfully); Selah at v. 4, v. 7, and v. 15; imagery: joyful noise from earth, awesome works making enemies submit, sea turned to dry land / river crossed on foot, silver refined, net and heavy burden, riders over our heads, fire and water into wide abundance, paid vows of rams/incense/bullocks/goats, heart checked against iniquity, answered prayer.
 - Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 30%
-- Vocal & Arrangement Arc: Commanding horn-led shouted chant breaks across two roaring Selah breaths into a fierce crucible verse, cools into a solemn incense-lit altar vow, and rises into noble ringing gratitude.
+- Vocal & Arrangement Arc: Commanding silver trumpet-led shouted chant breaks across two roaring instrumental breaths into a fierce crucible verse, cools into a solemn incense-lit altar vow, and rises into noble ringing gratitude.
 
 LYRICS
 [Intro]
-[Bold ancient bronze horn rips across open river air, hammered dulcimer cascades over pounding ceremonial drums]
+[Bold silver trumpet rips across open river air, ten-string harp cascades over pounding ceremonial drums]
 
 [Verse 1 - Shouted Chant, commanding weathered baritone with deep male unison, heroic and fierce]
 Raise a roaring shout to God, all the earth!
@@ -32,9 +32,9 @@ At the sheer reach of your strength,
 Every enemy drops low and bows before you.
 All the earth bows down and sings to your name!
 
-[Instrumental Interlude - Selah, brass holds one golden fifth into stone echo, dulcimer shimmers downward to silence]
+[Instrumental Interlude - no vocals, silver trumpets hold one golden fifth into stone echo, ten-string harp shimmers downward to silence]
 
-[Verse 2 - Chanted boldly, driving drum cadence, layered strings surging like parted water]
+[Verse 2 - Chanted boldly, driving drum cadence, layered plucked strings surging like parted water]
 Come here and look—see what God has done!
 Awesome in his acts toward every mortal child.
 He turned the open sea into dry hard ground;
@@ -44,7 +44,7 @@ He rules by his own muscle forever;
 His eyes stay locked on every nation.
 Let no rebel puff up his chest!
 
-[Instrumental Interlude - Selah, low kettles breathe out across river wind]
+[Instrumental Interlude - no vocals, low deep frame drums breathe out across river wind]
 
 [Chorus - Sung, soaring ringing baritone joined by full male choir, fierce and triumphant]
 We went through fire and straight through flood—
@@ -52,7 +52,7 @@ And you brought us out to a wide, rich place!
 Tested like silver burned clean in the flame,
 Yet our breath holds steady, our feet stand unmoved!
 
-[Verse 3 - Sung intensely, minor shading beneath pounding drums and biting bowed strings]
+[Verse 3 - Sung intensely, shading beneath pounding drums and biting plucked strings]
 You drove us down into the hunter's net,
 Laid a crushing weight across our backs.
 You let riders trample straight over our heads;
@@ -66,9 +66,9 @@ I will pay every vow my mouth cried out in trouble.
 Fatlings laid on stone, smoke of incense and rams,
 Bullocks and goats rising up to your sky.
 
-[Instrumental Interlude - Selah, dulcimer chimes softly through curling incense drift]
+[Instrumental Interlude - no vocals, ten-string harp chimes softly through curling incense drift]
 
-[Bridge - Sung directly, warm weathered singer, close-mic quiet conviction]
+[Bridge - Sung directly, warm weathered singer, close quiet conviction]
 Come, listen, everyone who reveres God—
 I will tell you plain what he did for my soul.
 I cried with my mouth, and praise already sat on my tongue.
@@ -76,14 +76,14 @@ If I had kept secret sin warm inside my chest,
 The Lord would never have listened—
 But God did hear!
 
-[Chorus - Sung, triumphant full-voiced baritone and massive low male choir, brass blazing high]
+[Chorus - Sung, triumphant full-voiced baritone and massive low male choir, silver trumpets blazing high]
 We went through fire and straight through flood—
 And you brought us out to a wide, rich place!
 Tested like silver burned clean in the flame,
 Yet our breath holds steady, our feet stand unmoved!
 
 [Outro]
-[Sung nobly, brass fades to warm dulcimer and single low drum pulse]
+[Sung nobly, silver trumpets fade to warm ten-string harp and single low drum pulse]
 Blessed be God—
 Who never shoved my prayer aside,
 And never pulled his steadfast love away from me.

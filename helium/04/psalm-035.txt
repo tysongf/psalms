@@ -5,23 +5,23 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Spear-and-Shield Contender's Cry | 93 BPM | A Phrygian | Aggressive bowed contrabass and pounding frame drums, sharp metallic oud plucks and tense low horns in an echoing rocky battleground pass | Biting sung indictment, fierce driving chant, vow-of-praise sung ending
+Spear-and-Shield Contender's Cry | 93 BPM | A Phrygian | Aggressive low harp and pounding frame drums, sharp lyre plucks and tense ram's horns in an echoing rocky battleground pass | Biting sung indictment, fierce driving chant, vow-of-praise sung ending
 
 STYLE PROMPT
-Raw ancient-cinematic orchestral folk, 93 BPM, A Phrygian mode, aggressive gritty bowed contrabass ostinato, pounding layered frame drums, sharp metallic oud plucks, tense low brass war horns, echoing rocky battleground pass acoustics. Fierce weathered male baritone moving from biting sung indictment to relentless driving unison war chants and a burning vow-of-praise ending. Dangerous betrayed urgency, dry stone resonance. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Raw ancient Israelite sung psalm, 93 BPM, A Phrygian mode, aggressive gritty low nevel harp ostinato, pounding layered tof frame drums, sharp kinnor lyre plucks, tense ram's horns, echoing rocky battleground pass acoustics. Fierce weathered male baritone moving from biting sung indictment to relentless driving unison war chants and a burning vow-of-praise ending. Dangerous betrayed urgency, dry stone resonance. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar metal riffs, auto-tune, female lead vocal, bright synths, cheerful brass, polished pop choir, crowd cheering, fade out, lullaby mood
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar metal riffs, auto-tune, female lead vocal, bright synths, cheerful brass, polished pop choir, crowd cheering, fade out, lullaby mood, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of David.
 - ASV Anchors: 28 verses; 8 Jehovah references; 0 Selah; shield/buckler/spear drawn, chaff before the wind & dark slippery road pursued by the angel of Jehovah, hidden net in a pit, "who is like you" rescuing the poor, sackcloth mourning repaid with mocking teeth, "Aha, aha!", keep not silence, awake for justice, vow of praise in the great assembly.
-- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 42%. Embrace the v6.1-wild grit; let the bowed contrabass scrape hard and the war horns bark on the chorus downbeats.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 42%. Embrace the v6.1-wild grit; let the low harp scrape hard and the ram's horns bark on the chorus downbeats.
 - Vocal & Arrangement Arc: Explodes with a fierce driving chant summoning armor, cuts into a biting sung indictment of false friends and mocking feasts, surges through a raw battle cry demanding justice, and resolves in a bruised sung vow of praise.
 
 LYRICS
 [Intro]
-[Sharp metallic oud strike, gritty bowed contrabass ostinato, pounding frame drums, low ominous horn]
+[Sharp lyre strike, gritty low harp ostinato, pounding frame drums, low ominous ram's horn]
 
 [Verse 1 - Sung chant, fierce baritone and gritty male unison over war drums]
 Contend, Jehovah, with those who strike me,
@@ -30,13 +30,13 @@ Seize shield and buckler, stand in my line,
 Draw out the spear and block their road—
 Tell my soul: I am your salvation.
 
-[Chorus - Sung chant, stomping male choir, metallic oud and low horns]
+[Chorus - Sung chant, stomping male choir, lyre and ram's horns]
 Scatter them like chaff before the wind,
 With the angel of Jehovah driving hard behind!
 Turn their path into dark and slippery stone,
 Catch them in the pit they dug for me!
 
-[Verse 2 - Sung, cold furious venom over scraping contrabass]
+[Verse 2 - Sung, cold furious venom over scraping low harp]
 Without cause they hid a net along my trail,
 Dug a grave to snare my breath.
 Let ruin slam their ambush unawares;
@@ -56,13 +56,13 @@ With the angel of Jehovah driving hard behind!
 Turn their path into dark and slippery stone,
 Catch them in the pit they dug for me!
 
-[Verse 4 - Sung, anguished raw belt against growling contrabass]
+[Verse 4 - Sung, anguished raw belt against growling low harp]
 Lord, how long will you watch from afar?
 Drag my life from the lions' jaws!
 Never let them wink and toast my fall—
 Wide go their mouths: Aha, our eyes have seen it!
 
-[Bridge - Chanted roar, low horn swells, slashing strings]
+[Bridge - Chanted roar, low ram's horn swells, slashing plucked strings]
 You saw it, Jehovah—do not stay silent!
 Awake and judge my shattered case!
 Wrap the cruel in shame before they boast:
@@ -80,6 +80,6 @@ Let those who love my righteous cause shout loud:
 Jehovah be magnified!
 I will thank you in the wide assembly;
 My tongue tells your praise all day long.
-[Heavy contrabass drone and distant horn fade down the canyon]
+[Heavy low reed-pipe drone and distant ram's horn fade down the canyon]
 
 [End]

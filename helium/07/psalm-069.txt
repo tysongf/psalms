@@ -5,25 +5,25 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Deep-Waters Drowning Lament | 60 BPM | C Minor | Submerged murky contrabass drone, weeping duduk, heavy waterlogged kettle pulses, brittle cello scrapes; cold rushing dark cistern walls | Choked sung drowning cries, searing raw curse-chant, battered final sung hope
+Deep-Waters Drowning Lament | 60 BPM | C Aeolian | Submerged murky low reed-pipe drone, weeping double reed pipe, heavy waterlogged deep frame-drum pulses, brittle low reed pipe scrapes; cold rushing dark cistern walls | Choked sung drowning cries, searing raw curse-chant, battered final sung hope
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk dark lament, 60 BPM, C Minor, submerged murky contrabass drone, weeping raw duduk, heavy waterlogged kettle pulses, brittle scraping cello harmonics, cold dark rushing cistern reverb. Weathered breathless male baritone shifting from choked sung drowning cries into searing raw curse-chant and a battered bruised sung prayer for rescue, unsparing and visceral. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm dark lament, 60 BPM, C Aeolian, submerged murky low reed-pipe drone, weeping raw halil double reed pipe, heavy waterlogged deep tof frame-drum pulses, brittle scraping low halil reed pipe notes, cold dark rushing cistern reverb. Weathered breathless male baritone shifting from choked sung drowning cries into searing raw curse-chant and a battered bruised sung prayer for rescue, unsparing and visceral. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, bright upbeat brass, cheerful major melodies, auto-tune, female lead vocal, polished radio smoothness, sunny synth pads, dance beat
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, bright upbeat brass, cheerful major melodies, auto-tune, female lead vocal, polished radio smoothness, sunny synth pads, dance beat, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; set to Shoshanim. A Psalm of David.
 - ASV Anchors: 36 verses distilled raw and un-sanitized; 5 occurrences of Jehovah preserved faithfully (v. 6, v. 13, v. 16, v. 31, v. 33); no Selah; imagery: waters up to the soul, deep mire, raw throat, hair-count haters, paying back what I didn't steal, folly confessed, alien to mother's sons, zeal burning me up, sackcloth mockery, song of drunkards, gall and vinegar, full raw imprecation (table as trap, darkened eyes, shaking loins, blazing wrath, desolate tents, blotted from book of life), battered closing vow pleasing Jehovah more than horned ox, needy/prisoners heard, Zion rebuilt.
 - Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 45%
-- Vocal & Arrangement Arc: Choked drowning sung plea sinks into bitter isolation and weeping duduk, explodes into a scorching un-sanitized male curse-chant, then drags itself out of the cistern into a battered rising vow to Jehovah.
+- Vocal & Arrangement Arc: Choked drowning sung plea sinks into bitter isolation and weeping double reed pipe, explodes into a scorching un-sanitized male curse-chant, then drags itself out of the cistern into a battered rising vow to Jehovah.
 
 LYRICS
 [Intro]
-[Cold black water sloshes against hollow cistern stone, murky contrabass drone swells beneath brittle bowed-cello scrapes and a lone weeping duduk]
+[Cold black water sloshes against hollow cistern stone, murky low reed-pipe drone swells beneath brittle low reed pipe rasps and a lone weeping double reed pipe]
 
-[Verse 1 - Sung, choked gasping baritone, drowning close-mic over heavy slow kettle pulse]
+[Verse 1 - Sung, choked gasping baritone, drowning close over heavy slow deep frame-drum pulse]
 Save me, O God—
 The flood has climbed right up to my throat!
 I sink in thick black mire with nowhere to plant my feet;
@@ -42,13 +42,13 @@ Zeal for your house has eaten me down to the ribs.
 I weep and wear sackcloth—they turn me into a joke;
 Judges whisper at the gate, and drunkards sing songs about my ruin!
 
-[Chorus - Sung, strained raw baritone climbing out of murky bass drone, desperate and bare]
+[Chorus - Sung, strained raw baritone climbing out of murky low reed-pipe drone, desperate and bare]
 Answer me, O Jehovah—pull me out of the mire!
 Do not let the flood swallow my lungs!
 Do not let the black pit snap its jaws shut over me!
 Turn your face back before my breath runs out!
 
-[Verse 3 - Sung low, opening into full voice, raw broken grief, weeping duduk echoing bitter abandonment]
+[Verse 3 - Sung low, opening into full voice, raw broken grief, weeping double reed pipe echoing bitter abandonment]
 In the hour of mercy, my prayer crawls up to you, O Jehovah.
 Hear me in your overflowing steadfast love—
 My heart is shattered clean in half.
@@ -57,7 +57,7 @@ One comforter to sit beside me—not a soul.
 Instead, when I starved, they fed me bitter gall;
 When my tongue split with thirst, they handed me vinegar!
 
-[Bridge - Curse-Chant, searing furious male baritone and harsh low unison, booming waterlogged kettles and violently scraped strings]
+[Bridge - Curse-Chant, searing furious male baritone and harsh low unison, booming waterlogged deep frame drums and violently scraped plucked strings]
 Then let their feast table turn into a snare!
 Let their quiet peace snap shut like an iron trap!
 Darken their eyes until they stagger blind;
@@ -73,7 +73,7 @@ Never write them beside the righteous!
 
 [Break - Brutal sudden silence; one dripping echo rings down the cistern shaft]
 
-[Verse 4 - Sung softly, battered bruised baritone dragging upward as duduk turns warm and steady]
+[Verse 4 - Sung softly, battered bruised baritone dragging upward as double reed pipe turns warm and steady]
 I am poor, torn up, and aching to the bone—
 Lift me high, O God, in your rescue!
 I will still praise the name of God with a song;
@@ -83,7 +83,7 @@ For Jehovah hears the needy
 And never turns his back on his prisoners.
 
 [Outro]
-[Sung with exhausted rising hope, contrabass drone clears into a steady solemn C Fifth as water quiets]
+[Sung with exhausted rising hope, low reed-pipe drone clears into a steady solemn C Fifth as water quiets]
 Let heaven and earth praise him—
 Even these roaring dark seas!
 For God will save Zion and rebuild the towns of Judah;

@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Silver-Hair Steadfast Testimony | 67 BPM | A Major | Warm aged solo cello, mellow fingerpicked lute, soft frame drum, golden harp in a sun-warmed limestone porch at late afternoon | Tender lyrical baritone, weathered sung gratitude, noble full-voiced chorus
+Silver-Hair Steadfast Testimony | 67 BPM | A Ionian | Warm aged solo low reed pipe, mellow fingerpicked lyre, soft frame drum, golden harp in a sun-warmed limestone porch at late afternoon | Tender lyrical baritone, weathered sung gratitude, noble full-voiced chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 67 BPM, A Major, warm aged solo cello, mellow fingerpicked lute, golden harp arpeggios, soft dignified frame drum, intimate late-afternoon limestone porch reverb, gentle cathedral warmth. Single weathered male baritone with subtle low male choir harmonies rising on the refrain; unhurried, tender, reflective acoustic phrasing that swells gently from intimate hush into steady lifelong conviction. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 67 BPM, A Ionian, warm aged solo low halil reed pipe, mellow fingerpicked kinnor lyre, golden nevel harp arpeggios, soft dignified tof frame drum, intimate late-afternoon limestone porch reverb, gentle stone-hall warmth. Single weathered male baritone with subtle low male voices in unison rising on the refrain; unhurried, tender, reflective acoustic phrasing that swells gently from intimate hush into steady lifelong conviction. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fast tempo, screaming vocals, heavy metal drums, crowd noise, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fast tempo, screaming vocals, heavy metal drums, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 24 verses; Jehovah count: 3 (vv. 1, 5, 16); Selah: 0; preserves refuge/rock of habitation (1–3), deliverance from the cruel hand (4), trust from youth and held from the womb (5–6), cast me not off in old age (9), enemies mocking that God abandoned him (10–11), gray-headed witness to the next generation (17–18), lifted up from earth's depths (20), harp praise to the Holy One of Israel (22–24).
 - Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 25%
-- Vocal & Arrangement Arc: Opens in hushed late-afternoon sung testimony over solo cello and lute, dips into tense softly singing of enemies closing in, rises through steady low chanted vows, and blossoms into a noble, golden-harp chorus celebrating generational fidelity.
+- Vocal & Arrangement Arc: Opens in hushed late-afternoon sung testimony over solo low reed pipe and lyre, dips into tense softly singing of enemies closing in, rises through steady low chanted vows, and blossoms into a noble, golden-harp chorus celebrating generational fidelity.
 
 LYRICS
 [Intro]
-[Solo aged cello swells slowly, mellow fingerpicked lute over limestone]
+[Solo aged low reed pipe swells slowly, mellow fingerpicked lyre over limestone]
 
-[Verse 1 - Sung, gentle weathered baritone, lute and cello]
+[Verse 1 - Sung, gentle weathered baritone, lyre and low reed pipe]
 In you, O Jehovah, I take refuge;
 Let shame never close across my door.
 Bend down your ear, hear my pleading,
@@ -45,7 +45,7 @@ Do not walk away when my strength runs thin.
 You held my breath from the morning cradle,
 Hold me till the evening settles in.
 
-[Verse 3 - Sung, low raspy hush over cello drone]
+[Verse 3 - Sung, low raspy hush over low reed-pipe drone]
 I walked as a riddle to many eyes,
 Yet you stayed my shelter in the storm.
 My enemies whisper close in the shadows,
@@ -61,7 +61,7 @@ Let ruin turn back on those who strike.
 My mouth brims with your salvation,
 Too vast to count in ink or stone.
 
-[Chorus - Sung, fuller baritone and male choir, cello and lute]
+[Chorus - Sung, fuller baritone and male choir, low reed pipe and lyre]
 Do not cast me off when my hair turns silver,
 Do not walk away when my strength runs thin.
 You held my breath from the morning cradle,
@@ -74,9 +74,9 @@ You taught me young; wait through my winter—
 Let me pass your might to children unborn,
 Your power to every age to come.
 
-[Instrumental Break - Aged cello trades lines with golden harp]
+[Instrumental Break - Aged low reed pipe trades lines with golden harp]
 
-[Verse 5 - Sung, lifted joyful baritone, warm strings swell]
+[Verse 5 - Sung, lifted joyful baritone, warm plucked strings swell]
 Your justice climbs past evening ridges;
 Who in all the earth has done like you?
 You showed us sore and bitter troubles,
@@ -91,12 +91,12 @@ You held my breath from the morning cradle,
 Hold me till the evening settles in.
 
 [Outro]
-[Fading sung cadence to a hushed close, solo harp and cello]
+[Fading sung cadence to a hushed close, solo harp and low reed pipe]
 With psaltery and ringing harp I praise you,
 Your truth, O Holy One of Israel.
 My redeemed lips shout out for joy,
 While schemers fold in quiet shame.
-[Sung - Soft warm sigh as final lute chord rings]
+[Sung - Soft warm sigh as final lyre open fifth rings]
 You are my rock till sunset fades.
 
 [End]

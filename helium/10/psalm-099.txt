@@ -5,54 +5,54 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Cherubim-Tremble Trisagion | 71 BPM | F# Dorian | Deep cathedral low brass, shimmering string choir, lone lyre, monumental slow drum hits in a smoke-filled soaring sanctuary | Solemn reverent sung warning, repeating Holy-Is-He low choir chant, luminous sung close
+Cherubim-Tremble threefold-holy hymn | 71 BPM | F# Dorian | Deep stone-hall silver trumpets, shimmering plucked strings, lone lyre, monumental slow drum hits in a smoke-filled soaring sanctuary | Solemn reverent sung warning, repeating Holy-Is-He low choir chant, luminous sung close
 
 STYLE PROMPT
-Raw ancient-cinematic orchestral folk trisagion, 71 BPM, F# Dorian, deep cathedral low brass, shimmering high bowed string choir, lone austere plucked lyre, monumental slow frame drum hits. Solemn weathered male baritone with vast low male choir chanting in stone harmony, smoke-filled soaring inner sanctuary acoustics, enormous stone reverb tail, incandescent awe and hushed trembling holiness. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Raw ancient Israelite temple music threefold-holy hymn, 71 BPM, F# Dorian, deep stone-hall silver trumpets, shimmering high plucked strings, lone austere plucked kinnor lyre, monumental slow tof frame drum hits. Solemn weathered male baritone with vast low male choir chanting octaves, smoke-filled soaring inner sanctuary acoustics, enormous stone reverb tail, incandescent awe and hushed trembling holiness. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, bright pop synths, auto-tune, female lead vocal, upbeat dance groove, cheerful whistling, fast snare fills, fade out, crowd noise
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, bright pop synths, auto-tune, female lead vocal, upbeat dance groove, cheerful whistling, fast snare fills, fade out, crowd noise, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 9 verses; Jehovah count: 7 (ASV vv. 1, 2, 5, 6, 8, 9 [x2]); Selah: None (0); core imagery: Jehovah reigns/peoples tremble, enthroned above cherubim/earth shakes, great in Zion, great and awesome name, threefold "Holy is he" / "Holy is Jehovah our God" trisagion (vv. 3, 5, 9), king's strength loves justice/equity in Jacob, worship at footstool, Moses/Aaron/Samuel calling and pillar of cloud, forgiving God who punished wrongdoing, worship at holy hill
 - Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 50%
-- Vocal & Arrangement Arc: Monumental slow brass and drum strokes frame solemn sung awe, three recurring low-choir "Holy is he" trisagion refrains, a reverent narrative chant of Moses, Aaron, and Samuel in the cloud, and a luminous hushed sung close.
+- Vocal & Arrangement Arc: Monumental slow silver trumpets and drum strokes frame solemn sung awe, three recurring low-choir "Holy is he" threefold-holy hymn refrains, a reverent narrative chant of Moses, Aaron, and Samuel in the cloud, and a luminous hushed sung close.
 
 LYRICS
 [Intro]
-[Instrumental - Vast slow frame drum hit rolls across a smoke-filled sanctuary in F# Dorian, deep cathedral low brass swells slowly beneath a shimmering string choir and a single austere plucked lyre note]
+[Instrumental - Vast slow frame drum hit rolls across a smoke-filled sanctuary in F# Dorian, deep stone-hall silver trumpet swells slowly beneath a shimmering plucked strings and a single austere plucked lyre note]
 
 [Sung - Solemn trembling baritone, low awe echoing off tall carved stone]
 Jehovah reigns—let the nations tremble!
 Enthroned above the winged cherubim,
 let the foundations of the earth shake beneath their feet.
 
-[Verse 1 - Towering slow baritone sung with austere majesty, deep low brass sustaining underneath]
+[Verse 1 - Towering slow baritone sung with austere majesty, deep silver trumpets sustaining underneath]
 Jehovah towers high above Zion's stone,
 exalted far past every crown and throne.
 Let all the earth praise that great and fearsome name,
 burning clean with dread and spotless flame.
 
-[Chorus - Deep low male unison choir trisagion chant, slow monumental drum strike, shimmering strings overhead]
+[Chorus - deep male unison choir threefold-holy hymn chant, slow monumental drum strike, shimmering plucked strings overhead]
 Holy is he—holy is he!
 Bow to the fire no mortal eye can see!
 Exalt Jehovah, kneel upon the floor;
 holy is he, forevermore.
 
-[Verse 2 - Firm noble baritone, grave clarity over lone plucked lyre and slow low string chords]
+[Verse 2 - Firm noble baritone, grave clarity over lone plucked lyre and slow low string open fifths]
 The mighty King loves justice, clean and straight;
 you set fair equity inside Jacob's gate.
 You carry righteous judgment through the land—
 no bribe can bend the measure of your hand.
 
-[Chorus - Vast cathedral baritone leading deeper low male choir, rising brass swell in stone reverb]
+[Chorus - Vast stone-hall baritone leading deeper low male choir, rising silver trumpet swell in stone reverb]
 Exalt Jehovah our God, kneel low at his footstool!
 Holy is he, above all kings that rule!
 No shadow taints the brightness of his decree;
 holy is he—holy is he!
 
-[Instrumental Interlude - Incense-drift stillness: lone austere lyre repeats a four-note F# Dorian motif while shimmering strings glow like shafted light through dark smoke]
+[Instrumental Interlude - Incense-drift stillness: lone austere lyre repeats a four-note F# Dorian motif while shimmering plucked strings glow like shafted light through dark smoke]
 
 [Sung chant - Ancient reverent male narrative chant, slow liturgical pulse echoing Moses and Samuel]
 Moses and Aaron stood among his priests;
@@ -62,12 +62,12 @@ and he answered them out of the pillar of cloud.
 They guarded every testimony sworn,
 they kept the law he laid upon their shoulders.
 
-[Sung - Tender hushed baritone, aching reverence over bare sustained brass fifth]
+[Sung - Tender hushed baritone, aching reverence over bare sustained silver trumpet fifth]
 You answered them, O Jehovah our God:
 a God who truly forgave their sin,
 even while weighing the cost of what they broke.
 
-[Sung - Luminous trembling baritone rising slowly into incandescent stillness, full string choir blooming]
+[Sung - Luminous trembling baritone rising slowly into incandescent stillness, full plucked strings blooming]
 Exalt Jehovah our God along his holy hill!
 Let every breath inside these walls grow still—
 for Jehovah our God is holy, pure, and bright,

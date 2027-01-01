@@ -5,13 +5,13 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Olive-Shoots Table Blessing | 75 BPM | D Mixolydian | Warm wooden flute, fingerpicked lyre, smiling cello, unhurried folk daf sway, crisp warm lute, vine-shaded stone terrace | Warm intimate sung blessing, joyful echoed chant, timeless peace refrain
+Olive-Shoots Table Blessing | 75 BPM | D Mixolydian | Warm reed flute, fingerpicked lyre, smiling low reed pipe, unhurried folk frame drum sway, crisp warm harp, vine-shaded stone terrace | Warm intimate sung blessing, joyful echoed chant, timeless peace refrain
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 75 BPM, D Mixolydian, warm wooden flute, fingerpicked ancient lyre, smiling lyrical cello, unhurried folk daf sway, crisp warm acoustic lute, vine-shaded stone terrace acoustic space, weathered male baritone with cheerful low male choir harmonies. Earthy fragrant domestic sacred joy, clinking warmth of supper bread and olive wood, sunlit rustic glow, smooth open air reverb. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 75 BPM, D Mixolydian, warm reed flute, fingerpicked ancient kinnor lyre, smiling lyrical low halil reed pipe, unhurried folk tof frame drum sway, crisp warm nevel harp, vine-shaded stone terrace acoustic space, weathered male baritone with cheerful low male voices in unison. Earthy fragrant domestic sacred joy, clinking warmth of supper bread and olive wood, sunlit rustic glow, smooth open air reverb. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, orchestral bombast, club bass, sharp snare hits, crowd noise, slick radio compression
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, orchestral bombast, club bass, sharp snare hits, crowd noise, slick radio compression, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Song of Ascents.
@@ -21,9 +21,9 @@ OPTIONAL NOTES
 
 LYRICS
 [Intro]
-[Unhurried folk daf sway, crisp warm lute and fingerpicked lyre trading gentle sunlight, smiling wooden flute melody drifting under leaves]
+[Unhurried folk frame drum sway, crisp warm harp and fingerpicked lyre trading gentle sunlight, smiling reed flute melody drifting under leaves]
 
-[Verse 1 - Sung, warm intimate weathered baritone, inviting hospitality over gentle lute and flute]
+[Verse 1 - Sung, warm intimate weathered baritone, inviting hospitality over gentle lyre and reed flute]
 Pull a bench up close beneath the shaded vine,
 Pass the warm flat loaf across the scarred wood table.
 Blessed is every soul who fears Jehovah,
@@ -31,21 +31,21 @@ Who walks without rush inside his steady ways.
 You will eat the honest harvest of your own two hands—
 Happy you will be, and it will go well with you.
 
-[Chorus - Sung, smiling full-hearted baritone joined by cheerful low male choir harmonies]
+[Chorus - Sung, smiling full-hearted baritone joined by cheerful low male voices in unison]
 Blessed is the table under Zion's light,
 Olive plants crowding close in quiet green.
 See your home stay full, see your years grow bright,
 And peace stay resting over Israel.
 
-[Instrumental Interlude - Joyful wooden flute and smiling cello dancing gently around warm fingerpicked lyre]
+[Instrumental Interlude - Joyful reed flute and smiling low reed pipe dancing gently around warm fingerpicked lyre]
 
-[Verse 2 - Sung, tender earthy warmth, gentle daf sway holding each fragrant picture]
+[Verse 2 - Sung, tender earthy warmth, gentle frame drum sway holding each fragrant picture]
 Your wife will shine like a fruitful vine
 Curving through the inner room, sweet with late-summer shade;
 Your children rise like young olive shoots
 Gathered knee to knee around your supper table.
 
-[Sung - Intimate grateful toast, hushed warm chuckle in weathered voice above bare lute notes]
+[Sung - Intimate grateful toast, hushed warm chuckle in weathered voice above bare lyre notes]
 Look around once—before the sun drops low.
 Dust on the doorstep, oil in the lamp,
 Voices tangled softly across broken bread.
@@ -54,7 +54,7 @@ Behold, this is how the one who fears Jehovah is blessed.
 [Male Choir - Sung, Chanted echo, warm rhythmic rustic joy]
 Blessed out of Zion, all the days of your life.
 
-[Chorus - Sung, glowing radiant baritone rising with lively lute, warm flute trill, and full male choir]
+[Chorus - Sung, glowing radiant baritone rising with lively lyre, warm reed flute trill, and full male choir]
 Blessed is the table under Zion's light,
 Olive plants crowding close in quiet green.
 See your home stay full, see your years grow bright,
@@ -67,11 +67,11 @@ May you live to laugh with your children's children,
 Gray hair gleaming in the terrace shade.
 
 [Outro]
-[Sung - Unhurried serene baritone slowing cleanly to lingering dusk strings and calm flute]
+[Sung - Unhurried serene baritone slowing cleanly to lingering dusk plucked strings and calm reed flute]
 Bread on the wood. Vine overhead.
 Good years blooming down the line.
 Peace be upon Israel.
 
-[Instrumental decay - Warm fingerpicked lyre and smiling cello fading softly into evening breeze on the stone terrace]
+[Instrumental decay - Warm fingerpicked lyre and smiling low reed pipe fading softly into evening breeze on the stone terrace]
 
 [End]

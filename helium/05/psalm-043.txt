@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Lead-Me-Out Morning Sequel | 72 BPM | E Dorian | bright rising ney flute and nimble lyre on a winding hill path toward sunlit stone | pointed sung plea, echoing refrain from Psalm 42, lifted harp-lit chorus
+Lead-Me-Out Morning Sequel | 72 BPM | E Dorian | Bright rising reed flute and nimble lyre on a winding hill path toward sunlit stone | Pointed sung plea, echoing refrain from Psalm 42, lifted harp-lit chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 72 BPM, E Dorian, bright rising wooden ney flute and nimble plucked lyre, light steady daf frame drum, glowing viola harmony, warm open hillside morning acoustics. Weathered male baritone shifting from urgent sung courtroom plea to radiant lifted song joined by warm low male chant harmonies. Crisp dawn air, intimate wooden clarity, gentle forward stride. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 72 BPM, E Dorian, bright rising reed flute and nimble plucked kinnor lyre, light steady tof frame drum, glowing halil reed pipe unison, warm open hillside morning acoustics. Weathered male baritone shifting from urgent sung courtroom plea to radiant lifted song joined by warm low male voices in unison. Crisp dawn air, intimate wooden clarity, gentle forward stride. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, pop falsetto, heavy rock drums, grim horror drone, muddy low end, crowd noise, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, pop falsetto, heavy rock drums, grim horror drone, muddy low end, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None (widely read as the closing stanza paired with Psalm 42).
 - ASV Anchors: 5 verses; Elohistic ASV psalm (no Jehovah in ASV; faithfully uses O God / God / my God); Selah: None; key images preserved—plead my cause against an ungodly nation, deceitful and unjust man, God of my strength, light and truth leading to the holy hill and dwelling places, altar of God as exceeding joy, praise upon the harp, recurring Psalm 42 refrain.
 - Suggested Settings: Variety 0 (Off), Style Influence 78%, Weirdness 20%.
-- Vocal & Arrangement Arc: Urgent sung legal plea on bare lyre turns luminous and chanted as light and truth break open, blooms into harp-and-ney altar praise, and settles into the serene resolved refrain.
+- Vocal & Arrangement Arc: Urgent sung legal plea on bare lyre turns luminous and chanted as light and truth break open, blooms into harp-and-reed flute altar praise, and settles into the serene resolved refrain.
 
 LYRICS
 [Intro]
-[A nimble lyre climbs a bright E Dorian motif; warm morning viola swells beneath a single rising ney flute breath]
+[A nimble lyre climbs a bright E Dorian motif; warm morning reed pipe swells beneath a single rising reed flute breath]
 
-[Verse 1 - Sung, pointed urgent baritone, close dry mic, sparse restless lyre]
+[Verse 1 - Sung, pointed urgent baritone, close dry voice, sparse restless lyre]
 Judge me, O God, and stand to plead my cause
 against a faithless nation with no mercy in its eyes;
 pull me free from the deceitful and the unjust man.
@@ -31,27 +31,27 @@ You are the God who is my strength—
 why have you cast me out into the road?
 Why must I walk in mourning underneath the oppressor's heel?
 
-[Bridge - Chanted rising into tender sung prayer, steady light daf pulse enters, glowing viola]
+[Bridge - Chanted rising into tender sung prayer, steady light frame drum pulse enters, glowing reed pipe]
 Send out your light and your truth,
 let them walk ahead of me;
 let them guide me up the winding ridge
 to your holy hill, into your dwelling place.
 
-[Verse 2 - Sung, warm luminous baritone, lyre shimmers with bright harp harmonics, ney dances overhead]
+[Verse 2 - Sung, warm luminous baritone, lyre shimmers with bright harp harmonics, reed flute dances overhead]
 Then I will climb to the altar of God,
 to God himself, my overflowing joy;
 and on the ringing harp I will lift my praise to you,
 O God, my God, beneath the morning stone.
 
-[Chorus - Sung, radiant confident baritone, soft warm male choir harmonies, full folk strings]
+[Chorus - Sung, radiant confident baritone, soft warm male voices in unison, full plucked strings]
 Hope in God, my weary soul—I will praise him yet again!
-[Sung - Gentle steady warmth, daf pauses one beat]
+[Sung - Gentle steady warmth, frame drum pauses one beat]
 Why are you bowed so low within me, why so restless in the dark?
 [Sung - Wide sunlit resolve]
 Wait on the living God—the help of my face, my God.
 
 [Outro]
-[Ney flute lifts one last golden phrase over nimble lyre notes and glowing viola fifth, ringing clean into dawn air]
+[Reed flute lifts one last golden phrase over nimble lyre notes and glowing reed pipe fifth, ringing clean into dawn air]
 [Male Choir - Soft distant unison hum]
 O God, my God.
 

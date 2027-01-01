@@ -5,23 +5,23 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Priest-Forever Melchizedek Oracle | 84 BPM | E Phrygian Dominant | Deep resonant bronze horns, stark plucked lyre, dark strings, heavy marching ceremonial drum & echoing kettle on a mist-wrapped rock altar | Booming oracle sung pronouncement, stern ritual chant, towering victorious finish
+Priest-Forever Melchizedek Oracle | 84 BPM | E Phrygian | Deep resonant silver trumpets, stark plucked lyre, dark plucked strings, heavy marching ceremonial drum & echoing deep frame-drum on a mist-wrapped rock altar | Booming oracle sung pronouncement, stern ritual chant, towering victorious finish
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk oracle, 84 BPM, E Phrygian Dominant, deep resonant bronze horns, stark plucked lyre, dark low bowed strings, ceremonial marching frame drum and echoing kettle drum, mist-wrapped ancient stone altar acoustics, booming authoritative male baritone pronouncement with stern male choir ritual chant, cryptic thunderous iron-regal atmosphere building to victorious climax. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm oracle, 84 BPM, E Phrygian, deep resonant silver trumpets, stark plucked kinnor lyre, dark low plucked strings, ceremonial marching tof frame drum and echoing deep frame drums, mist-wrapped ancient stone altar acoustics, booming authoritative male baritone pronouncement with stern male choir ritual chant, cryptic thunderous iron-regal atmosphere building to victorious climax. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, upbeat flute, cheerful major pop, bright synths, frantic metal drums, crowd noise, clapping, abrupt cut
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, upbeat flute, cheerful major pop, bright synths, frantic metal drums, crowd noise, clapping, abrupt cut, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of David.
 - ASV Anchors: 7 verses; Jehovah count: 3 (preserved faithfully); Selah: none; core imagery: Jehovah speaking to David's Lord to sit at his right hand until enemies become a footstool, scepter sent out from Zion, willing people in holy array, womb of the morning and dew of youth, sworn oath forever as priest after the order of Melchizedek, shattering kings on the day of wrath, battlefield filled with fallen bodies, drinking from the brook in the way and lifting the head.
-- Suggested Settings: Variety 0 (Off), Style Influence 84%, Weirdness 35% so E Phrygian Dominant bronze weight sounds monumental and ancient.
-- Vocal & Arrangement Arc: Opens out of altar mist with a booming sung royal oracle over bronze horn and kettle drum, tightens into a stark rhythmic chant of morning troops and the Melchizedek oath, breaks forward into thunderous battlefield sung-chant, and concludes with spare fierce calm by the brook.
+- Suggested Settings: Variety 0 (Off), Style Influence 84%, Weirdness 35% so E Phrygian bronze weight sounds monumental and ancient.
+- Vocal & Arrangement Arc: Opens out of altar mist with a booming sung royal oracle over silver trumpet and deep frame drums, tightens into a stark rhythmic chant of morning troops and the Melchizedek oath, breaks forward into thunderous battlefield sung-chant, and concludes with spare fierce calm by the brook.
 
 LYRICS
 [Intro]
-[Cold mist drifts over high stone altar reverb, one deep resonant bronze horn splits the silence in E Phrygian Dominant, echoing deep kettle drum strikes twice before dark bowed strings lock low]
+[Cold mist drifts over high stone altar reverb, one deep resonant silver trumpet splits the silence in E Phrygian, echoing deep frame drums strikes twice before dark plucked strings lock low]
 
 [Sung - Booming authoritative weathered baritone, oracle pronouncement, stark silence around each line]
 Jehovah spoke to my Lord:
@@ -37,20 +37,20 @@ robed in bright holiness along the ridge.
 Out of the womb of the morning, fresh before the sun breaks,
 the dew of your youth glistens on your shoulders!
 
-[Chorus - Sung and chanted together, towering baritone locked in deep male choir unison, bronze horns roaring wide]
+[Chorus - Sung and chanted together, towering baritone locked in deep male choir in unison, silver trumpets roaring wide]
 Jehovah has sworn, and will never turn back:
 You are a priest forever, after the order of Melchizedek!
 King on the rock, priest at the fire —
 no blade or century can unmake that oath!
 
-[Verse 2 - Chanted low and thunderous, echoing kettle drum accelerating slightly, dark slashing strings]
+[Verse 2 - Chanted low and thunderous, echoing deep frame drums accelerating slightly, dark slashing plucked strings]
 The Lord at your right hand drives straight through kings
 on the blazing day of his wrath.
 He sits in verdict among the nations,
 filling the dry ravines with fallen bodies,
 shattering the proud head across wide borders!
 
-[Instrumental Break - Bronze horns blast a severe three-note royal motif against rolling kettle drum and stark descending lyre, echoing back from mist-covered rock]
+[Instrumental Break - silver trumpet blast a severe three-note royal motif against rolling deep frame drums and stark descending lyre, echoing back from mist-covered rock]
 
 [Chorus - Sung, monumental solemn majesty, full low male choir towering beneath weathered baritone]
 Jehovah has sworn, and will never turn back:
@@ -59,7 +59,7 @@ King on the rock, priest at the fire —
 no blade or century can unmake that oath!
 
 [Outro]
-[Kettle drum and dark strings fall back into sharp mountain stillness, stark lyre plays slowly beside running water ambience and one fading bronze drone]
+[Deep frame drums and dark plucked strings fall back into sharp mountain stillness, stark lyre plays slowly beside running water ambience and one fading bronze drone]
 [Sung - Steady breathless calm, warrior stooping after the clash]
 He pauses on the road, stoops to drink cold water from the brook —
 and lifts his head unbowed.

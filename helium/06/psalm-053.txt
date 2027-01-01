@@ -5,13 +5,13 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Corrupted-Night Second Witness | 67 BPM | F Phrygian | Sparse bowed contrabass harmonics, muted lute, slow echoing tomb-like frame drum, dry wind, abandoned moonlit hilltop cistern | Stark low sung diagnosis, ghostly male unison chant, quiet longing sung outro
+Corrupted-Night Second Witness | 67 BPM | F Phrygian | Sparse low harp harmonics, muted lyre, slow echoing tomb-like frame drum, dry wind, abandoned moonlit hilltop cistern | Stark low sung diagnosis, ghostly male unison chant, quiet longing sung outro
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 67 BPM, F Phrygian, sparse bowed contrabass natural harmonics, muted dark ancient lute, slow echoing tomb-like frame drum, dry hollow night wind texture, stark weathered male baritone with ghostly low male unison chant, abandoned moonlit stone cistern acoustics with eerie long tail reverb. Minimal, brooding, watch-night restraint rising briefly in stern dread before softening into hushed yearning. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 67 BPM, F Phrygian, sparse low nevel harp natural harmonics, muted dark kinnor lyre, slow echoing tomb-like tof frame drum, dry hollow night wind texture, stark weathered male baritone with ghostly low male unison chant, abandoned moonlit stone cistern acoustics with eerie long tail reverb. Minimal, brooding, watch-night restraint rising briefly in stern dread before softening into hushed yearning. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, cheerful strings, fast drums, upbeat brass, crowd noise, clapping beat, glossy radio polish, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, bright synths, auto-tune, female lead vocal, cheerful strings, fast drums, upbeat brass, crowd noise, clapping beat, glossy radio polish, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; set to Mahalath. Maschil of David.
@@ -21,7 +21,7 @@ OPTIONAL NOTES
 
 LYRICS
 [Intro]
-[Hollow dry wind sweeping across stone, single icy bowed contrabass harmonic, slow distant muted lute chord like water dropping in an empty cistern]
+[Hollow dry wind sweeping across stone, single icy low harp harmonic, slow distant muted lyre open fifth like water dropping in an empty cistern]
 
 [Sung - Stark low gravelly baritone, dead-eyed sorrow, barely moving the air]
 Listen to the quiet inside a corrupt room.
@@ -29,7 +29,7 @@ The fool mutters under his breath,
 right inside his own chest:
 There is no God.
 
-[Verse 1 - Sung chant, low grim male baritone over tomb-like slow frame drum, muted lute stalking F Phrygian steps]
+[Verse 1 - Sung chant, low grim male baritone over tomb-like slow frame drum, muted lyre stalking F Phrygian steps]
 Rotten are their deeds,
 every crooked work thick with grime;
 there is not one who does good.
@@ -38,7 +38,7 @@ scanned every child of dust below,
 searching for a single mind awake —
 one soul still reaching out for God.
 
-[Chorus - Chanted in ghostly low male unison, hollow cistern reverb, bowed contrabass groaning underneath]
+[Chorus - Chanted in ghostly low male unison, hollow cistern reverb, low harp groaning underneath]
 Every single one has turned away,
 spoiled together down to the marrow.
 There is not one who does good —
@@ -53,7 +53,7 @@ Yet there they stood, drowning in terror
 where no real terror lived —
 eyes wide, knees unlocked in the dark.
 
-[Verse 3 - Sung fiercely low, hard stern edge as contrabass harmonics scrape sharp and wind swells]
+[Verse 3 - Sung fiercely low, hard stern edge as low harp harmonics scrape sharp and wind swells]
 For God has scattered the bones
 of the one who camped against your walls;
 you buried them in shame,
@@ -66,9 +66,9 @@ There is not one who does good —
 no, not one.
 
 [Interlude]
-[Long wind breath over empty cistern stone, muted lute plays two fragile rising notes as the dark begins to thin]
+[Long wind breath over empty cistern stone, muted lyre plays two fragile rising notes as the dark begins to thin]
 
-[Verse 4 - Sung, hushed aching longing, lone warm baritone stepping clear of the drone, delicate lute ringing]
+[Verse 4 - Sung, hushed aching longing, lone warm baritone stepping clear of the drone, delicate lyre ringing]
 Oh, that deliverance for Israel
 would break out from Zion tonight —
 when God bends down to bring back
@@ -80,6 +80,6 @@ and Israel will sing for joy.
 [Sung softly - Quiet longing melody echoed by distant low male hum, fragile hope suspended over moonlight]
 Out of Zion, bring us home.
 Out of Zion, light the dark.
-[Dry wind settles; lone contrabass harmonic dies into stone]
+[Dry wind settles; lone low harp harmonic dies into stone]
 
 [End]

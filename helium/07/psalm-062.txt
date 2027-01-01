@@ -5,23 +5,23 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Only-Silence Anchor Hymn | 57 BPM | C Dorian | Deep calm drone, sparse cello fifths, warm oud, soft wood breath and harp; still subterranean cistern reflecting lantern light | Hushed resolute chanted verses, steady unmoving sung refrain
+Only-Silence Anchor Hymn | 57 BPM | C Dorian | Deep calm drone, sparse low reed pipe fifths, warm lyre, soft wood breath and harp; still subterranean cistern reflecting lamp light | Hushed resolute chanted verses, steady unmoving sung refrain
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk hymn, 57 BPM, C Dorian, deep resonant bass drone, sparse bowed cello fifths, warm dry oud, delicate harp plucks, subtle wooden flute breath, vast stone cistern reverb reflecting lantern stillness. Hushed weathered male baritone moving between measured chanted lines and a calm unmoving sung refrain, iron stillness and steady unwavering clarity. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm hymn, 57 BPM, C Dorian, deep resonant low reed-pipe drone, sparse low halil reed pipe fifths, warm dry kinnor lyre, delicate nevel harp plucks, subtle reed flute breath, vast stone cistern reverb reflecting lamp stillness. Hushed weathered male baritone moving between measured chanted lines and a calm unmoving sung refrain, iron stillness and steady unwavering clarity. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, heavy rock drums, trap beats, 808s, frantic tempo, electric guitar, auto-tune, female lead vocal, bright synths, dramatic shouting, clapping pop beat
+spoken word, narration, modern pop, EDM, heavy rock drums, trap beats, 808s, frantic tempo, electric guitar, auto-tune, female lead vocal, bright synths, dramatic shouting, clapping pop beat, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; after the manner of Jeduthan. A Psalm of David.
 - ASV Anchors: 12 verses; Elohistic ASV psalm (0 occurrences of Jehovah — preserves "God" and "O Lord" faithfully); Selah at v. 4 and v. 8; imagery: waiting in silence, leaning wall and tottering fence, blessing lips hiding inward curses, pouring out hearts, humanity lighter than vapor on scales, warning on extortion and wealth, spoken once/heard twice: power and steadfast love belong to God.
 - Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 20%
-- Vocal & Arrangement Arc: Lantern-lit hushed chant yields to steady unshaking refrains framed by two quiet Selah rests, tightens into calm moral warning, and resolves in a solemn low male unison affirmation.
+- Vocal & Arrangement Arc: Lamplit hushed chant yields to steady unshaking refrains framed by two quiet instrumental rests, tightens into calm moral warning, and resolves in a solemn low male unison affirmation.
 
 LYRICS
 [Intro]
-[Deep warm C drone hums inside stone walls, one sparse cello fifth bows slowly, lantern-quiet harp pluck ripples across dark water]
+[Deep warm C drone hums inside stone walls, one sparse low reed pipe breathes slowly, lamp-quiet harp pluck ripples across dark water]
 
 [Verse 1 - Sung, hushed iron-calm baritone, unhurried and clear, bare drone underneath]
 My soul waits in silence for God alone;
@@ -29,7 +29,7 @@ Every rescue I have comes straight from him.
 He alone is my rock and my deliverance,
 My high tower—I will not be greatly shaken.
 
-[Verse 2 - Sung chant, low measured baritone, tense undertone over dry plucked oud]
+[Verse 2 - Sung chant, low measured baritone, tense undertone over dry plucked lyre]
 How long will you all pile on against one man,
 To shove him down like a leaning wall, a sagging fence?
 They only plot to pull him from his standing;
@@ -37,7 +37,7 @@ They love a lie.
 With their mouths they speak blessing,
 While inside they whisper a curse.
 
-[Instrumental Interlude - Selah, oud cuts off into dark cistern echo, single bowed cello harmonic floats across still water]
+[Instrumental Interlude - no vocals, lyre cuts off into dark cistern echo, single low reed pipe note floats across still water]
 
 [Chorus - Sung, calm steady baritone joined softly by low male hum, unmoving and anchored]
 Wait in silence for God alone—
@@ -52,9 +52,9 @@ Trust him at all times, all you people—
 Pour out your heart right in front of him.
 God is a refuge for us.
 
-[Instrumental Interlude - Selah, warm wood-flute breath settles slowly over deep stone silence]
+[Instrumental Interlude - no vocals, warm reed flute breath settles slowly over deep stone silence]
 
-[Bridge - Sung, quiet unblinking wisdom, bare sparse cello fifths]
+[Bridge - Sung, quiet unblinking wisdom, bare sparse low reed pipe fifths]
 High and low alike are only vapor,
 A breath of deceit in the street.
 Lay them together upon the balance scale—
@@ -77,6 +77,6 @@ Twice I have heard this plain:
 Power belongs to God alone.
 And steadfast love belongs to you, O Lord—
 For you repay each one according to their work.
-[Single warm oud note rings until it vanishes into cistern dark]
+[Single warm lyre note rings until it vanishes into cistern dark]
 
 [End]

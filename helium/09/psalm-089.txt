@@ -5,38 +5,38 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Covenant-and-Ruined-Crown Epic | 76 BPM | D Dorian | Grand brass & strings gradually stripped to lone cracked oud, ceremonial drums halting into stark silence | Radiant sung covenant oath, four Selah turns, devastating raw sung final cry
+Covenant-and-Ruined-Crown Epic | 76 BPM | D Dorian | Grand silver trumpets & plucked strings gradually stripped to lone cracked lyre, ceremonial drums halting into stark silence | Radiant sung covenant oath, four instrumental turns, devastating raw sung final cry
 
 STYLE PROMPT
-Ancient-cinematic epic orchestral folk, 76 BPM, D Dorian, grand low horn brass and sweeping bowed strings gradually stripped bare to a lone cracked ancient oud, ceremonial frame drums halting into stark naked silence, commanding weathered male baritone with majestic male choir decaying into solitary voice, shining marble throne room turning to cold windswept ruin. Radiant triumph fractures tragically into raw grief and trembling plea. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite epic sung psalm, 76 BPM, D Dorian, grand silver trumpets and sweeping plucked strings gradually stripped bare to a lone cracked kinnor lyre, ceremonial tof frame drums halting into stark naked silence, commanding weathered male baritone with majestic male choir decaying into solitary voice, shining limestone throne room turning to cold windswept ruin. Radiant triumph fractures tragically into raw grief and trembling plea. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, fade out, bubbly major pop, fast metal drums, cheerful brass fanfare
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, fade out, bubbly major pop, fast metal drums, cheerful brass fanfare, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: Maschil of Ethan the Ezrahite.
 - ASV Anchors: 52 verses distilled into a single epic arc (~4,050 chars); ASV Jehovah=11 (8 preserved across the arc); Selah=4 (v4 golden oath seal, v37 moon-witness hinge before collapse, v45 youth shortened in shame, v48 question of Sheol); core imagery: singing lovingkindness forever, covenant with David, assembly of holy ones, ruling the raging sea, crushing Rahab, Tabor and Hermon, righteousness/justice foundation, joyful sound, holy anointing oil, hand on sea and rivers, father/firstborn, rod for rebellion without breaking oath, sun and moon faithful witness, THEN shocking fracture: crown profaned to dust, hedges torn down, neighbors plundering, edge of sword turned back, brightness erased, shortened youth, "how long?", vanity of short life, who escapes Sheol, where are former mercies, footsteps of anointed reproached, and raw bruised v52 doxology seal ("Amen, and Amen").
 - Suggested Settings: Variety 0 (Off), Style Influence 82%, Weirdness 38%
-- Vocal & Arrangement Arc: Radiant sung covenant anthem and stately male choir blaze across the golden first half, pivot sharply at the second Selah into stark unraveling silence, break down through two more Selah fractures into raw sung lament beside a cracked oud, and seal the ashes with a trembling hushed Amen.
+- Vocal & Arrangement Arc: Radiant sung covenant anthem and stately male choir blaze across the golden first half, pivot sharply at the second instrumental pause into stark unraveling silence, break down through two more instrumental fractures into raw sung lament beside a cracked lyre, and seal the ashes with a trembling hushed Amen.
 
 LYRICS
 [Intro]
-[Grand ancient horns and sweeping D-Dorian strings awaken a shimmering throne hall; stately ceremonial frame drums strike a slow golden cadence]
+[Grand silver trumpets and sweeping D-Dorian plucked strings awaken a shimmering throne hall; stately ceremonial frame drums strike a slow golden cadence]
 
-[Chorus - Radiant full-voiced baritone joined by majestic male choir, soaring brass and wide bowed strings]
+[Chorus - Radiant full-voiced baritone joined by majestic male choir, soaring silver trumpets and wide plucked strings]
 I will sing of Jehovah's mercy forever
 My mouth will declare your faithfulness down the years
 Mercy stands built up forever
 Your promise is nailed inside the very sky
 
-[Verse 1 - Sung, luminous heraldic lyricism, warm horns and rich strings circling high]
+[Verse 1 - Sung, luminous heraldic lyricism, warm silver trumpets and rich plucked strings circling high]
 I swore an oath to David, my chosen servant
 Your seed will stand forever before me
 I will build up your throne to every generation
 
-[Instrumental Interlude - Selah, grand brass rings once and folds into shimmering gold stone reverb]
+[Instrumental Interlude - no vocals, grand silver trumpets ring once and folds into shimmering gold stone reverb]
 
-[Verse 2 - Sung boldly, cosmic wonder, sweeping strings and deep drums]
+[Verse 2 - Sung boldly, cosmic wonder, sweeping plucked strings and deep drums]
 The heavens praise your wonders, O Jehovah
 No rival stands beside you in the clouds
 You tame the arrogance of the sea
@@ -48,7 +48,7 @@ Tabor and Hermon rejoice in your name
 Righteousness and justice anchor your throne
 Mercy and truth walk ahead of your face
 
-[Sung chant - Strong noble male unison, steady proud drum cadence, royal brass glowing]
+[Sung chant - Strong noble male unison, steady proud drum cadence, royal silver trumpets glowing]
 Blessed are the people who know the joyful sound
 They walk, O Jehovah, inside your sunlit face
 Our shield belongs to Jehovah
@@ -70,15 +70,15 @@ His throne shall burn like the sun before me
 It shall endure like the moon
 The faithful witness hanging in the sky
 
-[Instrumental Interlude - Selah, warm horn chord cracks and drains cold; wind slips in as drums stop]
+[Instrumental Interlude - no vocals, warm silver trumpet open fifth cracks and drains cold; wind slips in as drums stop]
 
-[Verse 4 - Sung, shocked breathless heartbreak, lone cracked oud and naked dry air]
+[Verse 4 - Sung, shocked breathless heartbreak, lone cracked lyre and naked dry air]
 Yet now you have cast him off and pushed him away
 You grew furious against your own anointed
 You loathed the covenant you swore to your servant
 You defiled his crown and threw it down in the dirt
 
-[Chorus - Stripped bare, wounded baritone over lone cracked oud, bitter echo]
+[Chorus - Stripped bare, wounded baritone over lone cracked lyre, bitter echo]
 Where is Jehovah's mercy forever
 Where is the promise nailed inside the sky
 You broke down every hedge around his walls
@@ -94,16 +94,16 @@ And hurled his throne flat upon the ground
 You cut the days of his youth in half
 And wrapped him head to foot in shame
 
-[Instrumental Interlude - Selah, stark silence save a thin draft brushing one loose oud string]
+[Instrumental Interlude - no vocals, stark silence save a thin draft brushing one loose lyre string]
 
-[Bridge - Sung agonized, pleading baritone rising over one solitary low cello]
+[Bridge - Sung agonized, pleading baritone rising over one solitary low reed pipe]
 How long, O Jehovah — will you hide forever
 How long will your anger burn like brushfire
 Remember how short my breathing span is
 What man can live and never look on death
 Who pulls his soul free from the grip of Sheol
 
-[Instrumental Interlude - Selah, dry heartbeat stops cold into heavy stillness]
+[Instrumental Interlude - no vocals, dry heartbeat stops cold into heavy stillness]
 
 [Verse 6 - Sung, devastated cracked honesty, bare voice beside shivering wood]
 Lord, where are your former mercies
@@ -113,7 +113,7 @@ How the mighty nations mock the steps of your anointed
 Jehovah, see the bruised dust on the road
 
 [Outro]
-[Quiet except one lingering oud note fading into cold wind; baritone sings barely above a breath]
+[Quiet except one lingering lyre note fading into cold wind; baritone sings barely above a breath]
 Blessed be Jehovah forevermore
 Amen
 And Amen

@@ -5,23 +5,23 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Anointed-Banner Send-Off | 82 BPM | C Dorian | Steady ceremonial frame drum, low brass, warm plucked lyre, unified low strings in a courtyard before march at first light | Processional male choir chant, resolute sung vow, lifted sung blessing
+Anointed-Banner Send-Off | 82 BPM | C Dorian | Steady ceremonial frame drum, silver trumpets, warm plucked lyre, unified low plucked strings in a courtyard before march at first light | Processional male choir chant, resolute sung vow, lifted sung blessing
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 82 BPM, C Dorian, steady ceremonial frame drum and warm low brass paired with plucked ancient lyre and unified low strings. Crisp stone-courtyard acoustics at first light before march, weathered male baritone leading processional male choir chant, resolute sung vow, and a bold lifted sung blessing bursting with disciplined hope. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 82 BPM, C Dorian, steady ceremonial tof frame drum and warm silver trumpets paired with plucked ancient kinnor lyre and unified low plucked strings. Crisp stone-courtyard acoustics at first light before march, weathered male baritone leading processional male choir chant, resolute sung vow, and a bold lifted sung blessing bursting with disciplined hope. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright cheerful synths, chaotic punk speed, operatic falsetto, crowd cheering, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright cheerful synths, chaotic punk speed, operatic falsetto, crowd cheering, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of David.
 - ASV Anchors: 9 verses; Jehovah count: 5 in ASV (preserved faithfully); Selah: verse 3 (rendered as ceremonial instrumental rest/breath cue after burnt-sacrifice blessing); core imagery: answer in the day of trouble, name of Jacob's God, help from sanctuary and Zion, accepted offerings, raising banners in God's name, saving his anointed from holy heaven, chariots and horses vs the name of Jehovah our God, standing upright as foes fall, closing royal plea.
 - Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 22%
-- Vocal & Arrangement Arc: Opens with dawn courtyard drum cadence and unified processional male chant sending out the king, breathes into a solemn Selah rest over lyre decay, swells in banner-lifting sung confidence, pivots to a resolute full-voiced defiance against chariots and horses, and seals with a bold royal choir plea.
+- Vocal & Arrangement Arc: Opens with dawn courtyard drum cadence and unified processional male chant sending out the king, breathes into a solemn instrumental rest over lyre decay, swells in banner-lifting sung confidence, pivots to a resolute full-voiced defiance against chariots and horses, and seals with a bold royal choir plea.
 
 LYRICS
 [Intro]
-[First light over cold courtyard stone, steady ceremonial frame drum begins marching pace, warm low brass holds an open fifth]
+[First light over cold courtyard stone, steady ceremonial frame drum begins marching pace, warm silver trumpets hold an open fifth]
 
 [Sung chant - Processional male choir and weathered baritone, dignified and steady]
 May Jehovah answer you in the day of trouble!
@@ -31,28 +31,28 @@ And strengthen your arm straight down from Zion.
 May he remember every offering you laid,
 And smile with fire upon your sacrifice.
 
-[Instrumental Interlude - Selah, ceremonial drum halts mid-courtyard, plucked lyre echoes cleanly into stone dawn reverb, low horn breathes gently]
+[Instrumental Interlude - no vocals, ceremonial drum halts mid-courtyard, plucked lyre echoes cleanly into stone dawn reverb, low silver trumpet breathes gently]
 
-[Sung - Warm resolute baritone, strings swell upward as the drum resumes steady stride]
+[Sung - Warm resolute baritone, plucked strings swell upward as the drum resumes steady stride]
 May he grant your heart's desire,
 And bring every faithful plan to life.
 Then we will shout above your rescue,
 And raise our banners high in the name of our God!
 May Jehovah seal every prayer you spoke.
 
-[Chorus - Bold lifted baritone joined by full male choir, low brass blazing cleanly, open courtyard echo]
+[Chorus - Bold lifted baritone joined by full male choir, silver trumpets blazing cleanly, open courtyard echo]
 Some trust in chariots, and some trust in horses—
 But we boast in the name of Jehovah our God!
 Their wheels snap and stumble down to the dust,
 While we rise up and hold our ground upright!
 
-[Sung - Firm low baritone, quiet steel over taut plucked lyre and soft drum]
+[Sung - Firm low baritone, quiet resolve over taut plucked lyre and soft drum]
 Now I know it deep in my bones:
 Jehovah saves his anointed king.
 He answers him down from his holy heaven,
 With the rescuing strength of his own right hand.
 
-[Chorus - Commanding anthemic baritone and resonant male unison choir, brass and strings soaring]
+[Chorus - Commanding anthemic baritone and resonant male unison choir, silver trumpets and plucked strings soaring]
 Some trust in chariots, and some trust in horses—
 But we boast in the name of Jehovah our God!
 Their wheels snap and stumble down to the dust,
@@ -66,6 +66,6 @@ Let the King answer us the moment we call!
 [Male Choir - Sung, Deep lingering echo]
 Answer us when we call.
 
-[Low brass fifth and single plucked lyre note fade into clear morning air]
+[Silver trumpet fifth and single plucked lyre note fade into clear morning air]
 
 [End]

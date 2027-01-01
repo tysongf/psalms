@@ -5,43 +5,43 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Borrowed-Breath Poor-Man's Hymn | 94 BPM | C Mixolydian | Bright plucked oud, joyous flute, warm cello, crisp uplifting frame drum, light claps | Clear sung warning against princes, warm rising sung list of justice, soaring close
+Borrowed-Breath Poor-Man's Hymn | 94 BPM | C Mixolydian | Bright plucked lyre, joyous reed flute, warm low reed pipe, crisp uplifting frame drum, light claps | Clear sung warning against princes, warm rising sung list of justice, soaring close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 94 BPM, C Mixolydian, bright plucked oud melody, joyous wooden flute dancing overhead, warm rhythmic cello, crisp uplifting frame drum with natural handclaps, sunlit open village marketplace acoustics at bright noon, earthy weathered male baritone backed by warm village male chorus, liberating humble triumph, buoyant acoustic energy, clear spacious natural reverb. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 94 BPM, C Mixolydian, bright plucked kinnor lyre melody, joyous reed flute dancing overhead, warm rhythmic low halil reed pipe, crisp uplifting tof frame drum with natural handclaps, sunlit open village marketplace acoustics at bright noon, earthy weathered male baritone backed by warm village male chorus, liberating humble triumph, buoyant acoustic energy, clear spacious natural reverb. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, dark brooding drone, glossy studio polish, crowd noise, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, dark brooding drone, glossy studio polish, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None.
 - ASV Anchors: 10 verses; Jehovah appears 11 times in ASV; 0 Selah; Final Hallel opens; core imagery: praise Jehovah O my soul, praising while I have any being, do not trust princes whose breath returns to clay and plans die that day, God of Jacob, maker of heaven/earth/sea, justice for oppressed, food for hungry, freeing prisoners, opening blind eyes, raising bowed down, guarding sojourners/widow/fatherless, reigning forever.
 - Suggested Settings: Variety 0 (Off), Style Influence 72%, Weirdness 24%.
-- Vocal & Arrangement Arc: Opens with bright jubilant sung Hallel over plucked oud and noon-day claps, shifts to a sharp earthy sung warning against mortal princes, builds a joyful chanted-and-sung litany of Jehovah's justice, and crowns Zion with a soaring Mixolydian reign.
+- Vocal & Arrangement Arc: Opens with bright jubilant sung Hallel over plucked lyre and noon-day claps, shifts to a sharp earthy sung warning against mortal princes, builds a joyful chanted-and-sung litany of Jehovah's justice, and crowns Zion with a soaring Mixolydian reign.
 
 LYRICS
 [Intro]
-[Bright plucked oud dances a crisp C-Mixolydian riff in open noon sunlight, warm cello grounds the bass, uplifting frame drum and light handclaps lock into a buoyant 94 BPM groove]
+[Bright plucked lyre dances a crisp C-Mixolydian riff in open noon sunlight, warm low reed pipe grounds the drone, uplifting frame drum and light handclaps lock into a buoyant 94 BPM groove]
 
-[Verse 1 - Sung, joyous earthy baritone, smiling conviction over bright oud and wood flute]
+[Verse 1 - Sung, joyous earthy baritone, smiling conviction over bright lyre and reed flute]
 Praise Jehovah! Praise Jehovah, O my soul!
 As long as I draw breath I will sing out his name;
 While there is still a flicker of being inside my chest,
 I will spend my whole voice singing praise to my God.
 
-[Verse 2 - Sung, blunt dry folk wisdom, frame drum strips down to crisp steady pulse and lone oud]
+[Verse 2 - Sung, blunt dry folk wisdom, frame drum strips down to crisp steady pulse and lone lyre]
 Do not hang your trust on princes in fine robes,
 Or on any mortal man who holds no rescue in his palm.
 His borrowed breath slips out, he drops back to his clay—
 And in that very hour every grand scheme he built turns to dust.
 
-[Chorus - Sung, soaring liberating baritone joined by warm village male chorus, flute trills and handclaps wide]
+[Chorus - Sung, soaring liberating baritone joined by warm village male chorus, reed flute trills and handclaps wide]
 Blessed is the one whose help is the God of Jacob,
 Whose hope sits bolted fast in Jehovah his God!
 He made the sky, the earth, the salt-deep sea,
 And keeps his promise true past every turning age!
 
-[Verse 3 - Chanted then building Sung, rhythmic rising litany of justice, cello and drum lifting higher]
+[Verse 3 - Chanted then building Sung, rhythmic rising litany of justice, low reed pipe and drum lifting higher]
 He wins true justice for the crushed and forgotten,
 He puts warm bread into the hands of the hungry.
 Jehovah snaps the chains off the prisoners in dark stone;
@@ -49,7 +49,7 @@ Jehovah opens wide the eyes of the blind;
 Jehovah lifts up shoulders bent low beneath grief;
 Jehovah loves the righteous who walk without guile.
 
-[Instrumental Interlude - Joyous wood flute trades bright leaping lines with plucked oud, handclaps and frame drum bounce alive through sunlit stone stalls]
+[Instrumental Interlude - Joyous reed flute trades bright leaping lines with plucked lyre, handclaps and frame drum bounce alive through sunlit stone stalls]
 
 [Verse 4 - Sung, tender fierce warmth, male choir answering each phrase]
 Jehovah shields the stranger walking far from home,
@@ -59,14 +59,14 @@ He guards the orphan child and steadies the widow!
 He keeps their footing firm against the storm—
 While every crooked road the wicked boast of tumbles upside down!
 
-[Chorus - Sung, full bright baritone and buoyant male chorus, all strings, flute, oud, and claps ringing]
+[Chorus - Sung, full bright baritone and buoyant male chorus, all plucked strings, reed flute, lyre, and claps ringing]
 Blessed is the one whose help is the God of Jacob,
 Whose hope sits bolted fast in Jehovah his God!
 He made the sky, the earth, the salt-deep sea,
 And keeps his promise true past every turning age!
 
 [Outro]
-[Oud and flute spin upward in bright C Mixolydian, handclaps give way to one grand ringing frame-drum strike and warm open cello chord]
+[Lyre and reed flute spin upward in bright C Mixolydian, handclaps give way to one grand ringing frame-drum strike and warm open low reed pipe open fifth]
 [Sung - Soaring triumphant baritone with full male choir]
 Jehovah reigns forever—your God, O Zion, across every generation!
 Praise Jehovah!

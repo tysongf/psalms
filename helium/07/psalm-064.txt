@@ -5,23 +5,23 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Secret-Arrow Warning Hush | 71 BPM | B Phrygian | Tense pizzicato strings, hushed ney, nervous ticking frame rim shifting to one decisive deep hit; narrow shadowed corridor and quiet square | Taut conspiratorial singing, crisp chanted warning, bright sung relief
+Secret-Arrow Warning Hush | 71 BPM | B Phrygian | Tense plucked strings, hushed reed flute, nervous ticking frame rim shifting to one decisive deep hit; narrow shadowed corridor and quiet square | Taut conspiratorial singing, crisp chanted warning, bright sung relief
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk thriller, 71 BPM, B Phrygian, taut dry pizzicato strings, breathy hushed ney flute, nervous ticking frame-drum rimshot building toward massive decisive low drum strikes and bright modal string release, narrow stone corridor acoustics opening to open sky. Weathered male baritone shifting from hushed conspiratorial singing to crisp chanted warning and clear relieved sung melody. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm warning song, 71 BPM, B Phrygian, taut dry plucked strings, breathy hushed reed flute, nervous ticking tof frame-drum rimshot building toward massive decisive low drum strikes and bright modal string release, narrow stone corridor acoustics opening to open sky. Weathered male baritone shifting from hushed conspiratorial singing to crisp chanted warning and clear relieved sung melody. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, glossy synth bass, auto-tune, female lead vocal, sluggish ballad tempo, cheerful acoustic strum, club groove
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, glossy synth bass, auto-tune, female lead vocal, sluggish ballad tempo, cheerful acoustic strum, club groove, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of David.
 - ASV Anchors: 10 verses; 1 occurrence of Jehovah (v. 10 — preserved prominently in the final chorus/climax); no Selah; imagery: tongues whetted like swords, bitter words as secret arrows, "Who will see them?", deep inward heart, God shooting one sudden arrow back, stumbling on their own tongue, wagging heads, all people declaring God's work, upright taking refuge in Jehovah.
 - Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 35%
-- Vocal & Arrangement Arc: Taut hushed corridor singing ticks alongside pizzicato and rim clicks until one decisive drum impact flips the track into bright vindication, ending in a ringing sung chorus centered on Jehovah.
+- Vocal & Arrangement Arc: Taut hushed corridor singing ticks alongside plucked and rim clicks until one decisive drum impact flips the track into bright vindication, ending in a ringing sung chorus centered on Jehovah.
 
 LYRICS
 [Intro]
-[Narrow stone echo, tight pizzicato cello ticks nervously in B Phrygian, brittle frame-drum rim taps like footsteps behind a wall, low whispered ney slides in]
+[Narrow stone echo, tight plucked lyre ticks nervously in B Phrygian, brittle frame-drum rim taps like footsteps behind a wall, low breathy reed flute slides in]
 
 [Verse 1 - Sung, taut hushed baritone, close and watchful over ticking rim]
 Hear my voice, O God, in this heavy complaint—
@@ -40,9 +40,9 @@ They grin in the dark: "Who is watching us?"
 They carve out cruelty, proud of their craft—
 A man's secret mind is a fathomless pit.
 
-[Break - Dead silence for two sharp heartbeats, then one colossal low kettle-and-frame-drum strike splits the dark]
+[Break - Dead silence for two sharp heartbeats, then one colossal low deep frame-drum-and-frame-drum strike splits the dark]
 
-[Verse 2 - Sung sharply, urgent triumphant baritone, driving strings sweeping wide out of shadow]
+[Verse 2 - Sung sharply, urgent triumphant baritone, driving plucked strings sweeping wide out of shadow]
 But God bends the bow—and shoots right back!
 One sudden arrow, and they are struck flat.
 Their very own tongue trips them into the dirt;
@@ -58,11 +58,11 @@ Every ambush snaps on the snare it laid—
 The upright in heart stand lifted high in praise.
 
 [Outro]
-[Sung softly as a chant, with rising ney and open warm strings, tense ticking rim completely gone]
+[Sung softly as a chant, with rising reed flute and open warm plucked strings, tense ticking rim completely gone]
 One sudden arrow.
 Their own words turned back.
 The righteous are glad in Jehovah—
 And every upright heart shines clear.
-[Final resonant low string chord rings open and firm]
+[Final resonant low string open fifth rings open and firm]
 
 [End]

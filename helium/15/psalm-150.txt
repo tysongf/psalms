@@ -5,22 +5,22 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Every-Breath Full-Orchestra Crescendo | 114 BPM | D Major | ALL instruments unleashed: shofar, harp, lyre, oud, strings, ney, cymbals, frame drums, timpani | Building wave from lone voice to chant to roaring full-orchestra Hallelujah finale
+Every-Breath full temple ensemble Crescendo | 114 BPM | D Ionian | ALL instruments unleashed: shofar, harps, lyres, reed pipes, silver trumpets, cymbals, frame drums | Building wave from lone voice to chant to roaring full temple ensemble Hallelujah finale
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk finale, 114 BPM, D Major, progressive awakening: lone ney flute, ancient shofar horn, cascading harp and psaltery, plucked oud, sharp lyre, driving daf timbrel, thunderous timpani, soaring strings, blazing brass, crashing bronze cymbals, infinite sunlit open-air cathedral acoustics, weathered male baritone building to towering ecstatic male choir, transcendent radiant climax. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite temple music finale, 114 BPM, D Ionian, progressive awakening: lone reed flute, blazing shofar, cascading nevel harp and ten-string asor harp, sharp plucked kinnor lyre, driving timbrel and tof frame drums, halil reed pipe, silver trumpets, crashing bronze cymbals, sunlit open-air temple court acoustics, weathered male baritone building to a towering ecstatic male choir, radiant communal climax. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, ironic pop drop, muted dry room, crowd noise, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, ironic pop drop, muted dry room, crowd noise, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None.
 - ASV Anchors: 6 verses; Jehovah appears 3 times in ASV; 0 Selah; Final Hallel 5 of 5 and grand finale of all 150 psalms; core imagery: praise God in his sanctuary and mighty sky/firmament, mighty acts & excellent greatness, trumpet/shofar, psaltery & harp, timbrel & dance, stringed instruments & pipe, loud cymbals & high sounding cymbals, everything that has breath praising Jehovah.
 - Suggested Settings: Variety 0 (Off), Style Influence 76%, Weirdness 38%.
-- Vocal & Arrangement Arc: Awakens every instrument of the 150-psalm album one by one—lone breath and drone, then shofar trumpet, psaltery/harp/lyre/oud, timbrel and thunder drums, bowed strings and ney pipe, loud and high-sounding bronze cymbals—culminating in a breathless pause and roaring full-orchestra D-Major Hallelujah.
+- Vocal & Arrangement Arc: Awakens every instrument of the 150-psalm album one by one—lone breath and drone, then shofar trumpet, psaltery, harp and lyre, timbrel and thunder drums, reed pipes and flute, loud and high-sounding bronze cymbals—culminating in a breathless pause and roaring full temple ensemble D Ionian Hallelujah.
 
 LYRICS
-[Intro - Open-air cathedral stillness, faint D-major drone]
+[Intro - Open-air stone-hall stillness, faint D Ionian drone]
 [Sung very softly - Lone baritone, reverent awe]
 One hundred fifty songs, down to the last breath
 Praise Jehovah
@@ -38,47 +38,47 @@ Awaken the horn!
 Praise him with the shattering blast of the trumpet
 Call the mountains and every valley awake!
 
-[Instrumental - Cascading psaltery and harp, oud and lyre strike counterpoint]
+[Instrumental - Cascading psaltery and harp, two lyres trade phrases]
 
-[Verse 3 - Sung, warm baritone climbing in D Major, harp, psaltery, oud, lyre]
+[Verse 3 - Sung, warm baritone climbing in D Ionian, harp, psaltery and lyre]
 Praise him with the ten-stringed psaltery and harp!
 Every bright string trembling open in his praise
 From the cave of weeping to the sunlit court!
 
-[Instrumental - Timbrel, daf, frame drums, and timpani slam in at 114 BPM]
+[Instrumental - Timbrels and deep frame drums slam in at 114 BPM]
 
 [Verse 4 - Sung, ecstatic baritone riding the drum dance, male choir swelling]
 Praise him with timbrel, frame drum, and circle dance!
 Stamping feet rattling dust off ancient stone!
 
-[Instrumental - Bowed cellos, violas, and violins soar, ney flute and duduk pipe lift high]
+[Instrumental - Lyres and harps ring out, reed pipes and reed flute lift high]
 
-[Verse 5 - Sung, radiant baritone over full waking strings and pipes]
+[Verse 5 - Sung, radiant baritone over full waking plucked strings and pipes]
 Praise him with singing strings and joyful pipe!
-Every bowed note lifted straight past the clouds!
+Every plucked note lifted straight past the clouds!
 
 [Instrumental - Loud crashing bronze cymbals ignite]
 
-[Chorus - Sung, monumental baritone and roaring male choir, all instruments unleashed in D Major]
+[Chorus - Sung, monumental baritone and roaring male choir, all instruments unleashed in D Ionian]
 Let everything that has breath praise Jehovah!
 Blast the loud cymbals, ring the bright high bronze!
-Heaven and earth shaking on one thunderous chord
+Heaven and earth shaking in one thunderous song
 Praise Jehovah! Hallelujah!
 
-[Instrumental Peak - Shofar, harp, lyre, oud, ney, strings, timpani, brass, cymbals surge]
+[Instrumental Peak - Shofar, silver trumpets, harps, lyres, reed pipes, frame drums and cymbals surge]
 
 [Bridge - Sung softly, sudden drop to shimmering high cymbal decay, raw gratitude]
 Every wound, every cave, every storm, every dawn
 [Sung - Rising radiant strength]
 Everything that has breath
 
-[Chorus - Sung, unstoppable full-orchestra explosion, massive male choir, shofar and cymbals blazing]
+[Chorus - Sung, unstoppable full temple ensemble explosion, massive male choir, shofar and cymbals blazing]
 Let everything that has breath praise Jehovah!
 From the first tree by the water to the final ringing sky
 Every voice, every string, every drum, every lung
 Praise Jehovah! Hallelujah!
 
-[Outro - Sung, unison roar, full orchestra holds one radiant D-major chord, natural ring-out]
+[Outro - Sung, unison roar, full temple ensemble holds one radiant D Ionian open fifth, natural ring-out]
 Praise Jehovah! Hallelujah!
 
 [End]

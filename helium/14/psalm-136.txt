@@ -5,23 +5,23 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Twenty-Six-Beats Forever Litany | 88 BPM | A Dorian | Hypnotic plucked oud riff, deep bowed bass, rising strings, unyielding bendir pulse and male choir in a long torch-lit nave | Sung call answered relentlessly by roaring choir
+Twenty-Six-Beats Forever Litany | 88 BPM | A Dorian | Hypnotic plucked lyre riff, deep harp, rising plucked strings, unyielding frame drum pulse and male choir in a long torch-lit hall | Sung call answered relentlessly by roaring choir
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk litany, 88 BPM, A Dorian, hypnotic repeating plucked oud riff, deep bowed bass drone, swelling orchestral strings, and an unyielding trance-like bendir frame drum pulse. Weathered male baritone calling relentlessly against a roaring low male choir inside a long torch-lit stone nave with towering vaulted echo. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite temple music litany, 88 BPM, A Dorian, hypnotic repeating plucked kinnor lyre riff, deep reed-pipe drone, swelling plucked strings, and an unyielding trance-like tof frame drum pulse. Weathered male baritone calling relentlessly against a roaring low male choir inside a long torch-lit stone hall with towering vaulted echo. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, drum kit, fast punk tempo, pop clapping, cheerleading crowd, brassy swing, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, drum kit, fast punk tempo, pop clapping, cheerleading crowd, brassy swing, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 26 verses; Jehovah x1; Selah: none; preserves the complete 26-beat call-and-response litany covering creation, great lights, Egypt and the Red Sea, wilderness guidance, Sihon and Og, Israel's heritage, rescue in low estate, food for all flesh, and the God of heaven.
-- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 28% (lock in the hypnotic bendir pulse and relentless echoing response cadence).
-- Vocal & Arrangement Arc: Starts intimately with one sung voice and soft oud in torch-lit dusk, locks into the full 26-beat antiphonal litany growing steadily louder across cosmos, sea, and desert, and crests in a massive roaring male nave choir before resolving on one unshakeable pulse.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 28% (lock in the hypnotic frame drum pulse and relentless echoing response cadence).
+- Vocal & Arrangement Arc: Starts intimately with one sung voice and soft lyre in torch-lit dusk, locks into the full 26-beat antiphonal litany growing steadily louder across cosmos, sea, and desert, and crests in a massive roaring male hall choir before resolving on one unshakeable pulse.
 
 LYRICS
 [Intro]
-[A hypnotic plucked oud riff circles over a deep bowed bass drone as an unyielding bendir pulse awakens inside a long torch-lit stone nave]
+[A hypnotic plucked lyre riff circles over a deep reed-pipe drone as an unyielding frame drum pulse awakens inside a long torch-lit stone hall]
 
 [Sung - Weathered baritone call, reverent steady cadence answered softly by distant low male choir]
 Give thanks to Jehovah, for He is good—
@@ -36,7 +36,7 @@ Give thanks to the Lord of lords—
 [Male Choir]
 For His lovingkindness endures forever!
 
-[Sung chant - Rhythmic ancient male baritone over insistent bendir pulse and widening oud, choir answering tight]
+[Sung chant - Rhythmic ancient male baritone over insistent frame drum pulse and widening lyre, choir answering tight]
 To Him who alone works towering wonders—
 [Male Choir]
 For His lovingkindness endures forever!
@@ -56,13 +56,13 @@ The moon and stars to keep the night—
 [Male Choir]
 For His lovingkindness endures forever!
 
-[Chorus - Full-voiced surging baritone and booming male nave choir, strings lifting wide on A Dorian chord]
+[Chorus - Full-voiced surging baritone and booming male hall choir, plucked strings lifting wide on A Dorian open fifth]
 For His lovingkindness endures forever,
 from the first star lit to the last breath drawn!
 Through every split sea and desert road,
 His mercy outlasts the night.
 
-[Sung - Fierce lyrical baritone, bowed bass digging deeper as bendir drives harder like marching sand]
+[Sung - Fierce lyrical baritone, low harp digging deeper as frame drum drives harder like marching sand]
 To Him who struck Egypt's firstborn down—
 [Male Choir]
 For His lovingkindness endures forever!
@@ -85,7 +85,7 @@ To Him who led them through the barren wild—
 [Male Choir]
 For His lovingkindness endures forever!
 
-[Sung - Driving defiant baritone, rising strings sweeping higher through torch-lit stone arches]
+[Sung - Driving defiant baritone, rising plucked strings sweeping higher through torch-lit stone arches]
 To Him who broke mighty kings in half—
 [Male Choir]
 For His lovingkindness endures forever!
@@ -119,13 +119,13 @@ Give thanks to the God of heaven—
 [Male Choir]
 For His lovingkindness endures forever!
 
-[Chorus - Roaring triumphant baritone and full cavernous male choir, bendir and strings blazing wide]
+[Chorus - Roaring triumphant baritone and full cavernous male choir, frame drum and plucked strings blazing wide]
 For His lovingkindness endures forever,
 from the first star lit to the last breath drawn!
 Through every split sea and desert road,
 His mercy outlasts the night.
 
 [Outro]
-[Choir voices recede down the torch-lit nave into a single repeating oud riff and one final deep bendir strike]
+[Choir voices recede down the torch-lit hall into a single repeating lyre riff and one final deep frame drum strike]
 
 [End]

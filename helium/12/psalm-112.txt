@@ -5,30 +5,30 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Unshaken-Heart Lantern Wisdom | 74 BPM | D Dorian | Warm fingerpicked lute, steady bowed viola, calm walking frame drum, glowing harp notes in a lantern-lit stone home surrounded by dark | Assured sung portrait, crisp chanted blessing, warm peaceful close
+Unshaken-Heart Lamp Wisdom | 74 BPM | D Dorian | Warm fingerpicked lyre, steady reed pipe, calm walking frame drum, glowing harp notes in a lamplit stone home surrounded by dark | Assured sung portrait, crisp chanted blessing, warm peaceful close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk wisdom ballad, 74 BPM, D Dorian, warm fingerpicked lute and steady bowed viola lead, calm walking frame drum pulse, glowing acoustic harp harmonics, intimate lantern-lit stone house reverb surrounded by night stillness, single weathered expressive male baritone backed by warm low male chant harmonies, steady quiet resilience and grounded warmth. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm wisdom ballad, 74 BPM, D Dorian, warm fingerpicked kinnor lyre and steady halil reed pipe lead, calm walking tof frame drum pulse, glowing acoustic nevel harp harmonics, intimate lamplit stone house reverb surrounded by night stillness, single weathered expressive male baritone backed by warm low male voices in unison, steady quiet resilience and grounded warmth. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, frantic tempo, theatrical bombast, brass fanfare
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, frantic tempo, theatrical bombast, brass fanfare, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 10 verses; Jehovah=3; Selah=0; companion acrostic to Psalm 111; preserves blessed fear of Jehovah, mighty descendants, wealth and enduring righteousness, light rising in darkness, gracious lender upholding justice, unshaken heart fearless of evil tidings, gifts scattered to the needy, horn exalted, and the wicked gnashing teeth and melting away.
-- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 25%. Let the lute and viola stay close-miked and amber-warm against dark stone silence.
+- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 25%. Let the lyre and reed pipe stay close and amber-warm against dark stone silence.
 - Vocal & Arrangement Arc: Quietly sung lamp-lit opening into assured sung portrait stanzas, a crisp chanted unshaken-heart vow, and a warm peaceful blessing settling over dusk.
 
 LYRICS
 [Intro]
-[Instrumental - Warm fingerpicked lute figure glows like an oil lamp in a quiet stone room, low bowed viola holding a steady D Dorian drone while a calm frame drum walks softly beneath]
+[Instrumental - Warm fingerpicked lyre figure glows like an oil lamp in a quiet stone room, low reed pipe holding a steady D Dorian drone while a calm frame drum walks softly beneath]
 
-[Sung - Warm weathered baritone, quiet evening steadiness, intimate close mic]
+[Sung - Warm weathered baritone, quiet evening steadiness, intimate close voice]
 Praise Jehovah.
 Blessed is the one who stands in awe of Jehovah,
 whose heart delights deep inside his commands.
 
-[Verse 1 - Assured sung baritone, gentle walking pulse, lute and glowing harp notes]
+[Verse 1 - Assured sung baritone, gentle walking pulse, lyre and glowing harp notes]
 Their children walk strong across the earth,
 a house of the upright marked with blessing.
 Plenty rests quietly beneath that roof,
@@ -37,13 +37,13 @@ Even when night closes hard on the lane,
 a clear light rises in the dark for the upright soul,
 gracious, merciful, steady, and true.
 
-[Chorus - Warm resolute baritone with subtle low male choir harmony, lantern-bright lift]
+[Chorus - Warm resolute baritone with subtle low male voices in unison, lamp-bright lift]
 Their heart is fixed, trusting in Jehovah,
 unshaken when dark news knocks at the door.
 They scatter their bread to the empty hand,
 and their righteousness endures forever.
 
-[Verse 2 - Steady narrative sung baritone, bowed viola swelling with quiet strength]
+[Verse 2 - Steady narrative sung baritone, reed pipe swelling with quiet strength]
 It goes well with the one who lends in mercy,
 who handles their dealings with straight scales and grace.
 Never swept loose when the storm hits the wall,
@@ -52,16 +52,16 @@ Bad tidings gather along the rim of town,
 yet they wait calm and upright, fearless and firm,
 until the shadow of their foes clears from the gate.
 
-[Bridge - Crisp chanted male unison over walking frame drum and sparse stark lute chords]
+[Bridge - Crisp chanted male unison over walking frame drum and sparse stark lyre open fifths]
 Generous hands. Scattered seed.
 Given freely to the needy.
 Their horn rises high in honor.
-[Sung - Low gravelly baritone, stark honest edge, viola drops low]
+[Sung - Low gravelly baritone, stark honest edge, reed pipe drops low]
 The wicked watch it rise and burn with grief;
 they gnash their teeth and melt like wax in flame,
 and everything they hungered for turns to ash.
 
-[Instrumental Interlude - Glowing harp drops fall through soft viola warmth, steady calm lute returning]
+[Instrumental Interlude - Glowing harp drops fall through soft reed pipe warmth, steady calm lyre returning]
 
 [Chorus - Rich calm baritone joined by deep male choir, luminous and unhurried]
 Their heart is fixed, trusting in Jehovah,
@@ -70,7 +70,7 @@ They scatter their bread to the empty hand,
 and their righteousness endures forever.
 
 [Outro]
-[Sung - Gentle tired-and-peaceful baritone, lantern flame dimming warmly, final lute chord decaying in stone]
+[Sung - Gentle tired-and-peaceful baritone, lamp flame dimming warmly, final lyre open fifth decaying in stone]
 Light rises in the darkness for the faithful.
 Their heart is anchored; their roof holds peace.
 Praise Jehovah.

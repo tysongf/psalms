@@ -5,30 +5,30 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-As-Far-As-East Forgiveness Hymn | 81 BPM | D Major | Lush warm bowed orchestra, glowing harp, gentle lifting bendir & radiant high flute in a vast morning valley | Tender inner sung command, soaring sung chorus, radiant male choir refrain
+As-Far-As-East Forgiveness Hymn | 81 BPM | D Ionian | Lush warm full ensemble, glowing harp, gentle lifting frame drum & radiant high reed flute in a vast morning valley | Tender inner sung command, soaring sung chorus, radiant male choir refrain
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk hymn, 81 BPM, D Major, lush warm bowed strings, glowing harp arpeggios, gentle lifting bendir, radiant high wooden flute, vast sunlit morning valley reverb, weathered warm male baritone soaring full-hearted with luminous low-and-mid male choir harmonies, generous golden paternal warmth, sweeping uplifting arc. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm hymn, 81 BPM, D Ionian, lush warm plucked strings, glowing nevel harp arpeggios, gentle lifting tof frame drum, radiant high reed flute, vast sunlit morning valley reverb, weathered warm male baritone soaring full-hearted with luminous low-and-mid male voices in unison, generous golden paternal warmth, sweeping uplifting arc. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, harsh dissonance, aggressive drums, heavy brass, bright synths, crowd noise, clapping, abrupt cut
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, harsh dissonance, aggressive drums, heavy brass, bright synths, crowd noise, clapping, abrupt cut, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of David.
 - ASV Anchors: 22 verses; Jehovah count: 11 (preserved faithfully across verses and refrains); Selah: none; core imagery: commanding one's own soul, forgiving sins and healing wounds, youth renewed like the eagle, Moses learning God's ways, slow to anger, heaven high above earth, east parted from west, father's compassion remembering we are dust, grass and wildflower blown away by wind, eternal throne, mighty angels and all creation blessing Jehovah.
-- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 30% to keep D Major warmth luminous and unhurried.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 30% to keep D Ionian warmth luminous and unhurried.
 - Vocal & Arrangement Arc: Opens as a tender sung self-exhortation over glowing harp, blossoms into a sweeping sung hymn of boundless forgiveness, softens briefly for a hushed chanted meditation on dust and wildflowers, then ascends into a vast male-choir benediction.
 
 LYRICS
 [Intro]
-[Glowing harp arpeggios ripple in golden D Major warmth, a radiant high wooden flute breathes across a wide morning valley echo, gentle warm strings fade in underneath]
+[Glowing harp arpeggios ripple in golden D Ionian warmth, a radiant high reed flute breathes across a wide morning valley echo, gentle warm plucked strings fade in underneath]
 
 [Sung - Tender intimate baritone, warm hand-on-chest cadence, harp alone]
 Bless Jehovah, O my soul —
 everything inside me, bless his holy name.
 Do not forget a single kindness he has carried to your door.
 
-[Verse 1 - Sung, warm expressive baritone, harp and gentle lifting bendir framing bowed strings]
+[Verse 1 - Sung, warm expressive baritone, harp and gentle lifting frame drum framing plucked strings]
 He forgives every stain of your failure,
 he mends every sickness that drained your strength.
 He buys your breath back from the edge of the pit,
@@ -36,14 +36,14 @@ and crowns your brow with steadfast love and mercy.
 He fills your days with what is good,
 so your youth comes soaring back like the eagle.
 
-[Chorus - Sung, soaring full-hearted baritone joined by warm sweeping male choir harmonies, full orchestra glowing wide]
+[Chorus - Sung, soaring full-hearted baritone joined by warm sweeping male voices in unison, full ensemble glowing wide]
 Bless Jehovah, O my soul, slow to anger, rich in grace!
 As far as the east splits wide from the west,
 so far has he carried our wrongs away.
 Bless Jehovah, O my soul,
 merciful beyond the measure of the sky!
 
-[Verse 2 - Sung, confident lyrical warmth, flute dancing above flowing strings and soft bendir]
+[Verse 2 - Sung, confident lyrical warmth, reed flute dancing above flowing plucked strings and soft frame drum]
 Jehovah stands up for the crushed and the wronged,
 he laid bare his road to Moses and Israel's house.
 He does not keep a ledger to accuse us forever,
@@ -52,7 +52,7 @@ He has not paid us back for the wreckage of our sins;
 high as the heavens arch above the soil,
 so vast is his mercy over those who revere him.
 
-[Verse 3 - Chanted dropping to tender hush, low warm male drone and soft lone harp, slow breathing silence]
+[Verse 3 - Chanted dropping to tender hush, warm low male drone and soft lone harp, slow breathing silence]
 Like a father whose heart breaks over his child,
 so Jehovah bends low over those who fear him.
 For he knows how fragile our frame is —
@@ -68,13 +68,13 @@ so far has he carried our wrongs away.
 Bless Jehovah, O my soul,
 from everlasting to everlasting your love stands!
 
-[Bridge - Chanted litany, ancient reverent rhythm expanding phrase by phrase with deep frame drum swell and soaring flute]
+[Bridge - Chanted litany, ancient reverent rhythm expanding phrase by phrase with deep frame drum swell and soaring reed flute]
 His righteousness reaches to our children's children,
 to hearts that keep his covenant and walk his ways.
 Jehovah has set his throne firm in the heavens,
 his kingdom spans every horizon that breathes.
 
-[Final Refrain - Sung, radiant expansive full-voiced baritone and majestic layered male choir, cathedral-valley resonance]
+[Final Refrain - Sung, radiant expansive full-voiced baritone and majestic layered male choir, stone-hall-valley resonance]
 Bless Jehovah, all you mighty angels who carry his word!
 Bless Jehovah, all you gleaming hosts who do his pleasure!
 Bless Jehovah, every living work across all his dominion —
@@ -82,7 +82,7 @@ far as the east from the west,
 bless Jehovah, O my soul!
 
 [Outro]
-[Flute and harp soften into morning stillness, strings hold a luminous D Major chord, baritone sings softly over the last decay]
+[Reed flute and harp soften into morning stillness, plucked strings hold a luminous D Ionian open fifth, baritone sings softly over the last decay]
 [Sung - Peaceful, grateful, weathered smile in voice]
 Bless Jehovah, O my soul.
 Every stone, every breath, every wind —

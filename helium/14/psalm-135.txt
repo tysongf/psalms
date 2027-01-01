@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Breathless-Idols Storm & Praise | 91 BPM | D Mixolydian | Bright santur, rolling storm strings, bold oud, driving ceremonial frame drums and chimes in an open-sky stone court | Commanding sung call, wry sung idol litany, booming chorus
+Breathless-Idols Storm & Praise | 91 BPM | D Mixolydian | Bright ten-string harp, rolling storming plucked strings, bold lyre, driving ceremonial frame drums and small bronze cymbals in an open-sky stone court | Commanding sung call, wry sung idol litany, booming chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk anthem, 91 BPM, D Mixolydian, bright metallic santur, rolling storm strings, bold plucked oud, and driving steady ceremonial frame drums with high chimes. Commanding weathered male baritone rising against a booming male courtyard choir inside a broad echoing open-sky stone court drenched in crisp natural reverb. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite temple music anthem, 91 BPM, D Mixolydian, bright ten-string asor harp, rolling storming plucked strings, bold plucked kinnor lyre, and driving steady ceremonial tof frame drums with small bronze cymbals. Commanding weathered male baritone rising against a booming male courtyard choir inside a broad echoing open-sky stone court drenched in crisp natural reverb. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, trap hi-hats, drum kit, comedic tone, crowd chatter, disco grooves, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, trap hi-hats, drum kit, comedic tone, crowd chatter, disco grooves, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None
 - ASV Anchors: 21 verses; Jehovah x19; Selah: none; preserves servants in house/courts, Jacob chosen, vapors rising/lightning for rain/wind from treasuries, Egypt's firstborn and Pharaoh, Sihon and Og and Canaan's kingdoms, memorial name forever, silver-and-gold breathless idols, houses of Israel/Aaron/Levi/fearers blessing Jehovah from Zion/Jerusalem.
-- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 28% (preserve crisp santur sparkle, rolling storm contrast, and dry wry bite on idols).
-- Vocal & Arrangement Arc: Launches with bold sung Hallelujah over santur and driving frame drums, sweeps through storm and exodus verses, pivots sharply into a dry wry sung idol litany over sparse chimes, and erupts into a booming fourfold house-of-Israel chorus.
+- Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 28% (preserve crisp ten-string harp sparkle, rolling storm contrast, and dry wry bite on idols).
+- Vocal & Arrangement Arc: Launches with bold sung Hallelujah over ten-string harp and driving frame drums, sweeps through storm and exodus verses, pivots sharply into a dry wry sung idol litany over sparse small bronze cymbals, and erupts into a booming fourfold house-of-Israel chorus.
 
 LYRICS
 [Intro]
-[Bright santur ripples across an open stone court as ceremonial frame drums strike a crisp cadence, bold oud and high chimes snapping wide awake]
+[Bright ten-string harp ripples across an open stone court as ceremonial frame drums strike a crisp cadence, bold lyre and small bronze cymbals snapping wide awake]
 
-[Sung - Commanding weathered baritone, buoyant chest-voice summons, santur sparkling over driving frame drums]
+[Sung - Commanding weathered baritone, buoyant chest-voice summons, ten-string harp sparkling over driving frame drums]
 Praise Jehovah! Praise the name of Jehovah!
 You servants standing in the courts of our God,
 lift the song because Jehovah is good—
@@ -31,13 +31,13 @@ sweet to the lips is the sound of His name.
 For Jacob He claimed as His own dear treasure,
 Israel set apart beneath His open sky.
 
-[Chorus - Booming full-voiced baritone joined by resonant male courtyard choir, bright santur and rolling strings surging]
+[Chorus - Booming full-voiced baritone joined by resonant male courtyard choir, bright ten-string harp and rolling plucked strings surging]
 I know that Jehovah is great above all gods,
 doing all He pleases in heaven, earth, and sea!
 Your name, O Jehovah, endures forever,
 Your living name through every turning age.
 
-[Sung - Dramatic forceful baritone, rolling storm strings climbing beneath heavy rhythmic frame drums]
+[Sung - Dramatic forceful baritone, rolling storming plucked strings climbing beneath heavy rhythmic frame drums]
 He lifts the drifting vapors from the rim of the world,
 carves bright lightning roads inside the falling rain,
 and draws the roaring wind straight from His locked treasuries.
@@ -48,9 +48,9 @@ Sihon of the Amorites, Og of wide Bashan,
 and all the proud kingdoms of Canaan's ridge—
 handing their fields to Israel as an inheritance.
 
-[Instrumental Interlude - Storm strings crest and drop suddenly into sparse ticking santur notes and a cold ringing chime]
+[Instrumental Interlude - storming plucked strings crest and drop suddenly into sparse ticking ten-string harp notes and a cold small bronze cymbal]
 
-[Sung - Wry dry weathered baritone, sharp quiet irony cutting through minimal stone echoes and faint muted oud]
+[Sung - Wry dry weathered baritone, sharp quiet irony cutting through minimal stone echoes and faint muted lyre]
 Now look at the gods the nations parade through their streets:
 silver and gold, beaten flat by tired human hands.
 They have carved mouths—yet never speak a word.
@@ -61,14 +61,14 @@ And listen well:
 everyone who molds them shrinks down just like them—
 every soul who trusts in dead metal goes silent and hollow.
 
-[Sung chant - Firm rising male unison choir, steady ancient litany gathering momentum with crisp frame drums and oud]
+[Sung chant - Firm rising male unison choir, steady ancient litany gathering momentum with crisp frame drums and lyre]
 Jehovah judges His people and pities His servants.
 House of Israel, bless Jehovah!
 House of Aaron, bless Jehovah!
 House of Levi, bless Jehovah!
 All you who fear Jehovah, bless His name!
 
-[Chorus - Triumphant full baritone and thunderous male choir, santur flashing, chimes ringing, storm strings soaring wide]
+[Chorus - Triumphant full baritone and thunderous male choir, ten-string harp flashing, small bronze cymbals ringing, storming plucked strings soaring wide]
 I know that Jehovah is great above all gods,
 doing all He pleases in heaven, earth, and sea!
 Your name, O Jehovah, endures forever,
@@ -80,6 +80,6 @@ who dwells inside Jerusalem's stone heart!
 Praise Jehovah!
 
 [Outro]
-[Bright santur rings one final shimmering arpeggio over a deep frame drum strike, echoing cleanly across the open-sky stone court]
+[Bright ten-string harp rings one final shimmering arpeggio over a deep frame drum strike, echoing cleanly across the open-sky stone court]
 
 [End]

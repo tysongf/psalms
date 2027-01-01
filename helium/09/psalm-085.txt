@@ -5,33 +5,33 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Mercy-Meets-Truth Reconciliation | 68 BPM | F Lydian | Silky bowed string quartet, glowing acoustic lute, velvet frame drum & gentle harp ripples in a dewy post-winter valley | Warm humbled sung plea, hushed sung listening line, luminous reconciliation chorus
+Mercy-Meets-Truth Reconciliation | 68 BPM | F Lydian | Silky plucked strings, glowing lyre, velvet frame drum & gentle harp ripples in a dewy post-winter valley | Warm humbled sung plea, hushed sung listening line, luminous reconciliation chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 68 BPM, F Lydian, silky bowed string quartet, glowing acoustic lute, velvet soft frame drum, gentle water-like harp ripples, tender weathered male baritone with soft warm male choir harmonies, dewy open valley acoustics after winter thaw. Humbled contrition parts gently into listening stillness and radiant healing wonder. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 68 BPM, F Lydian, silky plucked strings, glowing kinnor lyre, velvet soft tof frame drum, gentle water-like nevel harp ripples, tender weathered male baritone with soft warm male voices in unison, dewy open valley acoustics after winter thaw. Humbled contrition parts gently into listening stillness and radiant healing wonder. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, fade out, aggressive war drums, heavy brass, stark dissonance
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, fade out, aggressive war drums, heavy brass, stark dissonance, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of the sons of Korah.
 - ASV Anchors: 13 verses; Jehovah=4 (preserved throughout); Selah=1 (v2, quiet thaw after forgiveness); core imagery: favor returning to the land, captivity of Jacob restored, iniquity covered, anger drawn back, plea to revive us again, "I will hear what God Jehovah will speak," speaking peace without returning to folly, salvation near, glory dwelling in our land, mercy and truth meeting, righteousness and peace kissing, truth springing from earth, land yielding harvest, righteousness making his footsteps a road.
 - Suggested Settings: Variety 0 (Off), Style Influence 80%, Weirdness 28%
-- Vocal & Arrangement Arc: Humbled sung remembrance exhales at Selah, softens into a tender chanted plea for revival, halts for a hushed sung listening cue, and opens into an F-Lydian luminous chorus of mercy, truth, and kissed peace.
+- Vocal & Arrangement Arc: Humbled sung remembrance exhales at instrumental pause, softens into a tender chanted plea for revival, halts for a hushed sung listening cue, and opens into an F-Lydian luminous chorus of mercy, truth, and kissed peace.
 
 LYRICS
 [Intro]
-[Silky bowed strings enter like pale spring mist lifting off frost, glowing acoustic lute traces a slow Lydian motif beside soft harp ripples]
+[Silky plucked strings enter like pale spring mist lifting off frost, glowing lyre traces a slow Lydian motif beside soft harp ripples]
 
-[Verse 1 - Sung, warm humbled baritone, tender grateful restraint over lute and gentle strings]
+[Verse 1 - Sung, warm humbled baritone, tender grateful restraint over lyre and gentle plucked strings]
 Jehovah, you have shown favor to your land
 You led back the captivity of Jacob
 You lifted off the weight of our wrong
 You covered over every stain of sin
 
-[Instrumental Interlude - Selah, strings exhale softly into mist, a velvet frame drum brush fades to morning stillness]
+[Instrumental Interlude - no vocals, plucked strings exhale softly into mist, a velvet frame drum brush fades to morning stillness]
 
-[Verse 2 - Chanted gently in subdued male unison over hushed lute and breathing low viola]
+[Verse 2 - Chanted gently in subdued male unison over hushed lyre and breathing low reed pipe]
 You gathered back your burning wrath
 You turned away from the heat of your anger
 Now turn us home, O God of our rescue
@@ -43,33 +43,33 @@ So your people may rejoice in you
 Show us your steady mercy, O Jehovah
 And lay salvation in our open hands
 
-[Sung - Hushed expectant stillness, close baritone barely above a soft lute harmonic]
+[Sung - Hushed expectant stillness, close baritone barely above a soft lyre harmonic]
 Let me be quiet now
 I will listen to what God Jehovah will speak
 He will speak peace to his people and his faithful ones
 Only let them never wander back to folly
 
-[Chorus - Luminous soaring baritone with warm glowing male choir, silky string quartet lifting wide]
+[Chorus - Luminous soaring baritone with warm glowing male choir, silky plucked strings lifting wide]
 Mercy and truth have met together
 Righteousness and peace have kissed
 Truth breaks green out of the earth
 And righteousness looks down from heaven
 
-[Bridge - Sung softly, rising spring warmth, harp rippling beneath gentle lute and velvet pulse]
+[Bridge - Sung softly, rising spring warmth, harp rippling beneath gentle lyre and velvet pulse]
 Surely his rescue stands close
 To every heart that trembles with awe
 So glory can pitch its tent in our land
 Yes, Jehovah will give what is good
 And our furrows will yield their harvest
 
-[Chorus - Radiant full-voiced baritone and cushioned male choir, F-Lydian strings shimmering high]
+[Chorus - Radiant full-voiced baritone and cushioned male choir, F-Lydian plucked strings shimmering high]
 Mercy and truth have met together
 Righteousness and peace have kissed
 Truth breaks green out of the earth
 And righteousness looks down from heaven
 
 [Outro]
-[Sung softly as a chant, turning to gentle hummed fade, glowing lute and warm quartet trailing along a quiet road]
+[Sung softly as a chant, turning to gentle hummed fade, glowing lyre and warm quartet trailing along a quiet road]
 Righteousness walks ahead of him
 And turns his footsteps into a path to walk in
 

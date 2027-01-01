@@ -5,13 +5,13 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Weaned-Child Stillness Mini-Hymn | 53 BPM | F Major | Solo harp harmonics, breathing cello, warm room-tone drone in a quiet earthen room at dusk | Hushed confession, cradling lullaby, hushed refrain
+Weaned-Child Stillness Mini-Hymn | 53 BPM | F Ionian | Solo harp harmonics, breathing low reed pipe, warm room-tone drone in a quiet earthen room at dusk | Hushed confession, cradling lullaby, hushed refrain
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk mini-hymn, 53 BPM, F Major, intimate solo harp harmonics and soft breathing cello over a gentle warm room-tone drone. Weathered, hushed male baritone vocal with tender close-mic warmth and fragile sustained phrases, resting inside a quiet dim earthen room at dusk with soft stone decay and unhurried open silence between every line. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm mini-hymn, 53 BPM, F Ionian, intimate solo nevel harp harmonics and soft breathing low halil reed pipe over a gentle warm room-tone drone. Weathered, hushed male baritone vocal with tender close warmth and fragile sustained phrases, resting inside a quiet dim earthen room at dusk with soft stone decay and unhurried open silence between every line. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, heavy drums, percussion hits, orchestral brass, electric guitar, auto-tune, female lead vocal, bright synths, fast tempo, crowd noise, belting, fade out
+spoken word, narration, modern pop, EDM, trap beats, 808s, heavy drums, percussion hits, orchestral brass, electric guitar, auto-tune, female lead vocal, bright synths, fast tempo, crowd noise, belting, fade out, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Song of Ascents; of David.
@@ -21,7 +21,7 @@ OPTIONAL NOTES
 
 LYRICS
 [Intro]
-[Solo harp harmonics drift into warm dusk; one breathing cello note swells softly]
+[Solo harp harmonics drift into warm dusk; one breathing low reed pipe note swells softly]
 
 [Sung - Hushed baritone, hushed confession of smallness]
 Jehovah...
@@ -31,7 +31,7 @@ or wonders far too vast for my small hands.
 
 [Instrumental Interlude - Harp harmonics ring and fade into quiet room tone]
 
-[Sung - Cradling gentle baritone lullaby, tender chest voice, solo cello]
+[Sung - Cradling gentle baritone lullaby, tender chest voice, solo low reed pipe]
 Surely I have stilled and quieted my soul.
 Like a weaned child resting on his mother,
 asking nothing more than warmth,
@@ -43,7 +43,7 @@ like a weaned child where the noise cannot reach.
 O Israel, hope in Jehovah,
 from this hour and forevermore.
 
-[Sung chant - Soft monotone low male unison, breath-calm over cello drone]
+[Sung chant - Soft monotone low male unison, breath-calm over low reed-pipe drone]
 Not lofty. Not proud.
 Not strained toward heights beyond my measure.
 Still. Quieted.
@@ -54,7 +54,7 @@ Every hurried question drops into the dust.
 What I tried to hold was never mine to lift.
 I breathe, and rest, and stay right here.
 
-[Chorus - Softly sung baritone, low warm drone, endless calm]
+[Chorus - Softly sung baritone, warm low drone, endless calm]
 I have stilled my soul and laid my striving down,
 like a weaned child where the noise cannot reach.
 O Israel, hope in Jehovah,
@@ -64,6 +64,6 @@ from this hour and forevermore.
 From this time forth... and forevermore.
 
 [Outro]
-[Solo harp harmonics and soft cello sigh settle into dusk silence]
+[Solo harp harmonics and soft low reed pipe sigh settle into dusk silence]
 
 [End]

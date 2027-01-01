@@ -5,31 +5,31 @@ MODEL
 Suno v6.1-wild
 
 SUB-VIBE
-Whirlwind-of-Enemies War-Litany | 99 BPM | G Phrygian Dominant | Whirling rapid oud runs, pounding nomadic war drums, screaming bowed violas & sweeping horn swells in a dust-choked desert pass | Taut hushed roll-call, ferocious accelerating chant, blazing wind-fire chorus
+Whirlwind-of-Enemies War-Litany | 99 BPM | G Phrygian | Whirling rapid lyre runs, pounding nomadic war drums, screaming reed pipes & sweeping ram's horn swells in a dust-choked desert pass | Taut hushed roll-call, ferocious accelerating chant, blazing wind-fire chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk war-litany, 99 BPM, G Phrygian Dominant, whirling rapid oud tremolos, pounding nomadic war drums, piercing bowed violas, sweeping low horn swells, gritty weathered male baritone with fierce male unison choir, dry dust-choked desert canyon acoustics turning volcanic. Taut conspiratorial dread whips relentlessly into gale-force percussion and roaring storm brass. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm war-litany, 99 BPM, G Phrygian, whirling rapid kinnor lyre tremolos, pounding nomadic war drums, piercing halil reed pipes, sweeping low ram's horn swells, gritty weathered male baritone with fierce male unison choir, dry dust-choked desert canyon acoustics turning volcanic. Taut conspiratorial dread whips relentlessly into gale-force percussion and roaring storm ram's horns. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, fade out, polished radio sheen, cheerful strings, hip hop flow
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, fade out, polished radio sheen, cheerful strings, hip hop flow, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A song. A Psalm of Asaph.
 - ASV Anchors: 18 verses; Jehovah=2 (preserved in Bridge and final Chorus); Selah=1 (v8, ominous war-horn stillness before the storm breaks); core imagery: God breaking silence, ten-nation pact (Edom, Ishmaelites, Moab, Hagarenes, Gebal, Ammon, Amalek, Philistia, Tyre, Assyria/children of Lot), Midian, Sisera & Jabin at Kishon, Endor, Oreb/Zeeb, Zebah/Zalmunna, whirling dust, stubble in the wind, forest fire scorching mountains, shame leading them to seek Jehovah's name.
 - Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 50%
-- Vocal & Arrangement Arc: Taut hushed plea and conspiratorial roll-call of enemy tents pause at Selah, ignite into a ferocious accelerating battle chant, and tear upward into a blazing storm-fire chorus invoking Jehovah's name.
+- Vocal & Arrangement Arc: Taut hushed plea and conspiratorial roll-call of enemy tents pause at instrumental pause, ignite into a ferocious accelerating battle chant, and tear upward into a blazing storm-fire chorus invoking Jehovah's name.
 
 LYRICS
 [Intro]
-[Hot desert wind hisses across dry canyon rock, a rapid muted oud pulse ticks faster beneath distant pounding nomadic war drums]
+[Hot desert wind hisses across dry canyon rock, a rapid muted lyre pulse ticks faster beneath distant pounding nomadic war drums]
 
-[Sung - Taut urgent hush, close gritty baritone over pulsing low string drone]
+[Sung - Taut urgent hush, close gritty baritone over pulsing low reed-pipe drone]
 O God, do not stay silent
 Do not fold your hands and keep still
 Listen to the ridge — your enemies roar
 They lift their heads and sharpen the dark
 
-[Verse 1 - Sung low, moving into sinister hushed chant, sneaking low oud and stalking hand drums]
+[Verse 1 - Sung low, moving into sinister hushed chant, sneaking low lyre and stalking hand drums]
 They lay crafty counsel against your hidden ones
 Saying, Come, wipe them off the scroll of nations
 Let the name of Israel turn to rumor and ash
@@ -41,11 +41,11 @@ Moab and the fierce Hagarenes
 Gebal, Ammon, and Amalek
 Philistia bound with the ships of Tyre
 Assyria marches beside them all
-Lending steel to the sons of Lot
+Lending iron to the sons of Lot
 
-[Instrumental Interlude - Selah, war drums freeze dead on one sharp crack, hot wind and a single low ominous war horn hang over dust]
+[Instrumental Interlude - no vocals, war drums freeze dead on one sharp crack, hot wind and a single low ominous ram's horn hang over dust]
 
-[Verse 2 - Chanted ferociously, accelerating tempo, whirling rapid oud and slashing bowed violas]
+[Verse 2 - Chanted ferociously, accelerating tempo, whirling rapid lyre and slashing reed pipes]
 Deal with them as you broke Midian
 As Sisera and Jabin at the Kishon river
 Scattered and fallen in the dust of Endor
@@ -55,7 +55,7 @@ Their proud princes like Zebah and Zalmunna
 Who boasted aloud, We will seize for ourselves
 The very green pastures of God
 
-[Chorus - Blazing full-throated baritone with roaring male choir, thunderous war drums and sweeping horn swells]
+[Chorus - Blazing full-throated baritone with roaring male choir, thunderous war drums and sweeping ram's horn swells]
 Sweep them away like whirling dust
 Like dry stubble spun in the wind
 As fire that devours the cedar forest
@@ -63,13 +63,13 @@ As flame licking up the mountain ridge
 Hunt them down with your tempest
 Terrify them inside your storm
 
-[Bridge - Sung raw and straining, wind howling beneath stark bowed tremolo]
+[Bridge - Sung raw and straining, wind howling beneath stark tremolo]
 Cover their faces with burning shame
 So they search at last for your name, O Jehovah
 Let their banners break in endless dismay
 Till their pride collapses inside the blast
 
-[Chorus - Peak ecstatic war-litany, fierce baritone and wide stomping male choir, oud blazing and horns splitting sky]
+[Chorus - Peak ecstatic war-litany, fierce baritone and wide stomping male choir, lyre blazing and ram's horns splitting sky]
 Sweep them away like whirling dust
 Like dry stubble spun in the wind
 As fire that devours the cedar forest
@@ -79,7 +79,7 @@ Whose name is Jehovah
 Stand as the Most High over all the earth
 
 [Outro]
-[Rapid oud cuts cleanly on a single brutal war-drum hit, wind whistles away into cold canyon stone]
+[Rapid lyre cuts cleanly on a single brutal war-drum hit, wind whistles away into cold canyon stone]
 [Sung - Breathless iron hush]
 You alone
 Most High over all the earth

@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Clay-Vessel Refuge Ballad | 69 BPM | B Aeolian | Wounded solo viola and steady acoustic lute, soft deep bendir and warm low cello drone in a cracked stone fortress tower | Urgent sung plea, weathered sung lament, warm swelling choral trust
+Clay-Vessel Refuge Ballad | 69 BPM | B Aeolian | Wounded solo reed pipe and steady lyre, soft deep frame drum and warm low reed-pipe drone in a cracked stone fortress tower | Urgent sung plea, weathered sung lament, warm swelling sung trust
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 69 BPM, B Aeolian mode, wounded solo viola melody over steady fingerpicked acoustic lute, warm low cello drone, soft deep bendir pulse, cracked stone fortress tower reverb. Weathered expressive male baritone joined by resonant low male choir harmonies. Intimate exhausted tension rising slowly into steadfast, battle-worn acoustic warmth and wide cathedral stillness. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 69 BPM, B Aeolian mode, wounded solo halil reed pipe melody over steady fingerpicked kinnor lyre, warm low reed-pipe drone, soft deep tof frame drum pulse, cracked stone fortress tower reverb. Weathered expressive male baritone joined by resonant low male voices in unison. Intimate exhausted tension rising slowly into steadfast, battle-worn acoustic warmth and wide stone-hall stillness. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, brass fanfare, crowd noise, clapping beat, abrupt cut, radio compression
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, pop falsetto, bright synths, brass fanfare, crowd noise, clapping beat, abrupt cut, radio compression, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of David.
 - ASV Anchors: 24 verses; 10 Jehovah references; 0 Selah; refuge & strong rock, hidden net, spirit committed to your hand, broad open place, wasted eyes and bones, broken clay vessel forgotten like the dead, terror on every side, times in your hand, shelter/pavilion from strife of tongues, courage for all who hope.
-- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 25%. Keep the viola front and raw before letting the low choir widen the final third.
-- Vocal & Arrangement Arc: Opens with an urgent sung plea over lute and viola, drops into a weathered sung-lament middle for the clay-vessel isolation, and blooms into warm choral resolve on the final pledge of courage.
+- Suggested Settings: Variety 0 (Off), Style Influence 75%, Weirdness 25%. Keep the reed pipe front and raw before letting the low choir widen the final third.
+- Vocal & Arrangement Arc: Opens with an urgent sung plea over lyre and reed pipe, drops into a weathered sung-lament middle for the clay-vessel isolation, and blooms into warm sung resolve on the final pledge of courage.
 
 LYRICS
 [Intro]
-[Wounded solo viola sigh over stone fortress drone, gentle lute arpeggios, one deep bendir beat]
+[Wounded solo reed pipe sigh over stone fortress drone, gentle lyre arpeggios, one deep frame drum beat]
 
-[Verse 1 - Sung, urgent trembling baritone over lute and low cello]
+[Verse 1 - Sung, urgent trembling baritone over lyre and low reed pipe]
 In you, Jehovah, I take my refuge,
 Never let me be stripped in shame.
 Bend your ear low, hurry to save—
@@ -32,19 +32,19 @@ Pull me free from the hidden net;
 Into your hand I commit my spirit,
 You redeemed me, Jehovah, God of truth.
 
-[Verse 2 - Sung, hushed relief, viola softening with rising cello]
+[Verse 2 - Sung, hushed relief, reed pipe softening as it rises]
 I hate the chase for hollow idols;
 I trust in Jehovah alone.
 You saw my bruised and cornered hour,
 You set my feet in a wide, open plain.
 
-[Chorus - Sung, weathered baritone with low male drone harmonies]
+[Chorus - Sung, weathered baritone with low male voices in unison]
 My times are in your hand, Jehovah,
 Let your steady face shine down on me.
 From the snare of whispering tongues,
 Hide me where the storm can never reach.
 
-[Verse 3 - Sung, low gravelly confession over bare cello drone]
+[Verse 3 - Sung, low gravelly confession over bare low reed-pipe drone]
 Have mercy, Jehovah—I am wearing thin.
 My eyes waste dry with grief, my years drain out in sighs;
 My strength fails from my fault, my bones thin to dust.
@@ -52,12 +52,12 @@ To neighbors I am scorn; old friends flee out on the road.
 Forgotten like a dead man out of mind,
 I lie like a shattered jar of clay.
 
-[Instrumental Break - Solo viola weeps one descending phrase into stone reverb]
+[Instrumental Break - Reed pipe weeps one descending phrase into stone reverb]
 
 [Verse 4 - Sung chant, low tense male unison, dread closing in]
 Terror rings on every side—
 Whispering crowds plot my breath.
-[Sung - Fierce quiet turn over one bendir strike]
+[Sung - Fierce quiet turn over one frame drum strike]
 Still I trust in you, Jehovah.
 I said it plain: You are my God.
 
@@ -67,12 +67,12 @@ Let your steady face shine down on me.
 From the snare of whispering tongues,
 Hide me where the storm can never reach.
 
-[Verse 5 - Sung chant, stern cadence over pulsing bendir and low strings]
+[Verse 5 - Sung chant, stern cadence over pulsing frame drum and low plucked strings]
 Silence the lying lips that mock the just;
 Mute every proud and insolent mouth.
 Let the wicked fall quiet in Sheol.
 
-[Verse 6 - Sung, luminous expansion, lute quickens into warm daylight]
+[Verse 6 - Sung, luminous expansion, lyre quickens into warm daylight]
 How great the goodness you have stored
 For all who shelter under your shadow.
 In your covert you hide them from plotting men,
@@ -89,12 +89,12 @@ From the snare of whispering tongues,
 Hide me where the storm can never reach.
 
 [Outro]
-[Sung gently into low choir unison, viola settles on an open fifth]
+[Sung gently into low choir in unison, reed pipe settles on an open fifth]
 Love Jehovah, all his faithful—
 He guards the true and pays the proud.
-[Sung - Calm elder warmth over dying lute]
+[Sung - Calm elder warmth over dying lyre]
 Be strong. Let your heart take courage,
 All who wait in hope on Jehovah.
-[Viola harmonic and bendir fade into tower silence]
+[Reed pipe note and frame drum fade into tower silence]
 
 [End]

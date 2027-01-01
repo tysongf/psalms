@@ -5,13 +5,13 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Sun-to-Sunset Ash-Heap Lift | 85 BPM | F Lydian | Lifting wooden flute, bright harp, warm bowed strings, rising graceful daf pulse, clear bronze chime from dusty low alley to sunlit ridge | Humbled sung note, rising rhythmic Hallelujah chant, soaring joyful chorus
+Sun-to-Sunset Ash-Heap Lift | 85 BPM | F Lydian | Lifting reed flute, bright harp, warm plucked strings, rising graceful frame drum pulse, clear small bronze cymbals from dusty low alley to sunlit ridge | Humbled sung note, rising rhythmic Hallelujah chant, soaring joyful chorus
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk anthem, 85 BPM, F Lydian, lifting wooden flute and bright acoustic harp lead, warm bowed strings rising steadily, graceful daf frame drum pulse, clear bronze chime accents, acoustic arc opening from dusty narrow stone alley into wide sunlit mountain ridge reverb, single weathered expressive male baritone rising with joyful low male choir harmonies. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite temple music anthem, 85 BPM, F Lydian, lifting reed flute and bright acoustic nevel harp lead, warm plucked strings rising steadily, graceful tof frame drum pulse, clear small bronze cymbals accents, acoustic arc opening from dusty narrow stone alley into wide sunlit mountain ridge reverb, single weathered expressive male baritone rising with joyful low male choir in octaves. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, gloomy minor drone, heavy metal percussion
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, fade out, crowd noise, gloomy minor drone, heavy metal percussion, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: None
@@ -21,20 +21,20 @@ OPTIONAL NOTES
 
 LYRICS
 [Intro]
-[Instrumental - Sparse dusty harp plucks and a single low bronze chime echoing down a narrow stone alley, joined by a soft rising daf pulse]
+[Instrumental - Sparse dusty harp plucks and a single low small bronze cymbal echoing down a narrow stone alley, joined by a soft rising frame drum pulse]
 
 [Sung - Humbled low baritone, quiet dust-stained honesty, faint morning breeze]
 From the low street where the shadows pool,
 lift your voice, servants of Jehovah.
 Praise the name of Jehovah.
 
-[Chant - Rising rhythmic male unison over daf pulse and brightening harp arpeggios]
+[Chant - Rising rhythmic male unison over frame drum pulse and brightening harp arpeggios]
 Blessed be the name of Jehovah,
 from this hour forth and forevermore.
 From the rising of the sun to its going down,
 Jehovah's name be praised, Jehovah's name be praised.
 
-[Verse 1 - Clear lifted baritone, wooden flute soaring upward, strings opening wide]
+[Verse 1 - Clear lifted baritone, reed flute soaring upward, plucked strings opening wide]
 Jehovah stands high above all the nations,
 his glory arched far beyond the heavens.
 Who is like Jehovah our God,
@@ -48,7 +48,7 @@ he lifts the broken straight out of the ash!
 From sunrise east to the falling west,
 there is no name like Jehovah's name!
 
-[Verse 2 - Tender rising baritone breaking into fierce joy, daf and bronze chime dancing]
+[Verse 2 - Tender rising baritone breaking into fierce joy, frame drum and small bronze cymbals dancing]
 He pulls the poor straight out of the dust,
 lifts the needy off the ash-heap floor,
 brushes the gray from their torn cloak
@@ -57,7 +57,7 @@ high in the hall with the princes of his people.
 He fills the empty barren house with laughter,
 giving the lonely home a joyful mother of children!
 
-[Instrumental Interlude - Wooden flute leaps in sweeping F Lydian arcs while bright harp and bowed strings crest into open ridge sunlight]
+[Instrumental Interlude - Reed flute leaps in sweeping F Lydian arcs while bright harp and plucked strings crest into open ridge sunlight]
 
 [Chorus - Expansive triumphant baritone and deep male choir, full sunlit horizon]
 Praise Jehovah, from the dust to the sky,
@@ -66,7 +66,7 @@ From sunrise east to the falling west,
 there is no name like Jehovah's name!
 
 [Outro]
-[Chanted to Sung - Exuberant male unison softening into glowing bronze chime and warm sustained strings]
+[Chanted to Sung - Exuberant male unison softening into glowing small bronze cymbals and warm sustained plucked strings]
 From the ash-heap to the ridge.
 From sunrise to sunset.
 From now and forevermore.

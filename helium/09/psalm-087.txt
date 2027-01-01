@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Born-in-Zion City Roster | 77 BPM | E Lydian | Crystalline santur, floating airy flute, light ceremonial frame drum & rich warm drone in a sunlit echoing gate | Cryptic joyful sung naming, circling buoyant male choir chant, fountain sung close
+Born-in-Zion City Roster | 77 BPM | E Lydian | Crystalline ten-string harp, floating airy reed flute, light ceremonial frame drum & rich warm drone in a sunlit echoing gate | Cryptic joyful sung naming, circling buoyant male choir chant, fountain sung close
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 77 BPM, E Lydian, crystalline hammered santur, floating airy wooden flute, light ceremonial frame drum, rich sustained warm low string drone, resonant weathered male baritone with buoyant circling male choir, sunlit stone city gate echoing beside living fountains. Shimmering mystical wonder glides gracefully into celebratory cosmopolitan warmth. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite temple music, 77 BPM, E Lydian, crystalline ten-string asor harp, floating airy reed flute, light ceremonial tof frame drum, rich sustained warm low reed-pipe drone, resonant weathered male baritone with buoyant circling male choir, sunlit stone city gate echoing beside living fountains. Shimmering mystical wonder glides gracefully into celebratory cosmopolitan warmth. Men's temple choir answers in unison, octaves and open fifths. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, harsh brass, fade out, dark industrial distortion, trap hi-hats, bright synths, rock drums
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, harsh brass, fade out, dark industrial distortion, trap hi-hats, bright synths, rock drums, orchestra, violin, cello, oud, piano, organ, chord progressions, pop harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: A Psalm of the sons of Korah; a Song.
 - ASV Anchors: 7 verses; Jehovah=2 (preserved faithfully); Selah=2 (v3 glowing city echo, v6 ink drying on the registry); core imagery: foundation on holy mountains, Jehovah loving Zion's gates more than Jacob's tents, glorious things spoken of the city of God, Rahab (Egypt), Babylon, Philistia, Tyre, Ethiopia named as "born there," Most High establishing her, Jehovah counting the peoples in his book, singers and dancers saying "All my fountains are in you."
 - Suggested Settings: Variety 0 (Off), Style Influence 78%, Weirdness 34%
-- Vocal & Arrangement Arc: Mystical sunlit sung opening settles at the first Selah, pivots to a cryptic joyful sung naming of distant nations, swells into a circling buoyant male choir roster chant, pauses as the ledger closes at the second Selah, and crowns with a dancing sung fountain refrain.
+- Vocal & Arrangement Arc: Mystical sunlit sung opening settles at the first instrumental pause, pivots to a cryptic joyful sung naming of distant nations, swells into a circling buoyant male choir roster chant, pauses as the ledger closes at the second instrumental pause, and crowns with a dancing sung fountain refrain.
 
 LYRICS
 [Intro]
-[Crystalline santur cascades like sunlight over marble water basins, airy wooden flute drifts high above a warm low drone and light ceremonial frame drum]
+[Crystalline ten-string harp cascades like sunlight over limestone water basins, airy reed flute drifts high above a warm low drone and light ceremonial frame drum]
 
-[Verse 1 - Sung, luminous awe-filled baritone, warm drone wide behind echoing santur]
+[Verse 1 - Sung, luminous awe-filled baritone, warm drone wide behind echoing ten-string harp]
 His foundation rests on the holy mountains
 Deep stone set beneath the dawn
 Jehovah loves the open gates of Zion
@@ -31,7 +31,7 @@ More than every tent across Jacob's hills
 Glorious words are spoken over you
 O city of the living God
 
-[Instrumental Interlude - Selah, shimmering santur decay hangs across sunlit arches while fountain water murmurs in stone]
+[Instrumental Interlude - no vocals, shimmering ten-string harp decay hangs across sunlit arches while fountain water murmurs in stone]
 
 [Sung - Cryptic joyful baritone, close warm singer turning his gaze to far horizons]
 Listen to the registry he reads aloud
@@ -44,7 +44,7 @@ Hear the verdict over every border
 [Male Choir - Sung, Buoyant circling echo]
 This one was born there
 
-[Sung chant - Circling joyful male unison over dancing frame drum and fluttering flute]
+[Sung chant - Circling joyful male unison over dancing frame drum and fluttering reed flute]
 Yes, of Zion the whisper runs wide
 This one and that one was born inside her walls
 And the Most High himself sets her stones upright
@@ -55,9 +55,9 @@ Marking every stranger as a child of home
 [Male Choir - Sung, Bright hushed echo]
 This one was born there
 
-[Instrumental Interlude - Selah, drum stops for a breath of bright wonder, flute draws a single crystalline line across open air]
+[Instrumental Interlude - no vocals, drum stops for a breath of bright wonder, reed flute draws a single crystalline line across open air]
 
-[Chorus - Radiant sung baritone joined by joyful dancing male choir, santur sparkling and drum swaying]
+[Chorus - Radiant sung baritone joined by joyful dancing male choir, ten-string harp sparkling and drum swaying]
 All my fountains are in you
 Every singer lifts the line
 All my fountains are in you
@@ -68,7 +68,7 @@ And Zion's gate remembers all
 All my fountains are in you
 
 [Outro]
-[Sung gently returning to circling flute and crystalline santur echoes, fading into sunlit water and warm drone]
+[Sung gently returning to circling reed flute and crystalline ten-string harp echoes, fading into sunlit water and warm drone]
 This one was born there
 And that one was born there
 All my fountains are in you

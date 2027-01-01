@@ -5,65 +5,64 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Gate-of-Zion Victory Chronicle | 88 BPM | D Mixolydian | bright santur dulcimer and layered cellos in a broad limestone city gate plaza | lyrical sung verses, crisp male chant hook, bold triumphant chorus
+Gate-of-Zion Victory Chronicle | 88 BPM | D Mixolydian | Bright ten-string harp and layered low reed pipes in a broad limestone city gate plaza | Lyrical sung verses, crisp male chant hook, bold triumphant chorus
 
 STYLE PROMPT
-ancient-cinematic orchestral folk, 88 BPM, D Mixolydian, bright hammered santur dulcimer, layered warm cellos, marching bendir frame drum, noble brass horn fifths, weathered commanding male baritone, crisp unified male chant choir, broad sunlit limestone city gate plaza acoustics, triumphant historical chronicle grounded in solemn justice. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 88 BPM, D Mixolydian, bright ten-string asor harp, layered warm low halil reed pipes, marching tof frame drum, noble silver trumpet fifths, weathered commanding male baritone, crisp unified male chant choir, broad sunlit limestone city gate plaza acoustics, triumphant historical chronicle grounded in solemn justice. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, frantic metal drums, cheesy fanfare, fade out, crowd applause
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar distortion, auto-tune, female lead vocal, bright synths, frantic metal drums, cheesy fanfare, fade out, crowd applause, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician; set to Muthlabben. A Psalm of David.
 - ASV Anchors: 20 verses (gracefully distilled); Jehovah count 9 (ASV=9); Selah count 2 at verses 16 and 20 plus Higgaion at verse 16; preserves whole-heart thanks, stumbling foes, vanished ruined cities, throne forever, high tower for the crushed, Zion praises, avenger of blood remembering the poor, gates of death to gates of Zion, pit and hidden net, wicked turned back to Sheol, let nations know they are only human.
-- Suggested Settings: Variety 0 (Off), Style Influence 82%, Weirdness 24% (Suno v6.1, bright hammered dulcimer clarity and bold brass fifths)
-- Vocal & Arrangement Arc: Celebratory lyrical sung verses rising into a bold choir chorus, pivoting through a vulnerable gates-of-death plea and a crisp Higgaion-Selah chant into a solemn final warning that nations are only mortal.
+- Suggested Settings: Variety 0 (Off), Style Influence 82%, Weirdness 24% (Suno v6.1, bright ten-string harp clarity and bold silver trumpet fifths)
+- Vocal & Arrangement Arc: Celebratory lyrical sung verses rising into a bold choir chorus, pivoting through a vulnerable gates-of-death plea and a crisp instrumental chant into a solemn final warning that nations are only mortal.
 
 LYRICS
 [Intro]
-[Instrumental - Bright hammered santur sparkles across a wide limestone plaza, layered cellos stride forward with marching bendir and noble horn fifths]
+[Instrumental - Bright ten-string harp sparkles across a wide limestone plaza, layered low reed pipes stride forward with marching frame drum and noble silver trumpet fifths]
 
-[Verse 1 - Sung, vigorous lyrical baritone, crisp santur and marching bendir]
+[Verse 1 - Sung, vigorous lyrical baritone, crisp ten-string harp and marching frame drum]
 I will thank Jehovah with my whole heart;
 Tell every wonder down the length of this street.
 I will laugh wide and sing out to your name, Most High,
 Because my enemies stumbled backward,
 Tripped and vanished before your face.
 
-[Verse 2 - Sung, steady solemn chronicle, rich cello harmonies and distant horn fifths]
+[Verse 2 - Sung, steady solemn chronicle, rich low reed pipe unison and distant silver trumpet fifths]
 You held my cause, you judged from the throne;
 Rebuked proud nations, blotted out their names for good.
 The enemy sits silent in endless ruin—
 Even the stones of their proud cities lost their memory.
 
-[Chorus - Sung, bold triumphant baritone joined by crisp male choir, bright santur and soaring brass]
+[Chorus - Sung, bold triumphant baritone joined by crisp male choir, bright ten-string harp and soaring silver trumpets]
 Jehovah sits as King forever,
 A high tower for the crushed in trouble.
 Those who know your name put trust in you,
 For you, Jehovah, never abandon who seeks you.
 
-[Verse 3 - Sung, warm fierce resolve, bendir steadying below tender low cello]
+[Verse 3 - Sung, warm fierce resolve, frame drum steadying below tender low reed pipe]
 Sing out to Jehovah who dwells on Zion;
 Speak his deeds before the gathered crowd.
 He who calls bloodshed to account remembers them;
 He never forgets the cry of the poor.
 
-[Verse 4 - Sung, quiet vulnerable shift, santur slows to sparse ringing drops]
+[Verse 4 - Sung, quiet vulnerable shift, ten-string harp slows to sparse ringing drops]
 Have mercy on me, Jehovah—look at my affliction,
 Lift me straight out from the gates of death,
 So I can tell all your praise
 Inside the bright gates of Zion's daughter.
 
-[Bridge - Sung chant, sharp rhythmic male unison over stomping bendir and clipped cello]
+[Bridge - Sung chant, sharp rhythmic male unison over stomping frame drum and clipped low reed pipe]
 The nations dropped into the pit they dug;
 Their own foot tangled in the net they hid.
 Jehovah has made himself known in judgment—
 The wicked lie snared in the work of their hands.
 
-[Instrumental Interlude - Higgaion and Selah, instruments hush to deep contemplative santur tremor and single lingering bronze horn fifth]
-Higgaion. Selah.
+[Instrumental Interlude - no vocals, instruments hush to deep contemplative ten-string harp tremor and single lingering silver trumpet fifth]
 
-[Verse 5 - Sung, solemn rising weight, dark cello climbing back into Mixolydian light]
+[Verse 5 - Sung, solemn rising weight, dark low reed pipe climbing back into Mixolydian light]
 The wicked sink back toward Sheol,
 Every nation that forgets God.
 Yet the needy will not stay forgotten forever;
@@ -76,10 +75,9 @@ Arise, Jehovah—let no mortal prevail;
 Judge the nations before your face.
 
 [Outro]
-[Sung - Firm ancient proclamation over fading horn fifth, quiet wind across limestone]
+[Sung - Firm ancient proclamation over fading silver trumpet fifth, quiet wind across limestone]
 Strike them with awe, Jehovah.
 Let the nations remember they are only human.
-[Instrumental Fade - Selah, sparse santur note decays into long plaza stillness]
-Selah.
+[Instrumental Fade - no vocals, sparse ten-string harp note decays into long plaza stillness]
 
 [End]

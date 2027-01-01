@@ -5,25 +5,25 @@ MODEL
 Suno v6.1
 
 SUB-VIBE
-Betrayed-Friend Blessing-to-Amen | 68 BPM | C Major | compassionate solo cello and delicate lute in a still candlelit stone house opening into a grand hall | gentle sung blessing, stung sung betrayal, soaring final double-Amen choir
+Betrayed-Friend Blessing-to-Amen | 68 BPM | C Ionian | Compassionate solo low reed pipe and delicate lyre in a still lamplit stone house opening into a grand hall | Gentle sung blessing, stung sung betrayal, soaring final double-Amen choir
 
 STYLE PROMPT
-Ancient-cinematic orchestral folk, 68 BPM, C Major, tender compassionate solo cello and delicate plucked lute, warm low string bed, soft brushed frame drum, warm cathedral-stone acoustics expanding into grand reverberant hall. Intimate weathered male baritone shifting from gentle lamenting song to stung sung confession, closing with solemn low male choir harmonies. Organic acoustic warmth, slow unhurried phrasing, rich wood resonance. Fully sung throughout, lead vocal doubled and harmonies stacked on the chorus hooks.
+Ancient Israelite sung psalm, 68 BPM, C Ionian, tender compassionate solo low halil reed pipe and delicate plucked kinnor lyre, warm low plucked-string bed, soft brushed tof frame drum, warm stone-hall acoustics expanding into grand reverberant hall. Intimate weathered male baritone shifting from gentle lamenting song to stung sung confession, closing with solemn low male voices in unison. Organic acoustic warmth, slow unhurried phrasing, rich wood resonance. Single lead voice, plain and undoubled, any answering voices in unison. Acoustic ancient instruments only, fully sung throughout.
 
 EXCLUDE STYLES
-spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, pop falsetto, drum kit, hi-hats, radio compression, crowd noise, abrupt cutoff, cheesy strings
+spoken word, narration, modern pop, EDM, trap beats, 808s, electric guitar, auto-tune, female lead vocal, bright synths, pop falsetto, drum kit, hi-hats, radio compression, crowd noise, abrupt cutoff, cheesy strings, orchestra, violin, cello, oud, piano, organ, chord progressions, stacked harmonies
 
 OPTIONAL NOTES
 - ASV Superscription: For the Chief Musician. A Psalm of David.
 - ASV Anchors: 13 verses; Jehovah count 6 (used 7 times in lyrics across the repeated chorus, echoing vv. 1, 2, 3, 4, 10, 13); Selah: None; key images preserved—blessing for the poor, couch of sickness, whispering visitors, trusted friend who ate bread lifting his heel, Book I doxology ("Amen, and Amen").
 - Suggested Settings: Variety 0 (Off), Style Influence 78%, Weirdness 20%.
-- Vocal & Arrangement Arc: Gentle sung benediction over bare cello and lute grows quiet and jagged for the sung betrayal, rises into resolute sung appeal, and blooms into a full male choir double-Amen sealing Book I.
+- Vocal & Arrangement Arc: Gentle sung benediction over bare low reed pipe and lyre grows quiet and jagged for the sung betrayal, rises into resolute sung appeal, and blooms into a full male choir double-Amen sealing Book I.
 
 LYRICS
 [Intro]
-[Solo cello draws a single warm C drone over delicate lute arpeggios; soft candlelit stone reverb, faint frame drum breath]
+[Low reed pipe draws a single warm C drone over delicate lyre arpeggios; soft lamplit stone reverb, faint frame drum breath]
 
-[Verse 1 - Sung, gentle weathered baritone, compassionate and unhurried, cello and lute]
+[Verse 1 - Sung, gentle weathered baritone, compassionate and unhurried, low reed pipe and lyre]
 Blessed is the one who pauses for the poor,
 who bends beneath a neighbor's heavy load;
 Jehovah draws him clear when evil shuts the door,
@@ -33,27 +33,27 @@ safe beneath the mercy of the light;
 Jehovah steadies him upon his bed of fire,
 and turns his pillow soft throughout the night.
 
-[Chorus - Sung, warm open-throated baritone, hushed male humming bed, glowing low strings]
+[Chorus - Sung, warm open-throated baritone, hushed male humming bed, glowing low plucked strings]
 Raise me up, Jehovah, though the shadows gather near,
 set me standing upright where your mercy will not fade;
 heal the wound inside my soul, for I have sinned before you here,
 and every step I walk is in your grace.
 
-[Verse 2 - Sung, low bruised baritone, intimate near-hush, lute halts to lone plucked notes]
+[Verse 2 - Sung, low bruised baritone, intimate near-hush, lyre halts to lone plucked notes]
 My enemies lean in and count my quiet breaths,
 whispering, "When will he die, and all his name be dust?"
 A false friend steps inside, wears kindness on his face,
-gathers malice in his pocket, carries slander to the street.
+gathers malice in his heart, carries slander to the street.
 They huddle in the lamplight, shaping ruin from my fever:
 "A deadly plague has locked on him—he will never rise again."
 
-[Bridge - Sung low, turning fuller-voiced, stung trembling baritone, tense muted cello ostinato]
+[Bridge - Sung low, turning fuller-voiced, stung trembling baritone, tense muted low reed pipe ostinato]
 Even the friend I trusted most,
 the one who tore warm bread with me at dusk,
 who sat beside my table like a brother—
 he has lifted up his heel against my chest.
 
-[Verse 3 - Sung, steady rising baritone, soft frame drum heartbeat enters, strings widen]
+[Verse 3 - Sung, steady rising baritone, soft frame drum heartbeat enters, plucked strings widen]
 Yet you, Jehovah, hear the quiet room,
 be gracious now and lift me from this floor;
 I know you take delight in guarding what is mine,
@@ -61,20 +61,20 @@ my enemy will never boast across my door.
 For in integrity you hold my shaking frame,
 and set me face to face with you for all my days.
 
-[Chorus - Sung, fuller confident baritone, soft low male choir joins harmonies, acoustic space opens to grand hall]
+[Chorus - Sung, fuller confident baritone, soft low male voices in unison, acoustic space opens to grand hall]
 Raise me up, Jehovah, though the shadows gather near,
 set me standing upright where your mercy will not fade;
 heal the wound inside my soul, for I have sinned before you here,
 and every step I walk is in your grace.
 
-[Doxology - Chanted into soaring sung benediction, weathered baritone leading deep unison male choir, warm brass swell and full bowed strings]
+[Doxology - Chanted into soaring sung benediction, weathered baritone leading deep unison male choir, warm ram's horn swell and full plucked strings]
 Blessed be Jehovah, the God of Israel,
 from everlasting to everlasting!
-[Male Choir - Sung, Broad reverberant cathedral chord]
+[Male Choir - Sung, Broad reverberant stone-hall open fifth]
 Amen, and Amen!
 
 [Outro]
-[Solo cello echoes the opening C theme over fading lute harmonics and distant low choir hum, settling warmly into stone stillness]
+[Low reed pipe echoes the opening C theme over fading lyre harmonics and distant low choir hum, settling warmly into stone stillness]
 [Sung - Hushed reverent baritone]
 Amen... and Amen.
 
